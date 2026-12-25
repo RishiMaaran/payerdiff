@@ -1,0 +1,18 @@
+[
+ {
+  "id": "50.5",
+  "version": 1,
+  "title": "Oxygen Treatment of Inner Ear/Carbon Therapy",
+  "effective": "1978-08-01",
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [],
+  "coverage": [
+   "Oxygen (95 percent) and carbon dioxide (5 percent) inhalation therapy for inner ear disease, such as endolymphatic hydrops and fluctuant hearing loss, is not reasonable and necessary.",
+   "The therapeutic benefit deriving from this procedure is highly questionable."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=43&ncdver=1",
+  "posted": null
+ }
+]

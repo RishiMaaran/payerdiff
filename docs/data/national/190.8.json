@@ -1,0 +1,29 @@
+[
+ {
+  "id": "190.8",
+  "version": 1,
+  "title": "Lymphocyte Mitogen Response Assays",
+  "effective": "1983-05-16",
+  "implementation": null,
+  "benefit": "Diagnostic Laboratory Tests",
+  "description": [
+   "The lymphocyte mitogen response assay measures the immune response of patient peripheral blood lymphocytes."
+  ],
+  "coverage": [
+   "It is a covered test under Medicare when it is medically necessary to assess lymphocytic function in diagnosed immunodeficiency diseases and to monitor immunotherapy.",
+   "It is not covered when it is used to monitor the treatment of cancer, because its use for that purpose is experimental."
+  ],
+  "notes": [
+   "05/2014 - CMS translated the information for this policy from ICD-9-CM/PCS to ICD-10-CM/PCS according to HIPAA standard medical data code set requirements and updated any necessary and related coding infrastructure.",
+   "These updates do not expand, restrict, or alter existing coverage policy.",
+   "Implementation date: 10/06/2014 Effective date: 10/1/2015.",
+   "(TN 1388) (TN 1388) (CR 8691)",
+   "03/2013 - CMS translated the information for this policy from ICD-9-CM/PCS to ICD-10-CM/PCS according to HIPAA standard medical data code set requirements and updated any necessary and related coding infrastructure.",
+   "These updates do not expand, restrict, or alter existing coverage policy.",
+   "Implementation date: 10/07/2013 Effective date: 10/1/2015.",
+   "(TN 1199) (TN 1199) (CR 8197)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=257&ncdver=1",
+  "posted": null
+ }
+]

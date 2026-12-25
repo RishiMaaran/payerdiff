@@ -1,0 +1,50 @@
+[
+ {
+  "id": "160.2",
+  "version": 1,
+  "title": "Treatment of Motor Function Disorders with Electric Nerve Stimulation",
+  "effective": "1997-04-15",
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [
+   "While electric nerve stimulation has been employed to control chronic intractable pain for some time, its use in the treatment of motor function disorders, such as multiple sclerosis, is a recent innovation, and the medical effectiveness of such therapy has not been verified by scientifically controlled studies."
+  ],
+  "coverage": [
+   "Where electric nerve stimulation is employed to treat motor function disorders, no reimbursement may be made for the stimulator or for the services related to its implantation since this treatment cannot be considered reasonable and necessary.",
+   "Note: Medicare coverage of deep brain stimulation by implantation of a stimulator device is not prohibited.",
+   "Therefore, coverage of deep brain stimulation provided by an implanted deep brain stimulator is at the carrier's discretion."
+  ],
+  "notes": [
+   "03/1997 - Reflected that instruction related to electrical nerve stimulation does not apply to deep brain stimulation provided by an implanted stimulator device and is subject to Medicare coverage at carrier's discretion.",
+   "Effective date 04/15/1997.",
+   "(TN 93)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=22&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "160.2",
+  "version": 2,
+  "title": "Treatment of Motor Function Disorders with Electric Nerve Stimulation",
+  "effective": "2003-04-01",
+  "implementation": "2003-04-01",
+  "benefit": "Physicians' Services",
+  "description": [
+   "While electric nerve stimulation has been employed to control chronic intractable pain for some time, its use in the treatment of motor function disorders, such as multiple sclerosis, is a recent innovation, and the medical effectiveness of such therapy has not been verified by scientifically controlled studies."
+  ],
+  "coverage": [
+   "Where electric nerve stimulation is employed to treat motor function disorders, no reimbursement may be made for the stimulator or for the services related to its implantation since this treatment cannot be considered reasonable and necessary.",
+   "NOTE: For Medicare coverage of deep brain stimulation for essential tremor and Parkinson's disease, see §160.24 of the NCD Manual."
+  ],
+  "notes": [
+   "02/2003 - Noted that Medicare coverage for deep brain stimulation for essential tremor and Parkenson's disease can be found at §160.24 of the NCD Manual.",
+   "Effective and implementation dates 04/01/2003.",
+   "(TN 167) (CR 2553)",
+   "03/1997 - Reflected that instruction related to electrical nerve stimulation does not apply to deep brain stimulation provided by an implanted stimulator device and is subject to Medicare coverage at carrier's discretion.",
+   "Effective date 04/15/1997.",
+   "(TN 93)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=22&ncdver=2",
+  "posted": null
+ }
+]

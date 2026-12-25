@@ -1,0 +1,65 @@
+[
+ {
+  "id": "20.25",
+  "version": 1,
+  "title": "Cardiac Catheterization Performed in Other than a Hospital Setting",
+  "effective": "1979-08-01",
+  "implementation": "1979-08-01",
+  "benefit": "Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "Cardiac catheterization performed in a hospital setting for either inpatients or outpatients is a covered service.",
+   "The procedure may also be covered when performed in a freestanding clinic when the carrier, in consultation with the appropriate Quality Improvement Organization (QIO), determines that the procedure can be performed safely in all respects in the particular facility.",
+   "Prior to approving Medicare payment for cardiac catheterizations performed in freestanding clinics, carriers must request QIO review of the clinic."
+  ],
+  "notes": [
+   "08/1986 - Replaced PSRO with PRO and emphasized that for procedure to be covered in a freestanding facility, carriers must request PRO review.",
+   "Effective date NA. (TN 8)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=62&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "20.25",
+  "version": 2,
+  "title": "Cardiac Catheterization Performed in Other than a Hospital Setting",
+  "effective": "2006-01-12",
+  "implementation": "2006-02-27",
+  "benefit": "Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "(Effective January 12, 2006 - Repealed)"
+  ],
+  "notes": [
+   "01/2006 - Repealed NCD. Effective date: 01/12/2006 Implementation Date: 02/27/2006 (TN 46) (CR4280)",
+   "08/1986 - Replaced PSRO with PRO and emphasized that for procedure to be covered in a freestanding facility, carriers must request PRO review.",
+   "Effective date NA. (TN 8)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=62&ncdver=2",
+  "posted": null
+ },
+ {
+  "id": "20.25",
+  "version": 3,
+  "title": "Cardiac Catheterization Performed in Other than a Hospital Setting - RETIRED",
+  "effective": "2023-04-10",
+  "implementation": "2023-04-10",
+  "benefit": "Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "20.25 - Cardiac Catheterization Performed in Other Than a Hospital Setting (RETIRED)",
+   "(Rev. 11892;",
+   "Issued: 03-09-23;",
+   "Effective: 04-10-23;",
+   "Implementation:04-10-23)",
+   "This section of the NCD Manual was repealed January 12, 2006."
+  ],
+  "notes": [
+   "01/2006 - Repealed NCD. Effective date: 01/12/2006 Implementation Date: 02/27/2006 (TN 46) (CR4280)",
+   "08/1986 - Replaced PSRO with PRO and emphasized that for procedure to be covered in a freestanding facility, carriers must request PRO review.",
+   "Effective date NA. (TN 8)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=62&ncdver=3",
+  "posted": null
+ }
+]

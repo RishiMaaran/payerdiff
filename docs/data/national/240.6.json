@@ -1,0 +1,66 @@
+[
+ {
+  "id": "240.6",
+  "version": 1,
+  "title": "Transvenous (Catheter) Pulmonary Embolectomy",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [
+   "Transvenous (catheter) pulmonary embolectomy is a procedure for removing pulmonary emboli by passing a catheter through the femoral vein."
+  ],
+  "coverage": [
+   "It is not covered under Medicare because it is still experimental."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=73&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "240.6",
+  "version": 2,
+  "title": "Transvenous (Catheter) Pulmonary Embolectomy (TPE)",
+  "effective": "2021-10-28",
+  "implementation": "2022-01-17",
+  "benefit": "Physicians' Services",
+  "description": [],
+  "coverage": [
+   "Effective 10/28/2021, the Centers for Medicare & Medicaid Services removed the national coverage determination (NCD) for Transvenous (Catheter) Pulmonary Embolectomy (TPE).",
+   "In the absence of an NCD, coverage determinations will be made by the Medicare Administrative Contractors under section 1862(a)(1)(A) of the Social Security Act."
+  ],
+  "notes": [
+   "01/2022 - The purpose of this Change Request (CR) is to inform contractors that the Centers for Medicare & Medicaid Services (CMS) has removed the Transvenous (Catheter) Pulmonary Embolectomy (TPE) NCD (Section 240.6) from the Medicare Publication (Pub.) 100-03, NCD Manual, as a result of the NCD Reconsideration process.",
+   "This CR does not establish a national coverage policy for TPE. In the absence of an NCD, coverage determinations for TPEs are made by the Medicare Administrative Contractors (MACs).",
+   "Refer to the Background and Policy sections of this document for the additional information.",
+   "(TN 11159) (CR12537)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=73&ncdver=2",
+  "posted": null
+ },
+ {
+  "id": "240.6",
+  "version": 3,
+  "title": "Transvenous (Catheter) Pulmonary Embolectomy (TPE) - RETIRED",
+  "effective": "2023-04-10",
+  "implementation": "2023-04-10",
+  "benefit": "Physicians' Services",
+  "description": [],
+  "coverage": [
+   "240.6 - Transverse (Catheter) Pulmonary Embolectomy (RETIRED)",
+   "(Rev. 11892;",
+   "Issued: 03-09-23;",
+   "Effective: 04-10-23;",
+   "Implementation: 04-10-23)",
+   "Effective October 28, 2021, the Centers for Medicare & Medicaid Services removed the national coverage determination (NCD) for Transvenous (Catheter) Pulmonary Embolectomy (TPE).",
+   "In the absence of an NCD, coverage determinations will be made by the Medicare Administrative Contractors under section 1862(a)(1)(A) of the Social Security Act."
+  ],
+  "notes": [
+   "01/2022 - The purpose of this Change Request (CR) is to inform contractors that the Centers for Medicare & Medicaid Services (CMS) has removed the Transvenous (Catheter) Pulmonary Embolectomy (TPE) NCD (Section 240.6) from the Medicare Publication (Pub.) 100-03, NCD Manual, as a result of the NCD Reconsideration process.",
+   "This CR does not establish a national coverage policy for TPE. In the absence of an NCD, coverage determinations for TPEs are made by the Medicare Administrative Contractors (MACs).",
+   "Refer to the Background and Policy sections of this document for the additional information.",
+   "(TN 11159) (CR12537)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=73&ncdver=3",
+  "posted": null
+ }
+]

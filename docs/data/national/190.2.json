@@ -1,0 +1,54 @@
+[
+ {
+  "id": "190.2",
+  "version": 1,
+  "title": "Diagnostic Pap Smears",
+  "effective": "1978-05-15",
+  "implementation": null,
+  "benefit": "Diagnostic Laboratory Tests",
+  "description": [],
+  "coverage": [
+   "A diagnostic pap smear and related medically necessary services are covered under Medicare Part B when ordered by a physician under one of the following conditions:",
+   "- Previous cancer of the cervix, uterus, or vagina that has been or is presently being treated;",
+   "- Previous abnormal pap smear;",
+   "- Any abnormal findings of the vagina, cervix, uterus, ovaries, or adnexa;",
+   "- Any significant complaint by the patient referable to the female reproductive system; or",
+   "- Any signs or symptoms that might in the physician's judgment reasonably be related to a gynecologic disorder."
+  ],
+  "notes": [
+   "07/1990 - Clarified section and title to differentiate its scope from and make it consistent with section on screening pap smears.",
+   "Effective date NA. (TN 43)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=184&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "190.2",
+  "version": 2,
+  "title": "Diagnostic Pap Smears",
+  "effective": "2006-06-19",
+  "implementation": "2006-06-19",
+  "benefit": "Diagnostic Laboratory Tests",
+  "description": [],
+  "coverage": [
+   "CIM 50-20, CIM 50-20.1",
+   "A diagnostic pap smear and related medically necessary services are covered under Medicare Part B when ordered by a physician under one of the following conditions:",
+   "- Previous cancer of the cervix, uterus, or vagina that has been or is presently being treated;",
+   "- Previous abnormal pap smear;",
+   "- Any abnormal findings of the vagina, cervix, uterus, ovaries, or adnexa;",
+   "- Any significant complaint by the patient referable to the female reproductive system; or",
+   "- Any signs or symptoms that might in the physician's judgment reasonably be related to a gynecologic disorder.",
+   "Screening Pap Smears and Pelvic Examinations for Early Detection of Cervical or Vaginal Cancer.",
+   "(See section 210.2.)"
+  ],
+  "notes": [
+   "03/2006 - Delete duplicate information and insert cross reference.",
+   "Effective/Implementation date: 06/19/2006.",
+   "(TN 48) (CR4278)",
+   "07/1990 - Clarified section and title to differentiate its scope from and make it consistent with section on screening pap smears.",
+   "Effective date NA. (TN 43)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=184&ncdver=2",
+  "posted": null
+ }
+]

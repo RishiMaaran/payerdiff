@@ -1,0 +1,70 @@
+[
+ {
+  "id": "280.13",
+  "version": 1,
+  "title": "Transcutaneous Electrical Nerve Stimulators (TENS)",
+  "effective": "1995-08-07",
+  "implementation": null,
+  "benefit": "Durable Medical Equipment",
+  "description": [
+   "TENS is a type of electrical nerve stimulator that is employed to treat chronic intractable pain.",
+   "This stimulator is attached to the surface of the patient's skin over the peripheral nerve to be stimulated.",
+   "It may be applied in a variety of settings (in the patient's home, a physician's office, or in an outpatient clinic)."
+  ],
+  "coverage": [
+   "Payment for TENS may be made under the durable medical equipment benefit."
+  ],
+  "notes": [
+   "07/1995 - Provided coverage of TENS under the DME benefit.",
+   "Effective date 08/07/1995.",
+   "(TN 78)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=273&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "280.13",
+  "version": 2,
+  "title": "Transcutaneous Electrical Nerve Stimulators (TENS)",
+  "effective": "2012-06-08",
+  "implementation": "2013-01-07",
+  "benefit": "No Benefit Category",
+  "description": [],
+  "coverage": [
+   "Please note, section 280.13 has been removed from the NCD manual and incorporated into NCD 160.27"
+  ],
+  "notes": [
+   "11/2012 - (Rev.149, Issued: 11-30-12, Effective: 06-08-12, Implementation: 01-07-13)",
+   "07/1995 - Provided coverage of TENS under the DME benefit.",
+   "Effective date 08/07/1995.",
+   "(TN 78)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=273&ncdver=2",
+  "posted": null
+ },
+ {
+  "id": "280.13",
+  "version": 3,
+  "title": "Transcutaneous Electrical Nerve Stimulators (TENS) - RETIRED",
+  "effective": "2023-04-10",
+  "implementation": "2023-04-10",
+  "benefit": "Durable Medical Equipment",
+  "description": [],
+  "coverage": [
+   "280.13 - Transcutaneous Electrical Nerve Stimulators (TENS) (RETIRED)",
+   "(Rev. 11892;",
+   "Issued: 03-09-23;",
+   "Effective: 04-10-23;",
+   "Implementation: 04-10-23)",
+   "Please note section 280.13 has been removed from the NCD Manual and incorporated into NCD 160.27 effective June 8, 2012."
+  ],
+  "notes": [
+   "11/2012 - (Rev.149, Issued: 11-30-12, Effective: 06-08-12, Implementation: 01-07-13)",
+   "07/1995 - Provided coverage of TENS under the DME benefit.",
+   "Effective date 08/07/1995.",
+   "(TN 78)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=273&ncdver=3",
+  "posted": null
+ }
+]

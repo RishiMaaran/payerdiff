@@ -1,0 +1,54 @@
+[
+ {
+  "id": "100.8",
+  "version": 1,
+  "title": "Intestinal Bypass Surgery",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Inpatient Hospital Services, Physicians' Services",
+  "description": [],
+  "coverage": [
+   "The safety of intestinal bypass surgery for treatment of obesity has not been demonstrated.",
+   "Severe adverse reactions such as steatorrhea, electrolyte depletion, liver failure, arthralgia, hypoplasia of bone marrow, and avitaminosis have sometimes occurred as a result of this procedure.",
+   "It does not meet the reasonable and necessary provisions of §1862(a)(1) of the Act and is not a covered Medicare procedure."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=50&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "100.8",
+  "version": 2,
+  "title": "Intestinal Bypass Surgery",
+  "effective": "2013-09-24",
+  "implementation": "2013-12-17",
+  "benefit": "Inpatient Hospital Services, Physicians' Services",
+  "description": [],
+  "coverage": [
+   "Please note section 100.8 has been removed from the NCD Manual and incorporated into NCD 100.1."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=50&ncdver=2",
+  "posted": null
+ },
+ {
+  "id": "100.8",
+  "version": 3,
+  "title": "Intestinal Bypass Surgery - RETIRED",
+  "effective": "2023-04-10",
+  "implementation": "2023-04-10",
+  "benefit": "Inpatient Hospital Services, Physicians' Services",
+  "description": [],
+  "coverage": [
+   "100.8 - Intestinal Bypass Surgery (RETIRED)",
+   "(Rev. 11892;",
+   "Issued: 03-09-23;",
+   "Effective: 04-10-23;",
+   "Implementation: 04-10-23)",
+   "Please note section 100.8 has been removed from the NCD Manual and incorporated into NCD 100.1 effective September 24, 2013."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=50&ncdver=3",
+  "posted": null
+ }
+]

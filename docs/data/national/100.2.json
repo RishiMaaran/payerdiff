@@ -1,0 +1,20 @@
+[
+ {
+  "id": "100.2",
+  "version": 1,
+  "title": "Endoscopy",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Diagnostic Tests (other), Physicians' Services",
+  "description": [
+   "Endoscopy is a technique in which a long flexible tube-like instrument is inserted into the body orally or rectally, permitting visual inspection of the gastrointestinal tract.",
+   "Although primarily a diagnostic tool, endoscopy includes certain therapeutic procedures such as removal of polyps, and endoscopic papillotomy, by which stones are removed from the bile duct."
+  ],
+  "coverage": [
+   "Endoscopic procedures are covered when reasonable and necessary for the individual patient."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=81&ncdver=1",
+  "posted": null
+ }
+]

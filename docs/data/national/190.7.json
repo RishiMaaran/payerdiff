@@ -1,0 +1,25 @@
+[
+ {
+  "id": "190.7",
+  "version": 1,
+  "title": "Human Tumor Stem Cell Drug Sensitivity Assays",
+  "effective": "1996-07-01",
+  "implementation": null,
+  "benefit": "Diagnostic Laboratory Tests",
+  "description": [
+   "Human tumor stem cell drug sensitivity assays involve exposure of human tumor stem cell colonies grown in tissue culture to anticancer drugs and observing for cytotoxic effects.",
+   "Their purpose is to screen potential anticancer drugs and predict the effects of these drugs on tumors of individual patients, to allow the selection of the most effective drug or drugs for that patient.",
+   "The Fluorescent Cytoprint Assay, a miniaturized organ culture system for cancer chemosensitivity testing, allows for qualitative visual estimation of cell kill using low power microscopy and a noncytotoxic fluoresence probe for cell viability."
+  ],
+  "coverage": [
+   "Human tumor drug sensitivity assays are considered experimental, and therefore, not covered under Medicare at this time.",
+   "The clinical application of the assay, based on testing in tumor microorgans rather than in clones derived from single cells, is considered experimental, and therefore, not covered under Medicare at this time."
+  ],
+  "notes": [
+   "07/1996 - Clarified that the clinical application of fluorescent cytoprint assay is experimental and not covered.",
+   "Effective date NA. (TN 88)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=253&ncdver=1",
+  "posted": null
+ }
+]

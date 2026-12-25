@@ -1,0 +1,23 @@
+[
+ {
+  "id": "20.2",
+  "version": 1,
+  "title": "Extracranial-Intracranial (EC-IC) Arterial Bypass Surgery",
+  "effective": "1991-03-27",
+  "implementation": null,
+  "benefit": "Inpatient Hospital Services, Physicians' Services",
+  "description": [],
+  "coverage": [
+   "Extracranial-Intracranial (EC-IC) arterial bypass surgery is not a covered procedure when it is performed as a treatment for ischemic cerebrovascular disease of the carotid or middle cerebral arteries, which includes the treatment or prevention of strokes.",
+   "The premise that this procedure which bypasses narrowed arterial segments improves the blood supply to the brain and reduces the risk of having a stroke has not been demonstrated to be any more effective than no surgical intervention.",
+   "Accordingly, EC-IC arterial bypass surgery is not considered reasonable and necessary within the meaning of §1862(a)(1) of the Act when it is performed as a treatment for ischemic cerebrovascular disease of the carotid or middle cerebral arteries."
+  ],
+  "notes": [
+   "06/1991 - Renamed to reflect current terminology for procedure and revised to provide that Medicare coverage no longer allowed when EC-IC surgery performed to treat ischemic cerebrovascular disease of carotid or middle cerebral arteries.",
+   "Effective date 03/27/1991.",
+   "(TN 47)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=54&ncdver=1",
+  "posted": null
+ }
+]

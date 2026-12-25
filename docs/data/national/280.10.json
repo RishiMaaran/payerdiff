@@ -1,0 +1,23 @@
+[
+ {
+  "id": "280.10",
+  "version": 1,
+  "title": "Prosthetic Shoe",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Artificial Legs, Arms, and Eyes",
+  "description": [],
+  "coverage": [
+   "A prosthetic shoe (a device used when all or a substantial portion of the front part of the foot is missing) can be covered as a terminal device; i.e., a structural supplement replacing a totally or substantially absent hand or foot.",
+   "The coverage of artificial arms and legs includes payment for terminal devices such as hands or hooks even though the patient may not require an artificial limb.",
+   "The function of the prosthetic shoe is quite distinct from that of excluded orthopedic shoe and supportive foot devices which are used by individuals whose feet, although impaired, are essentially intact.",
+   "(Section 1862(a)(8) of the Act excludes payment for orthopedic shoes or other supportive devices for the feet.)"
+  ],
+  "notes": [
+   "5/1989 - Added statutory authority citation.",
+   "Effective date NA. (TN 36)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=208&ncdver=1",
+  "posted": null
+ }
+]

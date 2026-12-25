@@ -1,0 +1,103 @@
+[
+ {
+  "id": "220.6.15",
+  "version": 1,
+  "title": "PET (FDG) for All Other Cancer Indications Not Previously Specified",
+  "effective": "2005-01-28",
+  "implementation": "2005-04-18",
+  "benefit": "Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "Effective for services performed on or after January 28, 2005: “coverage with evidence development” applies to all FDG PET indications for all other cancers not previously specified in Section 220.6 above in its entirety.",
+   "For cancer indications listed as “coverage with evidence development” CMS has determined that the evidence is sufficient to conclude that an FDG PET scan is reasonable and necessary only when the provider is participating in, and patients are enrolled in, one of the following types of prospective clinical studies that is designed to collect additional information at the time of the scan to assist in patient management:",
+   "- A clinical trial of FDG PET that meets the requirements of Food and Drug Administration (FDA) category B investigational device exemption (42 CFR 405.201); or",
+   "- An FDG PET clinical study that is designed to collect additional information at the time of the scan to assist in patient management.",
+   "Qualifying clinical studies must ensure that specific hypotheses are addressed; appropriate data elements are collected; hospitals and providers are qualified to provide the PET scan and interpret the results; participating hospitals and providers accurately report data on all enrolled patients not included in other qualifying trials through adequate auditing mechanisms; and, all patient confidentiality, privacy, and other Federal laws must be followed.",
+   "Medicare shall notify providers and beneficiaries where these services can be accessed, as they become available, via the following:",
+   "- Federal Register Notice",
+   "- CMS coverage Web site at: www.cms.gov/coverage",
+   "(This NCD last reviewed March 2005.)"
+  ],
+  "notes": [
+   "04/2005 - Covered only when providers are participating in, and patients are enrolled in, an approved FDG PET clinical study, or an FDG PET clinical trial meeting FDA category B IDE exemption status.",
+   "Effective date 01/28/05.",
+   "Implementation date 04/18/05.",
+   "(TN 31) (CR 3741)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=296&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "220.6.15",
+  "version": 2,
+  "title": "FDG PET for All Other Cancer Indications Not Previously Specified (Replaced with Section 220.6.17)",
+  "effective": "2009-04-03",
+  "implementation": "2009-10-30",
+  "benefit": "No Benefit Category",
+  "description": [],
+  "coverage": [
+   "(Replaced with Section 220.6.17)"
+  ],
+  "notes": [
+   "05/2010 - Transmittal 108, dated October 16, 2009, is being rescinded and replaced with Transmittal 120.",
+   "This transmittal restores language that was inadvertently removed from section 220.6.",
+   "This transmittal also updates section 220.6.17, per Transmittal 110, Change Request 6753, dated December 18, 2009.",
+   "All other information remains the same.",
+   "(TN 120) (CR6632)",
+   "10/2009 - This change request rescinds and replaces Transmittal 106, dated September 18, 2009.",
+   "The effective date has been changed to April 3, 2009 and the implementation date has been changed to October 30, 2009.",
+   "Business Requirements (BR) 6632.6.1 and 6632.6.2 have been revised to clarify that they are subsets of BR 6632.6 and are specific to CED. All other information remains the same.",
+   "(TN 108) (CR6632)",
+   "09/2009: 220.6.15 - FDG PET for All Other Cancer Indications Not Previously Specified (Effective January 28, 2005) (Replaced with Section 220.6.17).",
+   "CMS is adopting a coverage framework that replaces the four-part diagnosis, staging, restaging and monitoring response to treatment categories with a two-part framework that differentiates FDG PET imaging used to inform the initial antitumor treatment stategy from other uses related to guiding subsequent antitumor treatment strategies after the completion of initial treatment.",
+   "CMS is making this change for all NCDs that addres coverage of FDG PET for all oncologic conditions.",
+   "Effective date 04/06/2009 Implementation date 10/19/2009.",
+   "(TN 106) (CR 6632)",
+   "04/2005 - Covered only when providers are participating in, and patients are enrolled in, an approved FDG PET clinical study, or an FDG PET clinical trial meeting FDA category B IDE exemption status.",
+   "Effective date 01/28/05.",
+   "Implementation date 04/18/05.",
+   "(TN 31) (CR 3741)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=296&ncdver=2",
+  "posted": null
+ },
+ {
+  "id": "220.6.15",
+  "version": 3,
+  "title": "FDG PET for All Other Cancer Indications Not Previously Specified (Replaced with Section 220.6.17) - RETIRED",
+  "effective": "2023-04-10",
+  "implementation": "2023-04-10",
+  "benefit": "Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "220.6.15 - FDG PET for All Other Cancer Indications Not Previously Specified (RETIRED)",
+   "(Rev.11892;",
+   "Issued: 03-09-23;",
+   "Effective: 04-10-23;",
+   "Implementation: 04-10-23)",
+   "Please note section 220.6.15 has been removed from the NCD Manual and replaced with section 220.6.17 effective April 3, 2009."
+  ],
+  "notes": [
+   "05/2010 - Transmittal 108, dated October 16, 2009, is being rescinded and replaced with Transmittal 120.",
+   "This transmittal restores language that was inadvertently removed from section 220.6.",
+   "This transmittal also updates section 220.6.17, per Transmittal 110, Change Request 6753, dated December 18, 2009.",
+   "All other information remains the same.",
+   "(TN 120) (CR6632)",
+   "10/2009 - This change request rescinds and replaces Transmittal 106, dated September 18, 2009.",
+   "The effective date has been changed to April 3, 2009 and the implementation date has been changed to October 30, 2009.",
+   "Business Requirements (BR) 6632.6.1 and 6632.6.2 have been revised to clarify that they are subsets of BR 6632.6 and are specific to CED. All other information remains the same.",
+   "(TN 108) (CR6632)",
+   "09/2009 - 220.6.15 - FDG PET for All Other Cancer Indications Not Previously Specified (Effective January 28, 2005) (Replaced with Section 220.6.17).",
+   "CMS is adopting a coverage framework that replaces the four-part diagnosis, staging, restaging and monitoring response to treatment categories with a two-part framework that differentiates FDG PET imaging used to inform the initial antitumor treatment stategy from other uses related to guiding subsequent antitumor treatment strategies after the completion of initial treatment.",
+   "CMS is making this change for all NCDs that addres coverage of FDG PET for all oncologic conditions.",
+   "Effective date 04/06/2009 Implementation date 10/19/2009.",
+   "(TN 106) (CR 6632)",
+   "04/2005 - Covered only when providers are participating in, and patients are enrolled in, an approved FDG PET clinical study, or an FDG PET clinical trial meeting FDA category B IDE exemption status.",
+   "Effective date 01/28/05.",
+   "Implementation date 04/18/05.",
+   "(TN 31) (CR 3741)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=296&ncdver=3",
+  "posted": null
+ }
+]

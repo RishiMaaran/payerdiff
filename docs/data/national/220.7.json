@@ -1,0 +1,57 @@
+[
+ {
+  "id": "220.7",
+  "version": 1,
+  "title": "Xenon Scan",
+  "effective": "1979-09-01",
+  "implementation": null,
+  "benefit": "Diagnostic Services in Outpatient Hospital, Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "Program payment may be made for this diagnostic procedure which involves perfusion lung imaging with 133 xenon.",
+   "However, review for evidence of abuse which might include absence of reasonable indications, inappropriate sequence, or excessive number or kinds of procedures used in the care of individual patients."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=195&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "220.7",
+  "version": 2,
+  "title": "Xenon Scan - RETIRED",
+  "effective": "2014-12-18",
+  "implementation": "2015-04-06",
+  "benefit": "Diagnostic Services in Outpatient Hospital, Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "(Rev.181, Issued: 03-27-15, Effective: 12-18-14, Implementation: 04-06-15)",
+   "Effective December 18, 2014, NCD 220.7 is deleted."
+  ],
+  "notes": [
+   "http://www.cms.gov/medicare-coverage-database/details/medicare-coverage-document-details.aspx?MCDId=29"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=195&ncdver=2",
+  "posted": null
+ },
+ {
+  "id": "220.7",
+  "version": 3,
+  "title": "Xenon Scan - RETIRED",
+  "effective": "2023-04-10",
+  "implementation": "2023-04-10",
+  "benefit": "Diagnostic Services in Outpatient Hospital, Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "220.7 - Xenon Scan (RETIRED)",
+   "(Rev.11892;",
+   "Issued 03-09-23;",
+   "Effective: 04-10-23;",
+   "Implementation: 04-10-23)"
+  ],
+  "notes": [
+   "http://www.cms.gov/medicare-coverage-database/details/medicare-coverage-document-details.aspx?MCDId=29"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=195&ncdver=3",
+  "posted": null
+ }
+]

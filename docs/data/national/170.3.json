@@ -1,0 +1,57 @@
+[
+ {
+  "id": "170.3",
+  "version": 1,
+  "title": "Speech Pathology Services for the Treatment of Dysphagia",
+  "effective": "1989-08-28",
+  "implementation": null,
+  "benefit": "Outpatient Speech Language Pathology Services",
+  "description": [
+   "Dysphagia is a swallowing disorder that may be due to various neurological, structural, and cognitive deficits.",
+   "Dysphagia may be the result of head trauma, cerebrovascular accident, neuromuscular degenerative diseases, head and neck cancer, and encephalopathies.",
+   "While dysphagia can afflict any age group, it most often appears among the elderly.",
+   "Patients who are motivated, moderately alert, and have some degree of deglutition and swallowing functions are appropriate candidates for dysphagia therapy.",
+   "Elements of the therapy program can include thermal stimulation to heighten the sensitivity of the swallowing reflex, exercises to improve oral-motor control, training in laryngeal adduction and compensatory swallowing techniques, and positioning and dietary modifications.",
+   "Design all programs to ensure swallowing safety of the patient during oral feedings and maintain adequate nutrition."
+  ],
+  "coverage": [
+   "Speech pathology services are covered under Medicare for the treatment of dysphagia, regardless of the presence of a communication disability."
+  ],
+  "notes": [
+   "08/1989 - Covered regardless of presence of a communication disability.",
+   "Effective date 08/28/1989.",
+   "(TN 39)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=192&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "170.3",
+  "version": 2,
+  "title": "Speech-Language Pathology Services for the Treatment of Dysphagia",
+  "effective": "2006-10-01",
+  "implementation": "2006-10-02",
+  "benefit": "Outpatient Speech Language Pathology Services",
+  "description": [
+   "Dysphagia is a swallowing disorder that may be due to various neurological, structural, and cognitive deficits.",
+   "Dysphagia may be the result of head trauma, cerebrovascular accident, neuromuscular degenerative diseases, head and neck cancer, and encephalopathies.",
+   "While dysphagia can afflict any age group, it most often appears among the elderly.",
+   "Patients who are motivated, moderately alert, and have some degree of deglutition and swallowing functions are appropriate candidates for dysphagia therapy.",
+   "Elements of the therapy program can include thermal stimulation to heighten the sensitivity of the swallowing reflex, exercises to improve oral-motor control, training in laryngeal adduction and compensatory swallowing techniques, and positioning and dietary modifications.",
+   "Design all programs to ensure swallowing safety of the patient during oral feedings and maintain adequate nutrition."
+  ],
+  "coverage": [
+   "Speech-language pathology services are covered under Medicare for the treatment of dysphagia, regardless of the presence of a communication disability."
+  ],
+  "notes": [
+   "05/2006 - Issued.",
+   "Effective date: 10/01/2006.",
+   "(TN 55) CR4014",
+   "08/1989 - Covered regardless of presence of a communication disability.",
+   "Effective date 08/28/1989.",
+   "(TN 39)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=192&ncdver=2",
+  "posted": null
+ }
+]

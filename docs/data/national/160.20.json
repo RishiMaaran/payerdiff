@@ -1,0 +1,18 @@
+[
+ {
+  "id": "160.20",
+  "version": 1,
+  "title": "Transfer Factor for Treatment of Multiple Sclerosis",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Incident to a physician's professional Service",
+  "description": [],
+  "coverage": [
+   "Transfer factor is the dialysate of an extract from sensitized leukocytes which increases cellular immune activity in the recipient.",
+   "It is not covered as a treatment for multiple sclerosis because its use for the purpose is still experimental."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=143&ncdver=1",
+  "posted": null
+ }
+]

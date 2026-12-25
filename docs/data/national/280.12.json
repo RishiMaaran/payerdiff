@@ -1,0 +1,20 @@
+[
+ {
+  "id": "280.12",
+  "version": 1,
+  "title": "Sykes Hernia Control",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Leg, Arm, Back, and Neck Braces (orthotics)",
+  "description": [],
+  "coverage": [
+   "Based on professional advice, it has been determined that the sykes hernia control (a spring-type, U-shaped, strapless truss) is not functionally more beneficial than a conventional truss.",
+   "Make program reimbursement for this device only when an ordinary truss would be covered.",
+   "(Like all trusses, it is only of benefit when dealing with a reducible hernia).",
+   "Thus, when a charge for this item is substantially in excess of that which would be reasonable for a conventional truss used for the same condition, base reimbursement on the reasonable charges for the conventional truss."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=207&ncdver=1",
+  "posted": null
+ }
+]

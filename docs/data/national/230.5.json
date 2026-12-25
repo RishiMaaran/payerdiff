@@ -1,0 +1,25 @@
+[
+ {
+  "id": "230.5",
+  "version": 1,
+  "title": "Gravlee Jet Washer",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Diagnostic Tests (other)",
+  "description": [
+   "The Gravlee Jet Washer is a sterile, disposable, diagnostic device for detecting endometrial cancer."
+  ],
+  "coverage": [
+   "The use of this device is indicated where the patient exhibits clinical symptoms or signs suggestive of endometrial disease, such as irregular or heavy vaginal bleeding.",
+   "Program payment cannot be made for the washer or the related diagnostic services when furnished in connection with the examination of an asymptomatic patient.",
+   "Payment for routine physical checkups is precluded under the statute.",
+   "(See §1862(a)(7) of the Act.)"
+  ],
+  "notes": [
+   "05/1989 - Added statutory authority citation.",
+   "Effective date NA. (TN 36)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=163&ncdver=1",
+  "posted": null
+ }
+]

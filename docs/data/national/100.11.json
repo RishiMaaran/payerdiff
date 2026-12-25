@@ -1,0 +1,69 @@
+[
+ {
+  "id": "100.11",
+  "version": 1,
+  "title": "Gastric Balloon for Treatment of Obesity",
+  "effective": "1987-09-18",
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [
+   "The gastric balloon is a medical device developed for use as a temporary adjunct to diet and behavior modification to reduce the weight of patients who fail to lose weight with those measures alone.",
+   "It is inserted into the stomach to reduce the capacity of the stomach and to affect early satiety."
+  ],
+  "coverage": [
+   "The use of the gastric balloon is not covered under Medicare, since the long term safety and efficacy of the device in the treatment of obesity has not been established."
+  ],
+  "notes": [
+   "09/1987 - Provided that use of gastric balloon for treatment of obesity not covered.",
+   "Effective date 09/18/1987.",
+   "(TN 19)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=111&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "100.11",
+  "version": 2,
+  "title": "Gastric Balloon for Treatment of Obesity",
+  "effective": "2013-09-24",
+  "implementation": "2013-12-17",
+  "benefit": "No Benefit Category",
+  "description": [],
+  "coverage": [
+   "Please note section 100.11 has been removed from the NCD Manual and incorporated into NCD 100.1."
+  ],
+  "notes": [
+   "12/2013 - Updated per TN158",
+   "09/1987 - Provided that use of gastric balloon for treatment of obesity not covered.",
+   "Effective date 09/18/1987.",
+   "(TN 19)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=111&ncdver=2",
+  "posted": null
+ },
+ {
+  "id": "100.11",
+  "version": 3,
+  "title": "Gastric Balloon for Treatment of Obesity - RETIRED",
+  "effective": "2023-04-10",
+  "implementation": "2023-04-10",
+  "benefit": "Physicians' Services",
+  "description": [],
+  "coverage": [
+   "100.11 – Gastric Balloon for Treatment of Obesity (RETIRED)",
+   "(Rev. 11892;",
+   "Issued: 03-09-23;",
+   "Effective: 04-10-23;",
+   "Implementation: 04-10-23)",
+   "Please note section 100.11 has been removed from the NCD Manual and incorporated into NCD 100.1 effective September 24, 2013."
+  ],
+  "notes": [
+   "12/2013 - Updated per TN158",
+   "09/1987 - Provided that use of gastric balloon for treatment of obesity not covered.",
+   "Effective date 09/18/1987.",
+   "(TN 19)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=111&ncdver=3",
+  "posted": null
+ }
+]

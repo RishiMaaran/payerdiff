@@ -1,0 +1,19 @@
+[
+ {
+  "id": "80.9",
+  "version": 1,
+  "title": "Computer Enhanced Perimetry",
+  "effective": "1984-02-15",
+  "implementation": null,
+  "benefit": "Diagnostic Tests (other)",
+  "description": [
+   "Computer enchanced perimetry involves the use of a micro-computer to measure visual sensitivity at preselected locations in the visual field."
+  ],
+  "coverage": [
+   "It is a covered service when used in assessing visual fields in patients with glaucoma or other neuropathologic defects."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=261&ncdver=1",
+  "posted": null
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "id": "230.13",
+  "version": 1,
+  "title": "Peridex CAPD Filter Set",
+  "effective": "1989-05-01",
+  "implementation": null,
+  "benefit": "Home Dialysis Supplies and Equipment",
+  "description": [
+   "The Peridex Filter Set is used by home continuous ambulatory peritoneal dialysis (CAPD) patients.",
+   "The Peridex Filter Set is designed to provide sterile filtration during infusion of the dialysis solution in a beneficiary's peritoneal cavity; included in the filter set is a bacterial filter designed to block peritonitis-causing organisms and thus reduce the incidence of peritonitis."
+  ],
+  "coverage": [
+   "Based upon advice of our medical consultants, we have determined that the Peridex CAPD Filter Set cannot be covered at this time by Medicare because it has not yet been shown to be safe and effective in preventing peritonitis."
+  ],
+  "notes": [
+   "05/1989 - Re-categorized dialysis equipment from DME to Home Dialysis Supplies and Equipment for coverage purposes.",
+   "Effective date NA. (TN 36)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=197&ncdver=1",
+  "posted": null
+ }
+]

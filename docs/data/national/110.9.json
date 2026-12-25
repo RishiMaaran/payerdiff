@@ -1,0 +1,23 @@
+[
+ {
+  "id": "110.9",
+  "version": 1,
+  "title": "Antigens Prepared for Sublingual Administration",
+  "effective": "1996-11-17",
+  "implementation": null,
+  "benefit": "Antigens",
+  "description": [],
+  "coverage": [
+   "For antigens provided to patients on or after November 17, 1996, Medicare does not cover such antigens if they are to be administered sublingually, i.e., by placing drops under the patient's tongue.",
+   "This kind of allergy therapy has not been proven to be safe and effective.",
+   "Antigens are covered only if they are administered by injection."
+  ],
+  "notes": [
+   "10/1996 - Provided noncoverage policy.",
+   "Effective date 11/17/1996.",
+   "(TN 90)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=155&ncdver=1",
+  "posted": null
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "160.15",
+  "version": 1,
+  "title": "Electrotherapy for Treatment of Facial Nerve Paralysis (Bell's Palsy)",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [
+   "Electrotherapy for the treatment of facial nerve paralysis is the application of electrical stimulation to affected facial muscles to provide muscle innervation with the intention of preventing muscle degeneration.",
+   "A device that generates an electrical current with controlled frequency, intensity, wave form and type (galvanic or faradic) is used in combination with a pad electrode and a hand applicator electrode to provide electrical stimulation."
+  ],
+  "coverage": [
+   "Electrotherapy for the treatment of facial nerve paralysis, commonly known as Bell's Palsy, is not covered under Medicare because its clinical effectiveness has not been established."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=94&ncdver=1",
+  "posted": null
+ }
+]

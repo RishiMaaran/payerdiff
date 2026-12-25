@@ -1,0 +1,20 @@
+[
+ {
+  "id": "160.10",
+  "version": 1,
+  "title": "Evoked Response Tests",
+  "effective": "1980-01-15",
+  "implementation": null,
+  "benefit": "Diagnostic Tests (other)",
+  "description": [
+   "These tests measure brain responses to repetitive visual, click or other stimuli."
+  ],
+  "coverage": [
+   "Evoked response tests, including brain stem evoked response and visual evoked response tests, are generally accepted as safe and effective diagnostic tools.",
+   "Program payment may be made for these procedures."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=200&ncdver=1",
+  "posted": null
+ }
+]

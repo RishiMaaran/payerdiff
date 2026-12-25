@@ -1,0 +1,23 @@
+[
+ {
+  "id": "110.13",
+  "version": 1,
+  "title": "Cytotoxic Food Tests",
+  "effective": "1985-08-05",
+  "implementation": null,
+  "benefit": "Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "Prior to August 5, l985, Medicare covered cytotoxic food tests as an adjunct to in vivo clinical allergy tests in complex food allergy problems.",
+   "Effective August 5, l985, cytotoxic leukocyte tests for food allergies are excluded from Medicare coverage because available evidence does not show that these tests are safe and effective.",
+   "This exclusion was published as a CMS Ruling in the \"Federal Register\" on July 5, l985."
+  ],
+  "notes": [
+   "11/1985 - Stated that cytotoxic leukocyte testing for food allergies not covered.",
+   "Effective date 08/05/1985.",
+   "(TN 1)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=161&ncdver=1",
+  "posted": null
+ }
+]

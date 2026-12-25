@@ -1,0 +1,32 @@
+[
+ {
+  "id": "220.12",
+  "version": 1,
+  "title": "Single Photon Emission Computed Tomography (SPECT)",
+  "effective": "2002-10-01",
+  "implementation": "2002-10-01",
+  "benefit": "Diagnostic Tests (other)",
+  "description": [
+   "The single photon emission computed tomograph (SPECT) acquires information on the concentration of radionuclides introduced into the patient's body.",
+   "It is useful in the diagnosis of several clinical conditions including:",
+   "- stress fracture.",
+   "- spondylosis.",
+   "- infection (e.g., discitis).",
+   "- tumor (e.g., osteoid osteoma).",
+   "- analyze blood flow to an organ, as in the case of myocardial viability.",
+   "- differentiate ischemic heart disease from dilated cardiomyopathy."
+  ],
+  "coverage": [
+   "Frequency limitations: Medicare Administrative Contractor discretion.",
+   "In the case of myocardial viability, FDG positron emission tomography (PET) may be used following a SPECT that was found to be inconclusive.",
+   "However, SPECT may not be used following an inconclusive FDG PET performed to evaluate myocardial viability."
+  ],
+  "notes": [
+   "05/2002 - Added NCD as part of determination regarding myocardial viability.",
+   "Effective and implementation dates 07/01/2002.",
+   "(TN 156) (CR 2138)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=271&ncdver=1",
+  "posted": null
+ }
+]

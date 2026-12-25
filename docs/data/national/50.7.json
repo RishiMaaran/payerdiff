@@ -1,0 +1,22 @@
+[
+ {
+  "id": "50.7",
+  "version": 1,
+  "title": "Cochleostomy with Neurovascular Transplant for Meniere's Disease",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [
+   "Meniere's disease (or syndrome) is a common cause of paroxysmal vertigo.",
+   "Meniere's syndrome is usually treated medically.",
+   "When medical treatment fails, surgical treatment may be required."
+  ],
+  "coverage": [
+   "While there are two recognized surgical procedures used in treating Meniere's disease (decompression of the endolymphatic hydrops and labyrinthectomy), there is no scientific evidence supporting the safety and effectiveness of cochleostomy with neurovascular transplant in treatment of Meniere's syndrome.",
+   "Accordingly, Medicare does not cover cochleostomy with neurovascular transplant for treatment of Meniere's disease."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=67&ncdver=1",
+  "posted": null
+ }
+]

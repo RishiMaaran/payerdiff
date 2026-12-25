@@ -1,0 +1,24 @@
+[
+ {
+  "id": "30.6",
+  "version": 1,
+  "title": "Intravenous Histamine Therapy",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [
+   "The only accepted and scientifically valid medical use of histamine is diagnostic, including tests to assess:",
+   "- The ability of the stomach to secrete acid;",
+   "- The integrity of peripheral sensory nerves (e.g., in leprosy);",
+   "- The circulatory competency in limb extremities; and",
+   "- The presence of a pheochromocytoma."
+  ],
+  "coverage": [
+   "However, there is no scientifically valid clinical evidence that histamine therapy is effective for any condition regardless of the method of administration, nor is it accepted or widely used by the medical profession.",
+   "Therefore, histamine therapy cannot be considered reasonable and necessary, and program payment for such therapy is not made."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=21&ncdver=1",
+  "posted": null
+ }
+]

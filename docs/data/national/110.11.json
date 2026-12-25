@@ -1,0 +1,22 @@
+[
+ {
+  "id": "110.11",
+  "version": 1,
+  "title": "Food Allergy Testing and Treatment",
+  "effective": "1988-10-31",
+  "implementation": null,
+  "benefit": "Diagnostic Tests (other)",
+  "description": [],
+  "coverage": [
+   "Effective October 31, 1988, sublingual intracutaneous and subcutaneous provocative and neutralization testing and neutralization therapy for food allergies are excluded from Medicare coverage because available evidence does not show that these tests and therapies are effective.",
+   "This exclusion was published as a Final Notice in the \"Federal Register\" on September 29, 1988."
+  ],
+  "notes": [
+   "05/1989 - Provided that sublingual, intracutaneous, and subcutaneous provacative and neutralization testing and neutralization therapy for food allergies are noncovered.",
+   "Effective date 10/31/1988.",
+   "(TN 35)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=266&ncdver=1",
+  "posted": null
+ }
+]

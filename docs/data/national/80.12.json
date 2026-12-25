@@ -1,0 +1,27 @@
+[
+ {
+  "id": "80.12",
+  "version": 1,
+  "title": "Intraocular Lenses (IOLs)",
+  "effective": "1997-05-19",
+  "implementation": null,
+  "benefit": "Prosthetic Devices",
+  "description": [
+   "An intraocular lens, or pseudophakos, is an artificial lens which may be implanted to replace the natural lens after cataract surgery."
+  ],
+  "coverage": [
+   "Intraocular lens implantation services, as well as the lens itself, may be covered if reasonable and necessary for the individual.",
+   "Implantation services may include hospital, surgical, and other medical services, including pre-implantation ultrasound (A-scan) eye measurement of one or both eyes."
+  ],
+  "notes": [
+   "03/1997 - Revised because FDA no longer uses the categories identified in this section to classify IOLs, and FDA no longer has adjunct studies for IOLs.",
+   "Effective date 05/19/1997.",
+   "(TN 93)",
+   "07/1991 - Revised to reflect that Medicare no longer covers most investigational IOLs.",
+   "Effective date 05/30/1991.",
+   "(TN 50)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=239&ncdver=1",
+  "posted": null
+ }
+]

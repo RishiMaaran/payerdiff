@@ -1,0 +1,21 @@
+[
+ {
+  "id": "170.2",
+  "version": 1,
+  "title": "Melodic Intonation Therapy",
+  "effective": "1983-03-11",
+  "implementation": "1983-03-11",
+  "benefit": "Outpatient Speech Language Pathology Services",
+  "description": [
+   "Melodic intonation therapy is a technique used in language rehabilitation.",
+   "Its purpose is to teach aphasic patients to produce useful phrases by intoning them in a melodic pattern with strong rhythmic support.",
+   "Limited studies by a few institutions show some benefit for a small number of nonfluent aphasic patients otherwise unresponsive to conventional therapy."
+  ],
+  "coverage": [
+   "Melodic intonation therapy is a covered service only for nonfluent aphasic patients unresponsive to conventional therapy, and only when the conditions for coverage of speech pathology services are met."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=89&ncdver=1",
+  "posted": null
+ }
+]

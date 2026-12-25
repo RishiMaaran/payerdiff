@@ -1,0 +1,19 @@
+[
+ {
+  "id": "100.10",
+  "version": 1,
+  "title": "Injection Sclerotherapy for Esophageal Variceal Bleeding",
+  "effective": "1984-10-29",
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [
+   "Injection sclerotherapy is a technique involving insertion of a flexible fiberoptic endoscope into the esophagus, and the injection of a sclerosing agent or solution into the varicosities to control bleeding."
+  ],
+  "coverage": [
+   "This procedure is covered under Medicare."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=95&ncdver=1",
+  "posted": null
+ }
+]

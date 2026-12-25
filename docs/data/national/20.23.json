@@ -1,0 +1,21 @@
+[
+ {
+  "id": "20.23",
+  "version": 1,
+  "title": "Fabric Wrapping of Abdominal Aneurysms",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [],
+  "coverage": [
+   "Fabric wrapping of abdominal aneurysms is not a covered Medicare procedure.",
+   "This is a treatment for abdominal aneurysms which involves wrapping aneurysms with cellophane or fascia lata.",
+   "This procedure has not been shown to prevent eventual rupture.",
+   "In extremely rare instances, external wall reinforcement may be indicated when the current accepted treatment (excision of the aneurysm and reconstruction with synthetic materials) is not a viable alternative, but external wall reinforcement is not fabric wrapping.",
+   "Accordingly, fabric wrapping of abdominal aneurysms is not considered reasonable and necessary within the meaning of §1862(a)(1) of the Act."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=51&ncdver=1",
+  "posted": null
+ }
+]

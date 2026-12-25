@@ -1,0 +1,20 @@
+[
+ {
+  "id": "100.12",
+  "version": 1,
+  "title": "Gastrophotography",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Diagnostic Tests (other), Physicians' Services",
+  "description": [],
+  "coverage": [
+   "Gastrophotography is an accepted procedure for diagnosis and treatment of gastrointestinal disorders.",
+   "The photographic record provided by this procedure is often necessary for consultation and/or followup purposes and when required for such purposes, is more valuable than a conventional gastroscopic examination.",
+   "Such a record facilitates the documentation and evaluation (healing or worsening) of lesions such as the gastric ulcer, facilitates consultation between physicians concerning difficult-to-interpret lesions, provides preoperative characterization for the surgeon, and permits better diagnosis of postoperative gastric bleeding to help determine whether there is a need for reoperation.",
+   "Therefore, program reimbursement may be made for this procedure."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=172&ncdver=1",
+  "posted": null
+ }
+]

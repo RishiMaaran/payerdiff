@@ -1,0 +1,19 @@
+[
+ {
+  "id": "100.3",
+  "version": 1,
+  "title": "24-Hour Ambulatory Esophageal pH Monitoring",
+  "effective": "1985-06-11",
+  "implementation": null,
+  "benefit": "Diagnostic Tests (other)",
+  "description": [
+   "Twenty-four hour ambulatory esophageal pH monitoring is a diagnostic procedure involving the placement of an indwelling electrode into the lower esophagus of a patient for the purpose of determining the presence of gastric reflux and measuring abnormal esophageal acid exposure."
+  ],
+  "coverage": [
+   "Twenty-four hour ambulatory pH monitoring is covered by Medicare for patients who are suspected of having gastric reflux, but only if the patient presents diagnostic problems associated with atypical symptoms or the patient's symptoms are suggestive of reflux, but conventional tests have not confirmed the presence of reflux."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=108&ncdver=1",
+  "posted": null
+ }
+]

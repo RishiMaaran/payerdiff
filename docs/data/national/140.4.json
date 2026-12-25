@@ -1,0 +1,23 @@
+[
+ {
+  "id": "140.4",
+  "version": 1,
+  "title": "Plastic Surgery to Correct \"Moon Face\"",
+  "effective": "1989-05-01",
+  "implementation": null,
+  "benefit": "No Benefit Category",
+  "description": [],
+  "coverage": [
+   "The cosmetic surgery exclusion precludes payment for any surgical procedure directed at improving appearance.",
+   "The condition giving rise to the patient's preoperative appearance is generally not a consideration.",
+   "The only exception to the exclusion is surgery for the prompt repair of an accidental injury or for the improvement of a malformed body member which coincidentally serves some cosmetic purpose.",
+   "Since surgery to correct a condition of \"moon face\" which developed as a side effect of cortisone therapy does not meet the exception to the exclusion, it is not covered under Medicare (§1862(a)(10) of the Act)."
+  ],
+  "notes": [
+   "5/1989 - Added statutory authority citation.",
+   "Effective date NA. (TN 36)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=14&ncdver=1",
+  "posted": null
+ }
+]

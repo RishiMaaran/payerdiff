@@ -1,0 +1,19 @@
+[
+ {
+  "id": "10.5",
+  "version": 1,
+  "title": "Autogenous Epidural Blood Graft",
+  "effective": "1980-03-01",
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [
+   "In the procedure blood is removed from the patient's vein and injected into his epidural space, to seal the spinal fluid leak and stop the pain."
+  ],
+  "coverage": [
+   "Autogenous epidural blood grafts are considered a safe and effective remedy for severe headaches that may occur after performance of spinal anesthesia, spinal taps or myelograms, and are covered."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=138&ncdver=1",
+  "posted": null
+ }
+]

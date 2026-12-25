@@ -1,0 +1,20 @@
+[
+ {
+  "id": "30.8",
+  "version": 1,
+  "title": "Cellular Therapy",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Physicians' Services",
+  "description": [
+   "Cellular therapy involves the practice of injecting humans with foreign proteins like the placenta or lungs of unborn lambs.",
+   "Cellular therapy is without scientific or statistical evidence to document its therapeutic efficacy and, in fact, is considered a potentially dangerous practice."
+  ],
+  "coverage": [
+   "Accordingly, cellular therapy is not considered reasonable and necessary within the meaning of section 1862(a)(1) of the Act."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=6&ncdver=1",
+  "posted": null
+ }
+]

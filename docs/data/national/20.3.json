@@ -1,0 +1,21 @@
+[
+ {
+  "id": "20.3",
+  "version": 1,
+  "title": "Thoracic Duct Drainage (TDD) in Renal Transplants",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Inpatient Hospital Services, Physicians' Services",
+  "description": [
+   "Thoracic Duct Drainage (TDD) is an immunosuppressive technique used in renal transplantation.",
+   "This procedure, which removes lymph from kidney transplant recipients as a means of achieving suppression of the immune mechanism, is currently being used both pre-transplant and post-transplant in conjunction with more conventional immunotherapy."
+  ],
+  "coverage": [
+   "TDD is performed on an inpatient basis, and the inpatient stay is covered for patients admitted for treatment in advance of a kidney transplant as well as for those receiving it post-transplant.",
+   "TDD is a covered technique when furnished to a kidney transplant recipient or an individual approved to receive kidney transplantation in a hospital approved to perform kidney transplantation."
+  ],
+  "notes": [],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=79&ncdver=1",
+  "posted": null
+ }
+]

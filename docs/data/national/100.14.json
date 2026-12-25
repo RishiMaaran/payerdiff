@@ -1,0 +1,99 @@
+[
+ {
+  "id": "100.14",
+  "version": 1,
+  "title": "Surgery for Diabetes",
+  "effective": "2009-02-12",
+  "implementation": "2009-05-18",
+  "benefit": "Physicians' Services",
+  "description": [
+   "A. General",
+   "Medicare currently covers bariatric surgery for persons with type 2 diabetes mellitus (T2DM) and a body mass index (BMI) ≥ 35.",
+   "Surgical procedures that are used in this context are discussed in section 100.1.",
+   "It was proposed that these same procedures may be beneficial for beneficiaries with T2DM who do not meet the criteria for treatment of morbid obesity.",
+   "The Centers for Medicare & Medicaid Services (CMS) specifically evaluated the evidence associated with surgery among persons with T2DM to assess the effectiveness of such procedures in reducing the signs and symptoms of this disease in Medicare beneficiaries with a BMI < 35."
+  ],
+  "coverage": [
+   "B. Nationally Covered Indications",
+   "Effective for services performed on and after February 21, 2006, Open and laparoscopic Roux-en-Y gastric bypass (RYGBP), open and laparoscopic Biliopancreatic Diversion with Duodenal Switch (BPD/DS), and laparoscopic adjustable gastric banding (LAGB) are covered for Medicare beneficiaries who have a BMI ≥ 35, have at least one co-morbidity related to obesity, and have been previously unsuccessful with medical treatment for obesity.",
+   "These procedures are only covered when performed at facilities that are: (1) certified by the American College of Surgeons as a Level 1 Bariatric Surgery Center (program standards and requirements in effect on February 15, 2006); or (2) certified by the American Society for Bariatric Surgery as a Bariatric Surgery Center of Excellence (program standards and requirements in effect on February 15, 2006).",
+   "Effective for services performed on and after February 12, 2009, CMS determines that T2DM is a co-morbidity for purposes of section 100.1.",
+   "A list of approved facilities and their approval dates are listed and maintained on the CMS coverage Web site at http://www.cms.gov/center/coverage.asp, and published in the Federal Register.",
+   "C. Nationally Non-Covered Indications",
+   "Effective for services performed on and after February 12, 2009, open and laparoscopic RYGBP, open and laparoscopic BPD/DS, and LAGB are non-covered for Medicare beneficiaries who have a BMI < 35 and T2DM.",
+   "D. Other",
+   "N/A",
+   "(This NCD last reviewed February 2009.)"
+  ],
+  "notes": [
+   "03/2013 - CMS translated the information for this policy from ICD-9-CM/PCS to ICD-10-CM/PCS according to HIPAA standard medical data code set requirements and updated any necessary and related coding infrastructure.",
+   "These updates do not expand, restrict, or alter existing coverage policy.",
+   "Implementation date: 10/07/2013 Effective date: 10/1/2015.",
+   "(TN 1199) (TN 1199) (CR 8197)",
+   "04/2009 - Effective for services performed on and after February 12, 2009, CMS determines that open and laparoscopic Roux-en-Y gastric bypass (RYGBP), laparoscopic adjustable gastric banding (LAGB), and open and laparoscopic biliopancreatic diversion with duodenal switch (BPD/DS) in Medicare beneficiaries who have type 2 diabetes mellitus (T2DM) and a BMI less than 35 are not reasonable and necessary under section 1862(a)(1)(A) of the Social Security Act, and therefore are not covered.",
+   "Additionally, effective for services performed on and after February 12, 2009, CMS determines that open and laparoscopic RYGBP, LAGB, and open and laparoscopic BPD/DS in Medicare beneficiaries who have T2DM and a BMI greater or equal to 35 improves health outcomes.",
+   "Thus, type 2 diabetes mellitus is a comorbid condition related to obesity.",
+   "Effective date: 02/12/2009 Implementation date: 05/18/2009.",
+   "(TN 100) (CR6419)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=326&ncdver=1",
+  "posted": null
+ },
+ {
+  "id": "100.14",
+  "version": 2,
+  "title": "Surgery for Diabetes",
+  "effective": "2013-09-24",
+  "implementation": "2013-12-17",
+  "benefit": "Physicians' Services",
+  "description": [],
+  "coverage": [
+   "Please note section 100.14 has been removed from the NCD Manual and incorporated into NCD 100.1."
+  ],
+  "notes": [
+   "12/2013 - Updated per TN158",
+   "03/2013 - CMS translated the information for this policy from ICD-9-CM/PCS to ICD-10-CM/PCS according to HIPAA standard medical data code set requirements and updated any necessary and related coding infrastructure.",
+   "These updates do not expand, restrict, or alter existing coverage policy.",
+   "Implementation date: 10/07/2013 Effective date: 10/1/2015.",
+   "(TN 1199) (TN 1199) (CR 8197)",
+   "04/2009 - Effective for services performed on and after February 12, 2009, CMS determines that open and laparoscopic Roux-en-Y gastric bypass (RYGBP), laparoscopic adjustable gastric banding (LAGB), and open and laparoscopic biliopancreatic diversion with duodenal switch (BPD/DS) in Medicare beneficiaries who have type 2 diabetes mellitus (T2DM) and a BMI less than 35 are not reasonable and necessary under section 1862(a)(1)(A) of the Social Security Act, and therefore are not covered.",
+   "Additionally, effective for services performed on and after February 12, 2009, CMS determines that open and laparoscopic RYGBP, LAGB, and open and laparoscopic BPD/DS in Medicare beneficiaries who have T2DM and a BMI greater or equal to 35 improves health outcomes.",
+   "Thus, type 2 diabetes mellitus is a comorbid condition related to obesity.",
+   "Effective date: 02/12/2009 Implementation date: 05/18/2009.",
+   "(TN 100) (CR6419)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=326&ncdver=2",
+  "posted": null
+ },
+ {
+  "id": "100.14",
+  "version": 3,
+  "title": "Surgery for Diabetes - RETIRED",
+  "effective": "2023-04-10",
+  "implementation": "2023-04-10",
+  "benefit": "Physicians' Services",
+  "description": [],
+  "coverage": [
+   "100.14 – Surgery for Diabetes (RETIRED)",
+   "(Rev. 11892;",
+   "Issued: 03-09-23;",
+   "Effective: 04-10-23;",
+   "Implementation: 04-10-23)",
+   "Please note section 100.14 has been removed from the NCD Manual and incorporated into NCD 100.1 effective September 24, 2013."
+  ],
+  "notes": [
+   "12/2013 - Updated per TN158",
+   "03/2013 - CMS translated the information for this policy from ICD-9-CM/PCS to ICD-10-CM/PCS according to HIPAA standard medical data code set requirements and updated any necessary and related coding infrastructure.",
+   "These updates do not expand, restrict, or alter existing coverage policy.",
+   "Implementation date: 10/07/2013 Effective date: 10/1/2015.",
+   "(TN 1199) (TN 1199) (CR 8197)",
+   "04/2009 - Effective for services performed on and after February 12, 2009, CMS determines that open and laparoscopic Roux-en-Y gastric bypass (RYGBP), laparoscopic adjustable gastric banding (LAGB), and open and laparoscopic biliopancreatic diversion with duodenal switch (BPD/DS) in Medicare beneficiaries who have type 2 diabetes mellitus (T2DM) and a BMI less than 35 are not reasonable and necessary under section 1862(a)(1)(A) of the Social Security Act, and therefore are not covered.",
+   "Additionally, effective for services performed on and after February 12, 2009, CMS determines that open and laparoscopic RYGBP, LAGB, and open and laparoscopic BPD/DS in Medicare beneficiaries who have T2DM and a BMI greater or equal to 35 improves health outcomes.",
+   "Thus, type 2 diabetes mellitus is a comorbid condition related to obesity.",
+   "Effective date: 02/12/2009 Implementation date: 05/18/2009.",
+   "(TN 100) (CR6419)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=326&ncdver=3",
+  "posted": null
+ }
+]

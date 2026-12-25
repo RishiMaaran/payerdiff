@@ -1,0 +1,22 @@
+[
+ {
+  "id": "40.4",
+  "version": 1,
+  "title": "Insulin Syringe",
+  "effective": null,
+  "implementation": null,
+  "benefit": "Incident to a physician's professional Service",
+  "description": [],
+  "coverage": [
+   "Medical supplies are covered under §1861(s)(2)(A) of the Act only when they are furnished incident to a physician's professional services.",
+   "To be covered under this provision an insulin syringe must have been used by the physician or under his/her direct personal supervision, and the insulin injection must have been given in an emergency situation (e.g., diabetic coma).",
+   "The use of an insulin syringe by a diabetic would not meet the requirements of §1861(s)(2)(A) of the Act."
+  ],
+  "notes": [
+   "5/1989 - Added statutory authority citation.",
+   "Effective date NA. (TN 36)"
+  ],
+  "url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=133&ncdver=1",
+  "posted": null
+ }
+]
