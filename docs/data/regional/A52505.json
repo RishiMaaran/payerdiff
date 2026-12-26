@@ -1,0 +1,112 @@
+[
+ {
+  "id": "A52505",
+  "version": 80,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2025",
+   "CODING GUIDELINES:",
+   "Added: “Code E1033 must not be billed in addition to codes E0953, E0956, E0957, or E0960.",
+   "Code E1033 must not be used for mounting hardware related to a wheelchair seat cushion or back cushion code.” as clarification",
+   "Added: “Code E1034 must not be billed in addition to codes E0953, E0955, E0957, or E0960.",
+   "Code E1034 must not be used for mounting hardware related to a wheelchair seat cushion or back cushion code.” as clarification",
+   "05/28/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 77,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    195
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code E1033 may be billed in addition to code E0955."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Code E1033 must not be billed in addition to codes E0953, E0956, E0957, or E0960."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Code E1033 must not be used for mounting hardware related to a wheelchair seat cushion or back cushion code."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code E1034 is used for manual swingaway, retractable, or removable mounting hardware for wheelchair accessories described by lateral trunk or hip supports."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code E1034 may be billed in addition to E0956."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Code E1034 must not be billed in addition to codes E0953, E0955, E0957, or E0960."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Code E1034 must not be used for mounting hardware related to a wheelchair seat cushion or back cushion code."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For initial claims or new rental periods for swingaway, retractable, or removable mounting hardware for wheelchair accessories described by headrests and lateral trunk or hip supports, with dates of service on or after April 1, 2025, suppliers must use HCPCS code E1033 and E1034, respectively."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    91
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

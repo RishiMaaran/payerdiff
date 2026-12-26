@@ -1,0 +1,436 @@
+[
+ {
+  "id": "DL40359",
+  "version": 4,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 5,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Background"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Glaucoma is the second leading cause of blindness worldwide.1 Current treatments target a reduction in intraocular pressure (IOP)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The condition is characterized by “acquired atrophy of the optic nerve with loss of retinal ganglion cells and their axons”.1 Elevated IOP is considered a significant risk factor for glaucoma development with additional risk factors including advancing age, black or Hispanic race, family history of glaucoma, and diabetes.1"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "IOP elevation is associated with risk of development of open angle glaucoma (OAG), although some patients may develop glaucoma without elevated IOP.2 The Ocular Hypertension Study reported the 5 years cumulative probability of developing primary open angle glaucoma (POAG) in subjects with a baseline untreated IOP of 24-32 mm Hg was 4.4% in the treatment group and 9.5% in the control group."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Those with thinner corneas, higher pressures and older age were at the highest risk."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "They concluded using medicated eye drops in patients with elevated IOP between 24-32 mm Hg reduces the incidence of eye damage from glaucoma.2,3 The Early Manifest Glaucoma Trial demonstrates IOP reduction in patients with OAG showed significantly delayed progression compared to the untreated control arm.4 There is evidence that reduction in IOP also reduces the risk of progression to glaucoma in those with ocular hypertension (OHT).5 The American Academy of Ophthalmology (AAO) Preferred Practice Guidelines states, “A reasonable initial treatment goal in a POAG patient is to reduce IOP by 20% to 30% below baseline and to adjust up or down as indicated by disease course and severity”.1 Research to identify more accurate modalities to determine progression, and earlier and more accurate identification of patients at risk for glaucoma is needed.6"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Adherence with topical treatment for OHT and POAG can be challenging, with reports of nonadherence averaging 50% in developed countries and reported ranges from 5-80%. Efforts to target and improve adherence are under consideration.7"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Selective laser trabeculoplasty (SLT) is considered a primary treatment option for OAG.1,8,9 In 2023, the results of the LiGHT trial demonstrated that SLT is effective in reducing IOP, and diminishes the need for incisional glaucoma surgery.10 This trial showed SLT to be a clinical and cost-effective primary treatment option for OAG up to 6 years with 692 patients in the initial 3 year trial and 524 completing a 6 year extension.10 A systematic review/meta-analysis (SR/MA) by Wong et al. evaluated the efficacy of SLT compared to argon laser trabeculoplasty and medication and reported SLT as equally efficacious as first-line medication with rare complications.11 The 2024 AAO Technology Assessment on SLT states that SLT is an effective long-term option for the treatment of OAG and is equivalent to glaucoma medication based on Level 1 evidence."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The assessment explains that SLT can be used as a primary intervention, a replacement for medication, or as an additional therapy with glaucoma medications.12"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Coverage Guidance"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "A single Food and Drug Administration (FDA) approved anterior segment intraocular nonbiodegradable drug-eluting system is considered reasonable and necessary for the management of OHT or POAG, per eye, when ALL of the following criteria have been met:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Coverage Indications:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- History of failed medical management, defined as:9"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "A single Food and Drug Administration (FDA) approved anterior segment intraocular nonbiodegradable drug-eluting system is considered reasonable and necessary for the management of OHT or POAG, per eye, when supplied by a qualified provider and when coverage criteria 1 and 2 have been met:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "-",
+      "History of failed medical management, defined as tried "
+     ],
+     [
+      "+",
+      "Tried "
+     ],
+     [
+      " ",
+      "at least 2 ophthalmic topical drops (given as sequential monotherapies or together simultaneously) for the treatment of OAG or OHT AND"
+     ],
+     [
+      "-",
+      ":"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The ophthalmic drops did not achieve "
+     ],
+     [
+      "-",
+      "an "
+     ],
+     [
+      "+",
+      "the "
+     ],
+     [
+      " ",
+      "initial treatment goal of a reduction of "
+     ],
+     [
+      "-",
+      "20-30"
+     ],
+     [
+      "+",
+      "20% to 30"
+     ],
+     [
+      " ",
+      "% from the patient’s baseline IOP measurement "
+     ],
+     [
+      "-",
+      "or there is objective progression of disease despite meeting goal pressure."
+     ],
+     [
+      "+",
+      "OR"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Adverse side effects from different ophthalmic drops severe enough to warrant discontinuation OR"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "OR"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The patient is unable to physically place eye drops due to disability such as severe tremors or loss of use of dominant hand and there is no caretaker who is able to perform the administration of the drops"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Adverse side effects from different ophthalmic drops severe enough to warrant discontinuation."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- History of failed SLT, defined as the procedure did not result in clinically significant reduction of IOP "
+     ],
+     [
+      "-",
+      "OR use of SLT is contraindicated, not clinically appropriate, or unsafe, and non-use of SLT is supported by the medical record."
+     ],
+     [
+      " ",
+      "9,10"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "-",
+      "Implantation "
+     ],
+     [
+      "+",
+      "Device implantation "
+     ],
+     [
+      " ",
+      "cannot be performed concomitantly with other eye surgeries or procedures except phacoemulsification cataract surgery.13 If performed with cataract surgery all criteria above must be met, and no other eye surgery can be performed at the same time."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "-",
+      "Implantation "
+     ],
+     [
+      "+",
+      "Device implantation "
+     ],
+     [
+      " ",
+      "is not permitted when contraindications (as stated in the FDA label) are present.14"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "-",
+      "Implant "
+     ],
+     [
+      "+",
+      "Device "
+     ],
+     [
+      " ",
+      "cannot be re-administered within 2 years of insertion."
+     ],
+     [
+      "-",
+      "2,"
+     ],
+     [
+      " ",
+      "14"
+     ],
+     [
+      "-",
+      ",21"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "-",
+      "Prior to reimplantation"
+     ],
+     [
+      "+",
+      "Preimplantation"
+     ],
+     [
+      " ",
+      ", the patient Central Corneal Endothelial Cell Density must be at or above the FDA label recommended Minimum Central Corneal Endothelial Cell Density.14"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Additional considerations:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Patients should be informed that the Travoprost intracameral implant is magnetic resonance imaging (MRI) conditional and may impact future MRIs and require additional precautions to scan safely.15"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- If re-administration is performed because "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "patient meets coverage criteria as noted above the previous implant must be removed after the new implant is inserted.14"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L38299 Micro-Invasive Glaucoma Surgery (MIGS)"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 28
+ }
+]

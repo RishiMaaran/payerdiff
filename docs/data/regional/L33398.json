@@ -1,0 +1,83 @@
+[
+ {
+  "id": "L33398",
+  "version": 40,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 39,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L33398",
+  "version": 39,
+  "kind": "updated",
+  "note": [
+   "Under the Indications of coverage, the following sentence has been removed “The treatment shall be given under direct supervision of this NPP”."
+  ],
+  "previous": 35,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is expected that the NPP has examined the patient, reviewed the record and has experience administering TMS therapy."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The treatment shall be given under direct supervision of this NPP."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

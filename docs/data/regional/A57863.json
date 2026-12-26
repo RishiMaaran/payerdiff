@@ -1,0 +1,94 @@
+[
+ {
+  "id": "A57863",
+  "version": 41,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 06/01/2026",
+   "Under CPT/HCPCS: Group 1 Paragraph:",
+   "The following statement was added:",
+   "Due to the laterality of eye procedures, modifiers RT, LT or 50 must be used to indicate the eye(s) being treated.",
+   "Under Modifier section:",
+   "Added RT, LT and 50.",
+   "At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 37,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    42
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The 90-day global periods apply."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Due to the laterality of eye procedures, modifiers RT, LT or 50 must be used to indicate the eye(s) being treated."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "See L34203 Cataract Surgery in Adults LCD and related B&C article for additional coverage indications and diagnoses."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Any ICD-10-CM code not listed in Group 1 \"ICD-10 Codes that Support Medical Necessity\" section"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier LT"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier RT"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

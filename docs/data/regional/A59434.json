@@ -1,0 +1,187 @@
+[
+ {
+  "id": "A59434",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Posted 09/24/2026 Under ICD-10-CM Codes that DO NOT Support Medical Necessity Group 1 Codes added M04.3, M67.A01, M67.A02, M67.A09, M72.20- M72.22, M86.8X11, M86.8X12, M86.8X19, M86.8X21, M86.8X22, M86.8X29, M86.8X31, M86.8X32, M86.8X39, M86.8X41, M86.8X42, M86.8X49, M86.8X51, M86.8X52, M86.8X59, M86.8X61, M86.8X62, M86.8X69, M86.8X71, M86.8X72, M86.8X79, M86.8X80, M86.8X81, and M86.8X89.",
+   "This revision is due to the 2027 Annual ICD-10-CM Code Updates and are effective 10/01/2026."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [
+   [
+    "M04.3",
+    "VEXAS syndrome"
+   ],
+   [
+    "M67.A01",
+    "Plantar fasciitis, right foot"
+   ],
+   [
+    "M67.A02",
+    "Plantar fasciitis, left foot"
+   ],
+   [
+    "M67.A09",
+    "Plantar fasciitis, unspecified foot"
+   ],
+   [
+    "M72.20",
+    "Plantar fascial fibromatosis, unspecified foot"
+   ],
+   [
+    "M72.21",
+    "Plantar fascial fibromatosis, right foot"
+   ],
+   [
+    "M72.22",
+    "Plantar fascial fibromatosis, left foot"
+   ],
+   [
+    "M86.8X11",
+    "Other osteomyelitis, right shoulder"
+   ],
+   [
+    "M86.8X12",
+    "Other osteomyelitis, left shoulder"
+   ],
+   [
+    "M86.8X19",
+    "Other osteomyelitis, unspecified shoulder"
+   ],
+   [
+    "M86.8X21",
+    "Other osteomyelitis, right upper arm"
+   ],
+   [
+    "M86.8X22",
+    "Other osteomyelitis, left upper arm"
+   ],
+   [
+    "M86.8X29",
+    "Other osteomyelitis, unspecified upper arm"
+   ],
+   [
+    "M86.8X31",
+    "Other osteomyelitis, right forearm"
+   ],
+   [
+    "M86.8X32",
+    "Other osteomyelitis, left forearm"
+   ],
+   [
+    "M86.8X39",
+    "Other osteomyelitis, unspecified forearm"
+   ],
+   [
+    "M86.8X41",
+    "Other osteomyelitis, right hand"
+   ],
+   [
+    "M86.8X42",
+    "Other osteomyelitis, left hand"
+   ],
+   [
+    "M86.8X49",
+    "Other osteomyelitis, unspecified hand"
+   ],
+   [
+    "M86.8X51",
+    "Other osteomyelitis, right thigh"
+   ],
+   [
+    "M86.8X52",
+    "Other osteomyelitis, left thigh"
+   ],
+   [
+    "M86.8X59",
+    "Other osteomyelitis, unspecified thigh"
+   ],
+   [
+    "M86.8X61",
+    "Other osteomyelitis, right lower leg"
+   ],
+   [
+    "M86.8X62",
+    "Other osteomyelitis, left lower leg"
+   ],
+   [
+    "M86.8X69",
+    "Other osteomyelitis, unspecified lower leg"
+   ],
+   [
+    "M86.8X71",
+    "Other osteomyelitis, right ankle and foot"
+   ],
+   [
+    "M86.8X72",
+    "Other osteomyelitis, left ankle and foot"
+   ],
+   [
+    "M86.8X79",
+    "Other osteomyelitis, unspecified ankle and foot"
+   ],
+   [
+    "M86.8X80",
+    "Other osteomyelitis, skull"
+   ],
+   [
+    "M86.8X81",
+    "Other osteomyelitis, face and sinuses"
+   ],
+   [
+    "M86.8X89",
+    "Other osteomyelitis, other site"
+   ]
+  ],
+  "denied_removed": [
+   [
+    "M72.2",
+    "Plantar fascial fibromatosis"
+   ],
+   [
+    "M86.8X1",
+    "Other osteomyelitis, shoulder"
+   ],
+   [
+    "M86.8X2",
+    "Other osteomyelitis, upper arm"
+   ],
+   [
+    "M86.8X3",
+    "Other osteomyelitis, forearm"
+   ],
+   [
+    "M86.8X4",
+    "Other osteomyelitis, hand"
+   ],
+   [
+    "M86.8X5",
+    "Other osteomyelitis, thigh"
+   ],
+   [
+    "M86.8X6",
+    "Other osteomyelitis, lower leg"
+   ],
+   [
+    "M86.8X7",
+    "Other osteomyelitis, ankle and foot"
+   ],
+   [
+    "M86.8X8",
+    "Other osteomyelitis, other site"
+   ]
+  ],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

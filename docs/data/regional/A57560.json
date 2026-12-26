@@ -1,0 +1,129 @@
+[
+ {
+  "id": "A57560",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Posted 12/10/2026 Typographical errors corrected to keywords."
+  ],
+  "previous": 12,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57560",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Posted 11/26/2026: Under CMS National Coverage Policy updated section heading for 3rd regulation.",
+   "Under Article Text 1st bullet deleted “[code]” and revised 3rd and 6th bullets to remove “DEX Z-Code™” and replaced with “DEX Z-Code®”. Added “NOTE: When entering the DEX Z-Code® on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line.",
+   "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com”. Under CPT/HCPCS Codes Group 1: Codes added [code].",
+   "This is due to new test that has successfully completed a TA and is effective 8/19/2026."
+  ],
+  "previous": 10,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "To report a Prosigna® service, please submit the following claim information:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Select CPT® code"
+     ],
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Enter 1 unit of service (UOS)"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Select the appropriate ICD-10-CM code"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "NOTE: When entering the DEX Z-Code® on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

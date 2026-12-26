@@ -1,0 +1,166 @@
+[
+ {
+  "id": "A54767",
+  "version": 71,
+  "kind": "updated",
+  "note": [
+   "Under CMS National Coverage Policy added the following regulation: CMS Internet-Only Manual, Pub. 100-02, Medicare Benefit Policy Manual, Chapter 15, §50.4.4.2 Immunizations.",
+   "Under Article Text formatting changes were made, and the following verbiage was added under the Tetanus section: “ICD-10 Z23 should not be utilized for injury encounters; it is only applicable to routine preventive immunizations.",
+   "In the absence of an injury or direct exposure to tetanus, preventative immunization is not covered by Medicare A/B.” and “If the provider knows the service is non-covered or is not a Medicare benefit, the GY modifier must be appended to the CPT/HCPCS code indicating the item or service is statutorily non-covered or does not meet the definition of any Medicare benefit.” This revision is retroactive effective for dates of service on or after 11/17/23."
+  ],
+  "previous": 68,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Tetanus ([3 codes])"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- ICD-10 Z23 should not be utilized for injury encounters"
+     ],
+     [
+      "+",
+      "; it is only applicable to routine preventive immunizations"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "In the absence of an injury or direct exposure to tetanus, preventative immunization is not covered by Medicare A/B."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- If the provider knows the service is non-covered or is not a Medicare benefit, the GY modifier must be appended to the CPT/HCPCS code indicating the item or service is statutorily non-covered or does not meet the definition of any Medicare benefit."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "It is only applicable to routine preventive immunizations."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims should be coded with the diagnosis appropriate to the injury - see the ICD-10-CM Codes that Support Medical Necessity section of this article."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A54767",
+  "version": 68,
+  "kind": "updated",
+  "note": [
+   "Under Article Text added the following verbiage to the tetanus bullet point: “ICD-10 Z23 should not be utilized for injury encounters.",
+   "It is only applicable to routine preventive immunizations.” Under ICD-10-CM Codes that Support Medical Necessity Group 3: Codes deleted Z23.",
+   "This revision is retroactive effective for dates of service on or after 11/17/23."
+  ],
+  "previous": 66,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 1,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Tetanus ([3 codes])"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- ICD-10 Z23 should not be utilized for injury encounters."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "It is only applicable to routine preventive immunizations."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims should be coded with the diagnosis appropriate to the injury - see the ICD-10-CM Codes that Support Medical Necessity section of this article."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

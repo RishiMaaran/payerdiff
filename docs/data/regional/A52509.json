@@ -1,0 +1,446 @@
+[
+ {
+  "id": "A52509",
+  "version": 73,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 07/01/2026",
+   "NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES:",
+   "Revised: “IOM 100-2, Ch. 15, §50.6” to “CMS Pub. 100-02, Medicare Benefit Policy Manual, Chapter 15, Section 50.6”",
+   "CODING GUIDELINES:",
+   "Revised: Long description for J1569",
+   "Revised: “Claims for Qivigy (immune globulin intravenous, human-kthm 10% solution) for dates of service on or after September 26, 2025 must be submitted using the HCPCS code J1599” to “Claims for Qivigy (immune globulin intravenous, human-kthm 10% solution) for dates of service from September 26, 2025 to June 30, 2026 must be submitted using the HCPCS code J1599”",
+   "Added: Direction for billing Qivigy using J1577, effective for dates of service on or after July 1, 2026",
+   "06/25/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 68,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Information provided in this policy article relates to determinations other than those based on Social Security Act §1862(a)(1)(A) provisions (i.e. “reasonable and necessary”)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Intravenous immune globulin used for the treatment of primary immunodeficiency is covered under the Intravenous Immune Globulin benefit "
+     ],
+     [
+      "+",
+      "(CMS Pub"
+     ],
+     [
+      " ",
+      ". "
+     ],
+     [
+      "+",
+      "100-02, Medicare Benefit Policy Manual, Chapter 15, Section 50.6)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "(IOM 100-2, Ch. 15, §50.6) "
+     ],
+     [
+      " ",
+      "In order for a beneficiary’s equipment to be eligible for reimbursement the reasonable and necessary (R&N) requirements set out in the related Local Coverage Determination must be met."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In addition, there are specific statutory payment policy requirements, discussed below, that also must be met."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    103
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One UOS equals one hundred (100) mg."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Claims for GAMMAGARD LIQUID ERC for dates of service on or after June 27, 2025 must be submitted using HCPCS code J1569 (INJECTION, IMMUNE GLOBULIN, (GAMMAGARD LIQUID"
+     ],
+     [
+      "-",
+      "), NON-LYOPHILIZED, (E.G., "
+     ],
+     [
+      "+",
+      "/GAMMAGARD "
+     ],
+     [
+      " ",
+      "LIQUID "
+     ],
+     [
+      "+",
+      "ERC"
+     ],
+     [
+      " ",
+      "), 500 MG)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One UOS equals five hundred (500) mg."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Claims for Qivigy (immune globulin intravenous, human-kthm 10% solution) for dates of service "
+     ],
+     [
+      "-",
+      "on or after "
+     ],
+     [
+      "+",
+      "from "
+     ],
+     [
+      " ",
+      "September 26, 2025 "
+     ],
+     [
+      "+",
+      "to June 30, 2026 "
+     ],
+     [
+      " ",
+      "must be submitted using the HCPCS code J1599 (INJECTION, IMMUNE GLOBULIN, INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), NOT OTHERWISE SPECIFIED, 500 MG)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One UOS equals five hundred (500) mg."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims for Qivigy (immune globulin intravenous, human-kthm 10% solution) for dates of service on or after July 1, 2026 must be submitted using the HCPCS code J1577 (INJECTION, IMMUNE GLOBULIN (QIVIGY), 100 MG)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "One UOS equals one hundred (100) mg."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers should contact the Pricing, Data Analysis and Coding (PDAC) contractor for guidance on the correct coding of these items."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 6
+ },
+ {
+  "id": "A52509",
+  "version": 68,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/01/2026",
+   "CODING GUIDELINES:",
+   "Revised: “milligrams” to “mg” in directions for billing Panzyga, Yimmugo, and GAMMAGARD LIQUID ERC",
+   "Revised: “Claims for Yimmugo for dates of service on or after June 13, 2024 must be submitted using the HCPCS code J1599” to “Claims for Yimmugo for dates of service from June 13, 2024 to March 31, 2026 must be submitted using the HCPCS code J1599”",
+   "Added: Direction for billing Yimmugo using J1553, effective for dates of service on or after April 1, 2026",
+   "Added: Direction for billing Qivigy using J1599, effective for dates of service on or after September 26, 2025 (FDA Approval Date)",
+   "04/09/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 65,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    102
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for Panzyga for dates of service from August 2, 2018 to June 30, 2023 must be submitted using the HCPCS code J1599 (INJECTION, IMMUNE GLOBULIN, INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), NOT OTHERWISE SPECIFIED, 500 MG)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "One UOS equals five hundred (500) "
+     ],
+     [
+      "-",
+      "milligrams ("
+     ],
+     [
+      " ",
+      "mg"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for Panzyga for dates of service on or after July 1, 2023 must be submitted using HCPCS code J1576 (INJECTION, IMMUNE GLOBULIN (PANZYGA), INTRAVENOUS, INTRAVENOUS, NON-LYOPHILIZED (E.G. LIQUID, 500 MG)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One UOS equals five hundred (500) mg."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Claims for Yimmugo for dates of service "
+     ],
+     [
+      "-",
+      "on or after "
+     ],
+     [
+      "+",
+      "from "
+     ],
+     [
+      " ",
+      "June 13, 2024 "
+     ],
+     [
+      "+",
+      "to March 31, 2026 "
+     ],
+     [
+      " ",
+      "must be submitted using the HCPCS code J1599 (INJECTION, IMMUNE GLOBULIN, INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), NOT OTHERWISE SPECIFIED, 500 MG)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "One UOS equals five hundred (500) "
+     ],
+     [
+      "-",
+      "milligrams ("
+     ],
+     [
+      " ",
+      "mg"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims for Yimmugo for dates of service on or after April 1, 2026 must be submitted using HCPCS code J1553 (INJECTION, IMMUNE GLOBULIN (YIMMUGO), 100 MG)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "One UOS equals one hundred (100) mg."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for GAMMAGARD LIQUID ERC for dates of service on or after June 27, 2025 must be submitted using HCPCS code J1569 (INJECTION, IMMUNE GLOBULIN, (GAMMAGARD LIQUID), NON-LYOPHILIZED, (E.G., LIQUID), 500 MG)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "One UOS equals five hundred (500) "
+     ],
+     [
+      "-",
+      "milligrams ("
+     ],
+     [
+      " ",
+      "mg"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims for Qivigy (immune globulin intravenous, human-kthm 10% solution) for dates of service on or after September 26, 2025 must be submitted using the HCPCS code J1599 (INJECTION, IMMUNE GLOBULIN, INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), NOT OTHERWISE SPECIFIED, 500 MG)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "One UOS equals five hundred (500) mg."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers should contact the Pricing, Data Analysis and Coding (PDAC) contractor for guidance on the correct coding of these items."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 8
+ },
+ {
+  "id": "A52509",
+  "version": 65,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 06/27/2025",
+   "CODING GUIDELINES:",
+   "Added: Direction for billing Yimmugo using J1599, effective for dates of service on or after June 13, 2024 (FDA Approval Date)",
+   "Added: Direction for billing GAMMAGARD LIQUID ERC using J1569, effective for dates of service on or after June 27, 2025 (FDA Approval Date)",
+   "02/05/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "first": false
+ }
+]

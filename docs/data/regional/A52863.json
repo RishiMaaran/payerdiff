@@ -1,0 +1,449 @@
+[
+ {
+  "id": "A52863",
+  "version": 67,
+  "kind": "updated",
+  "note": [
+   "Clarification for revisions effective 10/25/2026 - Article was finalized with no further changes.",
+   "The following CPT Codes were removed [2 codes].",
+   "The following ICD-10 Codes were removed G56.01, G56.02, G56.03, G57.51, G57.52, G57.53, M46.01, M46.02, M46.03, M46.04, M46.05, M46.06, M46.07, M46.08, and M46.09.",
+   "For Carpal and Tarsal Tunnel injections and procedures, refer to Article A60302 - Billing and Coding: Peripheral Nerve Injections and Procedures for Chronic Pain.",
+   "Effective 10/1/2026 – Due to the annual ICD-10 updates the following ICD-10 codes have been added;",
+   "M67.A01, M67.A02 and M67.A09."
+  ],
+  "previous": 65,
+  "covered_added": [
+   [
+    "M67.A01",
+    "Plantar fasciitis, right foot"
+   ],
+   [
+    "M67.A02",
+    "Plantar fasciitis, left foot"
+   ],
+   [
+    "M67.A09",
+    "Plantar fasciitis, unspecified foot"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52863",
+  "version": 65,
+  "kind": "updated",
+  "note": [
+   "Effective 10/25/2026 - The article has been revised to remove all references to Carpal and Tarsal Tunnel injections and procedures.",
+   "Please refer to Article A60302 - Billing and Coding: Peripheral Nerve Injections and Procedures for Chronic Pain.",
+   "Effective 10/1/2026 – Due to the annual ICD-10 Updates, ICD-10 code M72.2 has been deleted from Group 1 in the ICD-10-CM Codes that Support Medical Necessity Section and the following ICD-10 codes have been added: M72.20, M72.21and M72.22."
+  ],
+  "previous": 59,
+  "covered_added": [
+   [
+    "M72.20",
+    "Plantar fascial fibromatosis, unspecified foot"
+   ],
+   [
+    "M72.21",
+    "Plantar fascial fibromatosis, right foot"
+   ],
+   [
+    "M72.22",
+    "Plantar fascial fibromatosis, left foot"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "G56.01",
+    "Carpal tunnel syndrome, right upper limb"
+   ],
+   [
+    "G56.02",
+    "Carpal tunnel syndrome, left upper limb"
+   ],
+   [
+    "G56.03",
+    "Carpal tunnel syndrome, bilateral upper limbs"
+   ],
+   [
+    "G57.51",
+    "Tarsal tunnel syndrome, right lower limb"
+   ],
+   [
+    "G57.52",
+    "Tarsal tunnel syndrome, left lower limb"
+   ],
+   [
+    "G57.53",
+    "Tarsal tunnel syndrome, bilateral lower limbs"
+   ],
+   [
+    "M46.01",
+    "Spinal enthesopathy, occipito-atlanto-axial region"
+   ],
+   [
+    "M46.02",
+    "Spinal enthesopathy, cervical region"
+   ],
+   [
+    "M46.03",
+    "Spinal enthesopathy, cervicothoracic region"
+   ],
+   [
+    "M46.04",
+    "Spinal enthesopathy, thoracic region"
+   ],
+   [
+    "M46.05",
+    "Spinal enthesopathy, thoracolumbar region"
+   ],
+   [
+    "M46.06",
+    "Spinal enthesopathy, lumbar region"
+   ],
+   [
+    "M46.07",
+    "Spinal enthesopathy, lumbosacral region"
+   ],
+   [
+    "M46.08",
+    "Spinal enthesopathy, sacral and sacrococcygeal region"
+   ],
+   [
+    "M46.09",
+    "Spinal enthesopathy, multiple sites in spine"
+   ],
+   [
+    "M72.2",
+    "Plantar fascial fibromatosis"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 2,
+  "lines": [
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective January 21, 2020, Medicare will cover all types of acupuncture including dry needling for chronic low back pain within specific guidelines in accordance with NCD 30.3.3."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Injection of separate sites (tendon sheath, ligament"
+     ],
+     [
+      "+",
+      ", bursa "
+     ],
+     [
+      " ",
+      "or ganglion cyst) during the same encounter "
+     ],
+     [
+      "-",
+      "as trigger point injections "
+     ],
+     [
+      " ",
+      "should be reported on a separate line of coding and must have the modifier 59 appended."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Multiple surgical rules will apply."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Modifier 50 should not be reported with CPT codes [2 codes], but may be reported, when appropriate, with CPT codes ["
+     ],
+     [
+      "-",
+      "2 codes"
+     ],
+     [
+      "+",
+      "code"
+     ],
+     [
+      " ",
+      "]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For an Ambulatory Surgical Center (ASC), the appropriate site modifier (RT and/or LT) should be appended to indicate if the service was performed unilaterally or bilaterally."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Required elements of the note include a description of the techniques employed, and sites(s) of injections, drugs and doses with volumes and concentrations as well as pre- and post-procedural pain assessments."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For injections of tendon sheaths, ligaments, "
+     ],
+     [
+      "+",
+      "bursa, and "
+     ],
+     [
+      " ",
+      "ganglion cysts"
+     ],
+     [
+      "-",
+      ", carpal and tarsal tunnels"
+     ],
+     [
+      " ",
+      ", the medical record must include a procedural note documenting the reason for the injection at any particular site."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If multiple sites are injected, documentation to substantiate that all the injections are reasonable and necessary must be present."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Utilization Guidelines:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Injection Tendon Sheath, Ligament, "
+     ],
+     [
+      "+",
+      "bursa, and "
+     ],
+     [
+      " ",
+      "Ganglion Cyst"
+     ],
+     [
+      "-",
+      ", Carpal and Tarsal Tunnel"
+     ],
+     [
+      " ",
+      ":"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Most conditions that require injections into the tendon sheaths, ligaments or ganglion cysts should be resolved with one to three injections."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "No more than four per patient per year are anticipated for the majority of patients."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "INJECTION OF TENDON SHEATHS, LIGAMENTS, "
+     ],
+     [
+      "+",
+      "BURSA AND "
+     ],
+     [
+      " ",
+      "GANGLION CYSTS"
+     ],
+     [
+      "-",
+      ", CARPAL AND TARSAL TUNNELS"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Dry Needling"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective January 21, 2020, Medicare will cover all types of acupuncture including dry needling for chronic low back pain within specific guidelines in accordance with NCD 30.3.3."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "INJECTION OF TENDON SHEATHS, LIGAMENTS, "
+     ],
+     [
+      "+",
+      "BURSA, AND "
+     ],
+     [
+      " ",
+      "GANGLION CYSTS "
+     ],
+     [
+      "-",
+      ", CARPAL AND TARSAL TUNNELS "
+     ],
+     [
+      " ",
+      "(CPT codes ["
+     ],
+     [
+      "-",
+      "5 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ],
+     [
+      "-",
+      "[use for tarsal tunnel injections]"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use ICD-10-CM code M71.58 for bursitis in the foot"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 6
+ },
+ {
+  "id": "A52863",
+  "version": 59,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 58,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

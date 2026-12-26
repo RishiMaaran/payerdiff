@@ -1,0 +1,5388 @@
+[
+ {
+  "id": "A58801",
+  "version": 91,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 11/12/2026 effective for dates of service on and after 09/11/2026 in response to an inquiry.",
+   "The following ICD-10-CM codes that Support Medical Necessity have been added to the article: B37.31*, B37.32*, N30.00*, and N30.01* with associated asterisk notes in Group 2;",
+   "G89.3, M25.511, M25.512, M25.521, M25.522, M25.531, M25.532, M25.541, M25.542, M25.551, M25.552, M25.561, M25.562, M25.571, M25.572, M54.2, M79.621, M79.622, M79.631, M79.632, M79.641, M79.642, M79.644, M79.645, M79.651, M79.652, M79.661, M79.662, M79.671, M79.672, M79.674, M79.675, and Z79.891 in Group 3;",
+   "G89.11, G89.18, G89.3, G89.4, M25.511, M25.512, M25.521, M25.522, M25.531, M25.532, M25.541, M25.542, M25.551, M25.552, M25.561, M25.562, M25.571, M25.572, M54.2, M79.621, M79.622, M79.631, M79.632, M79.641, M79.642, M79.644, M79.645, M79.651, M79.652, M79.661, M79.662, M79.671, M79.672, M79.674, and M79.675 in Group 5;",
+   "N30.20 and N30.21 in Group 8."
+  ],
+  "previous": 87,
+  "covered_added": [
+   [
+    "B37.31",
+    "Acute candidiasis of vulva and vagina"
+   ],
+   [
+    "B37.32",
+    "Chronic candidiasis of vulva and vagina"
+   ],
+   [
+    "G89.3",
+    "Neoplasm related pain (acute) (chronic)"
+   ],
+   [
+    "G89.4",
+    "Chronic pain syndrome"
+   ],
+   [
+    "M25.511",
+    "Pain in right shoulder"
+   ],
+   [
+    "M25.512",
+    "Pain in left shoulder"
+   ],
+   [
+    "M25.521",
+    "Pain in right elbow"
+   ],
+   [
+    "M25.522",
+    "Pain in left elbow"
+   ],
+   [
+    "M25.531",
+    "Pain in right wrist"
+   ],
+   [
+    "M25.532",
+    "Pain in left wrist"
+   ],
+   [
+    "M25.541",
+    "Pain in joints of right hand"
+   ],
+   [
+    "M25.542",
+    "Pain in joints of left hand"
+   ],
+   [
+    "M25.551",
+    "Pain in right hip"
+   ],
+   [
+    "M25.552",
+    "Pain in left hip"
+   ],
+   [
+    "M25.561",
+    "Pain in right knee"
+   ],
+   [
+    "M25.562",
+    "Pain in left knee"
+   ],
+   [
+    "M25.571",
+    "Pain in right ankle and joints of right foot"
+   ],
+   [
+    "M25.572",
+    "Pain in left ankle and joints of left foot"
+   ],
+   [
+    "M54.2",
+    "Cervicalgia"
+   ],
+   [
+    "M79.621",
+    "Pain in right upper arm"
+   ],
+   [
+    "M79.622",
+    "Pain in left upper arm"
+   ],
+   [
+    "M79.631",
+    "Pain in right forearm"
+   ],
+   [
+    "M79.632",
+    "Pain in left forearm"
+   ],
+   [
+    "M79.641",
+    "Pain in right hand"
+   ],
+   [
+    "M79.642",
+    "Pain in left hand"
+   ],
+   [
+    "M79.644",
+    "Pain in right finger(s)"
+   ],
+   [
+    "M79.645",
+    "Pain in left finger(s)"
+   ],
+   [
+    "M79.651",
+    "Pain in right thigh"
+   ],
+   [
+    "M79.652",
+    "Pain in left thigh"
+   ],
+   [
+    "M79.661",
+    "Pain in right lower leg"
+   ],
+   [
+    "M79.662",
+    "Pain in left lower leg"
+   ],
+   [
+    "M79.671",
+    "Pain in right foot"
+   ],
+   [
+    "M79.672",
+    "Pain in left foot"
+   ],
+   [
+    "M79.674",
+    "Pain in right toe(s)"
+   ],
+   [
+    "M79.675",
+    "Pain in left toe(s)"
+   ],
+   [
+    "N30.20",
+    "Other chronic cystitis without hematuria"
+   ],
+   [
+    "N30.21",
+    "Other chronic cystitis with hematuria"
+   ],
+   [
+    "Z79.891",
+    "Long term (current) use of opiate analgesic"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 4,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    649
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: [3 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM "
+     ],
+     [
+      "-",
+      "code "
+     ],
+     [
+      "+",
+      "codes B37.31, B37.32, "
+     ],
+     [
+      " ",
+      "B48.8"
+     ],
+     [
+      "+",
+      ", N30.00, and N30.01 "
+     ],
+     [
+      " ",
+      "must be reported with ICD-10-CM code Z16.32 "
+     ],
+     [
+      "+",
+      "when resistance is documented"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code F52.0 must be reported with ICD-10-CM code N95.8."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    89
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58801",
+  "version": 87,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 09/10/2026 effective for dates of service on and after 05/18/2026.",
+   "The following ICD-10-CM codes has been added to Group 7 Codes: C15.3, C15.4, C15.5, C15.8, C15.9, C16.0, C16.1, C16.2, C16.3, C16.4, C16.5, C16.6, C16.8, C25.0, C25.1, C25.2, C25.3, C25.4, C25.7, C25.8.",
+   "The following ICD-10-CM codes have been added to Group 7 codes and the Group 7 Asterisk Explanation: C50.011, C50.012, C50.019, C50.021, C50.022, C50.029, C50.111, C50.112, C50.119, C50.121, C50.122, C50.129, C50.211, C50.212, C50.219, C50.221, C50.222, C50.229, C50.311, C50.312, C50.319, C50.321, C50.322, C50.329, C50.411, C50.412, C50.419, C50.421, C50.422, C50.429, C50.511, C50.512, C50.519, C50.521, C50.522, C50.529, C50.611, C50.612, C50.619, C50.621, C50.622, C50.629, C50.811, C50.812, C50.819, C50.821, C50.822, C50.829, C50.911, C50.912, C50.921, C50.922, C50.A0, C50.A1, C50.A2.",
+   "This revision is in response to an inquiry."
+  ],
+  "previous": 85,
+  "covered_added": [
+   [
+    "C15.3",
+    "Malignant neoplasm of upper third of esophagus"
+   ],
+   [
+    "C15.4",
+    "Malignant neoplasm of middle third of esophagus"
+   ],
+   [
+    "C15.5",
+    "Malignant neoplasm of lower third of esophagus"
+   ],
+   [
+    "C15.8",
+    "Malignant neoplasm of overlapping sites of esophagus"
+   ],
+   [
+    "C15.9",
+    "Malignant neoplasm of esophagus, unspecified"
+   ],
+   [
+    "C16.0",
+    "Malignant neoplasm of cardia"
+   ],
+   [
+    "C16.1",
+    "Malignant neoplasm of fundus of stomach"
+   ],
+   [
+    "C16.2",
+    "Malignant neoplasm of body of stomach"
+   ],
+   [
+    "C16.3",
+    "Malignant neoplasm of pyloric antrum"
+   ],
+   [
+    "C16.4",
+    "Malignant neoplasm of pylorus"
+   ],
+   [
+    "C16.5",
+    "Malignant neoplasm of lesser curvature of stomach, unspecified"
+   ],
+   [
+    "C16.6",
+    "Malignant neoplasm of greater curvature of stomach, unspecified"
+   ],
+   [
+    "C16.8",
+    "Malignant neoplasm of overlapping sites of stomach"
+   ],
+   [
+    "C25.0",
+    "Malignant neoplasm of head of pancreas"
+   ],
+   [
+    "C25.1",
+    "Malignant neoplasm of body of pancreas"
+   ],
+   [
+    "C25.2",
+    "Malignant neoplasm of tail of pancreas"
+   ],
+   [
+    "C25.3",
+    "Malignant neoplasm of pancreatic duct"
+   ],
+   [
+    "C25.7",
+    "Malignant neoplasm of other parts of pancreas"
+   ],
+   [
+    "C25.8",
+    "Malignant neoplasm of overlapping sites of pancreas"
+   ],
+   [
+    "C50.019",
+    "Malignant neoplasm of nipple and areola, unspecified female breast"
+   ],
+   [
+    "C50.029",
+    "Malignant neoplasm of nipple and areola, unspecified male breast"
+   ],
+   [
+    "C50.119",
+    "Malignant neoplasm of central portion of unspecified female breast"
+   ],
+   [
+    "C50.129",
+    "Malignant neoplasm of central portion of unspecified male breast"
+   ],
+   [
+    "C50.219",
+    "Malignant neoplasm of upper-inner quadrant of unspecified female breast"
+   ],
+   [
+    "C50.229",
+    "Malignant neoplasm of upper-inner quadrant of unspecified male breast"
+   ],
+   [
+    "C50.319",
+    "Malignant neoplasm of lower-inner quadrant of unspecified female breast"
+   ],
+   [
+    "C50.329",
+    "Malignant neoplasm of lower-inner quadrant of unspecified male breast"
+   ],
+   [
+    "C50.419",
+    "Malignant neoplasm of upper-outer quadrant of unspecified female breast"
+   ],
+   [
+    "C50.429",
+    "Malignant neoplasm of upper-outer quadrant of unspecified male breast"
+   ],
+   [
+    "C50.519",
+    "Malignant neoplasm of lower-outer quadrant of unspecified female breast"
+   ],
+   [
+    "C50.529",
+    "Malignant neoplasm of lower-outer quadrant of unspecified male breast"
+   ],
+   [
+    "C50.619",
+    "Malignant neoplasm of axillary tail of unspecified female breast"
+   ],
+   [
+    "C50.629",
+    "Malignant neoplasm of axillary tail of unspecified male breast"
+   ],
+   [
+    "C50.819",
+    "Malignant neoplasm of overlapping sites of unspecified female breast"
+   ],
+   [
+    "C50.829",
+    "Malignant neoplasm of overlapping sites of unspecified male breast"
+   ],
+   [
+    "C50.911",
+    "Malignant neoplasm of unspecified site of right female breast"
+   ],
+   [
+    "C50.912",
+    "Malignant neoplasm of unspecified site of left female breast"
+   ],
+   [
+    "C50.921",
+    "Malignant neoplasm of unspecified site of right male breast"
+   ],
+   [
+    "C50.922",
+    "Malignant neoplasm of unspecified site of left male breast"
+   ],
+   [
+    "C50.A0",
+    "Malignant inflammatory neoplasm of unspecified breast"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 35,
+  "starred": 1,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    674
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: *Report ICD-10-CM code C50.011, C50.012, C50.019, C50.021, C50.022, C50.029, C50.111, C50.112, C50.119, C50.121, C50.122, C50.129, C50.211, C50.212, C50.219, C50.221, C50.222, C50.229, C50.311, C50.312, C50.319, C50.321, C50.322, C50.329, C50.411, C50.412, C50.419, C50.421, C50.422, C50.429, C50.511, C50.512, C50.519, C50.521, C50.522, C50.529, C50.611, C50.612, C50.619, C50.621, C50.622, C50.629, C50.811, C50.812, C50.819, C50.821, C50.822, C50.829, C50.911, C50.912, C50.919, C50.921, C50.922, C50.929, C50.A0, C50.A1, or C50.A2 with ICD-10-CM code Z17.0 or Z17.1 to identify estrogen receptor status."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Report ICD-10-CM code C50.919 or C50.929 with ICD-10-CM code Z17.0 or Z17.1 to identify estrogen receptor status."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "G6PD Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    64
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A58801",
+  "version": 85,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 07/16/2026 effective for dates of service on and after 07/01/2026 to reflect the July Quarterly CPT/HCPCS Code Updates.",
+   "The following codes have been deleted and therefore have been removed from the article: [2 codes] in CPT/HCPCS Codes Group 25; and [code] in Table 1 CPIC Guidelines, Table 2 Pharmacogenomic Associations, and CPT/HCPCS Codes Groups 2, 3, 4, 5, 6, 11, 13, 17, and 24 as well as the corresponding groups in ICD-10-CM Codes that Support Medical Necessity.",
+   "Additionally, formatting, including the insertion of group name headings, and grammatical corrections were made throughout the article."
+  ],
+  "previous": 80,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 3,
+  "lines": [
+   [
+    "skip",
+    40
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2B6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "efavirenz, sertraline"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "clopidogrel, voriconazole"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "PPIs (class): omeprazole, lansoprazole, pantoprazole, dexlansoprazole"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "SSRIs (class): citalopram, escitalopram, fluvoxamine, paroxetine, sertraline"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Tricyclic antidepressants (class): amitriptyline, clomipramine, desipramine, doxepin, imipramine, nortriptyline, trimipramine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "phenytoin, fosphenytoin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NSAIDs (class): celecoxib, flurbiprofen, ibuprofen, lornoxicam, meloxicam, piroxicam, tenoxicam"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "fluvastatin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-B"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "abacavir, allopurinol, oxcarbazepine, phenytoin, carbamazepine, fosphenytoin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP4F2"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "warfarin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "11 "
+     ],
+     [
+      "+",
+      "10 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "atomoxetine, codeine, ondansetron, tropisetron, tamoxifen, tramadol, hydrocodone"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "5 "
+     ],
+     [
+      "+",
+      "4 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "venlafaxine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "5 "
+     ],
+     [
+      "+",
+      "4 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "vortioxetine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "11 "
+     ],
+     [
+      "+",
+      "10 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "SSRIs (class): citalopram, escitalopram, fluvoxamine, paroxetine, sertraline"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "11 "
+     ],
+     [
+      "+",
+      "10 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Tricyclic antidepressants (class): amitriptyline, clomipramine, desipramine, doxepin, imipramine, nortriptyline, trimipramine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP3A5"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "tacrolimus"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-A"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "carbamazepine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "SLCO1B1"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Statins (class): simvastatin, pravastatin, atorvastatin, lovastatin, rosuvastatin, fluvastatin, pitavastatin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ABCG2"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "rosuvastatin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2B6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "efavirenz"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "brivaracetam"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "citalopram"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "clobazam"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "clopidogrel"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "flibanserin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "pantoprazole"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "voriconazole"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "abrocitinib"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "mavacamten"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C19 and/or UGT2B17"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "belzutifan"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "celecoxib"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "dronabinol"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "erdafitinib"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "flurbiprofen"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "fosphenytoin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "meloxicam"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "nateglinide"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "phenytoin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "piroxicam"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2C9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "siponimod"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "amphetamine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "aripiprazole"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "aripiprazole lauroxil"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "atomoxetine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "brexpiprazole"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "clozapine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "codeine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "deutetrabenazine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "eliglustat"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "gefitinib"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Iloperidone"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "lofexidine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "meclizine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "metoclopramide"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "pimozide"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "propafenone"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "tetrabenazine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "thioridazine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "tramadol"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "valbenazine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "venlafaxine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "vortioxetine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "carvedilol"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "cevimeline"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "perphenazine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "tolterodine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "11 "
+     ],
+     [
+      "+",
+      "10 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "oliceridine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP2D6"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "11 "
+     ],
+     [
+      "+",
+      "10 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "pitolisant"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CYP3A5"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "tacrolimus"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-A"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "carbamazepine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-B"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "abacavir"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-B"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "carbamazepine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-B"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "fosphenytoin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-B"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "allopurinol"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-B"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "oxcarbazepine"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-B"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "pazopanib"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HLA-B"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "phenytoin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    40
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "SLCO1B1"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "simvastatin"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    58
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When more than 2 codes from this list are submitted for the same beneficiary on the same date of service, the claims processing system will deny every code submitted after the first 2 services."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "However, if a lab runs more than 2 distinct procedural services from this list on a single date of service, then the lab must use "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      "+",
+      "modifier "
+     ],
+     [
+      " ",
+      "59 "
+     ],
+     [
+      "-",
+      "modifier "
+     ],
+     [
+      " ",
+      "with each additional service billed as an attestation that it is a distinct procedural service."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Billing "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      "+",
+      "modifier "
+     ],
+     [
+      " ",
+      "59 "
+     ],
+     [
+      "-",
+      "modifier "
+     ],
+     [
+      " ",
+      "may result in a request for medical records."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier [code] may be used alternatively to modifier 59 when the circumstances are appropriate."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The molecular pathology codes include all analytical services performed during the test (e.g., cell lysis, nucleic acid stabilization, extraction, digestion, amplification, and detection)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CFTR Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2C19 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2D6 Gene Analysis and Additional Testing for Conclusive Genotyping"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2D6 Gene Analysis including Pharmacogenomic Testing for Psychiatric Medication Management"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2C9 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP3A5 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "DPYD Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "G6PD Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "IFNL3 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "NUDT15 and/or TPMT Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "SLCO1B1 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "UGT1A1 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HLA Class I Typing"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HLA Class II Typing"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "SNP Identification (2-10)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Exon DNA Sequence Analysis, Exon Mutation Scanning or Duplication/Deletion Analysis, Cytogenomic Array Analysis, and/or Specific Full Gene Sequencing"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2B6 Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report code [code] and gene test CYP2B6 in the claim narrative/remarks."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP4F2 Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report code [code] and gene test CYP4F2 in the claim narrative/remarks."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CACNA1S Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report code [code] and gene test CACNA1S in the claim narrative/remarks."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "BCHE Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report code [code] and gene test BCHE in the claim narrative/remarks."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "IFNL4 Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report code [code] and gene test IFNL4 in the claim narrative/remarks."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "NAT2 Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report code [code] and gene test NAT2 in the claim narrative/remarks."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Nonspecific (NAT) Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report code [code] and gene test Nonspecific (NAT) in the claim narrative/remarks."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Junior (JR) Blood Group Antigen Testing"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Non-Covered"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Consistent with the LCD, "
+     ],
+     [
+      "-",
+      "the following "
+     ],
+     [
+      " ",
+      "CPT codes "
+     ],
+     [
+      "+",
+      "in Group 25 "
+     ],
+     [
+      " ",
+      "are Non-Covered for "
+     ],
+     [
+      "-",
+      "pharmacogenomic testing:"
+     ],
+     [
+      "+",
+      "Pharmacogenomic Testing."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CFTR Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM code supports medical necessity and provides coverage for CPT code: [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2C19 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code B48.8 must be reported with ICD-10-CM code Z16.32."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code Q85.83 must be billed with ICD-10-CM code C25.4, C64.1, C64.2, C65.1, C65.2, C66.1, C66.2, C67.0, C67.1, C67.2, C67.3, C67.4, C67.5, C67.6, C67.7, C67.8, C68.0, C68.1, C68.8, C7A.093, D13.7, D18.02, D32.0, D32.1, D33.0, D33.1, D33.3, D33.4, OR D33.7."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2D6 Gene Analysis and Additional Testing for Conclusive Genotyping"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "11 "
+     ],
+     [
+      "+",
+      "10 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10-CM code C50.919 or C50.929 with ICD-10-CM code Z17.0 or Z17.1 to identify estrogen receptor status."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code R11.2 must be reported with ICD-10-CM code Z48.89, Z51.0, or Z92.21."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2D6 Gene Analysis including Pharmacogenomic Testing for Psychiatric Medication Management"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "5 "
+     ],
+     [
+      "+",
+      "4 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code C34.90 must be reported with ICD-10-CM code Z92.21 to identify personal history of antineoplastic chemotherapy."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code R45.851 must be reported with 1 of the following ICD-10-CM codes to identify schizophrenia: F20.0, F20.1, F20.2, F20.3, F20.5, F20.81, or F20.89 (these ICD-10-CM codes for schizophrenia may also be reported as stand-alone codes)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2C9 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP3A5 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "DPYD Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10-CM code C50.919 or C50.929 with ICD-10-CM code Z17.0 or Z17.1 to identify estrogen receptor status."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "G6PD Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10-CM code E79.9 with an ICD-10-CM code to identify leukemia, lymphoma, or solid tumor malignancy (C80.1, C95.90, C95.91, C95.92, C96.Z, C96.9, Z85.6, Z85.79, or Z85.9 as applicable) AND an ICD-10-CM code to identify anti-cancer therapy used (Z92.21, Z92.25, Z92.29, or Z92.3 as applicable)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "IFNL3 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code C43.0, C43.111, C43.112, C43.121, C43.122, C43.21, C43.22, C43.31, C43.39, C43.4, C43.51, C43.52, C43.59, C43.61, C43.62, C43.71, C43.72, C43.8, or C43.9 must be reported with ICD-10-CM code C77.9 to indicate nodal involvement."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "NUDT15 and/or TPMT Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: [4 codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "SLCO1B1 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10-CM code E11.8 or E11.9 with ICD-10-CM code(s) to indicate multiple risk factors for cardiovascular heart disease (e.g., E78.2, E78.49, I10, Z68.25-Z68.45, Z72.0, and/or Z82.49)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "UGT1A1 Gene Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10-CM code C65.1, C65.2, C66.1, C66.2, C67.0, C67.1, C67.2, C67.3, C67.4, C67.5, C67.6, C67.7, C67.8, C67.9, C68.0, or C68.8 with an ICD-10-CM code to identify anti-cancer therapy used (Z92.21, Z92.25, and/or Z92.29 as applicable)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HLA Class I Typing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10-CM code C49.9 with ICD-10-CM code Z92.21 to indicate prior chemotherapy."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HLA Class II Typing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10-CM code C50.919 with ICD-10-CM codes Z15.01, Z17.0, and Z79.890."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "SNP Identification (2-10)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM code supports medical necessity and provides coverage for CPT code: [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Exon DNA Sequence Analysis, Exon Mutation Scanning or Duplication/Deletion Analysis, Cytogenomic Array Analysis, and/or Specific Full Gene Sequencing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT code: [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP2B6 Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM code supports medical necessity and provides coverage for CPT codes: [code] for Gene Test CYP2B6, ["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CYP4F2 Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: [code] for Gene Test CYP4F2 and [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CACNA1S Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT code: [code] and Gene Test CACNA1S."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "BCHE Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT code: [code] and Gene Test BCHE."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "IFNL4 Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code C43.0, C43.111, C43.112, C43.121, C43.122, C43.21, C43.22, C43.31, C43.39, C43.4, C43.51, C43.52, C43.59, C43.61, C43.62, C43.71, C43.72, C43.8, or C43.9 must be reported with ICD-10-CM code C77.9 to indicate nodal involvement."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "NAT2 Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT code: [code] and Gene Test NAT2."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Nonspecific (NAT) Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT code: [code] and Gene Test Nonspecific (NAT)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Junior (JR) Blood Group Antigen Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT "
+     ],
+     [
+      "-",
+      "codes"
+     ],
+     [
+      "+",
+      "code"
+     ],
+     [
+      " ",
+      ": ["
+     ],
+     [
+      "-",
+      "2 codes"
+     ],
+     [
+      "+",
+      "code"
+     ],
+     [
+      " ",
+      "]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All those not listed under the “ICD-10-CM Codes that Support Medical Necessity” section of this article."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 166
+ },
+ {
+  "id": "A58801",
+  "version": 80,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the January CPT/HCPCS Code Update.",
+   "The following code has been deleted and therefore removed from the article: [code] in Group 25."
+  ],
+  "previous": 77,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

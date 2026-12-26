@@ -1,0 +1,132 @@
+[
+ {
+  "id": "A55115",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [code].",
+   "This revision is due to the 2026 Q2 CPT/HCPCS Code Update and is effective 4/1/2026.",
+   "Under Article Text revised 1st bullet to remove “[code]-unlisted molecular pathology procedure”. Revised 5th and 8th bullets to remove “DEX Z-Code™” and replaced with “DEX Z-Code®”. Added “NOTE: When entering the DEX Z-Code on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line” and “Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com”. Under CPT/HCPCS Codes Group 1: Codes deleted [code].",
+   "This revision is effective 4/1/2026."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "To receive a BluePrint® service denial, please submit the following claim information:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- CPT® code"
+     ],
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- An Advance Beneficiary Notice (ABN) is not required for statutorily excluded services"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Block 80 for the UB04 claim form."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "NOTE: When entering the DEX Z-Code on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A55115",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/19/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number."
+  ],
+  "previous": 14,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

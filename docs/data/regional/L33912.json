@@ -1,0 +1,625 @@
+[
+ {
+  "id": "L33912",
+  "version": 28,
+  "kind": "updated",
+  "note": [
+   "The contract numbers have been updated to Part A and Part B to be in alignment within our jurisdictions, effective for dates of service on and after 09/06/2026."
+  ],
+  "previous": 26,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L33912",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "The Contractor Information section of the article was updated to show Part B contract numbers only, effective for dates of service on and after 09/06/2026."
+  ],
+  "previous": 23,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L33912",
+  "version": 23,
+  "kind": "updated",
+  "note": [
+   "LCD posted for notice on 07/23/2026 to become effective 09/06/2026.",
+   "Proposed LCD posted for comment on 02/19/2026."
+  ],
+  "previous": 16,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "cut",
+    [
+     [
+      "-",
+      "History/Background and/or General Information"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Injection of a tendon sheath, ligament or trigger point consists of an anesthetic agent and/or steroid agent injected into an area for the management of pain."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This Local Coverage Determination only addresses the injection of trigger points."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Trigger points are areas of taut muscle bands or palpable knots of the muscle, that are painful on compression and can produce referred pain, referred tenderness, and/or motor dysfunction."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "A trigger point may occur in any skeletal muscle/fascia in response to strain produced by acute or chronic overload."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Pain from trigger points can be mild to severe."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When trigger point pain is severe and unresponsive to non-invasive treatments (e.g., anti-inflammatory medications, physical therapy, etc.), trigger point injections with local anesthetic and/or a steroid agent may be helpful."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Besides injection into trigger points, local injections are useful in the treatment of pain or dysfunction due to inflammation or other pathological changes of tendon sheaths, and ligaments."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Findings may include pain on motion or palpation, swelling, friction rubs and/or catches."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Covered Indications"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The injection of trigger point(s) will be considered to be medically reasonable and necessary for the treatment of trigger points that are unresponsive to non-invasive treatments or when non-invasive methods of treatment are contraindicated."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The medical record should clearly reflect all methods attempted and the results."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If treatments are contraindicated, the medical record should indicate why the trigger point(s) is not amenable to other therapeutic modalities."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Non-invasive treatments may include, but are not limited to:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Medications (non-steroidal anti-inflammatory drugs, muscle relaxants, etc.)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Physical therapy (massage, heat or ice, stretching, etc.)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Trigger Point Injections (TPIs) will be considered reasonable and necessary to treat myofascial pain caused by a trigger point when the following requirements are met:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Activity modification"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- There is a focal area of pain in skeletal muscle, directly associated with a palpable, firm nodule within a taut band of muscle fiber1;"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Home exercise instruction"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Repeat trigger point injections may be necessary when there is evidence of persistent pain or inflammation."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Physical examination identifies a focal hypersensitive bundle or nodule of muscle fiber which is palpable and more firm than normal consistency and surrounding muscle, with or without local twitch response and referred pain1;"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Evidence of partial improvements to the range of motion in any muscle area after an injection would justify a repeat injection."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "It is not recommended that trigger point injections be used on a routine basis for patients with chronic non-malignant pain syndromes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Patients must be participating in a multimodal program with contemporaneous documentation supporting consistent, active participation in a prescribed pain management plan.2"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In addition, several studies indicated that when additional injections are required in a series, other therapies (e.g., medications, physical therapy) in addition to the injections may be beneficial."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The frequency at which trigger point injection(s) are performed is dependent on the clinical presentation of the patient."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following are considered not reasonable and necessary:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "However, it is generally expected that the patient’s response to the previous injection is important in deciding whether to proceed with additional injections."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The use of ultrasound (US) guidance for the performance of TPI.3"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If the patient has achieved significant benefit after the first injection, an additional injection would be appropriate for reoccurring symptoms."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The use of fluoroscopy or magnetic resonance imaging (MRI) guidance for performance of TPI (see rationale for determination)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(Repeated injections may be justified by evidence of improvement, such as reduction in pain, muscle tenderness, spasm; or improvement in the range of motion.)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- A TPI involves the use of local anesthetics (LA) and does not include the use of corticosteroids, saline, biologicals, prolotherapy, platelet-rich plasma (PRP), botulinum toxin, or any other injectates.2,3 (see Related National Coverage Documents)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Multiple trigger points may be injected during any one session."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- TPI for treating low back pain,4,5 fibromyalgia,6 or any other condition not meeting the diagnostic criteria for myofascial pain syndrome (MPS) in absence of trigger points.2"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Some trigger points may need to be re-injected weekly or monthly for brief intervals consisting of a few months, depending on the results of the injections and the relief of pain that the injection provides."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The routine performance of more than three (3) TPI sessions within a rolling 12-month period is not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If therapeutic effect is achieved, medical literature supports that no more than three sets (or sessions) of injections should be performed during one year."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "In exceptional, clinically appropriate circumstances, a maximum of four (4) sessions may be justified."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If the patient experiences no symptom relief or functional improvement after two to three injections into a muscle, repeated injections into that muscle are not recommended."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For such cases, providers must submit an attestation with the claim confirming that all coverage criteria outlined in this policy are met."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "As published in the CMS IOM Publication 100-08, Medicare Program Integrity Manual, Chapter 13, Section 13.5.4, an item or service may be covered by a contractor LCD if it is reasonable and necessary under the Social Security Act Section 1862 (a)(1)(A)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Providers are advised to consult the Billing and Coding Article for guidance on attestation and documentation requirements.13"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Contractors shall determine and describe the circumstances under which the item or service is considered reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Five (5) or more TPI sessions per rolling 12-month period per beneficiary.7(pp21-29)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Documentation Requirements"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Notice: Services performed for any given diagnosis must meet all the indications and limitations stated in this LCD, the general requirements for medical necessity as stated in CMS payment policy manuals, any and all existing CMS national coverage determinations, and all Medicare payment rules."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Please refer to the Local Coverage Article: Billing and Coding: Injection of Trigger Points (A57114) for documentation requirements that apply to the reasonable and necessary provisions outlined in this LCD."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Compliance with the provisions in this LCD may be monitored and addressed through post-payment data analysis and subsequent medical review audits."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Utilization Guidelines"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Please refer to the "
+     ],
+     [
+      "+",
+      "related "
+     ],
+     [
+      " ",
+      "Local Coverage Article: Billing and Coding: "
+     ],
+     [
+      "-",
+      "Injection of "
+     ],
+     [
+      " ",
+      "Trigger "
+     ],
+     [
+      "-",
+      "Points "
+     ],
+     [
+      "+",
+      "Point Injections "
+     ],
+     [
+      " ",
+      "(A57114) for "
+     ],
+     [
+      "+",
+      "documentation requirements, "
+     ],
+     [
+      " ",
+      "utilization "
+     ],
+     [
+      "-",
+      "guidelines that apply to the reasonable "
+     ],
+     [
+      "+",
+      "parameters, "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "necessary provisions outlined in this LCD"
+     ],
+     [
+      "+",
+      "all coding information as applicable"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 53
+ }
+]

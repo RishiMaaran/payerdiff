@@ -1,0 +1,822 @@
+[
+ {
+  "id": "A56462",
+  "version": 38,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 09/27/2026",
+   "Revision Explanation: Corrected the paragraph information as it had html language included in error."
+  ],
+  "previous": 37,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This article gives guidance for billing, coding, and other guidelines in relation to local coverage policy "
+     ],
+     [
+      "-",
+      "DL34356-Erythropoiesis "
+     ],
+     [
+      "+",
+      "L34356-Erythropoiesis "
+     ],
+     [
+      " ",
+      "Stimulating Agents (ESA)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "General Guidelines for Claims submitted to Part A or Part B MAC:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    70
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The medical record must support the necessity of a target Hgb greater than 12 g/dL or Hct greater than 36 %."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Effective February 23, 2013, Omontys ® (J0890) has been recalled by the FDA and will no longer be covered by CGS. More information regarding this recall is available on the FDA website."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">Note: Effective February 23, 2013, Omontys &#174;"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "It is the responsibility of the provider to code to the highest level specified in the ICD-10-CM. The correct use of an ICD-10-CM code listed below does not assure coverage of a service."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(J0890) has been recalled by the FDA and will no longer be covered by CGS. More information regarding this recall is available on the FDA website.</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The service must be reasonable and necessary in the specific case and must meet the criteria specified in this determination."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">It is the responsibility of the provider to code to the highest level specified in the ICD-10-CM. The correct use of an ICD-10-CM code listed below does not assure coverage of a service."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For Patients on Dialysis (Both diagnoses must be on claim.)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The service must be reasonable and necessary in the specific case and must meet the criteria specified in this determination.</span><br style=\"color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"><br style=\"color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">For Patients on Dialysis (Both diagnoses must be on claim.)</span></p>"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "For patients with chronic kidney disease (not yet on dialysis) and anemia "
+     ],
+     [
+      "-",
+      "&#8211; "
+     ],
+     [
+      "+",
+      "– "
+     ],
+     [
+      " ",
+      "must include D63.1 and one other listed diagnosis."
+     ],
+     [
+      "-",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Patients with stage I and II do not meet the creatinine clearance or GFR requirements in coverage criteria B for the following codes:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "<p>&#160;</p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "I12.9*"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">Note: Patients with stage I and II do not meet the creatinine clearance or GFR requirements in coverage criteria B for the following codes:</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "I13.0*"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"><span style=\"background-color: #ffffff;\">I12.9*<br>I13.0*</span></span></p>"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "Patients with anemia related to treatment with zidovudine and/or other Nucleoside Reverse Transcriptase Inhibitors (NRTI) for HIV disease."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Must have one of the following D61.1 and either B20 or B97.35 on the claim."
+     ],
+     [
+      "-",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For patients with anemia related to chemotherapy, claims must be reported with ICD-10-CM code D64.81 (antineoplastic chemotherapy induced anemia) representing the anemia related to chemotherapy plus the non-myeloid malignancy for which the chemotherapy was administered."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">For patients with anemia related to chemotherapy, </span><strong style=\"color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: bold; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">claims must be reported with ICD-10-CM code D64.81</strong><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"> (antineoplastic chemotherapy induced anemia) representing the anemia related to chemotherapy plus the non-myeloid malignancy for which the chemotherapy was administered."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Note: C92.00-C92.91, C92.Z0-C92.Z2, C93.00-C93.91, C94.00-C94.02, C94.20-C94.82, C95.00-C95.91, or D45 are myeloid malignancies and are excluded from coverage.)"
+     ],
+     [
+      "-",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Patients with anemia related to Myelodysplastic Syndrome."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">Patients with anemia related to Myelodysplastic Syndrome.</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Preoperative use in specified patients."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">Preoperative use in specified patients."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Must have an anemia diagnosis (Note: D63.8 or D64.9) and other specified prophylactic measure diagnosis."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(Anemia must be primary diagnosis)."
+     ],
+     [
+      "-",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "ICD-10-CM code Z41.8 is to be used only when the patient meets all coverage criteria for patients who are preoperative for hip or knee surgery for the following code:"
+     ],
+     [
+      "-",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Z41.8"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"><span style=\"background-color: #ffffff;\">Z41.8</span></span></p>"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "For patients with anemia of chronic disease, claims must include D63.8(anemia of other chronic disease) and one other listed diagnosis."
+     ],
+     [
+      "-",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier EA"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 30
+ },
+ {
+  "id": "A56462",
+  "version": 37,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 09-27-2026",
+   "Revision Explanation: Released to final article status."
+  ],
+  "previous": 32,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This article gives guidance for billing, coding, and other guidelines in relation to local coverage policy "
+     ],
+     [
+      "-",
+      "L34356-Erythropoiesis "
+     ],
+     [
+      "+",
+      "DL34356-Erythropoiesis "
+     ],
+     [
+      " ",
+      "Stimulating Agents (ESA)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "General Guidelines for Claims submitted to Part A or Part B MAC:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    70
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The medical record must support the necessity of a target Hgb greater than 12 g/dL or Hct greater than 36 %."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">Note: Effective February 23, 2013, Omontys &#174;"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Note: Effective February 23, 2013, Omontys ® "
+     ],
+     [
+      " ",
+      "(J0890) has been recalled by the FDA and will no longer be covered by CGS. More information regarding this recall is available on the FDA website."
+     ],
+     [
+      "+",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "It is the responsibility of the provider to code to the highest level specified in the ICD-10-CM. The correct use of an ICD-10-CM code listed below does not assure coverage of a service."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The service must be reasonable and necessary in the specific case and must meet the criteria specified in this determination."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The service must be reasonable and necessary in the specific case and must meet the criteria specified in this determination.</span><br style=\"color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"><br style=\"color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">For Patients on Dialysis (Both diagnoses must be on claim.)</span></p>"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For Patients on Dialysis (Both diagnoses must be on claim.)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "For patients with chronic kidney disease (not yet on dialysis) and anemia "
+     ],
+     [
+      "-",
+      "– "
+     ],
+     [
+      "+",
+      "&#8211; "
+     ],
+     [
+      " ",
+      "must include D63.1 and one other listed diagnosis."
+     ],
+     [
+      "+",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "<p>&#160;</p>"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "Note: Patients with stage I and II do not meet the creatinine clearance or GFR requirements in coverage criteria B for the following codes:"
+     ],
+     [
+      "+",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "I12.9*"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"><span style=\"background-color: #ffffff;\">I12.9*<br>I13.0*</span></span></p>"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "I13.0*"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "Patients with anemia related to treatment with zidovudine and/or other Nucleoside Reverse Transcriptase Inhibitors (NRTI) for HIV disease."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Must have one of the following D61.1 and either B20 or B97.35 on the claim."
+     ],
+     [
+      "+",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">For patients with anemia related to chemotherapy, </span><strong style=\"color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: bold; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">claims must be reported with ICD-10-CM code D64.81</strong><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"> (antineoplastic chemotherapy induced anemia) representing the anemia related to chemotherapy plus the non-myeloid malignancy for which the chemotherapy was administered."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For patients with anemia related to chemotherapy, claims must be reported with ICD-10-CM code D64.81 (antineoplastic chemotherapy induced anemia) representing the anemia related to chemotherapy plus the non-myeloid malignancy for which the chemotherapy was administered."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Note: C92.00-C92.91, C92.Z0-C92.Z2, C93.00-C93.91, C94.00-C94.02, C94.20-C94.82, C95.00-C95.91, or D45 are myeloid malignancies and are excluded from coverage.)"
+     ],
+     [
+      "+",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">Patients with anemia related to Myelodysplastic Syndrome.</span></p>"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Patients with anemia related to Myelodysplastic Syndrome."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">Preoperative use in specified patients."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Preoperative use in specified patients."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Must have an anemia diagnosis (Note: D63.8 or D64.9) and other specified prophylactic measure diagnosis."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(Anemia must be primary diagnosis)."
+     ],
+     [
+      "+",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "ICD-10-CM code Z41.8 is to be used only when the patient meets all coverage criteria for patients who are preoperative for hip or knee surgery for the following code:"
+     ],
+     [
+      "+",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\"><span style=\"background-color: #ffffff;\">Z41.8</span></span></p>"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Z41.8"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "<p><span style=\"display: inline !important; background-color: #ffffff; color: #000000; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; letter-spacing: normal; text-align: left; text-decoration: none; text-indent: 0px; text-transform: none; white-space: normal;\">"
+     ],
+     [
+      " ",
+      "For patients with anemia of chronic disease, claims must include D63.8(anemia of other chronic disease) and one other listed diagnosis."
+     ],
+     [
+      "+",
+      "</span></p>"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier EA"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 27
+ },
+ {
+  "id": "A56462",
+  "version": 32,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 03/05/2026",
+   "Revision Explanation: Annual review, added associated information from the policy."
+  ],
+  "previous": 30,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

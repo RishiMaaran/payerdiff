@@ -1,0 +1,48 @@
+[
+ {
+  "id": "A55336",
+  "version": 52,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Paragraph deleted verbiage referring to retired article.",
+   "Formatting was corrected throughout the article."
+  ],
+  "previous": 49,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This article does not address diagnosis coding for these 3 CPT® codes."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Note: Please refer to the Billing and Coding: Once in a Lifetime Abdominal Aortic Aneurysm (AAA) Screening Article A55071 for additional requirements for billing CPT® code [code]."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

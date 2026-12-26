@@ -1,0 +1,468 @@
+[
+ {
+  "id": "A56423",
+  "version": 65,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 12/03/2026, effective for dates of service on and after 10/28/2026, in response to an inquiry.",
+   "The following ICD-10-CM Code that Supports Medical Necessity has been added to the article in Group 2: I49.3.",
+   "Minor formatting changes were made throughout the article."
+  ],
+  "previous": 63,
+  "covered_added": [
+   [
+    "I49.3",
+    "Ventricular premature depolarization"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    29
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Cardiovascular stress test; exercise and/or pharmacological stress"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use ICD-10 code Z79.899 for patients who will be treated with an interleukin-2 product and for imaging indications related to patients on digoxin, beta blocker, calcium channel blocker and/or other antiarrhythmic medication therapy."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Echocardiography rest and stress"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use ICD-10 code Z79.899 for patients who will be treated with an interleukin-2 product and for imaging indications related to patients on digoxin, beta blocker, calcium channel blocker and/or other antiarrhythmic medication therapy."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Myocardial perfusion imaging, single photon emission computed tomography (MPI, SPECT) rest and/or stress"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use ICD-10 code Z79.899 for patients who will be treated with an interleukin-2 product and for imaging indications related to patients on digoxin, beta blocker, calcium channel blocker and/or other antiarrhythmic medication therapy."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Myocardial imaging, positron emission tomography (PET)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use ICD-10 code Z79.899 for patients who will be treated with an interleukin-2 product and for imaging indications related to patients on digoxin, beta blocker, calcium channel blocker and/or other antiarrhythmic medication therapy."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Cardiac magnetic resonance imaging with stress imaging"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ]
+  ],
+  "lines_changed": 5
+ },
+ {
+  "id": "A56423",
+  "version": 63,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM code that Supports Medical Necessity has been added to the article in code Groups 2, 3, 4, and 5: I49.81.",
+   "The following ICD-10-CM code that Supports Medical Necessity has been added to the article in code Group 2: I49.82.",
+   "The following ICD-10-CM code has been deleted and therefore has been removed from the article and asterisk explanation sections in Groups 2, 3, 4, and 5: I49.8."
+  ],
+  "previous": 59,
+  "covered_added": [
+   [
+    "I49.81",
+    "Brugada syndrome"
+   ],
+   [
+    "I49.82",
+    "Ventricular bigeminy"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I49.8",
+    "Other specified cardiac arrhythmias"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    22
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Echocardiography rest and stress"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Myocardial perfusion imaging, single photon emission computed tomography (MPI, SPECT) rest and/or stress"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Myocardial imaging, positron emission tomography (PET)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Cardiac magnetic resonance imaging with stress imaging"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use ICD-10 code I09.89 for rheumatic disease of the pulmonary valve."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Use ICD-10 code I49.8 for Brugada Syndrome."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use ICD-10 code R77.8 for an elevated cardiac troponin."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*For ICD-10 codes I09.81, I11.0, I13.0 and I13.2, use an additional ICD-10 code I50.1, I50.21, I50.22, I50.23, I50.31, I50.32, I50.33, I50.41, I50.42, I50.43, I50.811, I50.812, I50.813, I50.814, I50.82, I50.83, I50.84, or I50.89 to identify type of heart failure."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Use ICD-10 code I49.8 for Brugada Syndrome."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use ICD-10 code R77.8 for an elevated cardiac troponin."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*For ICD-10 codes I09.81, I11.0, I13.0 and I13.2, use an additional ICD-10 code I50.1, I50.21, I50.22, I50.23, I50.31, I50.32, I50.33, I50.41, I50.42, I50.43, I50.811, I50.812, I50.813, I50.814, I50.82, I50.83, I50.84, or I50.89 to identify type of heart failure."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Use ICD-10 code I49.8 for Brugada Syndrome."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*The billing for the evaluation for cardiac sarcoidosis requires dual diagnoses."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*For ICD-10 codes I09.81, I11.0, I13.0 and I13.2, use an additional ICD-10 code I50.1, I50.21, I50.22, I50.23, I50.31, I50.32, I50.33, I50.41, I50.42, I50.43, I50.811, I50.812, I50.813, I50.814, I50.82, I50.83, I50.84, or I50.89 to identify type of heart failure."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Use ICD-10 code I49.8 for Brugada Syndrome."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use ICD-10 code R77.8 for an elevated cardiac troponin."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ]
+  ],
+  "lines_changed": 8
+ },
+ {
+  "id": "A56423",
+  "version": 59,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual CPT/HCPCS Code Updates.",
+   "For the following CPT codes, either the short description and/or the long description was changed.",
+   "Depending on which description is used in this article, there may not be any change in how the code displays: [4 codes] in Group 1 CPT/HCPCS Codes."
+  ],
+  "previous": 56,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

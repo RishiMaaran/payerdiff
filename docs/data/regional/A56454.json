@@ -1,0 +1,259 @@
+[
+ {
+  "id": "A56454",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 01/29/2026",
+   "Revision Explanation: Annual review, no added billing and coding details from policy."
+  ],
+  "previous": 11,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    36
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(See Sections 1861[s][2] and 1862[a][14] of Title XVIII of the Social Security Act; 42 CFR, Sections 410.74, 410.75, 410.76 and 419.22; 58 FR 18543, April 7, 2000.)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Indications:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following applies to all payable cerumen disimpaction, CPT [code] and HCPCS code G0268"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Medically necessary removal of impacted cerumen requires a physician's skill when removal by an individual other than a physician or qualified non-physician practitioner poses an unacceptable risk of complications such as tympanic membrane perforation."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Cerumen removal requiring a physician’s skill may include cases where the tympanic membrane cannot be observed (e.g., total occlusion or impaction), there are overt medical contraindications such as anatomical abnormalities, surgical modifications, or risk of infection, presence of medical conditions that pose undue risk of excessive bleeding (e.g., use of anticoagulants), or the cerumen cannot be removed safely without undue risk of abrasion, laceration, or tympanic membrane perforation."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Removal of impacted cerumen is covered if it is reasonable and necessary for the diagnosis or treatment of illness or injury."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Payment is made for impacted cerumen removal requiring a physician's skill when personally performed by a physician."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Payment may be made only for: a) medically necessary removal of symptomatic impacted cerumen; b) medically necessary removal of impacted cerumen impeding the physician's ability to properly evaluate or manage other signs, symptoms or conditions (e.g., examination of the tympanic membrane in cases of otitis media); or c) medically necessary removal of impacted cerumen impeding a physician's or audiologist's ability to perform covered, medically necessary audiometry."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Payment may be made for both removal of impacted cerumen and an E/M service only if the E/M service represents a medically necessary, significant and separately identifiable service that is supported by medical record documentation."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Payment for G0268 may be made to a physician whose skill is required to remove impacted cerumen on the same date as his or her employed audiologist performs audiologic function testing."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Limitations:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Billing and reimbursement for CPT code [code] or HCPCS code G0268 is limited to clinical circumstances where documentation supports these to be reasonable and necessary services requiring a physician's skill."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The routine removal of asymptomatic, non-impacted, non-obstructive cerumen does not generally require a physician's skill and is thus not considered reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Visualization aids, such as, but not necessarily limited to binocular microscopy, are considered to be included in the reimbursement for CPT code [code] and HCPCS code G0268 and should not be billed separately."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When the sole reason for the visit is the medically necessary removal of symptomatic impacted cerumen, an E&M service may not also be billed in addition."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "An E&M service on the same day as removal of impacted cerumen may not be billed unless it represents and is documented to be a significant, separately identifiable service on the same day."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For example:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- If the patient has pain in the external ear as his/her only complaint and the removal of cerumen addresses that complaint, one should bill only for removal of the cerumen, CPT code [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- If the patient also has symptoms of otitis media requiring further evaluation, then it may be justified to also bill for an E&M service with modifier –25."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HCPCS code G0268 should be billed only where a physician's skill is needed to remove impacted cerumen on the same day as audiologic function testing performed by his/her employed audiologist."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This code should not be used when the audiologist removes the cerumen, because removal of cerumen is considered to be part of the diagnostic testing and is not paid separately."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "It is recognized that audiologists' education, experience or practice may include or require techniques of cerumen removal."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "However, Medicare can pay audiologists only for medically necessary diagnostic testing, which is considered to include any incidental cerumen removal by the audiologist."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Medicare cannot reimburse audiologists for CPT code [code] or HCPCS code G0268 under any circumstances."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the responsibility of the provider to code to the highest level specified in the ICD-10-CM (e.g., to the fourth or fifth digit)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 23
+ }
+]

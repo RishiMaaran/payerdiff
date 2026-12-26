@@ -1,0 +1,858 @@
+[
+ {
+  "id": "A59809",
+  "version": 10,
+  "kind": "updated",
+  "note": [
+   "Posted 05/07/2026.",
+   "Update to revision history posted 04/0/09/2026.",
+   "Under the ICD-10-CM Codes that Support Medical Necessity section, the group for Paralytic ptosis was removed.",
+   "Revision effective 04/09/2026."
+  ],
+  "previous": 9,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A59809",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Posted 04/09/2026 Updates were made to the article text under the \"Cosmetic Use\" and \"Modifiers JW and JZ\" sections.",
+   "Under the ICD-10-CM Codes that Support Medical Necessity section the HCPCs codes describing the specific serotypes have been added to the Group Paragraphs.",
+   "Under the CPT/HCPCS Codes section in Group one, the following CPT codes have been added: [3 codes].",
+   "Under the ICD-10-CM Codes that Support Medical Necessity Section, ICD-10 Code N32.81 was added to Group 11."
+  ],
+  "previous": 6,
+  "covered_added": [
+   [
+    "N32.81",
+    "Overactive bladder"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "H02.431",
+    "Paralytic ptosis of right eyelid"
+   ],
+   [
+    "H02.432",
+    "Paralytic ptosis of left eyelid"
+   ],
+   [
+    "H02.433",
+    "Paralytic ptosis of bilateral eyelids"
+   ],
+   [
+    "H02.59",
+    "Other disorders affecting eyelid function"
+   ],
+   [
+    "R25.8",
+    "Other abnormal involuntary movements"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 212,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 3,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    42
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The ICD-10-CM code that should be filed in this situation is Z41.1, \"Encounter for cosmetic surgery.\""
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The use of botulinum toxin for cosmetic purposes is not covered by Medicare."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Medicare requires the JW modifier to report the amount of drug wasted (discarded) from a single-dose container, while the JZ modifier is used when no drug is wasted."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When the provider has administered the botulinum toxin to treat a Medicare beneficiary which is reasonable, necessary, and covered by the Medicare program, the provider may bill the Medicare program appropriately for the unused amount."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If the provider administers the unused botulinum toxin for any cosmetic purposes, the provider must not bill the Medicare using the JW or JZ modifiers."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The provider must provide an explanation in the medical documentation regarding the subsequent use of the unused botulinum toxin (where, why, and dose of botulinum toxin) that was used for cosmetic purposes."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: When HCPCS code J0585, J0586, J0587 or J0588 or J0589 is denied, the related injection code(s) will also be subject to denial."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifiers JW and JZ"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Medicare requires the JW modifier to report the amount of drug wasted (discarded) from a single-dose container, while the JZ modifier is used to attest that zero drug amount was discarded from a single-dose container."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When the provider has administered the botulinum toxin to treat a Medicare beneficiary which is reasonable, necessary, and covered by the Medicare program, the provider may bill the Medicare program appropriately for the unused amount."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the provider administers the unused botulinum toxin for any cosmetic purposes, the provider must not bill the Medicare using the JW or JZ modifiers."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The provider must provide an explanation in the medical documentation regarding the subsequent use of the unused botulinum toxin (where, why, and dose of botulinum toxin) that was used for cosmetic purposes."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Medicare requires that billing for single-dose vials (SDVs) reflect the smallest vial size necessary for the dose, with unused portions of drugs, biologicals, and radiopharmaceuticals eligible for reimbursement if properly documented."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Procedures performed in excess of established parameters, may be subject to review for medical necessity."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Achalasia (CPT code [2 codes]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Anal Fissure (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Blepharospasm (CPT code [2 codes]"
+     ],
+     [
+      "+",
+      ", J0585, J0588"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Blepharospasm with Orofacial dystonia (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Cervical Dystonia (CPT code [2 codes]"
+     ],
+     [
+      "+",
+      ", J0585, J0586, J0587, J0588, J0589"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Chronic Migraine (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Focal Hand Dystonia (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Hyperhidrosis (CPT code [2 codes]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Laryngeal Dystonia (CPT Code [3 codes]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Neurogenic Bladder (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Overactive Bladder/Urinary Incontinence (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Interstitial Cystitis/ Bladder Pain Syndrome (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Hemifacial spasm/Facial dystonia (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Spastic Entropion (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585, J0588"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Spastic Hemiplegia (CPT code [7 codes]"
+     ],
+     [
+      "+",
+      ", J0585, J0586, J0588"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For Paralytic ptosis (CPT code [code])"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The following ICD-10-CM codes below in Group 16 may be reviewed for Medical Necessity."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Sialorrhea (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0586, J0587, J0588"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Strabismus (CPT code [code]"
+     ],
+     [
+      "+",
+      ", J0585"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For upper and lower limb spasticity (CPT codes [7 codes]"
+     ],
+     [
+      "+",
+      ", J0585, J0586, J0588"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 29
+ },
+ {
+  "id": "A59809",
+  "version": 6,
+  "kind": "updated",
+  "note": [
+   "Posted 03/05/2026.",
+   "Added CPT codes [2 codes] to Group 1 in the CPT/HCPCS section and to the Group 9 Paragraph in the ICD-10-CM Codes that Support Medical Necessity section.",
+   "Added Group 9 Laryngeal Dystonia (CPT Code [code]) under ICD-10-CM Codes That Support Medical Necessity section.",
+   "Added CPT codes [6 codes] to the Group 15 Paragraph in the ICD-10-CM Codes That Support Medical Necessity.",
+   "Removed ICD-10 code G24.8 from Group 13 in the ICD-10-CM codes that Support Medical Necessity section.",
+   "Added a paragraph in the Article Text under Modifiers JW and JZ section.",
+   "Added a paragraph in the Article Text under the Cosmetic Use section."
+  ],
+  "previous": 5,
+  "covered_added": [
+   [
+    "J38.01",
+    "Paralysis of vocal cords and larynx, unilateral"
+   ],
+   [
+    "J38.02",
+    "Paralysis of vocal cords and larynx, bilateral"
+   ],
+   [
+    "J38.5",
+    "Laryngeal spasm"
+   ],
+   [
+    "R49.0",
+    "Dysphonia"
+   ],
+   [
+    "R49.8",
+    "Other voice and resonance disorders"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 249,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    42
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The ICD-10-CM code that should be filed in this situation is Z41.1, \"Encounter for cosmetic surgery.\""
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The use of botulinum toxin for cosmetic purposes is not covered by Medicare."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Medicare requires the JW modifier to report the amount of drug wasted (discarded) from a single-dose container, while the JZ modifier is used when no drug is wasted."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When the provider has administered the botulinum toxin to treat a Medicare beneficiary which is reasonable, necessary, and covered by the Medicare program, the provider may bill the Medicare program appropriately for the unused amount."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the provider administers the unused botulinum toxin for any cosmetic purposes, the provider must not bill the Medicare using the JW or JZ modifiers."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The provider must provide an explanation in the medical documentation regarding the subsequent use of the unused botulinum toxin (where, why, and dose of botulinum toxin) that was used for cosmetic purposes."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: When HCPCS code J0585, J0586, J0587 or J0588 or J0589 is denied, the related injection code(s) will also be subject to denial."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Description of the effectiveness of this treatment."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Due to the short life span of the drug once it is reconstituted, Medicare will reimburse the unused portions of Botulinum toxins."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifiers JW and JZ"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Medicare requires that billing for single-dose vials (SDVs) reflect the smallest vial size necessary for the dose, with unused portions of drugs, biologicals, and radiopharmaceuticals eligible for reimbursement if properly documented."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Under certain conditions, it is permissible to repackage single-dose vials or single use vials into smaller doses, each intended for a single patient."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Providers should follow the necessary steps for repackaging the SDVs."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Due to the short life span of the drug once it is reconstituted, Medicare will reimburse the unused portions of Botulinum toxins."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For Hyperhidrosis (CPT code [2 codes])"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For Laryngeal Dystonia (CPT Code [3 codes])"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For Neurogenic Bladder (CPT code [code])"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For Spastic Entropion (CPT code [code])"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For Spastic Hemiplegia (CPT code ["
+     ],
+     [
+      "-",
+      "code"
+     ],
+     [
+      "+",
+      "7 codes"
+     ],
+     [
+      " ",
+      "])"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For Paralytic ptosis (CPT code [code])"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes below in Group "
+     ],
+     [
+      "-",
+      "15 "
+     ],
+     [
+      "+",
+      "16 "
+     ],
+     [
+      " ",
+      "may be reviewed for Medical Necessity."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For Sialorrhea (CPT code [code])"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 12
+ },
+ {
+  "id": "A59809",
+  "version": 5,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2026.",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1 Paragraph: For Achalasia deleted [code], added [code].",
+   "Under Group 8: Paragraph",
+   "For Hyperhidrosis deleted [code], added [code]."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 2,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

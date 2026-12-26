@@ -1,0 +1,64 @@
+[
+ {
+  "id": "A57482",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "Posted 07/30/2025 Under ICD-10 Codes that Support Medical Necessity Group 1 deleted codes L85.0, L85.1, L85.2 and L85.8."
+  ],
+  "previous": 23,
+  "covered_added": [],
+  "covered_removed": [
+   [
+    "L85.0",
+    "Acquired ichthyosis"
+   ],
+   [
+    "L85.1",
+    "Acquired keratosis [keratoderma] palmaris et plantaris"
+   ],
+   [
+    "L85.2",
+    "Keratosis punctata (palmaris et plantaris)"
+   ],
+   [
+    "L85.8",
+    "Other specified epidermal thickening"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57482",
+  "version": 23,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026 Under CPT/HCPC Code Group 1: Codes description change [2 codes].",
+   "These revisions are due to the 2026 Annual CPT/HCPC Code Updates and are effective 01/01/2026."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

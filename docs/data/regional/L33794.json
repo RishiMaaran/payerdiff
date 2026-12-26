@@ -1,0 +1,502 @@
+[
+ {
+  "id": "L33794",
+  "version": 180,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "COVERAGE INDICATIONS, LIMITATIONS, AND/OR MEDICAL NECESSITY:",
+   "Revised: Information pertaining to the external infusion pumps with which an IV pole (E0776) is considered not reasonable and necessary, by adding “E0788” to the list of ambulatory infusion pump HCPCS codes",
+   "11/12/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 176,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    114
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "An IV pole (E0776) is covered only when a stationary infusion pump (E0791) is covered."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "It is considered not reasonable and necessary if it is billed with an ambulatory infusion pump (E0779, E0780, E0781, E0784, "
+     ],
+     [
+      "+",
+      "E0788, "
+     ],
+     [
+      " ",
+      "or K0455)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Supplies for the maintenance of a parenteral drug infusion catheter (A4221), supplies for the maintenance for an insulin infusion pump (A4224), or supplies for the maintenance of a drug-pump combination (A4228) are covered during the period of covered use of an infusion pump."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    91
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "L33794",
+  "version": 176,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "COVERAGE INDICATIONS, LIMITATIONS, AND/OR MEDICAL NECESSITY:",
+   "Revised: “An infusion pump described by codes E0779, E0780, E0781, and E0791 is covered for indications I – III, V(A) – V(D), V(F), V(G), V(I) and V(J).” to “An infusion pump described by codes E0779, E0780, E0781, E0788, or E0791 is covered for indications I – III, V(A) – V(D), V(F), V(G), V(I) and/or V(J).” due to CMS HCPCS coding determinations",
+   "Revised: “Supplies for the maintenance of a parenteral drug infusion catheter (A4221) or supplies for the maintenance for an insulin infusion pump (A4224) are covered during the period of covered use of an infusion pump.” to “Supplies for the maintenance of a parenteral drug infusion catheter (A4221), supplies for the maintenance for an insulin infusion pump (A4224), or supplies for the maintenance of a drug-pump combination (A4228) are covered during the period of covered use of an infusion pump.” due to CMS HCPCS coding determinations",
+   "HCPCS CODES:",
+   "Added: E0788 to Group 1 Codes",
+   "Added: A4228 to Group 2 Codes",
+   "Added: J9191 and J9192 to Group 4 Codes",
+   "Removed: J9190 from Group 4 Codes",
+   "10/08/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 171,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "A4228",
+    "SUPPLIES FOR MAINTENANCE OF NON-INSULIN, DEVICE-DRUG COMBINATION INFUSION CATHETER, PER WEEK"
+   ],
+   [
+    "E0788",
+    "AMBULATORY INFUSION PUMP, SPECIFIC DEVICE-DRUG COMBINATION, SINGLE OR MULTIPLE CHANNELS, ELECTRIC OR BATTERY OPERATED, WITH ADMINISTRATIVE EQUIPMENT, WORN BY PATIENT"
+   ],
+   [
+    "J9191",
+    "INJECTION, FLUOROURACIL (AVYXA), 10 MG"
+   ],
+   [
+    "J9192",
+    "INJECTION, FLUOROURACIL, 10 MG"
+   ]
+  ],
+  "billing_removed": [
+   [
+    "J9190",
+    "INJECTION, FLUOROURACIL, 500 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "An external infusion pump is covered for the following indications (I-V):"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "An infusion pump described by codes E0779, E0780, E0781, "
+     ],
+     [
+      "-",
+      "and "
+     ],
+     [
+      "+",
+      "E0788, or "
+     ],
+     [
+      " ",
+      "E0791 is covered for indications I – III, V(A) – V(D), V(F), V(G), V(I) and"
+     ],
+     [
+      "+",
+      "/or "
+     ],
+     [
+      " ",
+      "V(J)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coverage of other pumps is addressed under indications IV, V(E), and V(H)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    101
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is considered not reasonable and necessary if it is billed with an ambulatory infusion pump (E0779, E0780, E0781, E0784, or K0455)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Supplies for the maintenance of a parenteral drug infusion catheter (A4221)"
+     ],
+     [
+      "-",
+      "or "
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "supplies for the maintenance for an insulin infusion pump (A4224"
+     ],
+     [
+      "+",
+      "), or supplies for the maintenance of a drug-pump combination (A4228"
+     ],
+     [
+      " ",
+      ") are covered during the period of covered use of an infusion pump."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "They are also covered for the weeks in between covered infusion pump use, not to exceed 4 weeks per episode."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    90
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "L33794",
+  "version": 171,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 07/01/2026",
+   "SUMMARY OF EVIDENCE:",
+   "Removed: Summary of evidence information, due to not being applicable to the non-discretionary updates",
+   "ANALYSIS OF EVIDENCE (RATIONALE FOR DETERMINATION):",
+   "Removed: Analysis of evidence information, due to not being applicable to the non-discretionary updates",
+   "HCPCS CODES:",
+   "Revised: Long description for J1569",
+   "BIBLIOGRAPHY:",
+   "Removed: Bibliography information, due to not being applicable to the non-discretionary updates",
+   "06/25/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 164,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L33794",
+  "version": 164,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/25/2026",
+   "CMS NATIONAL COVERAGE POLICY:",
+   "Added: 280.1",
+   "COVERAGE INDICATIONS, LIMITATIONS, AND/OR MEDICAL NECESSITY:",
+   "Revised: “Gallium nitrate (J1457)” to “Gallium nitrate (J7799)” in criterion F due to the discontinuation of J1457 (effective 01/01/2026)",
+   "Removed: Specific group number references to ICD-10 Code Groups in the LCD-related Policy Article",
+   "Clarification: Coverage for blinatumomab for consolidation phase of multiphase chemotherapy for acute lymphoblastic leukemia (ALL) effective for dates of service on or after 06/14/2024 (FDA Approval Date)",
+   "HCPCS CODES:",
+   "Removed: J1562 from Group 3 Codes (effective 01/01/2026)",
+   "Removed: J0288 and J1457 from Group 4 Codes (effective 01/01/2026)",
+   "02/05/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 157,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J0288",
+    "INJECTION, AMPHOTERICIN B CHOLESTERYL SULFATE COMPLEX, 10 MG"
+   ],
+   [
+    "J1457",
+    "INJECTION, GALLIUM NITRATE, 1 MG"
+   ],
+   [
+    "J1562",
+    "INJECTION, IMMUNE GLOBULIN (VIVAGLOBIN), 100 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    77
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for usage of infusion pumps other than K0455 will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Gallium nitrate ("
+     ],
+     [
+      "-",
+      "J1457"
+     ],
+     [
+      "+",
+      "J7799"
+     ],
+     [
+      " ",
+      ") is covered for the treatment of symptomatic cancer-related hypercalcemia (Refer to the ICD-10 code list in the LCD-related Policy Article for applicable diagnoses.)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In general, beneficiaries with serum calcium (corrected for albumin) less than 12 mg/dl would not be expected to be symptomatic."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The treating practitioner has determined that administration of the SCIg in the patient's home is medically necessary and appropriate; and,"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary has a primary immune deficiency disorder (Refer to the "
+     ],
+     [
+      "-",
+      "Group 3 "
+     ],
+     [
+      " ",
+      "ICD-10 code list in the LCD-related Policy Article for applicable diagnoses.);"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "OR,"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary has a diagnosis of chronic inflammatory demyelinating polyneuropathy (CIDP) that has responded to IVIg treatment (Refer to the "
+     ],
+     [
+      "-",
+      "Group 6 "
+     ],
+     [
+      " ",
+      "ICD-10 code list in the LCD-related Policy Article for applicable diagnoses.)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coverage of subcutaneous immune globulin applies only to those products that are specifically labeled as subcutaneous administration products."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If a drug and pump combination is used, other than those listed in the table in the LCD-related Policy Article, the pump and drug will be denied as not reasonable and necessary (see Coding Guidelines section of the LCD-related Policy Article)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Infusion-based therapy (including enteral suspension) for the treatment of Parkinson’s Disease will be covered if criterion 1 and either criterion 2 or 3 are met (refer to the "
+     ],
+     [
+      "-",
+      "Group 4 "
+     ],
+     [
+      " ",
+      "ICD-10 code list in the LCD-related Policy Article for applicable diagnoses):"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary is diagnosed with levodopa-responsive idiopathic Parkinson’s Disease; and,"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for more than 875 UOS (25 vials) will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Refer to the CODING GUIDELINES section of the "
+     ],
+     [
+      "-",
+      "related "
+     ],
+     [
+      "+",
+      "LCD-related "
+     ],
+     [
+      " ",
+      "Policy Article for information regarding units of service."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "GENERAL"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    99
+   ]
+  ],
+  "lines_changed": 5
+ }
+]

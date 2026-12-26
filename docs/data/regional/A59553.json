@@ -1,0 +1,71 @@
+[
+ {
+  "id": "A59553",
+  "version": 11,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026 Review completed 12/17/2025.",
+   "Grammatical changes made throughout.",
+   "Under Coding Information CPT/HCPCS Codes revised descriptions for Group 1 Codes [code] & [code].",
+   "This revision is due to the 2026 Annual CPT/HCPCS Code Update and is effective 01/01/2026."
+  ],
+  "previous": 8,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "No more than 3 Trigger point injection sessions in a rolling 12 months will be considered reasonable and necessary, regardless of the code billed."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT [code] limits "
+     ],
+     [
+      "-",
+      "to "
+     ],
+     [
+      " ",
+      "1 or 2 muscles and [code] is 3 or more muscles."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The number of injections into the muscle group are not billed separately."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    27
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

@@ -1,0 +1,543 @@
+[
+ {
+  "id": "A56670",
+  "version": 61,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 4/9/2026 effective for dates of service on and after 1/05/2026.",
+   "Coding guidance regarding laterality modifiers was added to the article.",
+   "The word ‘should’ was replaced with ‘must’ to provide clarification throughout the article."
+  ],
+  "previous": 58,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When the procedure is performed bilaterally at the same level, report 1 unit of the primary code with modifier -50."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When the procedure is performed unilaterally, it must be reported as 1 unit of the primary code with modifier -RT or -LT. If the appropriate laterality modifier is not appended to the claim line, the claim line will be rejected."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When the procedure is performed bilaterally at 1 level and unilaterally at a different level report 1 unit of the primary procedure."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Procedures performed under ultrasound guidance are not covered."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [2 codes] describes a second level which "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be reported separately in addition to the code for the primary procedure."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [code] "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be reported in conjunction with CPT code [code] and CPT code [code] should be reported in conjunction with CPT code [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [2 codes] describes a third and additional levels and "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be listed separately in addition to the code for the primary procedure and the second level procedure and cannot be reported more than once per day."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [code] "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be reported in conjunction with CPT code [2 codes] and CPT code [code] "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be reported in conjunction with CPT code [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For unilateral paravertebral facet injection of the T12-L1 and L1-L2 levels or nerves innervating that joint, use [2 codes] once."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Laterality:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Bilateral paravertebral facet injection procedures "
+     ],
+     [
+      "-",
+      "CPT codes [2 codes] should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be reported with modifier -50."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Unilateral paravertebral facet injection procedures must be reported with laterality modifier -RT or -LT. If the appropriate laterality modifier is not appended to the claim line, the claim line will be rejected."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One to 2 levels, either unilateral or bilateral, are allowed per session per spine region (i.e., 2 unilateral or 2 bilateral levels per session)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "KX modifier requirements:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The KX modifier "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be appended to the line for all diagnostic injections."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In most cases the KX modifier will only be used for the 2 initial diagnostic injections."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Although 2 nerves innervate each facet joint, only 1 unit per code may be reported for each joint denervated, regardless of the number of nerves treated (AMA CPT Manual 2024)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Each unilateral or bilateral intervention at any level "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be reported as 1 unit, with "
+     ],
+     [
+      "+",
+      "unilateral intervention signified by appending a laterality modifier (-RT or -LT) and "
+     ],
+     [
+      " ",
+      "bilateral intervention signified by appending the modifier -50."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Region:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Use CPT code [2 codes] to report each additional facet joint at a different vertebral level in the same spinal region."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [code] "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be used in conjunction with CPT code [code] and CPT code [code] "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be used in conjunction with CPT code [code]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Laterality:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Non-thermal facet joint denervation (including chemical, low grade thermal energy [<80 degrees Celsius] or any other form of pulsed radiofrequency) should not be reported with CPT codes [4 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These services "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be reported with CPT code [code]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CPT code [code] is non-covered when used to report non-thermal facet joint denervation."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The submitted CPT/HCPCS code must describe the service performed."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The patient’s medical record "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "include but is not limited to:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The assessment of the patient by the performing provider as it relates to the complaint of the patient for that visit"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*This is not an inclusive list of non-covered codes."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*Note: CPT code [2 codes] describes a third and additional levels and "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be listed separately in addition to the code for the primary procedure and the second level procedure and cannot be reported more than once per day."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [code] "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be reported in conjunction with CPT code [2 codes] and CPT code [code] "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be reported in conjunction with [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CPT codes [2 codes] will only be covered if sufficient documentation of medical necessity is present."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ]
+  ],
+  "lines_changed": 14
+ }
+]

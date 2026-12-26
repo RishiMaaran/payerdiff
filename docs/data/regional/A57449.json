@@ -1,0 +1,89 @@
+[
+ {
+  "id": "A57449",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM codes that Support Medical Necessity has been added to the article in Group 1: QA1.790 and QA1.791.",
+   "Minor formatting changes were made throughout the article."
+  ],
+  "previous": 24,
+  "covered_added": [
+   [
+    "QA1.790",
+    "Familial cancer syndrome with pathogenic BRCA1 mutation"
+   ],
+   [
+    "QA1.791",
+    "Familial cancer syndrome with pathogenic BRCA2 mutation"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The submitted CPT/HCPCS code must describe the service performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "BRCA1 and BRCA2 Genetic Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "BRCA1 and BRCA2 Genetic Analysis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

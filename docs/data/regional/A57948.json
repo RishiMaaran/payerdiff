@@ -1,0 +1,546 @@
+[
+ {
+  "id": "A57948",
+  "version": 41,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 10/01/2026",
+   "Under ICD-10 codes that Support Medical Necessity Group 2:",
+   "The following code was end dated: Z68.1",
+   "The following codes were added:",
+   "Z68.18 and Z68.19"
+  ],
+  "previous": 38,
+  "covered_added": [
+   [
+    "Z68.18",
+    "Body mass index [BMI] 18.4 or less, adult"
+   ],
+   [
+    "Z68.19",
+    "Body mass index [BMI] 18.5-19.9, adult"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "Z68.1",
+    "Body mass index [BMI] 19.9 or less, adult"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57948",
+  "version": 38,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 01/01/2026:",
+   "Under Article Text:",
+   "Removed from the reduced services statements “for dates of service prior to 01/01/2026”",
+   "Under CPT/HCPCS Modifiers:",
+   "Removed the paragraph statement."
+  ],
+  "previous": 36,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS code C8007 - Open implantation of hypoglossal nerve neurostimulator array and pulse generator, not requiring an insertion of a separate distal respiratory sensor electrode or electrode array."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Reduced services- Use modifier 52 with CPT [code] "
+     ],
+     [
+      "-",
+      "for dates of services prior to 01/01/2026 "
+     ],
+     [
+      " ",
+      "to bill at a reduced rate for professional services when billing for implantation without the insertion of a distal respiratory sensor."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Revision or replacement of HSN for treatment of OSA is reported with:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS code C8008- Revision or replacement of hypoglossal nerve neurostimulator array including connection to existing pulse generator."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Reduced services- Use modifier 52 with CPT [code] "
+     ],
+     [
+      "-",
+      "for dates of services prior to 01/01/2026 "
+     ],
+     [
+      " ",
+      "to bill at a reduced rate for professional services when billing for revision or replacement of either the hypoglossal nerve stimulator electrode array or distal respiratory sensor."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Removal of HSN for treatment of OSA is reported with:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS code C8009- Removal of hypoglossal nerve neurostimulator array and pulse generator."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Reduced services- Use modifier 52 with CPT [code] "
+     ],
+     [
+      "-",
+      "for dates of services prior to 01/01/2026 "
+     ],
+     [
+      " ",
+      "to bill at a reduced rate for removal of one or two components of the hypoglossal nerve stimulator electrode array, pulse generator, or distal respiratory sensor."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coding Guidance"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A57948",
+  "version": 36,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 01/01/2026",
+   "Under Article Text:",
+   "Added back references to the -52 modifier, with the added statement for dates of services prior to 01/01/2026",
+   "Under CPT/HCPCS Modifiers:",
+   "Group 1: Paragraph",
+   "The modifier -52 should be used only when billing for HGNS performed before January 1, 2026.",
+   "Group 1: Modifier",
+   "Added the 52 modifier",
+   "Under ICD-10 codes that support Medical Necessity:",
+   "In the previous revision ICD-10 codes Z68.35, Z68.36, Z68.37, Z68.38 and Z68.39 were removed as they were added in error."
+  ],
+  "previous": 33,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS code C8007 - Open implantation of hypoglossal nerve neurostimulator array and pulse generator, not requiring an insertion of a separate distal respiratory sensor electrode or electrode array."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Reduced services- Use modifier 52 with CPT [code] for dates of services prior to 01/01/2026 to bill at a reduced rate for professional services when billing for implantation without the insertion of a distal respiratory sensor."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Revision or replacement of HSN for treatment of OSA is reported with:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS code C8008- Revision or replacement of hypoglossal nerve neurostimulator array including connection to existing pulse generator."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Reduced services- Use modifier 52 with CPT [code] for dates of services prior to 01/01/2026 to bill at a reduced rate for professional services when billing for revision or replacement of either the hypoglossal nerve stimulator electrode array or distal respiratory sensor."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Removal of HSN for treatment of OSA is reported with:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS code C8009- Removal of hypoglossal nerve neurostimulator array and pulse generator."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Reduced services- Use modifier 52 with CPT [code] for dates of services prior to 01/01/2026 to bill at a reduced rate for removal of one or two components of the hypoglossal nerve stimulator electrode array, pulse generator, or distal respiratory sensor."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coding Guidance"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A57948",
+  "version": 33,
+  "kind": "updated",
+  "note": [
+   "Effective 01/01/2026 - Under Coding Guidelines added HCPCS code C8007 to the Implantation codes list, added HCPCS code C8008 to Revision or replacement codes list, and added HCPCS code C8009 to Removal Codes list.",
+   "Effective 1/1/2026 Under CPT/HCPCS Codes , added HCPCS codes C8007, C8008, C8009, under Group 1.",
+   "References to Modifier 52 have been removed."
+  ],
+  "previous": 30,
+  "covered_added": [],
+  "covered_removed": [
+   [
+    "Z68.35",
+    "Body mass index [BMI] 35.0-35.9, adult"
+   ],
+   [
+    "Z68.36",
+    "Body mass index [BMI] 36.0-36.9, adult"
+   ],
+   [
+    "Z68.37",
+    "Body mass index [BMI] 37.0-37.9, adult"
+   ],
+   [
+    "Z68.38",
+    "Body mass index [BMI] 38.0-38.9, adult"
+   ],
+   [
+    "Z68.39",
+    "Body mass index [BMI] 39.0-39.9, adult"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "C8007",
+    "OPEN IMPLANTATION OF HYPOGLOSSAL NERVE NEUROSTIMULATOR ARRAY AND PULSE GENERATOR, NOT REQUIRING INSERTION OF A SEPARATE DISTAL RESPIRATORY SENSOR ELECTRODE OR ELECTRODE ARRAY"
+   ],
+   [
+    "C8008",
+    "REVISION OR REPLACEMENT OF HYPOGLOSSAL NERVE NEUROSTIMULATOR ARRAY INCLUDING CONNECTION TO EXISTING PULSE GENERATOR"
+   ],
+   [
+    "C8009",
+    "REMOVAL OF HYPOGLOSSAL NERVE NEUROSTIMULATOR ARRAY AND PULSE GENERATOR"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT code [code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS code C8007 - Open implantation of hypoglossal nerve neurostimulator array and pulse generator, not requiring an insertion of a separate distal respiratory sensor electrode or electrode array."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Revision or replacement of HSN for treatment of OSA is reported with:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT code [code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS code C8008- Revision or replacement of hypoglossal nerve neurostimulator array including connection to existing pulse generator."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Reduced Services - Use modifier 52 for revision or replacement of either the hypoglossal nerve stimulator electrode array or distal respiratory sensor, and bill at a reduced rate."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Removal of HSN for treatment of OSA is reported with:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT code [code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS code C8009- Removal of hypoglossal nerve neurostimulator array and pulse generator."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Reduced Services - Use modifier 52 for removal of one or two components of the hypoglossal nerve stimulator electrode array, pulse generator, or distal respiratory sensor, and bill at a reduced rate"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coding Guidance"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report a primary diagnosis code from Group 1 Codes and a secondary diagnosis code from Group 2 below."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Note: CPT code [code] "
+     ],
+     [
+      "+",
+      "and C8009 "
+     ],
+     [
+      " ",
+      "will have no diagnosis to procedure code restriction at this time."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Primary Diagnosis"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 6
+ },
+ {
+  "id": "A57948",
+  "version": 30,
+  "kind": "updated",
+  "note": [
+   "Correction: The effective removal date of CPT [code] is January 1, 2025."
+  ],
+  "previous": 28,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "id": "A57037",
+  "version": 27,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10 Codes that Support Medical Necessity Group 1: Codes deleted I42.0.",
+   "Added I42.00, I42.01, and I42.09.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/2026."
+  ],
+  "previous": 24,
+  "covered_added": [
+   [
+    "I42.00",
+    "Dilated cardiomyopathy, unspecified"
+   ],
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57037",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/22/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number."
+  ],
+  "previous": 23,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,33 @@
+[
+ {
+  "id": "A56152",
+  "version": 37,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "Under ICD-10 codes that Support Medical Necessity, Group 1 Codes:",
+   "Added: J4B",
+   "10/01/2026 – At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 35,
+  "covered_added": [
+   [
+    "J4B",
+    "Pulmonary mycetoma"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

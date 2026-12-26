@@ -1,0 +1,126 @@
+[
+ {
+  "id": "L39464",
+  "version": 8,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 03/05/2026",
+   "This final LCD is being retired and combined into the JE LCD so that JE and JF will have one unified document and policy number"
+  ]
+ },
+ {
+  "id": "L39464",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/19/2023",
+   "COVERAGE INDICATIONS:",
+   "Revised acronym radiofrequency (RF) ablation to radiofrequency (RFA) ablation",
+   "Removed the word \"frequency\" from the sentence: To clarify, a therapeutic SIJI session if performed on one side first and then on the opposite side at a different session would qualify as two (2) sessions for the limitation of four (4) therapeutic SIJ sessions per rolling 12 months.",
+   "SUMMARY OF EVIDENCE:",
+   "Revised spelling of the word \"cryoanelgesia\" to \"cryoanalgesia\"",
+   "02/05/2026: Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In addition to conservative and surgical modalities, interventional procedures are used for treatment of SIJ pain."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This includes SIJ injections and radiofrequency ("
+     ],
+     [
+      "-",
+      "RF"
+     ],
+     [
+      "+",
+      "RFA"
+     ],
+     [
+      " ",
+      ") ablation of the SIJ joint."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Injections typically are intra-articular and contain anesthetic and corticosteroids."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    28
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations: No more than four (4) therapeutic SIJI sessions, unilateral or bilateral, will be reimbursed per rolling 12 months."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "To clarify, a therapeutic SIJI session if performed on one side first and then on the opposite side at a different session would qualify as two (2) sessions for the "
+     ],
+     [
+      "-",
+      "frequency "
+     ],
+     [
+      " ",
+      "limitation of four (4) therapeutic SIJ sessions per rolling 12 months."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "D. SIJ Denervation (also called Radiofrequency Ablation or RFA) is not considered reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    41
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

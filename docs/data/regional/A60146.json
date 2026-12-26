@@ -1,0 +1,81 @@
+[
+ {
+  "id": "A60146",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [code].",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Update and is effective 10/1/2026.",
+   "Under Article Text subheading Billing Information 5th bullet replaced \"month\" with \"30 days\". This revision is for clarity and is effective 8/30/2026."
+  ],
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Frequency limits for surveillance testing apply as outlined in the LCD."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- As stated in the LCD, surveillance testing will not be reimbursed if for-cause testing has been performed within the prior "
+     ],
+     [
+      "-",
+      "month"
+     ],
+     [
+      "+",
+      "30 days"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The medical record must support the services billed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    100
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A60146",
+  "version": 6,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

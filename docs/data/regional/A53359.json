@@ -1,0 +1,158 @@
+[
+ {
+  "id": "A53359",
+  "version": 40,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 04/06/2026",
+   "Under CPT Codes:",
+   "Moved [3 codes] from Group 1 to Group 2.",
+   "Under ICD-10 codes that support Medical Necessity:",
+   "Group 1 paragraph - Updated the sentence to add [3 codes].",
+   "Added *Note: Diagnosis criteria does not apply to [code]."
+  ],
+  "previous": 38,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 4,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    45
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: The “C” codes listed above are only applicable when billed under the hospital outpatient prospective payment system (OPPS) and they should be submitted in place of codes A4290."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Covered ICD-10-CM diagnosis codes for CPT/HCPCS codes ["
+     ],
+     [
+      "-",
+      "2 "
+     ],
+     [
+      "+",
+      "5 "
+     ],
+     [
+      " ",
+      "codes]"
+     ],
+     [
+      "+",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "*Note: Diagnosis criteria does not apply to [code]."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A53359",
+  "version": 38,
+  "kind": "updated",
+  "note": [
+   "Effective 4/6/2026 added ICD-10 codes T85.111D, T85.111S, T85.113D, T85.113S, T85.121D, T85.121S, T85.123A, T85.123D, T85.123S, T85.191A, T85.191D, T85.191S, T85.193D, T85.193S.",
+   "Added CPT codes to Group 2: [3 codes]",
+   "Effective 06/17/2025 added category III HCPCS codes [4 codes] to Group 1"
+  ],
+  "previous": 35,
+  "covered_added": [
+   [
+    "T85.111D",
+    "Breakdown (mechanical) of implanted electronic neurostimulator of peripheral nerve electrode (lead), subsequent encounter"
+   ],
+   [
+    "T85.111S",
+    "Breakdown (mechanical) of implanted electronic neurostimulator of peripheral nerve electrode (lead), sequela"
+   ],
+   [
+    "T85.113D",
+    "Breakdown (mechanical) of implanted electronic neurostimulator, generator, subsequent encounter"
+   ],
+   [
+    "T85.113S",
+    "Breakdown (mechanical) of implanted electronic neurostimulator, generator, sequela"
+   ],
+   [
+    "T85.121D",
+    "Displacement of implanted electronic neurostimulator of peripheral nerve electrode (lead), subsequent encounter"
+   ],
+   [
+    "T85.121S",
+    "Displacement of implanted electronic neurostimulator of peripheral nerve electrode (lead), sequela"
+   ],
+   [
+    "T85.123A",
+    "Displacement of implanted electronic neurostimulator, generator, initial encounter"
+   ],
+   [
+    "T85.123D",
+    "Displacement of implanted electronic neurostimulator, generator, subsequent encounter"
+   ],
+   [
+    "T85.123S",
+    "Displacement of implanted electronic neurostimulator, generator, sequela"
+   ],
+   [
+    "T85.191A",
+    "Other mechanical complication of implanted electronic neurostimulator of peripheral nerve electrode (lead), initial encounter"
+   ],
+   [
+    "T85.191D",
+    "Other mechanical complication of implanted electronic neurostimulator of peripheral nerve electrode (lead), subsequent encounter"
+   ],
+   [
+    "T85.191S",
+    "Other mechanical complication of implanted electronic neurostimulator of peripheral nerve electrode (lead), sequela"
+   ],
+   [
+    "T85.193D",
+    "Other mechanical complication of implanted electronic neurostimulator, generator, subsequent encounter"
+   ],
+   [
+    "T85.193S",
+    "Other mechanical complication of implanted electronic neurostimulator, generator, sequela"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 7,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

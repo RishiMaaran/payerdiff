@@ -1,0 +1,1268 @@
+[
+ {
+  "id": "A58364",
+  "version": 42,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 09/17/2026",
+   "Revision Explanation: Under Article Text under Region: added “For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes]”, and under Levels: added “or [code] for neurolytic destruction of two levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints” to the end of the second paragraph."
+  ],
+  "previous": 39,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "new",
+    [
+     [
+      "+",
+      "The information in this article contains billing, coding or other guidelines that complement the Local Coverage Determination (LCD) for Facet Joint Interventions for Pain Management L38773."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Refer to the Local Coverage Determination (LCD) L38773 Facet Joint Interventions for Pain Management, for reasonable and necessary requirements and frequency limitations."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The Current Procedural Terminology (CPT®)/Healthcare Common Procedure Coding System (HCPCS) code(s) may be subject to National Correct Coding Initiative (NCCI) edits."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "General Guidelines for Claims submitted to Part A or Part B MAC:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Procedure codes may be subject to "
+     ],
+     [
+      "-",
+      "National Correct Coding Initiative ("
+     ],
+     [
+      " ",
+      "NCCI "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "edits or "
+     ],
+     [
+      "+",
+      "Hospital Outpatient Prospective Payment System ("
+     ],
+     [
+      " ",
+      "OPPS"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "packaging edits."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to NCCI and OPPS requirements prior to billing Medicare."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For services requiring a referring/ordering physician, the name and "
+     ],
+     [
+      "+",
+      "National Provider Identifier ("
+     ],
+     [
+      " ",
+      "NPI"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "of the referring/ordering physician must be reported on the claim."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A claim submitted without a valid ICD-10-CM diagnosis code will be returned to the provider as an incomplete claim under Section 1833(e) of the Social Security Act."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For diagnostic tests, report the result of the test if known; otherwise, the symptoms prompting the performance of the test should be reported."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Coding Guidance"
+     ],
+     [
+      "+",
+      ": "
+     ],
+     [
+      " ",
+      "Providers should refer to the applicable "
+     ],
+     [
+      "+",
+      "American Medical Association ("
+     ],
+     [
+      " ",
+      "AMA"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "CPT"
+     ],
+     [
+      "+",
+      "® "
+     ],
+     [
+      " ",
+      "Manual to assist with proper reporting of these services."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This "
+     ],
+     [
+      "-",
+      "policy "
+     ],
+     [
+      "+",
+      "article "
+     ],
+     [
+      " ",
+      "applies only to cervical/thoracic or lumbar facet procedures and does not apply to other joint procedures (such as sacral injections, sacroiliitis, epidural or other spinal procedures)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When determining a level, count the number of facet joints injected, not the number of nerves injected."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Diagnostic and Therapeutic Procedures:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Each facet level in the spinal region is composed of bilateral facet joints (i.e., there are "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "facet joints per level, "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "on the right side and "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "on the left)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Unilateral or bilateral facet interventions may be performed during the facet joint procedure (a diagnostic nerve block, a therapeutic facet joint ("
+     ],
+     [
+      "-",
+      "intraarticular"
+     ],
+     [
+      "+",
+      "intra-articular"
+     ],
+     [
+      " ",
+      ") injection, a medial branch block injection, or the medial branch radiofrequency ablation (neurotomy)"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "in "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "session."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A bilateral intervention is still considered a single level intervention."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Each unilateral or bilateral intervention at any level should be reported as "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "unit, with bilateral intervention signified by appending the modifier -50."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For unilateral paravertebral facet injection of the T12-L1 and L1-L2 levels or nerves innervating that joint, use [2 codes] once."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Levels:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "[2 codes] reports a single level injection performed with image guidance (fluoroscopy or "
+     ],
+     [
+      "+",
+      "computed tomography ["
+     ],
+     [
+      " ",
+      "CT"
+     ],
+     [
+      "+",
+      "]"
+     ],
+     [
+      " ",
+      ")."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Procedures performed under ultrasound guidance are not covered."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For bilateral paravertebral facet injection of the T12-L1 and L1–L2 levels or nerves innervating that joint, use [code] with modifier 50 and [code] with modifier 50."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "One to "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "levels, either unilateral or bilateral, are allowed per session per spine region (i.e., "
+     ],
+     [
+      "-",
+      "two ("
+     ],
+     [
+      " ",
+      "2 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "unilateral or "
+     ],
+     [
+      "-",
+      "to two ("
+     ],
+     [
+      " ",
+      "2 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "bilateral levels per session)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For services performed in the "
+     ],
+     [
+      "+",
+      "Ambulatory Surgery Center ("
+     ],
+     [
+      " ",
+      "ASC"
+     ],
+     [
+      "+",
+      ")"
+     ],
+     [
+      " ",
+      ", physicians must continue "
+     ],
+     [
+      "-",
+      "use "
+     ],
+     [
+      "+",
+      "using "
+     ],
+     [
+      " ",
+      "modifier 50."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Only the ASC "
+     ],
+     [
+      "-",
+      "Facility "
+     ],
+     [
+      "+",
+      "facility "
+     ],
+     [
+      " ",
+      "itself must report the applicable procedure code on "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "separate lines, with "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "unit each and append the -RT and -LT modifiers to each line."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "KX modifier requirements:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The KX modifier should be appended to the line for all diagnostic injections."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "In most cases the KX modifier will only be used for the "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "initial diagnostic injections."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If the initial diagnostic injections do not produce a positive response as defined by the "
+     ],
+     [
+      "-",
+      "policy "
+     ],
+     [
+      "+",
+      "related LCD "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "are not "
+     ],
+     [
+      " ",
+      "indicative of identification of the pain generator, and it is necessary to perform additional diagnostic injections, "
+     ],
+     [
+      "-",
+      "at a different level, "
+     ],
+     [
+      " ",
+      "append the KX modifier to the line."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Aberrant use of the KX modifier may trigger focused medical review."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapeutic injections:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Documentation of why patient is not a candidate for "
+     ],
+     [
+      "+",
+      "radiofrequency ablation ("
+     ],
+     [
+      " ",
+      "RFA"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "must be submitted for therapeutic treatment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Chemodenervation of nerve:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Codes [4 codes] are reported per joint, not per nerve."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Although "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "nerves innervate each facet joint, only "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "unit per code may be reported for each joint denervated, regardless of the number of nerves treated (AMA CPT"
+     ],
+     [
+      "+",
+      "® "
+     ],
+     [
+      " ",
+      "Manual 2020)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Each unilateral or bilateral intervention at any level should be reported as "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "unit, with bilateral intervention signified by appending the modifier -50."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Region:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For neurolytic destruction of the nerves innervating the T12-L1 paravertebral facet joint, use [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Levels:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[2 codes] describes a single level destruction by neurolytic agent performed with image guidance (fluoroscopy or CT)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "[2 codes] describes each additional level which should be reported separately in addition to the code for the primary procedure. [code] should be used in conjunction with [2 codes] should be used in conjunction with ["
+     ],
+     [
+      "-",
+      "code"
+     ],
+     [
+      "+",
+      "2 codes"
+     ],
+     [
+      " ",
+      "] "
+     ],
+     [
+      "+",
+      "for neurolytic destruction of two levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Laterality:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For bilateral procedures report modifier 50 on each line in which the intervention was of a bilateral nature."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For services performed in the ASC, physicians must continue "
+     ],
+     [
+      "-",
+      "use "
+     ],
+     [
+      "+",
+      "using "
+     ],
+     [
+      " ",
+      "modifier 50."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Only the ASC "
+     ],
+     [
+      "-",
+      "Facility "
+     ],
+     [
+      "+",
+      "facility "
+     ],
+     [
+      " ",
+      "itself must report the applicable procedure code on "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "separate lines, with "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "unit each and append the -RT and -LT modifiers to each line."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Non-thermal facet joint denervation (including chemical, low-grade thermal energy (<80 degrees Celsius or any other form of pulsed radiofrequency) should not be reported with CPT® codes [4 codes]."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code [code] is non-covered when used to report non-thermal facet joint denervation."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If facet joints are injected with biologicals or other substances not designated for this use the entire claim will deny per "
+     ],
+     [
+      "+",
+      "Medicare "
+     ],
+     [
+      " ",
+      "Benefit Policy Manual"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "Chapter 16"
+     ],
+     [
+      "-",
+      ": Section "
+     ],
+     [
+      "+",
+      ", §"
+     ],
+     [
+      " ",
+      "180."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Use of moderate or deep sedation, general anesthesia, and monitored anesthesia care (MAC) is not considered medically reasonable and necessary during facet injections."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For RFA and facet cyst aspiration/rupture"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "the use of moderate anesthesia or MAC may be considered if "
+     ],
+     [
+      "-",
+      "medically "
+     ],
+     [
+      "+",
+      "medical "
+     ],
+     [
+      " ",
+      "necessity is clearly established."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation must explain the medical necessity for sedation, and frequent reporting of these services together may trigger focused medical review."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Medicare is establishing the following limited coverage for CPT/HCPCS codes: [8 codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "To be used for facet cyst injection/aspiration (not ablation): M53.82*, M53.83*, M53.84*, M53.85*, M53.86*, and M53.87*."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "To be used for facet cyst: *M53.82, *M53.83, *M53.84, *M53.85, *M53.86, and *M53.87"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "To be used for facet cyst injection/aspiration (not ablation)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "To be used for facet cyst injection/aspiration."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier KX"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 27
+ },
+ {
+  "id": "A58364",
+  "version": 39,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 07/23/2026",
+   "Revision Explanation: The definition for * ICD-10 codes was not updated as indicated in revision 10.",
+   "This has been corrected to show this is not for ablation and is effective 05/21/2026."
+  ],
+  "previous": 37,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    76
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "To be used for facet cyst: *M53.82, *M53.83, *M53.84, *M53.85, *M53.86, and *M53.87"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*To be used for facet cyst injection/aspiration "
+     ],
+     [
+      "-",
+      "."
+     ],
+     [
+      "+",
+      "(not ablation)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "To be used for facet cyst injection/aspiration."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58364",
+  "version": 37,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 06/04/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 36,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58364",
+  "version": 36,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 05/21/2026",
+   "Revision Explanation:",
+   "Added To be used for facet cyst injection/aspiration to Group 1 and",
+   "Group 1 Medical Necessity ICD-10-CM Codes Asterisk Explanation",
+   "To be used for facet cyst",
+   "We are changing to:",
+   "*To be used for facet cyst injection/aspiration (not ablation)"
+  ],
+  "previous": 32,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    76
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "To be used for facet cyst: *M53.82, *M53.83, *M53.84, *M53.85, *M53.86, and *M53.87"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "*"
+     ],
+     [
+      " ",
+      "To be used for facet cyst "
+     ],
+     [
+      "+",
+      "injection/aspiration."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "To be used for facet cyst injection/aspiration."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier KX"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

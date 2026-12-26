@@ -1,0 +1,219 @@
+[
+ {
+  "id": "A54516",
+  "version": 48,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/01/2026",
+   "NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES:",
+   "Revised: Reference location for Medicare National Coverage Determinations (NCD) Manual, as clarification",
+   "CODING GUIDELINES:",
+   "Added: Coding guideline information for A4479",
+   "Added: Information when billing claims with dates of service on or after April 1, 2026 for A4479 and A4453",
+   "04/16/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 45,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In addition, there are specific statutory payment policy requirements, discussed below, that also must be met."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Many bowel management devices (see bulleted list below, not all inclusive) fail one or more of the relevant requirements in §1861(n) of the Act and are thus statutorily excluded from coverage (see "
+     ],
+     [
+      "-",
+      "the CMS Nation Coverage Determinations Manual (Internet-only Manual 100-03) Chapter 1, Part 4, §"
+     ],
+     [
+      "+",
+      "NCD "
+     ],
+     [
+      " ",
+      "280.1 "
+     ],
+     [
+      "+",
+      "in the “Related National Coverage Documents” section of the related LCD"
+     ],
+     [
+      " ",
+      "):"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Disposable Sheets and Bags (A4335) – Deny – Non-reusable disposable supplies"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In addition, these devices do not meet the Prosthetic Benefit because they do not replace a non-functioning internal body organ."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Fecal collection systems and rectal catheters/tubes used with such systems do not meet the "
+     ],
+     [
+      "-",
+      "Durable Medical Equipment ("
+     ],
+     [
+      " ",
+      "DME "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "benefit because these devices do not meet the requirement of durability."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In addition, these devices do not meet the Prosthetic Benefit because they do not replace a non-functioning internal body organ."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    40
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- for billing refills of the disposable rectal catheter, HCPCS code A4453 must be used."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HCPCS code A4479 (ELECTRONIC TRANSANAL IRRIGATION SYSTEM, INCLUDES ELECTRONIC PUMP, WATER RESERVOIR, TUBING, AND ACCESSORIES, WITHOUT CATHETER, ANY TYPE) describes an electronic transanal irrigation system used to empty the lower bowel and to prevent chronic constipation and fecal incontinence in patients with neurogenic bowel dysfunction."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The system consists of an electronic pump, water reservoir, tubing, and accessories."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When billing claims with dates of service on or after April 1, 2026 for the electronic transanal irrigation system:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- the correct HCPCS codes to bill are A4479 and A4453,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS code A4479 is not an all-inclusive code at initial issue as it does not include the disposable rectal catheter,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- separate billing of the disposable rectal catheter (A4453) is payable at initial issue of the system, and"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- for billing refills of the disposable rectal catheter, HCPCS code A4453 must be used."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS code E0350 describes a colorectal irrigation system that consists of an irrigation fluid holding chamber, a rectal catheter with an inflatable balloon and an electric pump."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 9
+ }
+]

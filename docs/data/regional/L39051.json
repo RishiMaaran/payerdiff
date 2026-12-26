@@ -1,0 +1,534 @@
+[
+ {
+  "id": "L39051",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Posted 08/27/2026 Typographical and grammatical changes made throughout with no change in coverage.",
+   "Review completed 07/22/2026."
+  ],
+  "previous": 10,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is generally performed to improve function, may also be done to approximate a normal appearance, and may be covered as surgery is considered reconstructive in nature."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Cosmetic surgery is performed to reshape normal structures of the body "
+     ],
+     [
+      "-",
+      "in order "
+     ],
+     [
+      " ",
+      "to improve the patient's appearance and self-esteem."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Please refer to CMS IOM Publication 100-02, Medicare Benefit Policy Manual, Chapter 16: Section 120 for detailed information."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, some congenital, acquired, traumatic or developmental anomalies may not result in functional impairment, but are so severely disfiguring (e.g. but not limited to severe burns or repair of the face following a serious automobile accident) as to merit consideration for corrective surgery."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Treatment of complications arising from cosmetic surgery will be considered reasonable and necessary "
+     ],
+     [
+      "-",
+      "as long as "
+     ],
+     [
+      "+",
+      "if "
+     ],
+     [
+      " ",
+      "infection, hemorrhage or other serious documented medical complication occurs, and the beneficiary has been officially discharged from the facility."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Per the Medicare Benefit Policy Manual cosmetic surgery or expenses incurred in connection with such surgery, for the sole purpose of improving one’s appearance, is not covered."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Breast reconstruction of the affected and the contralateral unaffected breast following a medically necessary mastectomy is covered."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Removal or revision of a breast implant whether placed for reconstructive or cosmetic reasons, is considered medically necessary when it is removed for "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "of the following reasons:26"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Mechanical complication of breast prosthesis; including rupture or failed implant, and/or implant extrusion."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Infection or inflammatory reaction due to a breast prosthesis; including infected breast implant, or rejection of breast implants."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Other "
+     ],
+     [
+      "-",
+      "complication "
+     ],
+     [
+      "+",
+      "complications "
+     ],
+     [
+      " ",
+      "of internal breast implant; including siliconoma, granuloma, interference with diagnosis of breast cancer, and/or painful capsular contracture with disfigurement."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Breast Reduction is the surgical reshaping of the breasts to reduce, or lift enlarged or sagging breasts."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Unilateral hypertrophy may result in symptoms following contralateral mastectomy."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Medical necessity for "
+     ],
+     [
+      "-",
+      "a "
+     ],
+     [
+      " ",
+      "breast reduction is limited to circumstances in which:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- There are signs and/or symptoms resulting from the enlarged breasts (macromastia) that have not responded adequately to non-surgical interventions,"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- To improve or correct asymmetry following cancer surgery on "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "breast."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: either the involved breast or contralateral breast may be treated to achieve symmetry."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Non-surgical interventions preceding breast reduction should include as appropriate, but are not limited to, the following:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Determining "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "macromastia is not due to an active endocrine or metabolic process."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Determining the symptoms are refractory to "
+     ],
+     [
+      "-",
+      "appropriately "
+     ],
+     [
+      "+",
+      "properly "
+     ],
+     [
+      " ",
+      "fitted "
+     ],
+     [
+      "-",
+      "supporting "
+     ],
+     [
+      "+",
+      "supportive "
+     ],
+     [
+      " ",
+      "garments, or following unilateral mastectomy, persistent with an appropriately fitted prosthesis or reconstruction therapy at the site of the absent breast."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Determining that dermatologic signs and/or symptoms are refractory to, or recurrent following, a completed course of medical management."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A medically reasonable and necessary breast reduction could be indicated in the presence of significantly enlarged breasts and the presence of at least "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "of the following signs and/or symptoms:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Back, neck or shoulder pain from macromastia and unrelieved by 6 months of:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If the individual’s body surface area and weight of breast tissue removed fall above the 22nd percentile, then the surgery is considered medically reasonable and necessary with the appropriate criteria."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If only "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "breast meets the Schnur scale criteria; breast tissue may be removed from the other breast "
+     ],
+     [
+      "-",
+      "in order "
+     ],
+     [
+      " ",
+      "to achieve symmetry."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Schnur Scale:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    20
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Gynecomastia is the excessive growth of the male mammary glands."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These conditions can cause significant clinical manifestations when "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "excessive breast weight adversely affects the supporting structures of the shoulders, neck, and trunk.32"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Mastectomy with nipple preservation or reduction mammoplasty is considered reconstructive and a covered service for males with gynecomastia Grade III and IV or abnormal breast development with redundancy."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    27
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "a) Rhinoplasty is considered medically reasonable and necessary when the procedure is performed for correction and repair of any of the following indications:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Secondary to trauma, disease, congenital defect with nasal airway obstruction that has not "
+     ],
+     [
+      "+",
+      "been "
+     ],
+     [
+      " ",
+      "resolved after previous septoplasty/turbinectomy or would not be expected to resolve with septoplasty/turbinectomy alone.19"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- chronic, non-septal, nasal obstruction due to vestibular stenosis (i.e., collapsed internal valves)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- See Pub. 100-04, Claims Processing Manual, Chapter 32, Section 260, Dermal Injection for the Treatment of Facial Lipodystrophy Syndrome."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Abdominal Lipectomy/Panniculectomy will be considered medically necessary when the panniculus hangs below the level of the pubis, and 1 or more of the following conditions are present:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Abdominal Lipectomy/Panniculectomy"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The medical records document that the panniculus causes chronic intertrigo [dermatitis occurring on opposed surfaces of the skin, skin irritation, infection or chafing that consistently recurs or remains refractory to appropriate medical therapy (e.g., topical antifungals, corticosteroids, antibiotics)] over a period of 3 months.12"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    41
+   ]
+  ],
+  "lines_changed": 14
+ }
+]

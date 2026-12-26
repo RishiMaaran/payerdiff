@@ -1,0 +1,300 @@
+[
+ {
+  "id": "A52527",
+  "version": 95,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 01/16/2027",
+   "Revision Explanation: Added Wainua (eplontersen) and clarify the previous revision: J1941 has been deleted and upon reevaluation, it has been decided the subcutaneous furosemide will be removed from the SAD list."
+  ],
+  "previous": 92,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    79
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Omvoh mirikizumab-mrkz (J3490, J3590, C9399) (use modifier “JA”; if administered subcutaneously use modifier “JB” (subcutaneous injection is considered self-administered) , Apparent on its Face, from 01/13/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Wainua (eplontersen) Note: If billed under any other miscellaneous code (i.e., J3490, J9999, or C9399) same rules apply, Apparent on its Face, from 01/16/2027"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, SteQeyma* Note: If being administered IV use modifier “JA”; if administered subcutaneously use modifier “JB” (subcutaneous injection is considered self-administered) Can be billed with J3490, J3590, or C9399 , Apparent on its Face, from 06/30/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    69
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A52527",
+  "version": 92,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 10/08/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 90,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1941",
+    "INJECTION, FUROSEMIDE (FUROSCIX), 20 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    58
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J1830, Betaseron® Extavia, Apparent on its Face, from 03/15/2003"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J1941, furosemide (Furoscix), Apparent on its Face, from 08/20/2023"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2170, Increlex, Apparent on its Face, from 05/16/2007"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    67
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Risankizumab-rzaa (Skyrizi™) This can also be billed with J3490 or C9399 as well as J3590., Apparent on its Face, from 05/15/2022"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, nemolizumab-ilto (Nemluvio) Can alos be billed with code J3490 and C9399, Apparent on its Face, from 06/14/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Etanercept-szzs Erelzi Biosimilar to Etanercept (Enbrel) under J1438 Note: If billed under any other miscellaneous code (i.e., J3490, J9999, or C9399) same rules apply **End dating 09/09/2019 entry only as this is already listed under J3490 effective 10/17/2016 which still applies., Apparent on its Face, from 09/09/2019, until 09/09/2019"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Raptiva removing no longer available, Apparent on its Face, from 05/16/2007, until 04/18/2017"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J3590, nemolizumab-ilto (Nemluvio) Can alos be billed with code J3490 and C9399, Apparent on its Face, from 06/14/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J9213, Peginterferon Alpha 2A Roferon A Pegasys Proclick, Apparent on its Face, from 05/16/2007"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A52527",
+  "version": 90,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 06/14/2026",
+   "Revision Explanation: Under Coding Table Information, CPT/HCPCS Codes, deleted * for Risankizumab-rzaa",
+   "(Skyrizi™) for codes J3590, J3490, and C9399.",
+   "Added nemolizumab-ilto (Nemluvio) under codes J3590, J3490, and C9399.",
+   "These changes are effective 06/14/2026."
+  ],
+  "previous": 89,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    127
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Somapacitan-beco Sogroya, Apparent on its Face, from 03/27/2021"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "J3590, Risankizumab-rzaa (Skyrizi™) "
+     ],
+     [
+      "-",
+      "*Note: If being administered IV use modifier “JA”; if administered subcutaneously use modifier “JB” (subcutaneous injection is considered self-administered) "
+     ],
+     [
+      " ",
+      "This can also be "
+     ],
+     [
+      "-",
+      "beill "
+     ],
+     [
+      "+",
+      "billed "
+     ],
+     [
+      " ",
+      "with J3490 or C9399 as well as J3590., Apparent on its Face, from 05/15/2022"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Etanercept-szzs Erelzi Biosimilar to Etanercept (Enbrel) under J1438 Note: If billed under any other miscellaneous code (i.e., J3490, J9999, or C9399) same rules apply **End dating 09/09/2019 entry only as this is already listed under J3490 effective 10/17/2016 which still applies., Apparent on its Face, from 09/09/2019, until 09/09/2019"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Raptiva removing no longer available, Apparent on its Face, from 05/16/2007, until 04/18/2017"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, nemolizumab-ilto (Nemluvio) Can alos be billed with code J3490 and C9399, Apparent on its Face, from 06/14/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J9213, Peginterferon Alpha 2A Roferon A Pegasys Proclick, Apparent on its Face, from 05/16/2007"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

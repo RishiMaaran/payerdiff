@@ -1,0 +1,198 @@
+[
+ {
+  "id": "A58477",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Posted 09/17/2026 Under Coding Guidance added additional coding guidance under Diagnostic and Therapeutic Procedures for Chemodenervation of Nerve “For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes]” and “[code] should be used in conjunction with [2 codes] should be used in conjunction with [2 codes] for neurolytic destruction of two levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints”. This change is effective 09/17/2026."
+  ],
+  "previous": 22,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "new",
+    [
+     [
+      "+",
+      "The information in this article contains billing, coding or other guidelines that complement the Local Coverage Determination (LCD) for Facet Joint Interventions for Pain Management L38841."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Refer to the Local Coverage Determination (LCD) L38841 Facet Joint Interventions for Pain Management, for reasonable and necessary requirements and frequency limitations."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The Current Procedural Terminology (CPT®)/Healthcare Common Procedure Coding System (HCPCS) code(s) may be subject to National Correct Coding Initiative (NCCI) edits."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    47
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For neurolytic destruction of the nerves innervating the T12-L1 paraveterbral facet joint, use [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Levels:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[2 codes] describes a single level destruction by neurolytic agent performed with image guidance (fluoroscopy or CT)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "[2 codes] describes each additional level which should be reported separately in addition to the code for the primary procedure. [code] should be used in conjunction with [2 codes] should be used in conjunction with ["
+     ],
+     [
+      "-",
+      "code"
+     ],
+     [
+      "+",
+      "2 codes"
+     ],
+     [
+      " ",
+      "] "
+     ],
+     [
+      "+",
+      "for neurolytic destruction of 2 levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Laterality:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    26
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A58477",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Posted 05/28/2026 Review completed 04/28/2026.",
+   "Under Group 1 Medical Necessity ICD-10-CM Codes Asterisk Explanation updated to state “To be used for facet cyst injection/aspiration (not ablation).",
+   "Grammatical change with no change in coverage."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    75
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Medicare is establishing the following limited coverage for CPT/HCPCS codes: [8 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "To be used for facet cyst "
+     ],
+     [
+      "+",
+      "injection/aspiration (not ablation)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier KX"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

@@ -35,20 +35,23 @@ def tool(function):
 
 
 @tool
-def medicare_changes(state: str = "", days: int = 30, kind: str = "", search: str = "", upcoming: bool = False) -> dict:
+def medicare_changes(state: str = "", days: int = 30, kind: str = "", search: str = "", upcoming: bool = False, code: str = "", everything: bool = False) -> dict:
     """List recent changes to Medicare coverage rules, newest first.
 
     state: name or postal code, such as Texas or TX. National changes are always included.
     kind: national, updated, proposed or retired. Leave empty for all.
     upcoming: only rules whose start date is still ahead.
+    code: billing codes separated by commas, such as J0897. CPT codes work after the user has run 'payerdiff index'.
+    everything: also list updates that changed no coverage text or codes. They are left out by default.
+    'what' says what each update did; use medicare_diff for the details.
     """
-    return _page(query.changes(state, days, kind, search, upcoming))
+    return _page(query.changes(state, days, kind, search, upcoming, code, everything))
 
 
 @tool
-def medicare_rules(search: str, state: str = "") -> dict:
-    """Find Medicare coverage rules by words in the title. Gives rule number, dates, states and the official link."""
-    return _page(query.rules(search, state))
+def medicare_rules(search: str = "", state: str = "", code: str = "") -> dict:
+    """Find Medicare coverage rules by words in the title or by billing code. Gives rule number, dates, states and the official link."""
+    return _page(query.rules(search, state, code))
 
 
 @tool
@@ -58,6 +61,10 @@ def national_rule(rule: str) -> str:
 
 
 @tool
-def national_rule_diff(rule: str, old: int = 0, new: int = 0) -> str:
-    """What changed between two versions of a national rule: [-removed-] and {+added+}. Compares the last two by default."""
+def medicare_diff(rule: str, old: int = 0, new: int = 0) -> str:
+    """What changed in a rule, such as 20.32 (national), A56691 or L33912 (state): [-removed-] and {+added+}.
+
+    National rules: compares the last two versions unless old and new are given.
+    State rules: shows the latest update that changed coverage, or update number 'new', with diagnosis and billing codes added or removed.
+    """
     return query.diff(rule, old, new)

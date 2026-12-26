@@ -1,0 +1,32 @@
+[
+ {
+  "id": "L33832",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2024",
+   "HCPCS CODES:",
+   "Added: A5126 to Group 1 Codes",
+   "05/14/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "A5126",
+    "ADHESIVE OR NON-ADHESIVE; DISK OR FOAM PAD"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

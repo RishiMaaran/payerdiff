@@ -1,0 +1,25 @@
+[
+ {
+  "id": "A59718",
+  "version": 10,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes the description was revised for G2076 and G2077.",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is retroactive effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

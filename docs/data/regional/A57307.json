@@ -1,0 +1,25 @@
+[
+ {
+  "id": "A57307",
+  "version": 38,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 05/07/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 37,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

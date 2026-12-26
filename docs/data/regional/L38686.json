@@ -1,0 +1,261 @@
+[
+ {
+  "id": "L38686",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Posted 06/25/2026: Biennial review completed 05/21/2026.",
+   "Formatting and grammatical changes made throughout with no coverage changes."
+  ],
+  "previous": 16,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Covered Indications"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "I-CGMs are class III medical devices that require premarket approval by the Food and Drug Administration (FDA)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "I-CGMs are class III medical devices that require premarket approval by the FDA. "
+     ],
+     [
+      " ",
+      "In order to be considered reasonable and necessary, the FDA approved indication must include use as a therapeutic/non-adjunctive and non-therapeutic/adjunctive CGM.1 The FDA recently approved expanding the indications of an implantable CGM product to replace finger stick blood glucose measurements for diabetes treatment decisions."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapeutic/non-adjunctive and non-therapeutic/adjunctive I-CGMs are considered reasonable and necessary by Medicare when all of the following coverage criteria (1-4) are met:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The I-CGM is prescribed in accordance with its FDA indications for use; and,"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary for whom a I- CGM is being prescribed, to improve glycemic control, meets at least "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "of the criteria below:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary is insulin-treated; or,"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary has a history of problematic hypoglycemia with documentation of at least "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "of the following:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Recurrent (more than "
+     ],
+     [
+      "-",
+      "one"
+     ],
+     [
+      "+",
+      "1"
+     ],
+     [
+      " ",
+      ") level 2 hypoglycemic events (glucose <54mg/dL (3.0mmol/L)) that persist despite multiple (more than "
+     ],
+     [
+      "-",
+      "one"
+     ],
+     [
+      "+",
+      "1"
+     ],
+     [
+      " ",
+      ") attempts to adjust medication(s) and/or modify the diabetes treatment plan; or,"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- A history of "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "level 3 hypoglycemic event (glucose <54mg/dL (3.0mmol/L)) characterized by altered mental and/or physical state requiring third-party assistance for treatment of hypoglycemia."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "I-CGM Continued Coverage"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Every "
+     ],
+     [
+      "-",
+      "six ("
+     ],
+     [
+      " ",
+      "6 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "months following the initial prescription of the I-CGM, the treating practitioner conducts an in-person or Medicare-approved telehealth visit with the beneficiary to document adherence to their I-CGM regimen and diabetes treatment plan."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, all other coverage criteria above must be fulfilled in order for Medicare payment."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Please refer to the related "
+     ],
+     [
+      "-",
+      "Draft "
+     ],
+     [
+      " ",
+      "Billing and Coding Article: Billing and Coding: Implantable Continuous Glucose Monitors (I-CGM) (A58213) for documentation and utilization requirements as applicable."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 8
+ }
+]

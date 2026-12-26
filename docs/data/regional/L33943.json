@@ -1,0 +1,28 @@
+[
+ {
+  "id": "L33943",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "R18",
+   "Revision Effective: 12/03/2026",
+   "Revision Explanation: Annual Review, no changes were made.",
+   "11/24/2026: At this time 21st Century Cures Act will apply to new and revised LCDs that restrict coverage which requires comment and notice.",
+   "This revision is not a restriction to the coverage determination; and, therefore not all the fields included on the LCD are applicable as noted in this policy."
+  ],
+  "previous": 24,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

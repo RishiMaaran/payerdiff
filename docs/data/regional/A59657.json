@@ -1,0 +1,73 @@
+[
+ {
+  "id": "A59657",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 10/01/2026",
+   "Under Group 2 ICD-10 Codes the following codes were deleted and added:",
+   "I42.0, I42.8 and I49.8 were deleted",
+   "I42.00, I42.01, I42.09, I42.81, I42.89, I47.22, I49.81and I49.89 were added."
+  ],
+  "previous": 9,
+  "covered_added": [
+   [
+    "I42.00",
+    "Dilated cardiomyopathy, unspecified"
+   ],
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ],
+   [
+    "I47.22",
+    "Catecholaminergic polymorphic ventricular tachycardia [CPVT]"
+   ],
+   [
+    "I49.81",
+    "Brugada syndrome"
+   ],
+   [
+    "I49.89",
+    "Other specified cardiac arrhythmias not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ],
+   [
+    "I49.8",
+    "Other specified cardiac arrhythmias"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

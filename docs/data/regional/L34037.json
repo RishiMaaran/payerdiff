@@ -1,0 +1,69 @@
+[
+ {
+  "id": "L34037",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "R16",
+   "Revision Effective: 03/05/2026",
+   "Revision Explanation: Annual Review, deleted Associated Information and moved to the billing and coding article.",
+   "02/27/2026: At this time 21st Century Cures Act will apply to new and revised LCDs that restrict coverage which requires comment and notice.",
+   "This revision is not a restriction to the coverage determination; and, therefore not all the fields included on the LCD are applicable as noted in this policy."
+  ],
+  "previous": 21,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(See Sections 1861[s][2] and 1862[a][14] of Title XVIII of the Social Security Act; 42 CFR, Sections 410.74, 410.75, 410.76, and 419.22; 58 FR 18543, April 7, 2000.)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The patient's medical record must contain documentation that fully supports the medical necessity for services included within this LCD. (See \"Indications and Limitations of Coverage.\") This documentation includes, but is not limited to, relevant medical history, physical examination, and results of pertinent diagnostic tests or procedures."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Not applicable"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Not applicable"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "id": "A58788",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS codes, Group 1 Paragraph statement was clarified."
+  ],
+  "previous": 16,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Injections that utilize a kit to create the platelet rich plasma, must be billed with category III code [code], and according to the CPT® codebook is not a transfusion medicine service."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following CPT®/HCPCS codes are noncovered "
+     ],
+     [
+      "+",
+      "when used to report PRP injections for non-wound indications"
+     ],
+     [
+      " ",
+      ":"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

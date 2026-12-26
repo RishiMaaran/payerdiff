@@ -1,0 +1,381 @@
+[
+ {
+  "id": "DL33792",
+  "version": 10,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 50,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    23
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The beneficiary has been self-propelling in a manual wheelchair for at least one year; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The beneficiary has had a specialty evaluation that was performed by a licensed/certified medical professional"
+     ],
+     [
+      "-",
+      "(LCMP)"
+     ],
+     [
+      " ",
+      ", such as a "
+     ],
+     [
+      "-",
+      "physical therapist ("
+     ],
+     [
+      " ",
+      "PT "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "-",
+      "occupational therapist ("
+     ],
+     [
+      " ",
+      "OT"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      ", or practitioner who has specific training and experience in rehabilitation wheelchair evaluations and that documents the need for the device in the beneficiary’s home."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The PT, OT, or practitioner may have no financial relationship with the supplier; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The wheelchair is provided by a supplier that employs a "
+     ],
+     [
+      "-",
+      "Rehabilitation Engineering and Assistive Technology Society of North America (RESNA)-certified "
+     ],
+     [
+      "+",
+      "RESNA-certified "
+     ],
+     [
+      " ",
+      "Assistive Technology Professional (ATP) who specializes in wheelchairs and who has direct, in-person involvement in the wheelchair selection for the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "BATTERIES/ CHARGERS:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The beneficiary meets all the coverage criteria for a power wheelchair described in the Power Mobility Devices LCD; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A specialty evaluation that was performed by "
+     ],
+     [
+      "-",
+      "an LCMP"
+     ],
+     [
+      "+",
+      "a licensed/certified medical professional"
+     ],
+     [
+      " ",
+      ", such as a "
+     ],
+     [
+      "+",
+      "physical therapist ("
+     ],
+     [
+      " ",
+      "PT"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "+",
+      "occupational therapist ("
+     ],
+     [
+      " ",
+      "OT"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "or practitioner who has specific training and experience in rehabilitation wheelchair evaluations of the beneficiary’s seating and positioning needs."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The PT, OT, or practitioner may have no financial relationship with the supplier; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The wheelchair is provided by a supplier that employs a RESNA-certified "
+     ],
+     [
+      "+",
+      "Assistive Technology Professional ("
+     ],
+     [
+      " ",
+      "ATP"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "who specializes in wheelchairs and who has direct, in-person involvement in the wheelchair selection for the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The beneficiary is at high risk for development of a pressure ulcer and is unable to perform a functional weight shift (for example [not all inclusive]: lack of sufficient upper body or core strength, impaired postural control, posterior shift in center of mass due to an acquired absence of the lower limbs); or"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If all of the above criteria are not met, the power seat elevation system (E2298) will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "A power seat elevation system (K0108) is covered if a beneficiary meets the coverage criteria for a non-complex Group 2 no power option, Group 5 single power option, or Group 5 multiple power option power-driven wheelchair (K0820, K0821, K0822, K0823, K0824, K0825, K0826, K0827, K0828, K0829, K0890, K0891), as described in the Power Mobility Devices LCD, and the following criteria (A-D) are met:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary relies on a PWC as the primary means of mobility within the home; and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Criterion 1 or 2 is met:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary relies upon their upper extremities to perform transfers; or"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary performs reaching from the power wheelchair to perform one or more mobility-related activities of daily living (MRADLs) such as toileting, feeding, dressing, grooming, and bathing in customary locations within the home; and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary needs substantial mobility assistance (at least 50% of the effort required), as determined by a standardized rating scale, to accomplish transfers or to perform one or more MRADLs (refer to the POLICY SPECIFIC DOCUMENTATION REQUIREMENTS section in the LCD-related Policy Article); and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary has had a specialty evaluation that was performed by an LCMP, such as a PT or OT, or practitioner who has specific training and experience in rehabilitation wheelchair evaluations and that documents the medical necessity for the seat elevation system (refer to the documentation requirements section)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The PT, OT, or practitioner may have no financial relationship with the supplier."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Power seat elevation equipment will be denied as not reasonable and necessary for use on non-complex power-driven wheelchairs."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If all of the above criteria are not met, the power seat elevation system (K0108) will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "POWER WHEELCHAIR DRIVE CONTROL SYSTEMS:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    42
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Miscellaneous"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Appendices"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Utilization Guidelines"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    20
+   ]
+  ],
+  "lines_changed": 15
+ }
+]

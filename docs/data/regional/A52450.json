@@ -1,0 +1,218 @@
+[
+ {
+  "id": "A52450",
+  "version": 83,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 82,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52450",
+  "version": 82,
+  "kind": "updated",
+  "note": [
+   "Based on compendia review, ICD-10 codes C17.9, C50.A1 and C50.A2 have been added to the Group 1 ICD-10 code list for albumin-bound paclitaxel and ICD-10 code C17.9, C50.A1, C50.A2, C52, C58, D37.031, D37.032, D37.039, D39.2, D89.89, D89.9, O9A.111, O9A.112, O9A.113, O9A.119, O9A.12, O9A.13, O01.9 and Z85.831 have been added to the Group 2 ICD-10 code list."
+  ],
+  "previous": 80,
+  "covered_added": [
+   [
+    "C17.9",
+    "Malignant neoplasm of small intestine, unspecified"
+   ],
+   [
+    "C50.A1",
+    "Malignant inflammatory neoplasm of right breast"
+   ],
+   [
+    "C50.A2",
+    "Malignant inflammatory neoplasm of left breast"
+   ],
+   [
+    "C52",
+    "Malignant neoplasm of vagina"
+   ],
+   [
+    "C58",
+    "Malignant neoplasm of placenta"
+   ],
+   [
+    "D37.031",
+    "Neoplasm of uncertain behavior of the sublingual salivary glands"
+   ],
+   [
+    "D37.032",
+    "Neoplasm of uncertain behavior of the submandibular salivary glands"
+   ],
+   [
+    "D37.039",
+    "Neoplasm of uncertain behavior of the major salivary glands, unspecified"
+   ],
+   [
+    "D39.2",
+    "Neoplasm of uncertain behavior of placenta"
+   ],
+   [
+    "D89.89",
+    "Other specified disorders involving the immune mechanism, not elsewhere classified"
+   ],
+   [
+    "D89.9",
+    "Disorder involving the immune mechanism, unspecified"
+   ],
+   [
+    "O01.9",
+    "Hydatidiform mole, unspecified"
+   ],
+   [
+    "O9A.111",
+    "Malignant neoplasm complicating pregnancy, first trimester"
+   ],
+   [
+    "O9A.112",
+    "Malignant neoplasm complicating pregnancy, second trimester"
+   ],
+   [
+    "O9A.113",
+    "Malignant neoplasm complicating pregnancy, third trimester"
+   ],
+   [
+    "O9A.119",
+    "Malignant neoplasm complicating pregnancy, unspecified trimester"
+   ],
+   [
+    "O9A.12",
+    "Malignant neoplasm complicating childbirth"
+   ],
+   [
+    "O9A.13",
+    "Malignant neoplasm complicating the puerperium"
+   ],
+   [
+    "Z85.831",
+    "Personal history of malignant neoplasm of soft tissue"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation Requirements:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For "
+     ],
+     [
+      "-",
+      "any "
+     ],
+     [
+      " ",
+      "claims submitted for albumin-bound paclitaxel, documentation "
+     ],
+     [
+      "-",
+      "should be included "
+     ],
+     [
+      " ",
+      "in the "
+     ],
+     [
+      "-",
+      "patient's "
+     ],
+     [
+      "+",
+      "patient’s "
+     ],
+     [
+      " ",
+      "medical record "
+     ],
+     [
+      "-",
+      "showing prior therapy included an anthracycline unless clinically contraindicated"
+     ],
+     [
+      "+",
+      "must support use consistent with FDA-approved indications or compendia-supported uses"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For treatment of metastatic breast cancer, documentation should indicate that prior therapy included an anthracycline unless clinically contraindicated."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For other FDA-approved indications, including non-small cell lung cancer (NSCLC) and adenocarcinoma of the pancreas, documentation of prior anthracycline therapy is not required."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When modifier –JW is used to report that a portion of the drug is discarded, the medical record must clearly show the amount administered and the amount wasted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    21
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

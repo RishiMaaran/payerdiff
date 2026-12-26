@@ -1,0 +1,86 @@
+[
+ {
+  "id": "L39711",
+  "version": 5,
+  "kind": "updated",
+  "note": [
+   "Posted 06/25/2026: Biennial review completed 05/27/2026.",
+   "Grammatical and formatting changes made throughout with no changes to coverage."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Clinical validity of any analytes (or expression profiles) measured must be established through a study published in the peer-reviewed literature for the intended use of the test in the intended population."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Rule-out tests should have "
+     ],
+     [
+      "-",
+      "a "
+     ],
+     [
+      " ",
+      "high sensitivity and negative predictive value (NPV) such that patients can be safely selected for a less aggressive management strategy without delay to diagnosis due to false negative results."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Rule-in tests should have "
+     ],
+     [
+      "-",
+      "a "
+     ],
+     [
+      " ",
+      "high specificity and positive predictive value (PPV) such that patients can be safely selected for more aggressive management without significantly increasing procedures in patients without cancer due to false positive results."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The test demonstrates analytical validity including both analytical and clinical validations."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

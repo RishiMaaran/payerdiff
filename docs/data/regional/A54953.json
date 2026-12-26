@@ -1,0 +1,256 @@
+[
+ {
+  "id": "A54953",
+  "version": 70,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2026: Under CPT/HCPCS codes, deleted [4 codes].",
+   "This change was effective 01/01/2024.",
+   "Under CPT/HCPCS codes added [code].",
+   "This change has an effective date of 01/01/2026."
+  ],
+  "previous": 68,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 5,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    186
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CT head/brain w/o & w/dye"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Radiologist"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Certified Radiologic Technologist (ARRT:R.T.-CT)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CTA h&n c+ w/noncontrast img"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Radiologist"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3370
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Certified Pulmonary Function Technologist (CPFT), Registered Pulmonary Function Technologist (RPFT), Certified Respiratory Therapist (CRT), Registered Respiratory Therapist (RRT)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Cor FFR Derived Cor CTA Data"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Board Certified Cardiologist"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Cor FFR Data Prep & Transmis"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Board Certified Cardiologist"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Cor FFR Alys Gnrj FFR Mdl"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Board Certified Cardiologist"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Cor FFR Data Review I&R"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Board Certified Cardiologist"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Key for Abbreviations used in the table:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    97
+   ]
+  ],
+  "lines_changed": 20
+ }
+]

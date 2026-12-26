@@ -1,0 +1,111 @@
+[
+ {
+  "id": "L39909",
+  "version": 6,
+  "kind": "updated",
+  "note": [
+   "Posted 04/02/2026.",
+   "Minor Formatting change under Laryngeal Dystonia (Spasmodic Dysphonia) Initial Dosing Guidelines."
+  ],
+  "previous": 5,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    446
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Initial Dosing Guidelines"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The initial injection of onabotulinumtoxinA takes place at 2 separate sites of "
+     ],
+     [
+      "-",
+      "one posterior "
+     ],
+     [
+      "+",
+      "the thyroarytenoid (TA) and/or lateral "
+     ],
+     [
+      " ",
+      "cricoarytenoid "
+     ],
+     [
+      "+",
+      "(LCA) "
+     ],
+     [
+      " ",
+      "muscle on one side to a total dose between 1.5 to 3.5 units "
+     ],
+     [
+      "+",
+      "per site"
+     ],
+     [
+      " ",
+      ".65"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subsequent Botulinum Toxin Injections"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    238
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "L39909",
+  "version": 5,
+  "kind": "updated",
+  "note": [
+   "Posted 01/15/2026 Updated broken hyperlink in Bibliography #234."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

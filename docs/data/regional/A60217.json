@@ -1,0 +1,105 @@
+[
+ {
+  "id": "A60217",
+  "version": 8,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [code].",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Update and is effective 10/1/2026.",
+   "Under CPT/HCPCS Group 1: Paragraph added “The codes listed below fall within scope of the associated policy but do not automatically imply coverage”. This revision is effective 10/1/2026."
+  ],
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The codes listed below fall within scope of the associated policy but do not automatically imply coverage."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Codes that establish evidence of liver dysfunction"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A60217",
+  "version": 6,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10 Codes that Support Medical Necessity Group 1: Codes added K74.0A. This revision is due to the Annual ICD-10-CM Code Update and will become effective 10/1/2026."
+  ],
+  "previous": 4,
+  "covered_added": [
+   [
+    "K74.0A",
+    "Hepatic fibrosis, moderate fibrosis"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A60217",
+  "version": 4,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "id": "L38839",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Posted 05/28/2026: Biennial review completed 05/05/2026.",
+   "Formatting and grammatical changes made throughout with no coverage changes."
+  ],
+  "previous": 9,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Intermediate-risk* patients with acute chest pain and known non-obstructive (<50%) CAD coronary artery stenosis with finding of 40-90% stenosis in proximal or middle coronary artery on CCTA1 OR"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Stable "
+     ],
+     [
+      "-",
+      "nonobstructive "
+     ],
+     [
+      "+",
+      "non-obstructive "
+     ],
+     [
+      " ",
+      "coronary artery disease (<50% stenosis) with persistent** symptoms requiring further "
+     ],
+     [
+      "-",
+      "test"
+     ],
+     [
+      "+",
+      "testing"
+     ],
+     [
+      " ",
+      ", and finding of 40-90% stenosis on CCTA1"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Intermediate and high-risk and stress test as defined in the 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain1"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "** Persistent symptoms are "
+     ],
+     [
+      "+",
+      "defined as "
+     ],
+     [
+      " ",
+      "unacceptable ischemia-related symptoms despite maximally tolerated medical therapy"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "FFRct is not considered reasonable in the following clinical circumstances:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The FAME and FAME-II trials supported an FFR-wire guided revascularization strategy as opposed to purely angiographically guided revascularization.2 The National Cardiovascular Data Registry demonstrated a low diagnostic yield from traditional exercise stress testing when the patient progressed to invasive coronary angiography."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Fractional flow reserve is considered the gold standard for assessing the hemodynamic significance of intermediate coronary stenosis by measuring the pressure difference across a coronary artery stenosis.3 Intracoronary catheter pressure "
+     ],
+     [
+      "-",
+      "measurement "
+     ],
+     [
+      "+",
+      "measurements "
+     ],
+     [
+      " ",
+      "before and after the stenosis are compared, and FFR of 0.80 correlates with a 20% pressure drop after the stenosis."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This measurement can help determine if the vessel narrowing is limiting blood flow and access the need for revascularization or stenting."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

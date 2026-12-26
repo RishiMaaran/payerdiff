@@ -1,0 +1,34 @@
+[
+ {
+  "id": "A59401",
+  "version": 5,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 01/22/2026",
+   "This final billing and coding (B&C) article is being retired and combined into the JE B&C article so that JE and JF will have one unified document."
+  ]
+ },
+ {
+  "id": "A59401",
+  "version": 4,
+  "kind": "updated",
+  "note": [
+   "Retirement Effective Date: 01/22/2026",
+   "This final billing and coding (B&C) article is being retired and combined into the JE B&C article so that JE and JF will have one unified document."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

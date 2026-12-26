@@ -1,0 +1,776 @@
+[
+ {
+  "id": "A52451",
+  "version": 97,
+  "kind": "updated",
+  "note": [
+   "Based on the HCPCS quarterly update, HCPCS code Q5177 was added to the CPT/HCPCS Code section, effective for services on or after 01/01/2027."
+  ],
+  "previous": 95,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5177",
+    "INJECTION, RANIBIZUMAB-HKDZ, BIOSIMILAR, 0.1 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "EYDENZELT® (aflibercept-boav) is a vascular endothelial growth factor (VEGF) inhibitor and a biosimilar to Eylea ."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "RANLUSPEC® (ranibizumab-hkdz) is a vascular endothelial growth factor (VEGF) inhibitor interchangeable to Lucentis (ranibizumab)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Utilization:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    22
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Aflibercept-boav should be reported using HCPCS code Q5170."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Ranibizumab-hkdz should be reported using HCPCS code Q5177."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "FDA and Compendia Review:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    27
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 07/01/2026 Aflibercept-boav should be reported using HCPCS code Q5170."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 01/01/2027 Ranibizumab-leyk should be reported using HCPCS code Q5177."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Intravitreal injection code"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Ranibizumab and biosimilars ranibizumab-nuna and ranibizumab-eqrn"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "HCPCS Codes Q5124, Q5128, Q5155, J0177, J2778, Q5168"
+     ],
+     [
+      "+",
+      ", Q5177 "
+     ],
+     [
+      " ",
+      "should be reported with the ICD-10-CM codes in Group 1 below."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS codes J0178 EYLEA® (aflibercept), Q5147, Aflibercept, PAVBLU™ (aflibercept-ayyh), Q5150 AHZANTIVE®(aflibercept-mrbb), Q5153 OPUVIZ™aflibercept-yszy, Q5170 Eydenzelt® (aflibercept-boav) should be reported with the ICD-10-CM codes- Group 2 below."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A52451",
+  "version": 95,
+  "kind": "updated",
+  "note": [
+   "Utilization was updated to allow for changes on dosing and frequency that are different from FDA insert when supported by literature or documentation."
+  ],
+  "previous": 93,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52451",
+  "version": 93,
+  "kind": "updated",
+  "note": [
+   "Group 2 was revised to reflect the expanded FDA-approved indications for ENZEEVU® (aflibercept-abzv), HCPCS Q5149, including Macular Edema Following Retinal Vein Occlusion (RVO), Diabetic Macular Edema (DME), and Diabetic Retinopathy (DR), in addition to Neovascular (Wet) Age-Related Macular Degeneration (AMD).",
+   "HCPCS Q5149 was incorporated into Group 2, the associated indication restriction and asterisk explanation were revised, and Q5149 was removed from Group 3.",
+   "Effective 02/18/2026."
+  ],
+  "previous": 89,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 12,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The dose and frequency of administration should be consistent with the FDA approved package insert."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "When dose and/or frequency are different from the FDA approved package insert, literature "
+     ],
+     [
+      "+",
+      "or supporting documentation to "
+     ],
+     [
+      " ",
+      "support for the specific schedule chosen should be available."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coding Information:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    53
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS codes J0178 EYLEA® (aflibercept), Q5147, Aflibercept, PAVBLU™ (aflibercept-ayyh), Q5150 AHZANTIVE®(aflibercept-mrbb), Q5153 OPUVIZ™aflibercept-yszy, Q5170 Eydenzelt® (aflibercept-boav) should be reported with the ICD-10-CM codes- Group 2 below."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "HCPCS code Q5149-ENZEEVU™(aflibercept-abzv) is only indicated for the treatment of patients with Neovascular (Wet) Age-Related Macular Degeneration (AMD)"
+     ],
+     [
+      "-",
+      "*"
+     ],
+     [
+      "+",
+      ", Macular Edema Following Retinal Vein Occlusion (RVO), Diabetic Macular Edema (DME), and Diabetic Retinopathy (DR)"
+     ],
+     [
+      " ",
+      "."
+     ],
+     [
+      "-",
+      "Only the ICD-10-CM codes with an asterisk reflect the indication."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS code Q5155-YESAFILI™(aflibercept-jbvf) is indicated for the treatment of patients with Macular Edema following Retinal Vein Occlusion, Diabetic Macular Edema and Diabetic Retinopathy"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Q5149*-ENZEEVU™(aflibercept-abzv) is only indicated for the treatment of patients with Neovascular (Wet) Age-Related Macular Degeneration (AMD)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "HCPCS code J0179 Brolucizumab-dbll "
+     ],
+     [
+      "-",
+      "and Q5149-ENZEEVU™(aflibercept-abzv) "
+     ],
+     [
+      " ",
+      "should be reported with the ICD-10-CM diagnosis codes- Group 3 below."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS code J2777 -Faricimab-svoa (Vabysmo™) and J0177 - EYLEA®HD (aflibercept), should be reported with the ICD-10-CM diagnosis codes below-Group 4."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A52451",
+  "version": 89,
+  "kind": "updated",
+  "note": [
+   "Based on the HCPCS quarterly review HCPCS codes Q5168 and Q5170 have been added to Group 1 of the CPT/HCPCS Codes effective 07/01/2026."
+  ],
+  "previous": 87,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5168",
+    "INJECTION, RANIBIZUMAB-LEYK (NUFYMCO), BIOSIMILAR, 0.1 MG"
+   ],
+   [
+    "Q5170",
+    "INJECTION, AFLIBERCEPT-BOAV (EYDENZELT), BIOSIMILAR, 1 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "YESAFILI™ aflibercept-jbvf is a vascular endothelial growth factor (VEGF) inhibitor used to treat several different types of ophthalmology conditions, is a biosimilar of its reference product EYLEA® (aflibercept)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "NUFYMCO ® (ranibizumab-leyk) is a vascular endothelial growth factor (VEGF) inhibitor interchangeable to Lucentis (ranibizumab)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "EYDENZELT ®( aflibercept-boav) is a vascular endothelial growth factor (VEGF) inhibitor and a biosimilar to Eylea ."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Utilization:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    20
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Aflibercept-jbvf should be reported using HCPCS code Q5155."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Ranibizumab-leyk should be reported using HCPCS code Q5168."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Aflibercept-boav should be reported using HCPCS code Q5170."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "FDA and Compendia Review:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    25
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 10/1/2025 YESAFILI™aflibercept-jbvf should be reported using HCPCS code Q5155."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 Ranibizumab-leyk should be reported using HCPCS code Q5168."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 Aflibercept-boav should be reported using HCPCS code Q5170."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Intravitreal injection code"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Ranibizumab and biosimilars ranibizumab-nuna and ranibizumab-eqrn"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "HCPCS Codes Q5124, Q5128, Q5155, J0177, J2778"
+     ],
+     [
+      "+",
+      ", Q5168 "
+     ],
+     [
+      " ",
+      "should be reported with the ICD-10-CM codes in Group 1 below."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "HCPCS codes J0178 EYLEA® (aflibercept), Q5147, Aflibercept, PAVBLU™ (aflibercept-ayyh), Q5150 AHZANTIVE®(aflibercept-mrbb), "
+     ],
+     [
+      "-",
+      "and "
+     ],
+     [
+      " ",
+      "Q5153 OPUVIZ™aflibercept-yszy"
+     ],
+     [
+      "+",
+      ", Q5170 Eydenzelt® (aflibercept-boav) "
+     ],
+     [
+      " ",
+      "should be reported with the ICD-10-CM codes- "
+     ],
+     [
+      "-",
+      "Group2 "
+     ],
+     [
+      "+",
+      "Group 2 "
+     ],
+     [
+      " ",
+      "below."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS code Q5149-ENZEEVU™(aflibercept-abzv) is only indicated for the treatment of patients with Neovascular (Wet) Age-Related Macular Degeneration (AMD)*. Only the ICD-10-CM codes with an asterisk reflect the indication."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 8
+ },
+ {
+  "id": "A52451",
+  "version": 87,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 86,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52451",
+  "version": 86,
+  "kind": "updated",
+  "note": [
+   "Correction: Previous revision history incorrectly listed H834.120 and H34.330 instead of H34.8120 and H34.8330 as listed in Group 5."
+  ],
+  "previous": 84,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52451",
+  "version": 84,
+  "kind": "updated",
+  "note": [
+   "ICD-10-CM Codes H34.8110, H834.120, H34.8130, H34.8310, H34.8320 and H34.330 were added to the “ICD-10-CM Codes That Support Medical Necessity” section Group 5, effective 11/19/2025"
+  ],
+  "previous": 81,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 6,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52451",
+  "version": 81,
+  "kind": "updated",
+  "note": [
+   "HCPCS code J2778 was added to the \"ICD-10-CM Codes that Support Medical Necessity\" -Group 1 and HCPCS code Q5149 was added to the \"ICD-10-CM Codes that Support Medical Necessity\" – Group 3.",
+   "Correction was made: HCPCS code J0177 EYLEA® HD (aflibercept), replaced J0178 EYLEA® (aflibercept), in group 1 and group 4 paragraph based on outcomes of the QUASAR trial."
+  ],
+  "previous": 78,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    64
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Ranibizumab and biosimilars ranibizumab-nuna and ranibizumab-eqrn"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "HCPCS Codes Q5124, Q5128, Q5155"
+     ],
+     [
+      "-",
+      "and J0178 "
+     ],
+     [
+      "+",
+      ", J0177, J2778 "
+     ],
+     [
+      " ",
+      "should be reported with the ICD-10-CM codes in Group 1 below."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS codes J0178 EYLEA® (aflibercept), Q5147,Aflibercept, PAVBLU™ (aflibercept-ayyh), Q5150 AHZANTIVE®(aflibercept-mrbb), and Q5153 OPUVIZ™aflibercept-yszy should be reported with the ICD-10-CM codes- Group2 below."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q5149*-ENZEEVU™(aflibercept-abzv) is only indicated for the treatment of patients with Neovascular (Wet) Age-Related Macular Degeneration (AMD)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "HCPCS code J0179 Brolucizumab-dbll "
+     ],
+     [
+      "+",
+      "and Q5149-ENZEEVU™(aflibercept-abzv) "
+     ],
+     [
+      " ",
+      "should be reported with the ICD-10-CM diagnosis codes- Group 3 below."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "HCPCS code J2777 -Faricimab-svoa (Vabysmo™) and "
+     ],
+     [
+      "-",
+      "J0178 "
+     ],
+     [
+      "+",
+      "J0177 "
+     ],
+     [
+      " ",
+      "- EYLEA®"
+     ],
+     [
+      "+",
+      "HD "
+     ],
+     [
+      " ",
+      "(aflibercept), should be reported with the ICD-10-CM diagnosis codes below-Group 4."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS code J0177 Aflibercept HD should be reported with the ICD-10-CM diagnosis codes- Group 5 below."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

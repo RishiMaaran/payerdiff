@@ -1,0 +1,111 @@
+[
+ {
+  "id": "A59649",
+  "version": 33,
+  "kind": "updated",
+  "note": [
+   "Posted 10/29/2026: Under CPT/HCPCS Codes Group 1: Codes added [2 codes].",
+   "The description was revised for [2 codes].",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Update and is effective 10/1/2026.",
+   "Under Article Text added “Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com”. This revision is effective 10/1/2026."
+  ],
+  "previous": 30,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    34
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NOTE: When entering the DEX Z-Code® on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The codes listed below fall within scope of the associated policy but do not automatically imply coverage."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A59649",
+  "version": 30,
+  "kind": "updated",
+  "note": [
+   "Posted 07/30/2026: Under CPT/HCPCS Codes Group 1: Codes deleted [code].",
+   "This revision is due to the 2026 Q3 CPT/HCPCS Code Update and is effective 7/1/2026.",
+   "Minor formatting changes made throughout."
+  ],
+  "previous": 27,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A59649",
+  "version": 27,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026: Under CPT/HCPCS Codes Group 1: Codes added [2 codes].",
+   "Deleted [code] and the description was revised for [code].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective 01/01/2026."
+  ],
+  "previous": 24,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 1,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "A58582",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 09/03/2026-rev 10 retro effective to 01/01/2026",
+   "Revision Explanation: Revision 10 was adding C88.00 to the group 1 ICD-10 list as effective 07/02/2026 but should have been retro effective to 01/01/2026."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58582",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 08/06/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58582",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 07/02/2026",
+   "Revision Explanation: Added C88.00 to Group 1"
+  ],
+  "previous": 17,
+  "covered_added": [
+   [
+    "C88.00",
+    "Waldenstrom macroglobulinemia not having achieved remission"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

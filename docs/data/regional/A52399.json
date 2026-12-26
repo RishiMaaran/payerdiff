@@ -1,0 +1,2052 @@
+[
+ {
+  "id": "A52399",
+  "version": 78,
+  "kind": "updated",
+  "note": [
+   "Added Denosumab-adet (Ponlimsi™) should be reported using HCPCS code Q5173- Group 2 “ICD-10 Codes that Support Medical Necessity Paragraph effective 10/01/2026",
+   "Corrected errors from the previous update."
+  ],
+  "previous": 75,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5173",
+    "INJECTION, DENOSUMAB-ADET (PONLIMSI), BIOSIMILAR, 1 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Requirements specific to each formulation are as follows:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Denosumab (Prolia®,Xgeva®), Denosumab-bbdz (Jubbonti®, Wyost®), Denosumab-dssb (Ospomyv™, Xbryk™,), Denosumab-bnht(Bomyntra®, Conexxence®), Denosumab-bmwo (stoboclo®, osenvelt®, Denosumab-nxxp (Bildyos®, Bilprevda®), Denosumab -mobz (Oziltus ®), Denosumab-desu(Osvyrti®/Jubereq®), Denosumab-qbde(Enoby®/Xtrenbo®), Denosumab-mobz (Boncresa® )"
+     ],
+     [
+      "+",
+      ", Denosumab-adet (Ponlimsi™)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Patient adequately supplemented with calcium and vitamin D (calcium 1000 mg daily and at least 400 IU vitamin D daily)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Additional diagnosed risk factors, if any."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Denosumab - Prolia®, Xgeva®, Jubbonti®(denosumab-bbdz), Wyost®(denosumab-bbdz), Denosumab-dssb (Ospomyv™, Xbryk™,), Denosumab-bnht(Bomyntra®, Conexxence®), Denosumab-bmwo (stoboclo®, osenvelt®), Denosumab-nxxp (Bildyos®, Bilprevda®), Denosumab -mobz (Oziltus ®), Denosumab-desu(Osvyrti®/Jubereq®), Denosumab-qbde(Enoby®/Xtrenbo®), Denosumab-mobz (Boncresa® )"
+     ],
+     [
+      "+",
+      ", Denosumab-adet (Ponlimsi™)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation should include, but is not limited to:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS Code Q5166 should be used to report denosumab-desu (Osvyrti®/Jubereq®) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- HCPCS Code Q5167 should be used to report denosumab- qbde (Enoby"
+     ],
+     [
+      "+",
+      "®"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "Xtrnbo"
+     ],
+     [
+      "+",
+      "Xtrenbo®"
+     ],
+     [
+      " ",
+      ") for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS Code Q5171 should be used to report denosumab-mobz (Boncresa®) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS Code Q5173 should be used to report denosumab-adet (Ponlimsi™) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Correct coding requires that a bone metastasis diagnosis (ICD-10-CM code C79.51) be present on the claim as the primary diagnosis and the original cancer or history of cancer be included as the secondary diagnosis."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    20
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Xgeva® & Biosimilar Indications"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective 07/01/2026 Denosumab-mobz (Oziltus®) should be reported using "
+     ],
+     [
+      "-",
+      "Q5167"
+     ],
+     [
+      "+",
+      "Q5165"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective 07/01/2026 "
+     ],
+     [
+      "-",
+      "Denosumab-mobz "
+     ],
+     [
+      "+",
+      "Denosumab-desu "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Junereq"
+     ],
+     [
+      "+",
+      "Jubereq"
+     ],
+     [
+      " ",
+      "®) should be reported using Q5166"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective 07/01/2026 "
+     ],
+     [
+      "-",
+      "Denosumab-mobz "
+     ],
+     [
+      "+",
+      "Denosumab-qbde "
+     ],
+     [
+      " ",
+      "(Xtrenbo®) should be reported using "
+     ],
+     [
+      "-",
+      "Q5165"
+     ],
+     [
+      "+",
+      "Q5167"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 07/01/2026 ,Denosumab-nxxp ( Bilprevda®) should be reported using HCPCS code Q5162"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Treatment of osteoporosis at high risk for fracture"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective "
+     ],
+     [
+      "-",
+      "07"
+     ],
+     [
+      "+",
+      "10"
+     ],
+     [
+      " ",
+      "/01/2026 "
+     ],
+     [
+      "-",
+      "Denosumab-mobz "
+     ],
+     [
+      "+",
+      "Denosumab-adet "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Osvyrti®"
+     ],
+     [
+      "+",
+      "Ponlimsi™"
+     ],
+     [
+      " ",
+      ") should be reported using "
+     ],
+     [
+      "-",
+      "Q5165"
+     ],
+     [
+      "+",
+      "Q5173"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective 07/01/2026 "
+     ],
+     [
+      "-",
+      "Denosumab-mobz "
+     ],
+     [
+      "+",
+      "Denosumab-desu "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Enoby"
+     ],
+     [
+      "+",
+      "Osvyrti"
+     ],
+     [
+      " ",
+      "®) should be reported using "
+     ],
+     [
+      "-",
+      "Q5167"
+     ],
+     [
+      "+",
+      "Q5166"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 Denosumab-qbde (Enoby®) should be reported using Q5167"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 07/01/2026 Denosumab-mobz (Boncresa®) should be reported using Q5171"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 10
+ },
+ {
+  "id": "A52399",
+  "version": 75,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 74,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52399",
+  "version": 74,
+  "kind": "updated",
+  "note": [
+   "Based on the HCCPS quarterly review HCPCS codes Q5162, Q5165, Q5166, Q5167, and Q5171 for newly established denosumab biosimilars.",
+   "Updated billing guidance to reflect FDA-approved biosimilar products associated with the Prolia® and Xgeva® reference products.",
+   "Based on compendia review ICD-10 codes C33, C34.00-C34.02, C34.10–C34.12, C34.2, C34.30–C34.32, C34.80–C34.82, C34.90–C34.92,C64.1,C64.2, C64.9, C65.1, C65.2, C65.9, C73 were added to \"ICD-10 Codes that Support Medical Necessity” Group 1, and Z85.118 was added to \"ICD-10 Codes that Support Medical Necessity Group 2."
+  ],
+  "previous": 71,
+  "covered_added": [
+   [
+    "C33",
+    "Malignant neoplasm of trachea"
+   ],
+   [
+    "C34.00",
+    "Malignant neoplasm of unspecified main bronchus"
+   ],
+   [
+    "C34.01",
+    "Malignant neoplasm of right main bronchus"
+   ],
+   [
+    "C34.02",
+    "Malignant neoplasm of left main bronchus"
+   ],
+   [
+    "C34.10",
+    "Malignant neoplasm of upper lobe, unspecified bronchus or lung"
+   ],
+   [
+    "C34.11",
+    "Malignant neoplasm of upper lobe, right bronchus or lung"
+   ],
+   [
+    "C34.12",
+    "Malignant neoplasm of upper lobe, left bronchus or lung"
+   ],
+   [
+    "C34.2",
+    "Malignant neoplasm of middle lobe, bronchus or lung"
+   ],
+   [
+    "C34.30",
+    "Malignant neoplasm of lower lobe, unspecified bronchus or lung"
+   ],
+   [
+    "C34.31",
+    "Malignant neoplasm of lower lobe, right bronchus or lung"
+   ],
+   [
+    "C34.32",
+    "Malignant neoplasm of lower lobe, left bronchus or lung"
+   ],
+   [
+    "C34.80",
+    "Malignant neoplasm of overlapping sites of unspecified bronchus and lung"
+   ],
+   [
+    "C34.81",
+    "Malignant neoplasm of overlapping sites of right bronchus and lung"
+   ],
+   [
+    "C34.82",
+    "Malignant neoplasm of overlapping sites of left bronchus and lung"
+   ],
+   [
+    "C34.90",
+    "Malignant neoplasm of unspecified part of unspecified bronchus or lung"
+   ],
+   [
+    "C34.91",
+    "Malignant neoplasm of unspecified part of right bronchus or lung"
+   ],
+   [
+    "C34.92",
+    "Malignant neoplasm of unspecified part of left bronchus or lung"
+   ],
+   [
+    "C64.1",
+    "Malignant neoplasm of right kidney, except renal pelvis"
+   ],
+   [
+    "C64.2",
+    "Malignant neoplasm of left kidney, except renal pelvis"
+   ],
+   [
+    "C64.9",
+    "Malignant neoplasm of unspecified kidney, except renal pelvis"
+   ],
+   [
+    "C65.1",
+    "Malignant neoplasm of right renal pelvis"
+   ],
+   [
+    "C65.2",
+    "Malignant neoplasm of left renal pelvis"
+   ],
+   [
+    "C65.9",
+    "Malignant neoplasm of unspecified renal pelvis"
+   ],
+   [
+    "C73",
+    "Malignant neoplasm of thyroid gland"
+   ],
+   [
+    "Z85.118",
+    "Personal history of other malignant neoplasm of bronchus and lung"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5162",
+    "INJECTION, DENOSUMAB-NXXP (BILDYOS/BILPREVDA), BIOSIMILAR, 1 MG"
+   ],
+   [
+    "Q5165",
+    "INJECTION, DENOSUMAB-MOBZ (OZILTUS), BIOSIMILAR, 1 MG"
+   ],
+   [
+    "Q5166",
+    "INJECTION, DENOSUMAB-DESU (OSVYRTI/JUBEREQ), BIOSIMILAR, 1 MG"
+   ],
+   [
+    "Q5167",
+    "INJECTION, DENOSUMAB-QBDE (ENOBY/XTRENBO), BIOSIMILAR, 1 MG"
+   ],
+   [
+    "Q5171",
+    "INJECTION, DENOSUMAB-MOBZ (BONCRESA), BIOSIMILAR, 1 MG"
+   ]
+  ],
+  "billing_removed": [
+   [
+    "J3590",
+    "UNCLASSIFIED BIOLOGICS"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Requirements specific to each formulation are as follows:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Denosumab (Prolia®,Xgeva®), Denosumab-bbdz (Jubbonti®, Wyost®), Denosumab-dssb (Ospomyv™, Xbryk™,), Denosumab-bnht(Bomyntra®, Conexxence®), Denosumab-bmwo (stoboclo®, osenvelt®, Denosumab-nxxp (Bildyos®, Bilprevda®)"
+     ],
+     [
+      "+",
+      ", Denosumab -mobz (Oziltus ®), Denosumab-desu(Osvyrti®/Jubereq®), Denosumab-qbde(Enoby®/Xtrenbo®), Denosumab-mobz (Boncresa® )"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Patient adequately supplemented with calcium and vitamin D (calcium 1000 mg daily and at least 400 IU vitamin D daily)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Additional diagnosed risk factors, if any."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Denosumab - Prolia®, Xgeva®, Jubbonti®(denosumab-bbdz), Wyost®(denosumab-bbdz), Denosumab-dssb (Ospomyv™, Xbryk™,), Denosumab-bnht(Bomyntra®, Conexxence®), Denosumab-bmwo (stoboclo®, osenvelt®), Denosumab-nxxp (Bildyos®, Bilprevda®)"
+     ],
+     [
+      "+",
+      ", Denosumab -mobz (Oziltus ®), Denosumab-desu(Osvyrti®/Jubereq®), Denosumab-qbde(Enoby®/Xtrenbo®), Denosumab-mobz (Boncresa® )"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation should include, but is not limited to:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS Code Q5159 should be used to report denosumab-dssb (Ospomyv, Xbryk) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- HCPCS Code "
+     ],
+     [
+      "-",
+      "J3590 "
+     ],
+     [
+      "+",
+      "Q5162 "
+     ],
+     [
+      " ",
+      "should be used to report denosumab-nxxp (Bildyos, Bilprevda) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS Code Q5165 should be used to report denosumab-mobz (Oziltus) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS Code Q5166 should be used to report denosumab-desu (Osvyrti/Jubereq) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS Code Q5167 should be used to report denosumab- qbde (Enoby/Xtrnbo) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS Code Q5171 should be used to report denosumab-mobz (Boncresa) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Correct coding requires that a bone metastasis diagnosis (ICD-10-CM code C79.51) be present on the claim as the primary diagnosis and the original cancer or history of cancer be included as the secondary diagnosis."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Organon label for Bilprevda ® https://www.organon.com/product/usa/pi_circulars/b/bilprevda/bilprevda_pi.pdf/"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 01/01/2026, Denosumab-nxxp (Bildyos®, Bilprevda®) should be reported using HCPCS code J3590"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Xgeva® & Biosimilar Indications"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 Denosumab-mobz (Oziltus®) should be reported using Q5167"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 Denosumab-mobz (Junereq®) should be reported using Q5166"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 Denosumab-mobz (Xtrenbo®) should be reported using Q5165"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 ,Denosumab-nxxp ( Bilprevda®) should be reported using HCPCS code Q5162"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 01/01/2026 Demosumab-dssb (Xbryk) should be reported using HCPCS code Q5159"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "01/01/2026, Denosumab-nxxp ( Bilprevda®) should be reported using HCPCS code J3590"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 10/1/2025, Demosumab-bmwo (Osenvelt®) should be reported using HCPCS code Q5157"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Treatment of osteoporosis at high risk for fracture"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 Denosumab-mobz (Osvyrti®) should be reported using Q5165"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 Denosumab-mobz (Enoby®) should be reported using Q5167"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 Denosumab-mobz (Boncresa®) should be reported using Q5171"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 07/01/2026 ,Denosumab-nxxp ( Bildyos®) should be reported using HCPCS code Q5162"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 01/01/2026, Demosumab-bnht (Conexxence) should be reported using HCPCS code Q5158"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 01/01/2026, Denosumab-nxxp (Bildyos®) should be reported using HCPCS code J3590"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 10/1/2025, Demosumab-bmwo (Stoboclo) should be reported using HCPCS code Q5157"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 18
+ },
+ {
+  "id": "A52399",
+  "version": 71,
+  "kind": "updated",
+  "note": [
+   "The ICD-10 code Z92.29 was added to \"ICD-10 Codes that Support Medical Necessity” Group 2 effective for services rendered on or after March 1, 2026."
+  ],
+  "previous": 68,
+  "covered_added": [
+   [
+    "Z92.29",
+    "Personal history of other drug therapy"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52399",
+  "version": 68,
+  "kind": "updated",
+  "note": [
+   "Article has been reformatted and reorganized into two categories based on covered indications aligned with LCD L33394: (1) Prolia-type indications for osteoporosis and treatment-related bone loss -which includes diagnosis codes from the previous Group 2-11 and (2) Xgeva-type indications for cancer-related bone disease and skeletal complications—which includes ICD-10 Diagnosis codes from Group 1 & 11.",
+   "The associated diagnosis codes have been recategorized accordingly.",
+   "The following ICD-10-CM diagnosis codes have been removed from Group 2: M81.6, M85.80, M85.831, M85.832, M85.851, M85.852, M85.88, M85.89, M85.9, M89.9, N18.30, N18.31, N18.32, N18.4, and N18.5 because they do not directly represent osteoporosis at high risk of fracture.",
+   "This change is effective for services rendered on or after March 1, 2026.",
+   "Added Denosumab-nxxp (Bilprevda®) should be reported using HCPCS code J3590- Group 1 “ICD-10 Codes that Support Medical Necessity Paragraph effective 01/01/2026",
+   "Added Denosumab-nxxp (Bildyos®) should be reported using HCPCS code J3590- Group 2 “ICD-10 Codes that Support Medical Necessity Paragraph effective 01/01/2026"
+  ],
+  "previous": 65,
+  "covered_added": [],
+  "covered_removed": [
+   [
+    "M81.6",
+    "Localized osteoporosis [Lequesne]"
+   ],
+   [
+    "M85.80",
+    "Other specified disorders of bone density and structure, unspecified site"
+   ],
+   [
+    "M85.831",
+    "Other specified disorders of bone density and structure, right forearm"
+   ],
+   [
+    "M85.832",
+    "Other specified disorders of bone density and structure, left forearm"
+   ],
+   [
+    "M85.851",
+    "Other specified disorders of bone density and structure, right thigh"
+   ],
+   [
+    "M85.852",
+    "Other specified disorders of bone density and structure, left thigh"
+   ],
+   [
+    "M85.88",
+    "Other specified disorders of bone density and structure, other site"
+   ],
+   [
+    "M85.89",
+    "Other specified disorders of bone density and structure, multiple sites"
+   ],
+   [
+    "M85.9",
+    "Disorder of bone density and structure, unspecified"
+   ],
+   [
+    "M89.9",
+    "Disorder of bone, unspecified"
+   ],
+   [
+    "N18.30",
+    "Chronic kidney disease, stage 3 unspecified"
+   ],
+   [
+    "N18.31",
+    "Chronic kidney disease, stage 3a"
+   ],
+   [
+    "N18.32",
+    "Chronic kidney disease, stage 3b"
+   ],
+   [
+    "N18.4",
+    "Chronic kidney disease, stage 4 (severe)"
+   ],
+   [
+    "N18.5",
+    "Chronic kidney disease, stage 5"
+   ],
+   [
+    "Z92.29",
+    "Personal history of other drug therapy"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 261,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J3590",
+    "UNCLASSIFIED BIOLOGICS"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Requirements specific to each formulation are as follows:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Denosumab (Prolia®,Xgeva®), Denosumab-bbdz (Jubbonti®, Wyost®), Denosumab-dssb (Ospomyv™, Xbryk™,), Denosumab-bnht(Bomyntra®, Conexxence®), Denosumab-bmwo (stoboclo®, osenvelt®"
+     ],
+     [
+      "+",
+      ", Denosumab-nxxp (Bildyos®, Bilprevda®"
+     ],
+     [
+      " ",
+      ")"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Patient adequately supplemented with calcium and vitamin D (calcium 1000 mg daily and at least 400 IU vitamin D daily)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Additional diagnosed risk factors, if any."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Denosumab - Prolia®, Xgeva®, Jubbonti®(denosumab-bbdz), Wyost®(denosumab-bbdz), Denosumab-dssb (Ospomyv™, Xbryk™,), Denosumab-bnht(Bomyntra®, Conexxence®), Denosumab-bmwo (stoboclo®, osenvelt®)"
+     ],
+     [
+      "+",
+      ", Denosumab-nxxp (Bildyos®, Bilprevda®)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation should include, but is not limited to:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- HCPCS Code Q5159 should be used to report denosumab-dssb (Ospomyv, Xbryk) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS Code J3590 should be used to report denosumab-nxxp (Bildyos, Bilprevda) for claims submitted to the Part A and Part B MAC."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Correct coding requires that a bone metastasis diagnosis (ICD-10-CM code C79.51) be present on the claim as the primary diagnosis and the original cancer or history of cancer be included as the secondary diagnosis."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Prolia Web site. http://www.proliahcp.com/. Accessed 10/01/2010."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "FDA label for Bildyos® https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761444s000lbl.pdf"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Organon label for Bilprevda ® https://www.organon.com/product/usa/pi_circulars/b/bilprevda/bilprevda_pi.pdf/"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective "
+     ],
+     [
+      "-",
+      "10"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "1"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "2025"
+     ],
+     [
+      "+",
+      "2026"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "Demosumab-bmwo "
+     ],
+     [
+      "+",
+      "Denosumab-nxxp "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Stoboclo"
+     ],
+     [
+      "+",
+      "Bildyos"
+     ],
+     [
+      " ",
+      "®"
+     ],
+     [
+      "-",
+      "/Osenvelt"
+     ],
+     [
+      "+",
+      ", Bilprevda"
+     ],
+     [
+      " ",
+      "®) should be reported using HCPCS code "
+     ],
+     [
+      "-",
+      "Q5157"
+     ],
+     [
+      "+",
+      "J3590"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Xgeva® & Biosimilar Indications"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective "
+     ],
+     [
+      "-",
+      "10"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "1"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "2025, Demosumab-bnht "
+     ],
+     [
+      "+",
+      "2026 Demosumab-dssb "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Bomyntra/Conexxence"
+     ],
+     [
+      "+",
+      "Xbryk"
+     ],
+     [
+      " ",
+      ") should be reported using HCPCS code "
+     ],
+     [
+      "-",
+      "Q5158"
+     ],
+     [
+      "+",
+      "Q5159"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Effective 10"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "1"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "2025"
+     ],
+     [
+      "+",
+      "2026"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "Denosumab "
+     ],
+     [
+      "+",
+      "Denosumab-nxxp "
+     ],
+     [
+      " ",
+      "( "
+     ],
+     [
+      "-",
+      "Prolia®, Xgeva"
+     ],
+     [
+      "+",
+      "Bilprevda"
+     ],
+     [
+      " ",
+      "®) should be reported using HCPCS "
+     ],
+     [
+      "-",
+      "J0897"
+     ],
+     [
+      "+",
+      "code J3590"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective 10/1/2025, "
+     ],
+     [
+      "-",
+      "Denosumab-bbdz "
+     ],
+     [
+      "+",
+      "Demosumab-bmwo "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Jubbonti®, Wyost"
+     ],
+     [
+      "+",
+      "Osenvelt"
+     ],
+     [
+      " ",
+      "®) should be reported using HCPCS "
+     ],
+     [
+      "-",
+      "Q5136"
+     ],
+     [
+      "+",
+      "code Q5157"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 10/1/2025, Demosumab-bnht (Bomyntra) should be reported using HCPCS code Q5158"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 10/1/2025, Denosumab (Xgeva®) should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 10/1/2025, Denosumab-bbdz (Wyost®) should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For the treatment of patients with bone metastases from solid tumors."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective for dates of service on or after 01/04/2018, the FDA has approved denosumab (Xgeva®) for the treatment of skeletal-related events in patients with multiple myeloma."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For the treatment of adults and skeletally mature adolescents with giant cell tumor of bone that is unresectable or where surgical resection is likely to result in severe morbidity."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ICD-10-CM code E83.52 should be used to report management of hypercalcemia of malignancy."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Prolia® & biosimilars indications"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Treatment of osteoporosis at high risk for fracture"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective "
+     ],
+     [
+      "-",
+      "10"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "1"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "2025"
+     ],
+     [
+      "+",
+      "2026"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "Demosumab-bmwo "
+     ],
+     [
+      "+",
+      "Demosumab-bnht "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Stoboclo/ Osenvelt"
+     ],
+     [
+      "+",
+      "Conexxence"
+     ],
+     [
+      " ",
+      ") should be reported using HCPCS code "
+     ],
+     [
+      "-",
+      "Q5157"
+     ],
+     [
+      "+",
+      "Q5158"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective "
+     ],
+     [
+      "-",
+      "10"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "1"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "2025"
+     ],
+     [
+      "+",
+      "2026"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "Demosumab-dssb "
+     ],
+     [
+      "+",
+      "Denosumab-nxxp "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Ospomyv, Xbryk"
+     ],
+     [
+      "+",
+      "Bildyos®"
+     ],
+     [
+      " ",
+      ") should be reported using HCPCS code "
+     ],
+     [
+      "-",
+      "Q5159"
+     ],
+     [
+      "+",
+      "J3590"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective 10/1/2025, "
+     ],
+     [
+      "-",
+      "Denosumab "
+     ],
+     [
+      "+",
+      "Demosumab-bmwo "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Prolia®, Xgeva®"
+     ],
+     [
+      "+",
+      "Stoboclo"
+     ],
+     [
+      " ",
+      ") should be reported using HCPCS "
+     ],
+     [
+      "-",
+      "J0897"
+     ],
+     [
+      "+",
+      "code Q5157"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective 10/1/2025, "
+     ],
+     [
+      "-",
+      "Denosumab-bbdz "
+     ],
+     [
+      "+",
+      "Demosumab-dssb "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "Jubbonti®, Wyost®"
+     ],
+     [
+      "+",
+      "Ospomyv"
+     ],
+     [
+      " ",
+      ") should be reported using HCPCS "
+     ],
+     [
+      "-",
+      "Q5136"
+     ],
+     [
+      "+",
+      "code Q5159"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For beneficiaries who have failed or are intolerant to other available osteoporosis therapy, at least one ICD-10-CM code from Group 3 and Group 4 must be billed."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Codes indicating a diagnosis of osteoporosis"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective 10/1/2025, Denosumab (Prolia®"
+     ],
+     [
+      "-",
+      ", Xgeva®"
+     ],
+     [
+      " ",
+      ") should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective 10/1/2025, Denosumab-bbdz (Jubbonti®"
+     ],
+     [
+      "-",
+      ", Wyost®"
+     ],
+     [
+      " ",
+      ") should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For Intolerance to other available osteoporosis therapy"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab (Prolia®, Xgeva®) should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab-bbdz (Jubbonti®, Wyost®) should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "As a treatment to increase bone mass in men at high risk for fracture receiving androgen deprivation therapy for nonmetastatic prostate cancer."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "An ICD-10-CM code from Group 5, Group 6 and Group 7 must be reported."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Demosumab-bmwo (Stoboclo/ Osenvelt) should be reported using HCPCS code Q5157"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Demosumab-dssb (Ospomyv, Xbryk) should be reported using HCPCS code Q5159"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab (Prolia®, Xgeva®) should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab-bbdz (Jubbonti®, Wyost®) should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab (Prolia®, Xgeva®) should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab-bbdz (Jubbonti®, Wyost®) should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab (Prolia®, Xgeva®) should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab-bbdz (Jubbonti®, Wyost®) should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Demosumab-bmwo (Stoboclo/ Osenvelt) should be reported using HCPCS code Q5157"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Demosumab-dssb (Ospomyv, Xbryk) should be reported using HCPCS code Q5159"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab (Prolia®, Xgeva®) should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab-bbdz (Jubbonti®, Wyost®) should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "As a treatment to increase bone mass in women at high risk for fracture receiving adjuvant aromatase inhibitor therapy for breast cancer."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "An ICD-10-CM code from Group 8, Group 9 and Group 10 must be reported."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab (Prolia®, Xgeva®) should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab-bbdz (Jubbonti®, Wyost®) should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab (Prolia®, Xgeva®) should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab-bbdz (Jubbonti®, Wyost®) should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Demosumab-bnht (Bomyntra/Conexxence) should be reported using HCPCS code Q5158"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab (Prolia®, Xgeva®) should be reported using HCPCS J0897"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 10/1/2025, Denosumab-bbdz (Jubbonti®, Wyost®) should be reported using HCPCS Q5136"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For the treatment of adults and skeletally mature adolescents with giant cell tumor of bone that is unresectable or where surgical resection is likely to result in severe morbidity."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 50
+ }
+]

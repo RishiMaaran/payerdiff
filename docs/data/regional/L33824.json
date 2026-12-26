@@ -1,0 +1,58 @@
+[
+ {
+  "id": "L33824",
+  "version": 60,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "HCPCS CODES:",
+   "Added: J7524, J7529, J7530, and J7531 to Group 1 Codes",
+   "Removed: J7514, J7517, and J7528 from Group 1 Codes",
+   "10/01/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations"
+  ],
+  "previous": 56,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J7524",
+    "MYCOPHENOLATE MOFETIL, ORAL, 5 MG"
+   ],
+   [
+    "J7529",
+    "MYCOPHENOLATE MOFETIL, FOR SUSPENSION, ORAL, 5 MG"
+   ],
+   [
+    "J7530",
+    "MYCOPHENOLATE MOFETIL (MYHIBBIN), ORAL SUSPENSION, 5 MG"
+   ],
+   [
+    "J7531",
+    "PREDNISOLONE SODIUM PHOSPHATE, ORALLY DISINTEGRATING TABLET, 1 MG"
+   ]
+  ],
+  "billing_removed": [
+   [
+    "J7514",
+    "MYCOPHENOLATE MOFETIL (MYHIBBIN), ORAL SUSPENSION, 100 MG"
+   ],
+   [
+    "J7517",
+    "MYCOPHENOLATE MOFETIL, ORAL, 250 MG"
+   ],
+   [
+    "J7528",
+    "MYCOPHENOLATE MOFETIL, FOR SUSPENSION, ORAL, 100 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,173 @@
+[
+ {
+  "id": "A58116",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "Effective for dates of service on and after 09/10/2026.",
+   "Language discussing 90, 180, and 360-day sensors was removed from the coding guidance section in response to a national workgroup collaborative decision and pursuit of multi-MAC uniform policies."
+  ],
+  "previous": 29,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coding Guidance"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Implantation of an implantable continuous glucose monitor (I-CGM) that meets the appropriate criteria as mentioned in LCD L38623 Implantable Continuous Glucose Monitors (I-CGM) is reported "
+     ],
+     [
+      "-",
+      "for either the 90,180, or 365-day implantable glucose sensors."
+     ],
+     [
+      "+",
+      "as follows:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Implantation of "
+     ],
+     [
+      "-",
+      "a 90,180, or 365-day "
+     ],
+     [
+      "+",
+      "an "
+     ],
+     [
+      " ",
+      "implantable glucose sensor is reported with:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT®/HCPCS code [code] - Creation of subcutaneous pocket with insertion of implantable interstitial glucose sensor, including system activation and patient training"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Removal of "
+     ],
+     [
+      "-",
+      "a 90, 180, or 365-day "
+     ],
+     [
+      "+",
+      "an "
+     ],
+     [
+      " ",
+      "implantable glucose sensor is reported with:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT®/HCPCS code [code] - Removal of implantable interstitial glucose sensor from subcutaneous pocket via incision"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Removal of "
+     ],
+     [
+      "-",
+      "a 90, 180, or 365-day "
+     ],
+     [
+      "+",
+      "an "
+     ],
+     [
+      " ",
+      "implantable glucose sensor with immediate insertion of a new implantable sensor is reported with:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT®/HCPCS code [code] - Removal of implantable interstitial glucose sensor with creation of subcutaneous pocket at different anatomic site and insertion of new implantable sensor, including system activation"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A58116",
+  "version": 29,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 28,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

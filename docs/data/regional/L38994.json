@@ -1,0 +1,157 @@
+[
+ {
+  "id": "L38994",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Under Bibliography broken hyperlink was fixed on source #31."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L38994",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Under Coverage Indications, Limitations and/or Medical Necessity under Covered Indications revised #6 to read “Repeat ESI when the first injection directly and significantly provided improvement of the condition being treated may be considered medically reasonable and necessary when the medical record documents a minimum of consistent 50% improvement in pain for at least 3 months or at least 50% consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the same scale.” Under *Note: revised “and/or” to “or.”"
+  ],
+  "previous": 14,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    31
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- It is medically reasonable and necessary to perform TFESIs bilaterally only when clinically indicated."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Repeat ESI when the first injection directly and significantly provided improvement of the condition being treated may be considered medically reasonable and necessary when the medical record documents "
+     ],
+     [
+      "-",
+      "at least "
+     ],
+     [
+      "+",
+      "a minimum of consistent "
+     ],
+     [
+      " ",
+      "50% "
+     ],
+     [
+      "-",
+      "of sustained "
+     ],
+     [
+      " ",
+      "improvement in pain "
+     ],
+     [
+      "-",
+      "relief and/or improvement in function measured from baseline using SAME scale* "
+     ],
+     [
+      " ",
+      "for at least 3 months "
+     ],
+     [
+      "+",
+      "or at least 50% consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the same scale"
+     ],
+     [
+      " ",
+      ".7,8 If a patient fails to respond well to the initial ESI, a repeat ESI after 14 days can be performed, using a different approach, level and/or medication if appropriate, with the rationale and medical necessity for the second ESI documented in the medical record."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- An initial injection of contrast is required to confirm epidural placement, unless the patient has a contraindication to contrast."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Patients should be part of an active rehabilitation program, home exercise program or functional restoration program.10,12"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*Note: The scales used to measure pain "
+     ],
+     [
+      "-",
+      "and/"
+     ],
+     [
+      " ",
+      "or disability must be documented in the medical record."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Acceptable scales include but are not limited to: verbal rating scales, Numerical Rating Scale (NRS) and Visual Analog Scale (VAS) for pain assessment, and Pain Disability Assessment Scale (PDAS), Oswestry Disability Index (ODI), Oswestry Low Back Pain Disability Questionnaire (ODQ), Quebec Back Pain Disability Scale (QBPDS), Roland Morris Pain Scale, Back Pain Functional Scale (BPFS), and the Patient-Reported Outcomes Measurement Information System (PROMIS) profile domains to assess function."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    72
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

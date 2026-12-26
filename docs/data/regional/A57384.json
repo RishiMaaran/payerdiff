@@ -1,0 +1,240 @@
+[
+ {
+  "id": "A57384",
+  "version": 53,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes deleted [code] and the description was revised for [code].",
+   "This revision is due to the 2026 Q3 CPT/HCPCS Code Update and is effective 7/1/2026.",
+   "Under Article Text subheading Billing Instructions added “Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry.\" This revision is effective 7/1/2026.",
+   "Under Article Text revised Table 1 to delete the IFNL3 row.",
+   "This revision is due to CPIC guideline retirement and is effective 5/13/2026."
+  ],
+  "previous": 50,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    34
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The identification of the proper recommended billing code is established as part of the test application process."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Gene/CPT coding/Drug information"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    262
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CPIC/FDA"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "IFNL3"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "peginterferon alfa - 2a, peginterferon alfa - 2b"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Pegasys, Pegasys ProClick, PegIntron, Sylatron"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Antiviral, HCV"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "CPIC"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NAT2"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    299
+   ]
+  ],
+  "lines_changed": 7
+ },
+ {
+  "id": "A57384",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/05/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number."
+  ],
+  "previous": 49,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57384",
+  "version": 49,
+  "kind": "updated",
+  "note": [
+   "Under Article Text revised Table 2 APOE row to add donanemab.",
+   "This revision is due to FDA guidelines and is effective 7/2/2024."
+  ],
+  "previous": 47,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    387
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "APOE"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "[code] lecanemab"
+     ],
+     [
+      "+",
+      ", donanemab "
+     ],
+     [
+      " ",
+      "Leqembi"
+     ],
+     [
+      "+",
+      ", Kisunla "
+     ],
+     [
+      " ",
+      "Alzheimer’s Disease FDA"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CACNA1S [code] desflurane, enflurane, halothane, isoflurane, methoxyflurane, sevoflurane, succinylcholine Suprane, Ethrane, Fluothane, Forane, Penthrox, Ultane, Anectine, Quelicin Volatile anesthetic"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    215
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

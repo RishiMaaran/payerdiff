@@ -1,0 +1,31 @@
+[
+ {
+  "id": "L40330",
+  "version": 8,
+  "kind": "updated",
+  "note": [
+   "Corrected broken link in the Bibliography #40 reference."
+  ],
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L40330",
+  "version": 6,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

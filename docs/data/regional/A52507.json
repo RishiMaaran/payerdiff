@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "A52507",
+  "version": 164,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "CODING GUIDELINES:",
+   "Revised: “An ambulatory infusion pump (E0781) is an electrical or battery-operated device, which is used to deliver solutions containing a parenteral drug under pressure at a regulated flow rate.",
+   "It is small, portable, and designed to be carried by the beneficiary.” to “An ambulatory infusion pump coded E0781 is an electrical or battery-operated device, which is used to deliver solutions containing a parenteral drug under pressure at a regulated flow rate.",
+   "It is small, portable, and designed to be worn or carried by the beneficiary.”",
+   "Revised: “A reusable mechanical infusion pump (E0779) is a device used to deliver solutions containing parenteral drugs under pressure at a constant flow rate determined by the tubing with which it is used.” to “A reusable mechanical infusion pump coded E0779 is a device used to deliver solutions containing parenteral drugs under pressure at a constant flow rate determined by the tubing with which it is used.”",
+   "Revised: “An ambulatory infusion pump (E0788) is an electrical or battery-operated device, approved by the FDA to be used with a specific drug (i.e., FDA-approved as a device-drug combination).",
+   "It is used to deliver solutions containing a parenteral drug under pressure at a regulated flow rate.",
+   "It is designed to be worn or carried by the beneficiary.” to “An ambulatory infusion pump coded E0788 is an electrical or battery-operated device, approved by the FDA to be used with a specific drug (i.e., FDA-approved as a device-drug combination).",
+   "It is used to deliver solutions containing a parenteral drug under pressure at a regulated flow rate.",
+   "It is small, portable, and designed to be worn or carried by the beneficiary.”",
+   "Added: “infusion sets” to items included in code A4222, as clarification",
+   "Revised: “Claims for codes A4221, A4222 and K0552 must only be used with a non-insulin external infusion pump (E0779, E0780, E0781, E0791 or K0455).” to “Codes A4221 and A4222 must only be used with a non-insulin external infusion pump coded E0779, E0780, E0781, E0791 or K0455.” and to “Code K0552 must only be used with a non-insulin external infusion pump coded E0779, E0780, E0781, E0788, E0791, or K0455.”",
+   "Revised: “Claims with dates of service on or after January 01, 2017 for codes A4221, A4222 and K0552 used with an external infusion pump HCPCS code E0784 are incorrectly coded.” to “Claims with dates of service on or after January 01, 2017 for codes A4221 and A4222 used with an external infusion pump coded E0784 are incorrectly coded.” and to “Claims with dates of service on or after January 01, 2017 for code K0552 used with an external infusion pump coded E0784 are incorrectly coded.”",
+   "Revised: “Code A4228 includes all necessary supplies to maintain a specific device-drug combination, per week.",
+   "This includes, but is not limited to, cassettes, syringe reservoirs or bags, diluting solutions, infusion sets, tubing and other administration supplies, port cap changes, compounding charges, and preparation charges.” to “Code A4228 includes supplies to maintain a specific device-drug combination, per week.",
+   "This includes the cassette or bag, diluting solutions, infusion sets, tubing and other administration supplies, port cap changes, compounding charges, and preparation charges.",
+   "This code is not used for a syringe-type reservoir.”",
+   "Added: “Code A4228 must only be used with a non-insulin external infusion pump coded E0788”",
+   "Revised: “Code K0552 describes a syringe-type reservoir that is used with the K0455, E0779, E0780, E0781 or E0791 when used to administer a drug utilizing a syringe-type reservoir.” to “Code K0552 describes a syringe-type reservoir that is used with the pump to administer a drug utilizing a syringe-type reservoir.”",
+   "Revised: “Code A4232 is invalid for submission to Medicare and should not be used for this purpose.” to “Code A4232 is invalid for submission to Medicare and must not be used for this purpose.,” as clarification",
+   "Added: “insulin” to items included in code A4224, as clarification",
+   "Revised: “Claims for codes A4224 and A4225 must only be used with insulin infusion pumps (E0784).” to “Codes A4224 and A4225 must only be used with an external insulin infusion pump (E0784).”",
+   "Revised: The table that describes HCPCS supply codes that are used with different types of external infusion pumps, by revising the information in the Associated Codes column within the row that contains E0788 in the Pump HCPCS Code column.",
+   "The information in the Associated Codes column within the row was revised from “A4228” to “A4228***, K0522***”",
+   "Revised: The table that describes HCPCS supply codes that are used with different types of external infusion pumps, by revising the information in the Non-Associated Codes column within the row that contains E0788 in the Pump HCPCS Code column.",
+   "The information in the Non-Associated Codes column within the row was revised from “A4221, A4222, A4224, A4225, K0552” to “A4221, A4222, A4224, A4225”",
+   "Revised: “*For E0779, E0780, E0781, E0791 and K0455 pumps, either A4222 and/or K0552 may be billed.",
+   "Claims for K0552 (SUPPLIES FOR EXTERNAL NON-INSULIN DRUG INFUSION PUMP, SYRINGE TYPE CARTRIDGE, STERILE, EACH) are not separately payable if an infusion drug is pre-packaged and supplied in a syringe type cartridge.” to “*For E0779, E0780, E0781, E0791 and K0455 pumps, HCPCS code(s) A4222 and/or K0552 may be billed.",
+   "Claims for K0552 are not separately payable if an infusion drug is pre-packaged and supplied in a syringe type cartridge.”",
+   "Revised: “**For E0784 pumps, either A4238 or A4239 may be billed if used in conjunction with an integrated adjunctive or non-adjunctive CGM, respectively.” to “**For an E0784 pump, either A4238 or A4239 may be billed if used in conjunction with an integrated adjunctive or non-adjunctive CGM, respectively.”",
+   "Added: “***For an E0788 pump, HCPCS code(s) A4228 and/or K0552 may be billed.",
+   "Claims for K0552 are not separately payable if an infusion drug is pre-packaged and supplied in a syringe type cartridge.”",
+   "Revised: “Do not use code J9999 - this code is not valid for claims billed to the DME MAC.” to “Do not use code J9999.,” as clarification",
+   "11/12/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 160,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    112
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CODING GUIDELINES"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "An ambulatory infusion pump "
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      "coded "
+     ],
+     [
+      " ",
+      "E0781 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "is an electrical or battery-operated device, which is used to deliver solutions containing a parenteral drug under pressure at a regulated flow rate."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "It is small, portable, and designed to be "
+     ],
+     [
+      "+",
+      "worn or "
+     ],
+     [
+      " ",
+      "carried by the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A stationary infusion pump (E0791) is an electrical device, which serves the same purpose as an ambulatory pump but is larger and typically mounted on a pole."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "An infusion controller (E1399) is an electrical device, which regulates the flow of parenteral solutions under gravity pressure."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A reusable mechanical infusion pump "
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      "coded "
+     ],
+     [
+      " ",
+      "E0779 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "is a device used to deliver solutions containing parenteral drugs under pressure at a constant flow rate determined by the tubing with which it is used."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is small, portable, and designed to be carried by the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code E0780 describes a mechanical infusion pump which is similar to an E0779 pump, but which is only capable of a single infusion cycle of less than 8 hours."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "An ambulatory infusion pump "
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      "coded "
+     ],
+     [
+      " ",
+      "E0788 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "is an electrical or battery-operated device, approved by the FDA to be used with a specific drug (i.e., FDA-approved as a device-drug combination)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is used to deliver solutions containing a parenteral drug under pressure at a regulated flow rate."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "It is "
+     ],
+     [
+      "+",
+      "small, portable and "
+     ],
+     [
+      " ",
+      "designed to be worn or carried by the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code K0455 describes an ambulatory electrical infusion pump, which is used for the administration of epoprostenol (J1325) and treprostinil (J3285)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The catheter site may be a peripheral intravenous line, a subcutaneous infusion catheter, a peripherally inserted central catheter (PICC), a centrally inserted intravenous line with either an external or a subcutaneous port, or an epidural catheter."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Code A4222 includes the cassette or bag, diluting solutions"
+     ],
+     [
+      "+",
+      ", infusion sets"
+     ],
+     [
+      " ",
+      ", tubing and other administration supplies, port cap changes, compounding charges, and preparation charges."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This code is not used for a syringe-type reservoir."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Codes A4221 and A4222 must only be used with a non-insulin external infusion pump coded E0779, E0780, E0781, E0791 or K0455."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims with dates of service on or after January 01, 2017 for codes A4221 and A4222 used with an external infusion pump coded E0784 are incorrectly coded."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Code A4228 includes "
+     ],
+     [
+      "-",
+      "all necessary "
+     ],
+     [
+      " ",
+      "supplies to maintain a specific device-drug combination, per week."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This includes "
+     ],
+     [
+      "-",
+      ", but is not limited to, cassettes, syringe reservoirs "
+     ],
+     [
+      "+",
+      "the cassette "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "-",
+      "bags"
+     ],
+     [
+      "+",
+      "bag"
+     ],
+     [
+      " ",
+      ", diluting solutions, infusion sets, tubing and other administration supplies, port cap changes, compounding charges, and preparation charges."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This code is not used for a syringe-type reservoir."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Code A4228 must only be used with a non-insulin external infusion pump coded E0788."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Code K0552 must only be used with a non-insulin external infusion pump coded E0779, E0780, E0781, E0788, E0791, or K0455."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Code K0552 describes a syringe-type reservoir that is used with the "
+     ],
+     [
+      "-",
+      "K0455, E0779, E0780, E0781 or E0791 when used "
+     ],
+     [
+      "+",
+      "pump "
+     ],
+     [
+      " ",
+      "to administer a drug utilizing a syringe-type reservoir."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The reservoir may be either glass or plastic and includes the needle or equivalent for drawing up or transferring the drug to the reservoir."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This code does not include the drug for use in the reservoir."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Code A4232 is invalid for submission to Medicare and "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "not be used for this purpose."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims for codes A4221, A4222 and K0552 must only be used with a non-insulin external infusion pump (E0779, E0780, E0781, E0791 or K0455)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Claims with dates of service on or after January 01, 2017 for "
+     ],
+     [
+      "-",
+      "codes A4221, A4222 and "
+     ],
+     [
+      "+",
+      "code "
+     ],
+     [
+      " ",
+      "K0552 used with an external infusion pump "
+     ],
+     [
+      "-",
+      "HCPCS code "
+     ],
+     [
+      "+",
+      "coded "
+     ],
+     [
+      " ",
+      "E0784 are incorrectly coded."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Code A4224 is all-inclusive and describes all necessary supplies (excluding the insulin reservoir – see code A4225) used with an external "
+     ],
+     [
+      "+",
+      "insulin "
+     ],
+     [
+      " ",
+      "infusion pump (E0784) for the administration of continuous subcutaneous insulin and includes, but is not limited to, all cannulas, needles, dressings and infusion supplies."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Separate billing for any item including an item using a specific HCPCS code, if one exists, will be denied as unbundling."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code A4225 describes a syringe-type reservoir that is used with the external insulin infusion pump (E0784)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Claims for codes "
+     ],
+     [
+      "+",
+      "Codes "
+     ],
+     [
+      " ",
+      "A4224 and A4225 must only be used with "
+     ],
+     [
+      "+",
+      "an external "
+     ],
+     [
+      " ",
+      "insulin infusion "
+     ],
+     [
+      "-",
+      "pumps "
+     ],
+     [
+      "+",
+      "pump "
+     ],
+     [
+      " ",
+      "(E0784)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims with dates of service on or after January 01, 2017 for codes A4224 and A4225 used with an external infusion pump other than code E0784 are incorrectly coded."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "E0784 A4224, A4225, A4238**, A4239** A4221, A4222, K0552"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "E0788 A4228"
+     ],
+     [
+      "+",
+      "***, K0552*** "
+     ],
+     [
+      " ",
+      "A4221, A4222, A4224, A4225"
+     ],
+     [
+      "-",
+      ", K0552"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "E0791 A4221, A4222*, K0552* A4224, A4225"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "K0455 A4221, A4222*, K0552* A4224, A4225"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*For E0779, E0780, E0781, E0791 and K0455 pumps, "
+     ],
+     [
+      "-",
+      "either "
+     ],
+     [
+      "+",
+      "HCPCS code(s) "
+     ],
+     [
+      " ",
+      "A4222 and/or K0552 may be billed."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Claims for K0552 "
+     ],
+     [
+      "-",
+      "(SUPPLIES FOR EXTERNAL NON-INSULIN DRUG INFUSION PUMP, SYRINGE TYPE CARTRIDGE, STERILE, EACH) "
+     ],
+     [
+      " ",
+      "are not separately payable if an infusion drug is pre-packaged and supplied in a syringe type cartridge."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "**For "
+     ],
+     [
+      "+",
+      "an "
+     ],
+     [
+      " ",
+      "E0784 "
+     ],
+     [
+      "-",
+      "pumps"
+     ],
+     [
+      "+",
+      "pump"
+     ],
+     [
+      " ",
+      ", either A4238 or A4239 may be billed if used in conjunction with an integrated adjunctive or non-adjunctive CGM, respectively."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "***For an E0788 pump, HCPCS code(s) A4228 and/or K0552 may be billed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims for K0552 are not separately payable if an infusion drug is pre-packaged and supplied in a syringe type cartridge."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Prior to January 1, 2023, insulin infusion pumps with integrated continuous glucose sensing capabilities must be coded using HCPCS codes E0784 (EXTERNAL AMBULATORY INFUSION PUMP, INSULIN) and K0554 (RECEIVER (MONITOR), DEDICATED, FOR USE WITH THERAPEUTIC GLUCOSE CONTINUOUS MONITOR SYSTEM)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If the drug does not have a distinct code, then use the unclassified drug code J7799."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Do not use code J9999."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Do not use code J9999 - this code is not valid for claims billed to the DME MAC."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "An infusion drug not administered using a durable infusion pump must be billed using the appropriate HCPCS code plus the GY modifier."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    59
+   ]
+  ],
+  "lines_changed": 27
+ },
+ {
+  "id": "A52507",
+  "version": 160,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "CODING GUIDELINES:",
+   "Added: “An ambulatory infusion pump (E0788) is an electrical or battery-operated device, approved by the FDA to be used with a specific drug (i.e., FDA-approved as a device-drug combination).",
+   "It is used to deliver solutions containing a parenteral drug under pressure at a regulated flow rate.",
+   "It is designed to be worn or carried by the beneficiary.”",
+   "Added: “Code A4228 includes all necessary supplies to maintain a specific device-drug combination, per week.",
+   "This includes, but is not limited to, cassettes, syringe reservoirs or bags, diluting solutions, infusion sets, tubing and other administration supplies, port cap changes, compounding charges, and preparation charges.”",
+   "Revised: The table that describes HCPCS supply codes that are used with different types of external infusion pumps, by adding a row that contains E0788 in the Pump HCPCS Code column, A4228 in the Associated Codes column, and A4221, A4222, A4224, A4225, and K0552 in the Non-Associated Codes column",
+   "Removed: J7799 billing information for foslevodopa/foscarbidopa injection for continuous subcutaneous infusion (effective for dates of service on or after October 17, 2024 through June 30, 2025) due to being past the timely filing limit for claims",
+   "Removed: E1399 and A9999 billing information for the VYAFUSER pump and related administration supplies, respectively (effective for dates of service before January 24, 2025) due to being past the timely filing limit for claims",
+   "Revised: “Claims for the VYAFUSER pump, used to administer foslevodopa/foscarbidopa continuous subcutaneous infusion, for dates of service on or after January 24, 2025 must be submitted using the HCPCS code E0781” to “Claims for the VYAFUSER pump, used to administer foslevodopa/foscarbidopa continuous subcutaneous infusion, for dates of service on or after January 24, 2025 through September 30, 2026 must be submitted using the HCPCS code E0781”",
+   "Added: Billing information for the VYAFUSER pump for dates of service on or after October 1, 2026",
+   "10/08/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 156,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    121
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code E0780 describes a mechanical infusion pump which is similar to an E0779 pump, but which is only capable of a single infusion cycle of less than 8 hours."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "An ambulatory infusion pump (E0788) is an electrical or battery-operated device, approved by the FDA to be used with a specific drug (i.e., FDA-approved as a device-drug combination)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "It is used to deliver solutions containing a parenteral drug under pressure at a regulated flow rate."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "It is designed to be worn or carried by the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code K0455 describes an ambulatory electrical infusion pump, which is used for the administration of epoprostenol (J1325) and treprostinil (J3285)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This code is not used for a syringe-type reservoir."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Code A4228 includes all necessary supplies to maintain a specific device-drug combination, per week."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This includes, but is not limited to, cassettes, syringe reservoirs or bags, diluting solutions, infusion sets, tubing and other administration supplies, port cap changes, compounding charges, and preparation charges."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code K0552 describes a syringe-type reservoir that is used with the K0455, E0779, E0780, E0781 or E0791 when used to administer a drug utilizing a syringe-type reservoir."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "E0784 A4224, A4225, A4238**, A4239** A4221, A4222, K0552"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "E0788 A4228 A4221, A4222, A4224, A4225, K0552"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "E0791 A4221, A4222*, K0552* A4224, A4225"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    28
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims to the DME MAC for the PEG-J will be rejected as wrong jurisdiction."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims for foslevodopa/foscarbidopa injection for continuous subcutaneous infusion with dates of service on or after October 17, 2024 through June 30, 2025 must be submitted using the DME miscellaneous HCPCS code J7799 (NOC DRUGS, OTHER THAN INHALATION DRUGS, ADMINISTERED THROUGH DME)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for foslevodopa/foscarbidopa injection for continuous subcutaneous infusion with dates of service on or after July 1, 2025 must be submitted using HCPCS code J7356 (INJECTION, FOSCARBIDOPA 0.25 MG/FOSLEVODOPA 5 MG)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Due to the DME MAC claim processing system allowing a maximum of 4 characters in line 24G (NOS), when billing over 9,999 units of service, suppliers must submit the total units of service split between multiple claim lines."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Claims for the VYAFUSER pump, used to administer foslevodopa/foscarbidopa continuous subcutaneous infusion, for dates of service "
+     ],
+     [
+      "-",
+      "prior to "
+     ],
+     [
+      "+",
+      "on or after "
+     ],
+     [
+      " ",
+      "January 24, 2025 "
+     ],
+     [
+      "+",
+      "through September 30, 2026 "
+     ],
+     [
+      " ",
+      "must be submitted using the HCPCS code "
+     ],
+     [
+      "-",
+      "E1399 "
+     ],
+     [
+      "+",
+      "E0781 "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "DURABLE MEDICAL "
+     ],
+     [
+      "+",
+      "AMBULATORY INFUSION PUMP, SINGLE OR MULTIPLE CHANNELS, ELECTRIC OR BATTERY OPERATED, WITH ADMINISTRATIVE "
+     ],
+     [
+      " ",
+      "EQUIPMENT, "
+     ],
+     [
+      "-",
+      "MISCELLANEOUS"
+     ],
+     [
+      "+",
+      "WORN BY PATIENT"
+     ],
+     [
+      " ",
+      ")."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Claims for the VYAFUSER pump, used to administer foslevodopa/foscarbidopa continuous subcutaneous infusion, for dates of service on or after "
+     ],
+     [
+      "-",
+      "January 24"
+     ],
+     [
+      "+",
+      "October 1"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "2025 "
+     ],
+     [
+      "+",
+      "2026 "
+     ],
+     [
+      " ",
+      "must be submitted using the HCPCS code "
+     ],
+     [
+      "-",
+      "E0781 "
+     ],
+     [
+      "+",
+      "E0788 "
+     ],
+     [
+      " ",
+      "(AMBULATORY INFUSION PUMP"
+     ],
+     [
+      "+",
+      ", SPECIFIC DEVICE-DRUG COMBINATION"
+     ],
+     [
+      " ",
+      ", SINGLE OR MULTIPLE CHANNELS, ELECTRIC OR BATTERY OPERATED, WITH ADMINISTRATIVE EQUIPMENT, WORN BY PATIENT)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One unit of service (UOS) of blinatumomab (J9039) equals one (1) microgram (mcg), and thus, 1 vial equals 35 UOS. Reconstituted blinatumomab must be prepared using the combination of vials that result in the least amount of wastage for the dosage amount being administered."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    39
+   ]
+  ],
+  "lines_changed": 9
+ },
+ {
+  "id": "A52507",
+  "version": 156,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/25/2026",
+   "MODIFIERS:",
+   "Removed: J1562 from JB modifier section",
+   "CODING GUIDELINES:",
+   "Removed: Past timely filing directions regarding billing for E0784, E1399 (for an adjunctive continuous glucose monitor or receiver), A4224, A4225, and A9999 (for supplies and accessories used in conjunction with an insulin pump, which also performs the functions of an adjunctive continuous glucose monitor or receiver)",
+   "Removed: Past timely filing directions regarding billing for levodopa-carbidopa",
+   "Clarification: Alternative infusion protocol information pertaining to beneficiaries using a 3-day infusion protocol and pertaining to beneficiaries using a 4-day infusion protocol is effective for dates of service on or after 12/17/2024 (FDA Approval Date)",
+   "Removed: Past timely filing directions regarding billing for the following: blinatumomab, HYQVIA, CUVITRU, Xembify, and Cutaquig",
+   "Added: Billing direction for gallium nitrate",
+   "Removed: J1562 from SCIg preparations column in the table",
+   "PROFESSIONAL SERVICES:",
+   "Removed: Past timely filing directions for G0068, G0069, and G0070",
+   "ICD-10-CM CODES THAT SUPPORT MEDICAL NECESSITY:",
+   "Revised: “For HCPCS code J1457” to “For gallium nitrate” in Group 2 Paragraph",
+   "Removed: J1562 from Group 3 Paragraph",
+   "02/05/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 151,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    47
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "JB MODIFIER"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For immune globulins (J1551, J1555, J1558, J1559, J1561 "
+     ],
+     [
+      "-",
+      ", J1562 "
+     ],
+     [
+      " ",
+      "and J1569) and associated infusion pump (E0779) claims where the route of administration is subcutaneous, a JB modifier must be added to each HCPCS code."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For immune globulin (J1551, J1558 and J1575) and associated infusion pump (E0781) claims where the route of administration is subcutaneous, a JB modifier must be added to each HCPCS code."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    104
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "On or after January 1, 2023, the related accessories/supplies for these integrated units must be coded using HCPCS codes A4224 (SUPPLIES FOR MAINTENANCE OF INSULIN INFUSION CATHETER, PER WEEK), A4225 (SUPPLIES FOR EXTERNAL INSULIN INFUSION PUMP, SYRINGE TYPE CARTRIDGE, STERILE, EACH), and A4239 (SUPPLY ALLOWANCE FOR NON-ADJUNCTIVE, NON-IMPLANTED CONTINUOUS GLUCOSE MONITOR (CGM), INCLUDES ALL SUPPLIES AND ACCESSORIES, 1 MONTH SUPPLY = 1 UNIT OF SERVICE)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For claims with dates of service on or before March 31, 2022, insulin infusion pumps with integrated adjunctive continuous glucose monitor receiver functionality must be coded using HCPCS codes E0784 (EXTERNAL AMBULATORY INFUSION PUMP, INSULIN) and E1399 (DURABLE MEDICAL EQUIPMENT, MISCELLANEOUS) for an adjunctive continuous glucose monitor or receiver."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Suppliers must bill as a rental (RR) both E0784 and E1399 to describe the rental of an insulin pump with integrated adjunctive CGM receiver functionality."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When submitting a claim for E1399, suppliers must enter “adjunctive” in loop 2300 (claim note) and/or 2400 (line note), segment NTE02 (NTE01=ADD) of the ANSI X12N, version 5010A1 professional electronic claim format or in Item 19 of the paper claim form, so that the items can be identified as adjunctive CGM devices when processing the claim."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The related accessories/supplies for these integrated units must be coded using HCPCS codes A4224 (SUPPLIES FOR MAINTENANCE OF INSULIN INFUSION CATHETER, PER WEEK), A4225 (SUPPLIES FOR EXTERNAL INSULIN INFUSION PUMP, SYRINGE TYPE CARTRIDGE, STERILE, EACH), and A9999 (MISCELLANEOUS DME SUPPLY OR ACCESSORY, NOT OTHERWISE SPECIFIED) for supplies and accessories used in conjunction with an insulin pump, which also performs the functions of an adjunctive continuous glucose monitor or receiver."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Suppliers may bill 1 UOS per thirty (30) days."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Code A9999 is all-inclusive; when used to bill for adjunctive CGM supplies and accessories it includes, but is not limited to, the CGM sensor, CGM transmitter and insertion devices."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When submitting a claim for A9999, suppliers must enter “adjunctive” in loop 2300 (claim note) and/or 2400 (line note), segment NTE02 (NTE01=ADD) of the ANSI X12N, version 5010A1 professional electronic claim format or in Item 19 of the paper claim form, so that the items can be identified as adjunctive CGM supplies and accessories when processing the claim."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For claims with dates of service on or after April 1, 2022, insulin infusion pumps with integrated adjunctive continuous glucose monitor receiver functionality must be coded using HCPCS codes E0784 (EXTERNAL AMBULATORY INFUSION PUMP, INSULIN) and E2102 (ADJUNCTIVE, NON-IMPLANTED CONTINUOUS GLUCOSE MONITOR OR RECEIVER)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One unit of service contains 2000 mg levodopa and 500 mg carbidopa in 100 mL of enteral suspension."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims for levodopa-carbidopa enteral suspension for dates of service on or after January 09, 2015 through December 31, 2015, must be submitted using the DME miscellaneous code J7799 (NOC DRUGS, OTHER THAN INHALATION DRUGS, ADMINISTERED THROUGH DME)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for levodopa-carbidopa enteral suspension for dates of service on or after January 01, 2016 must be submitted using the HCPCS code J7340 (CARBIDOPA 5 MG/LEVODOPA 20 MG ENTERAL SUSPENSION, 100 ML)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- For beneficiaries utilizing a 7-day infusion protocol, six (6) vials (210 UOS) should be used to reconstitute one bag, containing 210 mcg (210 UOS) of blinatumomab, which is infused over 7 days."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims for blinatumomab for dates of service on or after December 03, 2014 through December 31, 2015, must be submitted using the DME miscellaneous code J7799 (NOC DRUGS, OTHER THAN INHALATION DRUGS, ADMINISTERED THROUGH DME)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for blinatumomab for dates of service on or after January 01, 2016, must be submitted using the HCPCS code J9039 (INJECTION, BLINATUMOMAB, 1 MICROGRAM)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HYQVIA is administered subcutaneously through an E0781 pump that is pre-programmed, and the E0781 pump must be delivered to the Medicare beneficiary in a “locked mode” (i.e., the patient is unable to self-adjust the infusion rate)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims for HYQVIA for dates of service on or after September 12, 2015 through December 31, 2015, must be submitted using the DME miscellaneous code J7799 (NOC DRUGS, OTHER THAN INHALATION DRUGS, ADMINISTERED THROUGH DME)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for HYQVIA for dates of service on or after January 01, 2016 must be submitted using the HCPCS code J1575 (INJECTION, IMMUNE GLOBULIN/HYALURONIDASE, (HYQVIA), 100 MG IMMUNEGLOBULIN)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When Q9977 or J7999 is billed for a compounded drug, the claim must be accompanied by the standard written order information, and a clear statement of the amount dispensed."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims for CUVITRU for dates of service on or before December 31, 2017 must be submitted using the HCPCS code J7799 (NOC DRUGS, OTHER THAN INHALATION DRUGS, ADMINISTERED THROUGH DME)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "One UOS equals one hundred (100) milligrams (mg)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for CUVITRU for dates of service on or after January 01, 2018 must be submitted using HCPCS code J1555 (INJECTION, IMMUNE GLOBULIN (CUVITRU), 100 MG)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One UOS equals one hundred (100) mg."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims for Xembify for dates of service on or after July 3, 2019 through June 30, 2020 must be submitted using the HCPCS code J7799 (NOC DRUGS, OTHER THAN INHALATION DRUGS, ADMINISTERED THROUGH DME)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "One UOS equals one hundred (100) mg."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for Xembify for dates of service on or after July 1, 2020 must be submitted using the HCPCS code J1558 (INJECTION, IMMUNE GLOBULIN (XEMBIFY), 100 MG)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims for Cutaquig for dates of service on or after December 12, 2018 through June 30, 2022 must be submitted using the HCPCS code J7799 (NOC DRUGS, OTHER THAN INHALATION DRUGS, ADMINISTERED THROUGH DME)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "One UOS equals one hundred (100) mg."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for Cutaquig for dates of service on or after July 1, 2022 must be submitted using HCPCS code J1551 (INJECTION, IMMUNE GLOBULIN (CUTAQUIG), 100 MG)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One UOS equals one hundred (100) mg."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims for gallium nitrate injection for continuous subcutaneous infusion with dates of service on or before December 31, 2025 must be submitted using HCPCS code J1457 (INJECTION, GALLIUM NITRATE, 1 MG)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims for gallium nitrate injection for continuous subcutaneous infusion with dates of service on or after January 1, 2026 must be submitted using the DME miscellaneous HCPCS code J7799 (NOC DRUGS, OTHER THAN INHALATION DRUGS, ADMINISTERED THROUGH DME)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Specific infusion pump HCPCS codes are used with specific SCIg preparations according to the table below."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Infusion Pump SCIg Preparation"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "E0779 J1555, J1559, J1561, "
+     ],
+     [
+      "-",
+      "J1562, "
+     ],
+     [
+      " ",
+      "J1569"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "E0781 J1575"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Professional services include nursing services, training and education (not otherwise paid for as durable medical equipment), remote monitoring, and monitoring services for the provision of home infusion therapy furnished by a qualified home infusion supplier with administration of certain transitional home infusion drugs administered through an item of DME."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For claims with dates of service on or after January 01, 2019 through December 31, 2020, codes G0068, G0069, and G0070 are used to bill for the professional services rendered on the applicable infusion drug administration calendar day for each payment category."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Providers should report visit length in 15-minute increments (15 minutes = 1unit)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Suppliers must ensure that the appropriate drug associated with the visit is billed with the visit or no more than 30 days prior to the visit."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In the event that multiple visits occur on the same date of service, suppliers must only bill for one visit and should report the highest paying visit with the applicable drug."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For HCPCS codes E0784 and J1811, J1813 or J1817:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For gallium nitrate:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For HCPCS code J1457:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For primary immune deficiency disorders HCPCS codes J1551, J1555, J1558, J1559, J1561, "
+     ],
+     [
+      "-",
+      "J1562, "
+     ],
+     [
+      " ",
+      "J1569 and J1575:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For HCPCS code for J7340 and J7356:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 26
+ }
+]

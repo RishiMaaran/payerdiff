@@ -1,0 +1,114 @@
+[
+ {
+  "id": "A56781",
+  "version": 44,
+  "kind": "updated",
+  "note": [
+   "Due to the annual update, the following ICD-10-CM codes were deleted from the ICD-10-CM Codes that Support Medical Necessity section-Group 1: I42.0, I42.8, I49.8, and ICD-10-CM codes I42.0, I42.8 were deleted from Group 3.",
+   "ICD-10-CM codes I42.00, I42.01, I42.09, I42.81, I42.89, and I49.89 were added to the ICD-10-CM Codes that Support Medical Necessity section-Group 1.",
+   "ICD-10-CM codes I42.00, I42.01, I42.09, I42.81. and I42.89 were added to the ICD-10-CM Codes that Support Medical Necessity section-Group 3."
+  ],
+  "previous": 39,
+  "covered_added": [
+   [
+    "I42.00",
+    "Dilated cardiomyopathy, unspecified"
+   ],
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ],
+   [
+    "I49.89",
+    "Other specified cardiac arrhythmias not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ],
+   [
+    "I49.8",
+    "Other specified cardiac arrhythmias"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56781",
+  "version": 39,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 38,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56781",
+  "version": 38,
+  "kind": "updated",
+  "note": [
+   "Under the \"ICD-10-CM Codes that Support Medical Necessity\" section, ICD-10-CM diagnosis code Q23.81 has been added to Groups 1 and 2, effective for services rendered on or after 10/1/2025."
+  ],
+  "previous": 36,
+  "covered_added": [
+   [
+    "Q23.81",
+    "Bicuspid aortic valve"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

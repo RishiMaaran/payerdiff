@@ -1,0 +1,81 @@
+[
+ {
+  "id": "L40176",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/01/2026",
+   "Under Coverage Indications, Limitations and/or Medical Necessity, revised the sentence from “A qualified physician for this service is defined as follows: training and expertise must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology OR by a qualified dermatology program of training with didactic and clinical experience in radiation treatment).” to “A qualified physician for this service is defined as follows: training and expertise must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology OR by a qualified dermatology program and the dermatologist has didactic and clinical experience in radiation treatment).”",
+   "03/12/2026: Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    51
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Services will be considered medically reasonable and necessary only if performed by appropriately trained providers."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A qualified physician for this service is defined as follows: training and expertise must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology OR by a qualified dermatology program "
+     ],
+     [
+      "-",
+      "of training with "
+     ],
+     [
+      "+",
+      "and the dermatologist has "
+     ],
+     [
+      " ",
+      "didactic and clinical experience in radiation treatment)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Free standing facilities (office or clinic), hospital-based practices and mobile delivery units affiliated with a Place of Service (POS) must meet Federal and state local radiation protection guidelines in regard to patient safety and quality assurance as well as the physician supervision requirements."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    14
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "L40176",
+  "version": 4,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

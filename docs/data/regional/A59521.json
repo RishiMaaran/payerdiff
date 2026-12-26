@@ -1,0 +1,27 @@
+[
+ {
+  "id": "A59521",
+  "version": 11,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/22/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number."
+  ],
+  "previous": 10,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

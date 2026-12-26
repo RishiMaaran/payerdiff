@@ -1,0 +1,38 @@
+[
+ {
+  "id": "A56729",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes added C78.31, C78.32 and C79.83.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 21,
+  "covered_added": [
+   [
+    "C78.31",
+    "Secondary malignant neoplasm of larynx"
+   ],
+   [
+    "C78.32",
+    "Secondary malignant neoplasm of pharynx"
+   ],
+   [
+    "C79.83",
+    "Secondary malignant neoplasm of oral cavity"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

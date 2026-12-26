@@ -1,0 +1,1538 @@
+[
+ {
+  "id": "A57765",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 06/25/2026 effective for claims processed on or after 10/01/2015 and for dates of services on or after 10/01/2015.",
+   "The following codes were added to ICD-10-CM Codes that Support Medical Necessity in Group 1: S72.92XA, S72.92XB, S72.92XC, S72.92XD, S72.92XE, S72.92XF, S72.92XG, S72.92XH, S72.92XJ, S72.92XK, S72.92XM, S72.92XN, S72.92XP, S72.92XQ, S72.92XR, and S72.92XS. This revision is in response to an overt oversight to add opposite laterality of current corresponding codes.",
+   "The CPT/HCPCS Modifier section was updated to include the modifiers discussed in the coding guidance section.",
+   "Additionally, the ICD-10-PCS section was updated with Group 1 and Group 2 coding tables.",
+   "The ICD-10-PCS codes were removed from the CPT/HCPCS paragraph groups and added to their respective ICD-10-PCS group tables.",
+   "Minor formatting was revised throughout the article."
+  ],
+  "previous": 24,
+  "covered_added": [
+   [
+    "S72.92XA",
+    "Unspecified fracture of left femur, initial encounter for closed fracture"
+   ],
+   [
+    "S72.92XB",
+    "Unspecified fracture of left femur, initial encounter for open fracture type I or II"
+   ],
+   [
+    "S72.92XC",
+    "Unspecified fracture of left femur, initial encounter for open fracture type IIIA, IIIB, or IIIC"
+   ],
+   [
+    "S72.92XD",
+    "Unspecified fracture of left femur, subsequent encounter for closed fracture with routine healing"
+   ],
+   [
+    "S72.92XE",
+    "Unspecified fracture of left femur, subsequent encounter for open fracture type I or II with routine healing"
+   ],
+   [
+    "S72.92XF",
+    "Unspecified fracture of left femur, subsequent encounter for open fracture type IIIA, IIIB, or IIIC with routine healing"
+   ],
+   [
+    "S72.92XG",
+    "Unspecified fracture of left femur, subsequent encounter for closed fracture with delayed healing"
+   ],
+   [
+    "S72.92XH",
+    "Unspecified fracture of left femur, subsequent encounter for open fracture type I or II with delayed healing"
+   ],
+   [
+    "S72.92XJ",
+    "Unspecified fracture of left femur, subsequent encounter for open fracture type IIIA, IIIB, or IIIC with delayed healing"
+   ],
+   [
+    "S72.92XK",
+    "Unspecified fracture of left femur, subsequent encounter for closed fracture with nonunion"
+   ],
+   [
+    "S72.92XM",
+    "Unspecified fracture of left femur, subsequent encounter for open fracture type I or II with nonunion"
+   ],
+   [
+    "S72.92XN",
+    "Unspecified fracture of left femur, subsequent encounter for open fracture type IIIA, IIIB, or IIIC with nonunion"
+   ],
+   [
+    "S72.92XP",
+    "Unspecified fracture of left femur, subsequent encounter for closed fracture with malunion"
+   ],
+   [
+    "S72.92XQ",
+    "Unspecified fracture of left femur, subsequent encounter for open fracture type I or II with malunion"
+   ],
+   [
+    "S72.92XR",
+    "Unspecified fracture of left femur, subsequent encounter for open fracture type IIIA, IIIB, or IIIC with malunion"
+   ],
+   [
+    "S72.92XS",
+    "Unspecified fracture of left femur, sequela"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "0SP90JZ",
+    "Removal of Synthetic Substitute from Right Hip Joint, Open Approach"
+   ],
+   [
+    "0SPB0JZ",
+    "Removal of Synthetic Substitute from Left Hip Joint, Open Approach"
+   ],
+   [
+    "0SPC0JZ",
+    "Removal of Synthetic Substitute from Right Knee Joint, Open Approach"
+   ],
+   [
+    "0SPD0JZ",
+    "Removal of Synthetic Substitute from Left Knee Joint, Open Approach"
+   ],
+   [
+    "0SR9019",
+    "Replacement of Right Hip Joint with Metal Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SR901A",
+    "Replacement of Right Hip Joint with Metal Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SR901Z",
+    "Replacement of Right Hip Joint with Metal Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SR9029",
+    "Replacement of Right Hip Joint with Metal on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SR902A",
+    "Replacement of Right Hip Joint with Metal on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SR902Z",
+    "Replacement of Right Hip Joint with Metal on Polyethylene Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SR9039",
+    "Replacement of Right Hip Joint with Ceramic Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SR903A",
+    "Replacement of Right Hip Joint with Ceramic Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SR903Z",
+    "Replacement of Right Hip Joint with Ceramic Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SR9049",
+    "Replacement of Right Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SR904A",
+    "Replacement of Right Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SR904Z",
+    "Replacement of Right Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SR9069",
+    "Replacement of Right Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SR906A",
+    "Replacement of Right Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SR906Z",
+    "Replacement of Right Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SR907Z",
+    "Replacement of Right Hip Joint with Autologous Tissue Substitute, Open Approach"
+   ],
+   [
+    "0SR90EZ",
+    "Replacement of Right Hip Joint with Articulating Spacer, Open Approach"
+   ],
+   [
+    "0SR90J9",
+    "Replacement of Right Hip Joint with Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SR90JA",
+    "Replacement of Right Hip Joint with Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SR90JZ",
+    "Replacement of Right Hip Joint with Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SR90KZ",
+    "Replacement of Right Hip Joint with Nonautologous Tissue Substitute, Open Approach"
+   ],
+   [
+    "0SRB019",
+    "Replacement of Left Hip Joint with Metal Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRB01A",
+    "Replacement of Left Hip Joint with Metal Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRB01Z",
+    "Replacement of Left Hip Joint with Metal Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRB029",
+    "Replacement of Left Hip Joint with Metal on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRB02A",
+    "Replacement of Left Hip Joint with Metal on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRB02Z",
+    "Replacement of Left Hip Joint with Metal on Polyethylene Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRB039",
+    "Replacement of Left Hip Joint with Ceramic Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRB03A",
+    "Replacement of Left Hip Joint with Ceramic Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRB03Z",
+    "Replacement of Left Hip Joint with Ceramic Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRB049",
+    "Replacement of Left Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRB04A",
+    "Replacement of Left Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRB04Z",
+    "Replacement of Left Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRB069",
+    "Replacement of Left Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRB06A",
+    "Replacement of Left Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRB06Z",
+    "Replacement of Left Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRB07Z",
+    "Replacement of Left Hip Joint with Autologous Tissue Substitute, Open Approach"
+   ],
+   [
+    "0SRB0EZ",
+    "Replacement of Left Hip Joint with Articulating Spacer, Open Approach"
+   ],
+   [
+    "0SRB0J9",
+    "Replacement of Left Hip Joint with Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRB0JA",
+    "Replacement of Left Hip Joint with Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRB0JZ",
+    "Replacement of Left Hip Joint with Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRB0KZ",
+    "Replacement of Left Hip Joint with Nonautologous Tissue Substitute, Open Approach"
+   ],
+   [
+    "0SRC069",
+    "Replacement of Right Knee Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRC06A",
+    "Replacement of Right Knee Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRC06Z",
+    "Replacement of Right Knee Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRC07Z",
+    "Replacement of Right Knee Joint with Autologous Tissue Substitute, Open Approach"
+   ],
+   [
+    "0SRC0EZ",
+    "Replacement of Right Knee Joint with Articulating Spacer, Open Approach"
+   ],
+   [
+    "0SRC0J9",
+    "Replacement of Right Knee Joint with Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRC0JA",
+    "Replacement of Right Knee Joint with Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRC0JZ",
+    "Replacement of Right Knee Joint with Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRC0M9",
+    "Replacement of Right Knee Joint with Lateral Unicondylar Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRC0MA",
+    "Replacement of Right Knee Joint with Lateral Unicondylar Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRC0MZ",
+    "Replacement of Right Knee Joint with Lateral Unicondylar Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRC0N9",
+    "Replacement of Right Knee Joint with Patellofemoral Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRC0NA",
+    "Replacement of Right Knee Joint with Patellofemoral Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRC0NZ",
+    "Replacement of Right Knee Joint with Patellofemoral Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SRD0EZ",
+    "Replacement of Left Knee Joint with Articulating Spacer, Open Approach"
+   ],
+   [
+    "0SRD0M9",
+    "Replacement of Left Knee Joint with Lateral Unicondylar Synthetic Substitute, Cemented, Open Approach"
+   ],
+   [
+    "0SRD0MA",
+    "Replacement of Left Knee Joint with Lateral Unicondylar Synthetic Substitute, Uncemented, Open Approach"
+   ],
+   [
+    "0SRD0MZ",
+    "Replacement of Left Knee Joint with Lateral Unicondylar Synthetic Substitute, Open Approach"
+   ],
+   [
+    "0SW90JZ",
+    "Revision of Synthetic Substitute in Right Hip Joint, Open Approach"
+   ],
+   [
+    "0SWB0JZ",
+    "Revision of Synthetic Substitute in Left Hip Joint, Open Approach"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 2,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    35
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The clinical judgment of the treating physician is always a consideration if clearly addressed in the pre procedure record and if consistent with the episode of care for the patient as documented in patient records and claim history."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Total Hip Arthroplasty"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Total Knee Arthroplasty"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Total Hip Arthroplasty"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The following ICD-10-PCS codes should be reported when performed as an inpatient:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SP90JZ Removal of Synthetic Substitute from Right Hip Joint, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SPB0JZ Removal of Synthetic Substitute from Left Hip Joint, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR9019 Replacement of Right Hip Joint with Metal Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR901A Replacement of Right Hip Joint with Metal Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR901Z Replacement of Right Hip Joint with Metal Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR9029 Replacement of Right Hip Joint with Metal on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR902A Replacement of Right Hip Joint with Metal on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR902Z Replacement of Right Hip Joint with Metal on Polyethylene Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR9039 Replacement of Right Hip Joint with Ceramic Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR903A Replacement of Right Hip Joint with Ceramic Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR903Z Replacement of Right Hip Joint with Ceramic Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR9049 Replacement of Right Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR904A Replacement of Right Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR904Z Replacement of Right Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR9069 Replacement of Right Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR906A Replacement of Right Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR906Z Replacement of Right Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR907Z Replacement of Right Hip Joint with Autologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR90EZ Replacement of Right Hip Joint with Artificial Spacer, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR90J9 Replacement of Right Hip Joint with Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR90JA Replacement of Right Hip Joint with Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR90JZ Replacement of Right Hip Joint with Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SR90KZ Replacement of Right Hip Joint with Nonautologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB019 Replacement of Left Hip Joint with Metal Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB01A Replacement of Left Hip Joint with Metal Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB01Z Replacement of Left Hip Joint with Metal Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB029 Replacement of Left Hip Joint with Metal on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB02A Replacement of Left Hip Joint with Metal on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB02Z Replacement of Left Hip Joint with Metal on Polyethylene Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB039 Replacement of Left Hip Joint with Ceramic Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB03A Replacement of Left Hip Joint with Ceramic Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB03Z Replacement of Left Hip Joint with Ceramic Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB049 Replacement of Left Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB04A Replacement of Left Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB04Z Replacement of Left Hip Joint with Ceramic on Polyethylene Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB069 Replacement of Left Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB06A Replacement of Left Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB06Z Replacement of Left Hip Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB07Z Replacement of Left Hip Joint with Autologous"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB0EZ Replacement of Left Hip Joint with Artificial Spacer, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB0J9 Replacement of Left Hip Joint with Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB0JA Replacement of Left Hip Joint with Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB0JZ Replacement of Left Hip Joint with Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRB0KZ Replacement of Left Hip Joint with Nonautologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SW90JZ Revision OF Synthetic Substitute in Right Hip Joint, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following ICD-10-CM Codes support medical necessity and provide coverage for Total Hip Arthroplasty ICD-10-PCS codes and CPT codes: [5 codes]."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SWB0JZ Revision of Synthetic Substitute in Left Hip Joint, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Total Knee Arthroplasty"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The following ICD-10-PCS codes should be reported when performed as an inpatient:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SPC0JZ Removal of Synthetic Substitute from Right Knee Joint, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SPD0JZ Removal of Synthetic Substitute from Left Knee Joint, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC069 Replacement of Right Knee Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC06A Replacement of Right Knee Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Uncemented, Open"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC06Z Replacement of Right Knee Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC07Z Replacement of Right Knee Joint with Autologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0EZ Replacement of Right Knee Joint with Articulating Spacer, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0J9 Replacement of Right Knee Joint with Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0JA Replacement of Right Knee Joint with Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0JZ Replacement of Right Knee Joint with Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0M9 Replacement of Right Knee Joint with Lateral Unicondylar Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0MA Replacement of Right Knee Joint with Lateral Unicondylar Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0MZ Replacement of Right Knee Joint with Lateral Unicondylar Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0N9 Replacement of Right Knee Joint with Patellofemoral Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0NA Replacement of Right Knee Joint with Patellofemoral Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0NZ Replacement of Right Knee Joint with Patellofemoral Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0EZ Replacement of Left Knee Joint with Articulating Spacer, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0M9 Replacement of Left Knee Joint with Lateral Unicondylar Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0MA Replacement of Left Knee Joint with Lateral Unicondylar Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0MZ Replacement of Left Knee Joint with Lateral Unicondylar Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0N9 Replacement of Left Knee Joint with Patellofemoral Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0NA Replacement of Left Knee Joint with Patellofemoral Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0NZ Replacement of Left Knee Joint with Patellofemoral Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRC0KZ Replacement of Right Knee Joint with Nonautologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD069 Replacement of Left Knee Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD06A Replacement of Left Knee Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD06Z Replacement of Left Knee Joint with Oxidized Zirconium on Polyethylene Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD07Z Replacement of Left Knee Joint with Autologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0J9 Replacement of Left Knee Joint with Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0JA Replacement of Left Knee Joint with Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0JZ Replacement of Left Knee Joint with Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRD0KZ Replacement of Left Knee Joint with Nonautologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRT07Z Replacement of Right Knee Joint, Femoral Surface with Autologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRT0J9 Replacement of Right Knee Joint, Femoral Surface with Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRT0JA Replacement of Right Knee Joint, Femoral Surface with Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRT0JZ Replacement of Right Knee Joint, Femoral Surface with Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRT0KZ Replacement of Right Knee Joint, Femoral Surface with Nonautologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRU07Z Replacement of Left Knee Joint, Femoral Surface with Autologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRU0J9 Replacement of Left Knee Joint, Femoral Surface with Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRU0JA Replacement of Left Knee Joint, Femoral Surface with Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRU0JZ Replacement of Left Knee Joint, Femoral Surface with Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRU0KZ Replacement of Left Knee Joint, Femoral Surface with Nonautologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRV07Z Replacement of Right Knee Joint, Tibial Surface with Autologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRV0J9 Replacement of Right Knee Joint, Tibial Surface with Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRV0JA Replacement of Right Knee Joint, Tibial Surface with Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRV0JZ Replacement of Right Knee Joint, Tibial Surface with Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRV0KZ Replacement of Right Knee Joint, Tibial Surface with Nonautologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRW07Z Replacement of Left Knee Joint, Tibial Surface with Autologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRW0J9 Replacement of Left Knee Joint, Tibial Surface with Synthetic Substitute, Cemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRW0JA Replacement of Left Knee Joint, Tibial Surface with Synthetic Substitute, Uncemented, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRW0JZ Replacement of Left Knee Joint, Tibial Surface with Synthetic Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SRW0KZ Replacement of Left Knee Joint, Tibial Surface with Nonautologous Tissue Substitute, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SWC0JZ Revision of Synthetic Substitute in Right Knee Joint, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "0SWD0JZ Revision of Synthetic Substitute in Left Knee Joint, Open Approach"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM "
+     ],
+     [
+      "-",
+      "Codes "
+     ],
+     [
+      "+",
+      "codes "
+     ],
+     [
+      " ",
+      "support medical necessity and provide coverage for "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "Total "
+     ],
+     [
+      "-",
+      "Hip "
+     ],
+     [
+      "+",
+      "Knee "
+     ],
+     [
+      " ",
+      "Arthroplasty ICD-10-PCS codes and CPT codes: ["
+     ],
+     [
+      "-",
+      "5 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for the Total Knee Arthroplasty ICD-10-PCS codes and CPT codes: [3 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All those not listed under the “ICD-10-CM Codes that Support Medical Necessity” section of this article."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier LT"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier RT"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 112
+ },
+ {
+  "id": "A57765",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual CPT/HCPCS Code Updates.",
+   "The following CPT code has been deleted and therefore has been removed from the article: [code] in Group 2 CPT/HCPCS Codes.",
+   "Minor grammatical changes have been made throughout the article."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    143
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for the Total Knee Arthroplasty ICD-10-PCS codes and CPT codes: ["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All those not listed under the “ICD-10-CM Codes that Support Medical Necessity” section of this article."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

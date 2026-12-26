@@ -1,0 +1,96 @@
+[
+ {
+  "id": "A58017",
+  "version": 58,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [9 codes].",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Update and is effective 10/1/2026."
+  ],
+  "previous": 55,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 9,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58017",
+  "version": 55,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes deleted [2 codes], and the description was revised for [code].",
+   "Added [7 codes].",
+   "This revision is due to the 2026 Q3 CPT/HCPCS Code Update and is effective 7/1/2026."
+  ],
+  "previous": 52,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 7,
+  "hidden_removed": 2,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58017",
+  "version": 52,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [code].",
+   "This revision is due to the 2026 Q2 CPT/HCPCS Code Update and is effective 4/1/2026."
+  ],
+  "previous": 50,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58017",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [2 codes].",
+   "Deleted [4 codes].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective 1/1/2026."
+  ],
+  "previous": 47,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 4,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

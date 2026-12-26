@@ -1,0 +1,120 @@
+[
+ {
+  "id": "A58649",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 12,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58649",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 07/01/2026",
+   "Deleted the following ICD-10 Code: N85.00",
+   "Added the following ICD-10 Codes to Group 1: N84.0, N92.0, N92.1, N92.4, N95.0",
+   "Added the following to Group 1 Paragraph: Dual diagnosis required.",
+   "Must bill Group 2 diagnosis with any of the diagnosis codes in Group 1.",
+   "Codes listed with an asterisk (*)- Group 2 are only to be used if beneficiary is not a surgical candidate.",
+   "Moved the following ICD-10 Codes from Group 1 to Group 2: N85.01 and N85.02"
+  ],
+  "previous": 8,
+  "covered_added": [
+   [
+    "N84.0",
+    "Polyp of corpus uteri"
+   ],
+   [
+    "N92.0",
+    "Excessive and frequent menstruation with regular cycle"
+   ],
+   [
+    "N92.1",
+    "Excessive and frequent menstruation with irregular cycle"
+   ],
+   [
+    "N92.4",
+    "Excessive bleeding in the premenopausal period"
+   ],
+   [
+    "N95.0",
+    "Postmenopausal bleeding"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "N85.00",
+    "Endometrial hyperplasia, unspecified"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 2,
+  "starred": 1,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Dual diagnosis required."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Must bill Group 2 diagnosis with any of the diagnosis codes in Group 1."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Codes listed with an asterisk (*) are only to be used if beneficiary is not a surgical candidate."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

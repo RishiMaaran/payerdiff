@@ -1,0 +1,88 @@
+[
+ {
+  "id": "A52500",
+  "version": 46,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/23/2024",
+   "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS:",
+   "Revised: “Documentation must be sufficiently detailed to include, but is not limited to, a detailed description of the modifications necessary at the time of fitting the orthosis to the beneficiary.” to “Documentation must be sufficiently detailed to include, but is not limited to, a detailed description of why the modifications are necessary and what modifications were performed at the time of fitting the orthosis to the beneficiary.,” as clarification",
+   "04/09/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 44,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    56
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Items requiring more than minimal self-adjustment by a qualified practitioner are coded as custom fitted (L0454, L0456, L0458, L0460, L0462, L0464, L0466, L0468, L0470, L0472, L0488, L0490, L0491, L0492, L0626, L0627, L0630, L0631, L0633, L0635, L0637 and L0639)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Documentation must be sufficiently detailed to include, but is not limited to, a detailed description of "
+     ],
+     [
+      "+",
+      "why "
+     ],
+     [
+      " ",
+      "the modifications "
+     ],
+     [
+      "+",
+      "are "
+     ],
+     [
+      " ",
+      "necessary "
+     ],
+     [
+      "+",
+      "and what modifications were performed "
+     ],
+     [
+      " ",
+      "at the time of fitting the orthosis to the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This information must be available upon request."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    143
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

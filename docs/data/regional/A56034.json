@@ -1,0 +1,109 @@
+[
+ {
+  "id": "A56034",
+  "version": 43,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 10/31/2026",
+   "This LCD and associated Billing and Coding article are being retired due to material now being addressed in the Peripheral Nerve Injections and Procedures for Chronic Pain LCD (L40265)."
+  ]
+ },
+ {
+  "id": "A56034",
+  "version": 42,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/05/2026",
+   "Under Article Text, revised the sentence from “The use of peripheral nerve blocks for treating diabetic neuropathy is not considered reasonable and/or necessary and is not covered by Medicare Part A or B.” to “The use of peripheral nerve blocks for treating metabolic peripheral neuropathy is not considered reasonable and/or necessary and is not covered by Medicare Part A or B.”",
+   "03/12/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 40,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The peer-reviewed medical literature has not demonstrated the efficacy or clinical utility of nerve blockade or electrical stimulation, alone or used together, in the diagnosis and/or treatment of neuropathic pain.\""
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The use of peripheral nerve blocks for treating "
+     ],
+     [
+      "-",
+      "diabetic "
+     ],
+     [
+      "+",
+      "metabolic peripheral "
+     ],
+     [
+      " ",
+      "neuropathy is not considered reasonable and/or necessary and is not covered by Medicare Part A or B. Such use of peripheral nerve blocks is not supported by the current peer reviewed, published, evidence based scientific literature nor by specialty society guidelines."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims are subject to review and recoupment."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    25
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A56034",
+  "version": 40,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/05/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number."
+  ],
+  "previous": 39,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

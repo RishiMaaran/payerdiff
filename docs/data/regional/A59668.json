@@ -1,0 +1,130 @@
+[
+ {
+  "id": "A59668",
+  "version": 29,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 04/30/2026 effective for dates of service on and after 04/09/2026.",
+   "The following ICD-10-CM Codes that Support Medical Necessity were added to Group 1: M47.11, M47.12, M47.13, M47.21, M47.22, and M47.23.",
+   "This revision is in response to a collaborative multi-MAC decision and supports multi-jurisdictional policy alignment."
+  ],
+  "previous": 25,
+  "covered_added": [
+   [
+    "M47.11",
+    "Other spondylosis with myelopathy, occipito-atlanto-axial region"
+   ],
+   [
+    "M47.12",
+    "Other spondylosis with myelopathy, cervical region"
+   ],
+   [
+    "M47.13",
+    "Other spondylosis with myelopathy, cervicothoracic region"
+   ],
+   [
+    "M47.21",
+    "Other spondylosis with radiculopathy, occipito-atlanto-axial region"
+   ],
+   [
+    "M47.22",
+    "Other spondylosis with radiculopathy, cervical region"
+   ],
+   [
+    "M47.23",
+    "Other spondylosis with radiculopathy, cervicothoracic region"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    31
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Amniotic and placenta derived injectants, amino acids, vitamins, and platelet rich plasma fall in this category."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Anterior and/or Posterior Cervical Fusions"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following "
+     ],
+     [
+      "+",
+      "Anterior and/or Posterior Spinal Deformity Fusion "
+     ],
+     [
+      " ",
+      "CPT "
+     ],
+     [
+      "-",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "codes will not be subject to the ICD-10-CM diagnosis code restrictions in the article: [5 codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Anterior and/or Posterior Cervical Fusions"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

@@ -1,0 +1,518 @@
+[
+ {
+  "id": "A58559",
+  "version": 42,
+  "kind": "updated",
+  "note": [
+   "Under Article Text – Table: CPT/HCPCS Codes and CPT/HCPCS Codes Group 1: Codes added [2 codes].",
+   "Under Article Text – Table: Supervising Physician Qualifications added Board Certified* Physician for codes [2 codes].",
+   "This revision is retroactive effective for dates of service on or after 6/17/26.",
+   "Under Article Text – Table: CPT/HCPCS Codes and CPT/HCPCS Codes Group 1: Codes added [12 codes].",
+   "Under Article Text – Table: Supervising Physician Qualifications added Board Certified* Physician for codes [4 codes] and Board Certified* Radiologist or Surgeon for codes [8 codes].",
+   "Under Article Text – Table: Technician Qualifications added General Radiographer, ARRT: R.T.-M, ARDMS: RDMS or RT BS, ARRT: MR or ARMRIT: MRI for codes [2 codes]; added ARRT: R.T.-M for codes [4 codes]; added ARDMS: RDMS or RT BS for codes [2 codes]; added ARRT: MR or ARMRIT: MRI for codes [2 codes].",
+   "This revision is retroactive effective for dates of service on or after 6/19/26."
+  ],
+  "previous": 39,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 14,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    90
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician N/A"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician N/A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Physician ARRT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician N/A"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician General Radiographer, ARRT: R.T.-M, ARDMS: RDMS or RT BS, ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician General Radiographer, ARRT: R.T.-M, ARDMS: RDMS or RT BS, ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Dermatology N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist or Surgeon General Radiographer, ARRT: R.T.-M, ARDMS: RDMS or RT BS, ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Surgeon ARRT: R.T.-M"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Surgeon ARRT: R.T.-M"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Surgeon ARRT: R.T.-M"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Surgeon ARRT: R.T.-M"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Surgeon ARDMS: RDMS or RT BS"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Surgeon ARDMS: RDMS or RT BS"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Surgeon ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Surgeon ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician N/A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist or Orthopedist General Radiographer, ARRT: R.T.-R"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    915
+   ]
+  ],
+  "lines_changed": 14
+ },
+ {
+  "id": "A58559",
+  "version": 39,
+  "kind": "updated",
+  "note": [
+   "Under Article Text – Table: CPT/HCPCS Codes and CPT/HCPCS Codes Group 1: Codes added [3 codes].",
+   "Under Article Text – Table: Supervising Physician Qualifications added Board Certified* Radiologist for codes [3 codes].",
+   "This revision is retroactive effective for dates of service on or after 5/29/26."
+  ],
+  "previous": 35,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 3,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    74
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Cardiologist ARDMS: RDCS or CCI: RCS"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Cardiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    949
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A58559",
+  "version": 35,
+  "kind": "updated",
+  "note": [
+   "Under Article Text – Table: CPT/HCPCS Codes and CPT/HCPCS Codes Group 1: Codes added [code].",
+   "For [code], under Article Text – Table: Supervising Physician Qualifications added Board Certified* Radiologist or Neurologist with (ASN or UCNS) and under Article Text – Table: Technician Qualifications added General Radiographer, Medical Physicist or ARRT: R.T.-CT. This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is retroactive effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 33,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    182
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) General Radiographer"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) General Radiographer, Medical Physicist or ARRT: R.T.-CT"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) General Radiographer, Medical Physicist or ARRT: R.T.-CT"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    845
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58559",
+  "version": 33,
+  "kind": "updated",
+  "note": [
+   "Under Article Text – Table: CPT/HCPCS Codes and CPT/HCPCS Codes Group 1: Codes deleted [3 codes] and added [code].",
+   "Under Article Text – Table: Supervising Physician Qualifications added Board Certified* Cardiologist or Radiologist and under Article Text – Table: Technician Qualifications added General Radiographer, Medical Physicist or ARRT: R.T.-C.T for [code].",
+   "Under CPT/HCPCS Codes Group 1: Codes the description was revised for [34 codes].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 30,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 3,
+  "lines": [
+   [
+    "skip",
+    402
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Cardiologist or Radiologist General Radiographer, Medical Physicist or ARRT: R.T.-C.T"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Cardiologist or Radiologist General Radiographer, Medical Physicist or ARRT: R.T.-C.T"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Cardiologist or Radiologist General Radiographer, Medical Physicist or ARRT: R.T.-R and ARRT: R.T.-CT"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    28
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist or Vascular Surgeon General Radiographer"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] Board Certified* Radiologist , Vascular Surgeon or Neurologist with (ASN or UCNS) General Radiographer"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist , Vascular Surgeon or Neurologist with (ASN or UCNS) General Radiographer"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    230
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Gastroenterologist RN"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] Board Certified* Gastroenterologist Colorectal Surgeon RN"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] Board Certified* Gastroenterologist Colorectal Surgeon RN"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Gastroenterologist Colorectal Surgeon RN"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    362
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

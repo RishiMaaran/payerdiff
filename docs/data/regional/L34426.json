@@ -1,0 +1,166 @@
+[
+ {
+  "id": "L34426",
+  "version": 62,
+  "kind": "updated",
+  "note": [
+   "Under CMS National Coverage Policy corrected the section citation for Verteporfin in the CMS Internet-Only Manual, Pub. 100-03, from §80.3 to §80.3.1."
+  ],
+  "previous": 55,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Under infrared light, ICG fluoresces allowing the choroidal vessels to be visualized through the retinal pigment epithelium or in the presence of retinal or vitreous hemorrhage that would otherwise obscure visualization."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "ICG is effective in the diagnosis and treatment of ill-defined choroidal neovascularization "
+     ],
+     [
+      "+",
+      "(CNV) "
+     ],
+     [
+      " ",
+      "(e.g., associated with age related macular degeneration (AMD)"
+     ],
+     [
+      "+",
+      ")"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is also useful in the evaluation of feeder vessels, choroidal leakages in the late phase and ruptures of the pigment epithelium."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Fluorescein angiography may be useful in diabetic retinopathy in identifying ischemia and neovascularization, locating microaneurysms and defining macular edema."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Fluorescein angiography following treatment, for example, of "
+     ],
+     [
+      "-",
+      "choroidal neovascularization ("
+     ],
+     [
+      " ",
+      "CNV "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "is necessary to monitor for recurrence or to detect additional treatable disease."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Usually this is performed on the basis of a change in the clinical picture similar to the way it is employed prior to treatment."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    27
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The limitation of liability and refund requirements do not apply when the test, item or procedure is statutorily excluded, has no Medicare benefit category or is rendered for screening purposes."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For outpatient settings other than Comprehensive Outpatient Rehabilitation Facilities (CORFs), references to \"physicians\" throughout this "
+     ],
+     [
+      "-",
+      "policy "
+     ],
+     [
+      "+",
+      "LCD "
+     ],
+     [
+      " ",
+      "include non-physicians, such as nurse practitioners, clinical nurse specialists and physician assistants."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Such non-physician practitioners, with certain exceptions, may certify, order and establish the plan of care as authorized by State law."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

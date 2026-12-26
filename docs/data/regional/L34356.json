@@ -1,0 +1,467 @@
+[
+ {
+  "id": "L34356",
+  "version": 35,
+  "kind": "updated",
+  "note": [
+   "R22",
+   "Revision Effective: 10/04/2026",
+   "Revision Explanation: Release of policy to MCD.",
+   "08/14/2026 At this time 21st Century Cures Act will apply to new and revised LCDs that restrict coverage which requires comment and notice.",
+   "This revision is not a restriction to the coverage determination; and, therefore not all the fields included on the LCD are applicable as noted in this policy."
+  ],
+  "previous": 31,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, a contraindication for either ESA is binding on both."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "In March "
+     ],
+     [
+      "+",
+      "Since "
+     ],
+     [
+      " ",
+      "2007, the FDA issued new warnings against target Hgb levels above "
+     ],
+     [
+      "-",
+      "12 "
+     ],
+     [
+      "+",
+      "11 "
+     ],
+     [
+      " ",
+      "g/dL (36% Hct) “for all patients.” The FDA also issued specific warnings against off-label use in cancer patients whose anemia is not directly linked to chemotherapy."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The FDA also reminded physicians that the main endpoint in studies for on-label indications has been avoidance or reduction in transfusions."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CMS has issued a national coverage decision for non-renal uses of ESAs."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The Decision Memo for ESAs for non-renal disease indications (CAG-00383N) is located at "
+     ],
+     [
+      "-",
+      "http"
+     ],
+     [
+      "+",
+      "https://urldefense.com/v3/__http"
+     ],
+     [
+      " ",
+      "://www.cms.gov/center/coverage."
+     ],
+     [
+      "-",
+      "asp"
+     ],
+     [
+      "+",
+      "asp__;!!MfIcbwNr!qZ-cKua-vTCeMpYaDGiVFKyYdrfynBy1ay1aAaZFFIPARra1kHrZVz4snEQKZib-LS1G7s4pt7UGla_yFhYuX8faTQ$ "
+     ],
+     [
+      " ",
+      ". "
+     ],
+     [
+      "+",
+      "This local decision elaborates on the NCD and covers some additional indications."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This local decision elaborates on the NCD and covers some additional indications."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ESAs are covered for the following indications:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    25
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "During therapy with an ESA, many patients will eventually require supplemental iron."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For these patients, stores of iron should be periodically during treatment."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For these patients, stores of iron should be regularly monitored to ensure a transferrin saturation greater than 20% and/or serum ferritin levels greater than 100 ng/ml, in order to guide appropriate supplementation."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For patients receiving chemotherapy for non-myeloid malignancies, the goal of therapy is to avoid transfusions."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "ESA therapy will be reimbursed only when the Hgb is less than 10 g/dL or the Hct is less than 30%. For all other indications, the goal of therapy is to maintain a stable Hgb and Hct, with "
+     ],
+     [
+      "-",
+      "target ranges "
+     ],
+     [
+      "+",
+      "use "
+     ],
+     [
+      " ",
+      "of "
+     ],
+     [
+      "-",
+      "10-12 g/dL and 30-36% respectively"
+     ],
+     [
+      "+",
+      "the lowest ESA dose sufficient to reduce the need for RBC transfusions"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "Hemoglobin levels should not intentionally exceed 11g/dL due to increased risk of adverse events.1 "
+     ],
+     [
+      " ",
+      "Doses must be titrated according to the patient’s response."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ESA therapy need not be stopped completely simply due to the achievement of the target Hgb and/or Hct."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    57
+   ]
+  ],
+  "lines_changed": 7
+ },
+ {
+  "id": "L34356",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "R21",
+   "Revision Effective: 03/05/2026",
+   "Revision Explanation: Annual review, deleted Associated Information details and moved to the billing and coding article.",
+   "02/27/2026 At this time 21st Century Cures Act will apply to new and revised LCDs that restrict coverage which requires comment and notice.",
+   "This revision is not a restriction to the coverage determination; and, therefore not all the fields included on the LCD are applicable as noted in this policy."
+  ],
+  "previous": 30,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    112
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective for claims with dates of service on and after January 1, 2008, contractors shall deny non-ESRD ESA services for HCPCS J0881 or J0885 billed with modifier EA (ESA, anemia, chemo-induced) for anemia secondary to myelosuppressive anticancer chemotherapy in solid tumors, multiple myeloma, lymphoma, and lymphocytic leukemia when a hemoglobin 10.0g/dL or greater or hematocrit 30.0% or greater is reported."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The patient's medical record must contain documentation that fully supports the medical necessity for services included within this LCD. (See \"Indications and Limitations of Coverage.\") This documentation includes, but is not limited to, relevant medical history, physical examination, and results of pertinent diagnostic tests or procedures."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Listing of ICD-9-CM codes contained in this LCD does not assure coverage of the specific service."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Coverage criteria specified in this LCD shall be applied to determine appropriate reimbursement."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Medical record documentation must be legible, maintained in the patient’s medical record, and meet the criteria contained in this LCD."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Medical records such as physician’s (or non-physician practitioner's) order must be made available upon request of CGS. Documentation the provider is to maintain in the patient’s medical record includes: patient’s weight in kilograms, ESA units administered per kilogram of body weight, and medical justification for administration of ESAs exceeding usual doses."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Documentation supporting the indication for ESA administration must be made available upon the request of CGS; for all patients, this includes Hgb/Hct and documentation of adequate iron stores."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Additional information is determined by indication."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Regular reporting of Hgb/Hct is needed to show monitoring of ESA dose."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Dialysis Patients"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Documentation must include dialysis schedule, Hgb/Hct immediately prior to billing period."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For ESRD patients on home dialysis, the following additional information must be maintained in the medical record and available to CGS upon request: a care plan, evidence of home monitoring (including a record of the ESA supplied to the patient and a record of dose administered), patient instructions and patient selection protocol."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Non-dialysis Patients"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For chronic kidney disease (CKD) patients: documentation must include serum creatinine, creatinine clearance, or GFR."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Patients with myelodysplastic syndrome: bone marrow biopsy report*, date of initiation of ESA therapy, and response to ESA administration (change in Hgb/Hct and/or transfusion requirements)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*For patients on ESA therapy for MDS, initiated prior to 12/01/2007, CGS Administrators, LLC requires that a physician’s statement that the patient does have MDS be included in the medical record."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For ESA therapy initiated on or after 12/01/2007, a copy of the actual bone marrow report must be included in the medical record."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "MDS cannot be diagnosed definitively without a bone marrow biopsy."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Not Applicable"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Literature describes a significant increase in risk associated with Hct greater than 36 %. Prompt and judicious dose adjustments are anticipated in response to reaching the target Hgb or Hct (delayed reductions or reductions of less than 25% must be justified in the medical record)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The medical record must support the necessity of a target Hgb greater than 12 g/dL or Hct greater than 36 %."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 20
+ }
+]

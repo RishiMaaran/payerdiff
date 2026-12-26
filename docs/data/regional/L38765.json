@@ -1,0 +1,84 @@
+[
+ {
+  "id": "L38765",
+  "version": 27,
+  "kind": "updated",
+  "note": [
+   "Under Coverage Indications, Limitations and/or Medical Necessity under C. Facet Joint Denervation revised b. to read “Repeat thermal facet joint RFA at the same anatomic site is considered medically reasonable and necessary provided the patient had a minimum of consistent 50% improvement in pain for at least 6 months or at least 50% consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the same scale.”"
+  ],
+  "previous": 25,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    31
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Initial thermal radiofrequency destruction after the patient has had at least 2 medically reasonable and necessary diagnostic MBBs, with each 1 providing a consistent minimum of 80% sustained relief of primary (index) pain (with the duration of relief being consistent with the agent used)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Repeat thermal facet joint RFA at the same anatomic site is considered medically reasonable and necessary provided the patient had a minimum of consistent 50% improvement in pain "
+     ],
+     [
+      "+",
+      "for at least 6 months "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "+",
+      "at least 50% "
+     ],
+     [
+      " ",
+      "consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the same scale"
+     ],
+     [
+      "-",
+      "for at least 6 months"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Frequency Limitation: For each covered spinal region no more than 2 radiofrequency sessions will be reimbursed per rolling 12 months."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    118
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

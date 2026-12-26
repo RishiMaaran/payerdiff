@@ -1,0 +1,97 @@
+[
+ {
+  "id": "A59105",
+  "version": 36,
+  "kind": "updated",
+  "note": [
+   "Based on the July Quarterly HCPCS review, HCPCS code J1569 and J1577 have been added to Group 1 of the CPT/HCPCS Codes effective 07/01/2026."
+  ],
+  "previous": 34,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J1577",
+    "INJECTION, IMMUNE GLOBULIN (QIVIGY), 100 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    84
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Asceniv™ Available at: Asceniv-FDA . Accessed on December 12/09/2020."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Gammagard Liquid® Available at: Gammagard Liquid-FDA. Accessed on June 29, 2026."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- QIVIGY® Available at: QIVIGY-FDA. Accessed on June 29, 2026."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Lexi-Drugs Web site. http://online.lexi.com/lco/action/home."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A59105",
+  "version": 34,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 33,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,576 @@
+[
+ {
+  "id": "A52800",
+  "version": 103,
+  "kind": "updated",
+  "note": [
+   "Posted 12/03/2026: To clarify the previous revision: J1941 has been deleted and upon reevaluation, it has been decided the subcutaneous furosemide will be removed from the SAD list.",
+   "Under Coding Table Information, CPT/HCPCS Codes, added Wainua for code J3490 and C9399.",
+   "This change is effective 01/16/2027."
+  ],
+  "previous": 101,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    64
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, bimekizumab-bkzx (Bimzelx®) , Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Wainua (eplontersen), Apparent on its Face, from 10/01/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, mirikizumab-mrkz (Omvoh™) subcutaneous use*, Apparent on its Face, from 01/14/2024, until 07/01/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    45
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, ustekinumab-auub (Wezlana™) subcutaneous use* , Apparent on its Face, from 03/16/2024, until 07/01/2024"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Wainua (eplontersen), Apparent on its Face, from 10/01/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, bimekizumab-bkzx (Bimzelx®) , Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    97
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A52800",
+  "version": 101,
+  "kind": "updated",
+  "note": [
+   "Posted 10/29/2026: Under Coding Table Information, CPT/HCPCS Codes, deleted J1941.",
+   "This is due to the to the annual ICD-10 code updates and is effective 10/01/2026."
+  ],
+  "previous": 98,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1941",
+    "INJECTION, FUROSEMIDE (FUROSCIX), 20 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    97
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J1830, Betaseron™, Apparent on its Face, from 02/01/2008"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J1941, Furoscix®, Apparent on its Face, from 09/03/2023"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2170, Iplex™ Increlex™, Apparent on its Face, from 02/01/2008"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    111
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A52800",
+  "version": 98,
+  "kind": "updated",
+  "note": [
+   "Posted 07/16/2026: Under Coding Table Information, CPT/HCPCS Codes, added Q5164 - Injection, ustekinumab-hmny, biosimilar, 1 mg (Starjemza™) subcutaneous use*. Under Coding Table Information, CPT/HCPCS Codes, added bimekizumab-bkzx (Bimzelx®) under codes J3590, J3490, and C9399.",
+   "These changes are effective 08/29/2026.",
+   "Biennial review completed 06/01/2026.",
+   "Minor formatting and grammatical changes made with no coverage changes."
+  ],
+  "previous": 96,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5164",
+    "INJECTION, USTEKINUMAB-HMNY (STARJEMZA), BIOSIMILAR, 1 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Apparent on its Face"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For certain injectable drugs, it will be apparent due to the nature of the condition(s) for which they are administered or the usual course of treatment for those conditions, "
+     ],
+     [
+      "+",
+      "whether "
+     ],
+     [
+      " ",
+      "they are, or are not, usually self-administered."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For example, an injectable drug used to treat migraine headaches is usually self-administered."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Presumption: Long-Term Non-Acute Administration"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "In accordance with CMS instructions, if the condition being treated is for a short term acute basis (e.g. less than "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "weeks), the drug for this indication is considered \"not usually self-administered.\" If the condition being treated is for a longer term (more than "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "weeks), the drug for this indication is considered \"usually self-administered by the patient.\""
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Acceptable Evidentiary Criteria Available"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CPT/HCPCS Modifiers"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Group 1 Paragraph: Claim denials may occur when the appropriate modifier is not applied to a J code/medication, which has more than "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "route of administration."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Group 1 Codes:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    20
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/14/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, bimekizumab-bkzx (Bimzelx®) , Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, mirikizumab-mrkz (Omvoh™) subcutaneous use*, Apparent on its Face, from 01/14/2024, until 07/01/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    46
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, ustekinumab-auub (Wezlana™) subcutaneous use* , Apparent on its Face, from 03/16/2024, until 07/01/2024"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, bimekizumab-bkzx (Bimzelx®) , Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/14/2026"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    72
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/14/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, bimekizumab-bkzx (Bimzelx®) , Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, ustekinumab-auub (Wezlana™) subcutaneous use*, Apparent on its Face, from 03/16/2024, until 07/01/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q5145, Abrilada®, Apparent on its Face, from 01/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Q5164, Starjemza™ subcutaneous use* , Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q9996, Pyzchiva, Apparent on its Face, from 01/01/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 7
+ },
+ {
+  "id": "A52800",
+  "version": 96,
+  "kind": "updated",
+  "note": [
+   "Posted 04/30/2026: Under Coding Table Information, CPT/HCPCS Codes, deleted * for Risankizumab-rzaa",
+   "(Skyrizi™) for codes J3590, J3490, and C9399.",
+   "Added nemolizumab-ilto (Nemluvio) under codes J3590, J3490, and C9399.",
+   "These changes are effective 06/14/2026."
+  ],
+  "previous": 94,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    62
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Liraglutide (Victoza®), Apparent on its Face, from 10/16/2011"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/14/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, mirikizumab-mrkz (Omvoh™) subcutaneous use*, Apparent on its Face, from 01/14/2024, until 07/01/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    46
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, ustekinumab-auub (Wezlana™) subcutaneous use* , Apparent on its Face, from 03/16/2024, until 07/01/2024"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/14/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Injection lebrikizumab-lbkz; biosimilar (Ebglyss®), Apparent on its Face, from 04/17/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    70
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Biosimilar (SteQeyma®) subcutaneous use*, Apparent on its Face, from 04/17/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/14/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, ustekinumab-auub (Wezlana™) subcutaneous use*, Apparent on its Face, from 03/16/2024, until 07/01/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    20
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

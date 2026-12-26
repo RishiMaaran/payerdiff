@@ -1,0 +1,56 @@
+[
+ {
+  "id": "A56697",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 11/05/2026",
+   "Revision Explanation: Annual Review, no changes."
+  ],
+  "previous": 44,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      "-",
+      "This "
+     ],
+     [
+      "+",
+      "his "
+     ],
+     [
+      " ",
+      "article gives guidance for billing, coding, and other guidelines in relation to local coverage policy Non-Invasive Vascular Studies L34045."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the responsibility of the physician/provider to ensure the medical necessity of procedures and to maintain records in the event that records are requested for a post-payment audit."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    88
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

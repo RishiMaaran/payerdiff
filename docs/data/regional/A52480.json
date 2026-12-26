@@ -1,0 +1,41 @@
+[
+ {
+  "id": "A52480",
+  "version": 93,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "ICD-10-CM CODES THAT SUPPORT MEDICAL NECESSITY:",
+   "Added: ICD-10-CM codes C78.31, C78.32, and C79.83 to Group 1 Codes, due to ICD-10-CM code updates",
+   "10/01/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 90,
+  "covered_added": [
+   [
+    "C78.31",
+    "Secondary malignant neoplasm of larynx"
+   ],
+   [
+    "C78.32",
+    "Secondary malignant neoplasm of pharynx"
+   ],
+   [
+    "C79.83",
+    "Secondary malignant neoplasm of oral cavity"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

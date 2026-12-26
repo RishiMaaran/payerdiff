@@ -1,0 +1,480 @@
+[
+ {
+  "id": "A52571",
+  "version": 146,
+  "kind": "updated",
+  "note": [
+   "Article revised and published 10/29/2026 effective for dates of service on and after 10/01/2026 in response to the October Quarterly CPT/HCPCS Code Updates.",
+   "The following code was deleted, and therefore removed, from the “Excluded CPT/HCPCS Codes” Table: J1941."
+  ],
+  "previous": 143,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1941",
+    "INJECTION, FUROSEMIDE (FUROSCIX), 20 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    178
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J1830, Betaseron, Extavia, Apparent on its Face, from 04/19/1999"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J1941, Furoscix injection , Apparent on its Face, from 09/03/2023"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2170, Increlex, Apparent on its Face, from 10/31/2016"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    166
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A52571",
+  "version": 143,
+  "kind": "updated",
+  "note": [
+   "Article revised and published 07/16/2026 effective for dates of service on and after 08/30/2026 in response to the July Quarterly CPT/HCPCS Code Updates.",
+   "The following codes were added to the “Excluded CPT/HCPCS Codes” Table: C9399, J3490, and J3590 for Bimzelx (bimekizumab-bkzx) and Q5164.",
+   "An asterisk was added to Q5164 to indicate the requirements for the JA or JB modifiers."
+  ],
+  "previous": 141,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5164",
+    "INJECTION, USTEKINUMAB-HMNY (STARJEMZA), BIOSIMILAR, 1 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    141
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/15/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Bimzelx (bimekizumab-bkzx), Apparent on its Face, from 08/30/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, methylnatrexone bromide (Relistor®), from 04/20/2009, until 12/31/2012"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    105
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/15/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Bimzelx (bimekizumab-bkzx), Apparent on its Face, from 08/30/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, methylnatrexone bromide (Relistor®), from 04/20/2009, until 12/31/2012"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      ", from 05/19/2012, until 12/31/2012"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, Bimzelx (bimekizumab-bkzx), Apparent on its Face, from 08/30/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/15/2026"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    71
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q5145, Abrilada (adalimumab-afzb), Apparent on its Face, from 03/16/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Q5164, Starjemza (ustekinumab-hmny)*, Apparent on its Face, from 08/30/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q9996, Pyzchiva (ustekinumab-ttwe), Apparent on its Face, from 03/16/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A52571",
+  "version": 141,
+  "kind": "updated",
+  "note": [
+   "Article revised and published 04/30/2026 effective for dates of service on and after 04/30/2026.",
+   "The asterisk has been removed from Skyrizi (risankizumab-rzaa, injection for subcutaneous use) listed with C9399, J3490 and J3590, because it no longer requires JA or JB modifiers.",
+   "Effective for dates of service on and after 06/15/2026, CPT codes C9399, J3490, and J3590 for Nemluvio (nemolizumab-ilto) were added to the “Excluded CPT/HCPCS Codes” Table."
+  ],
+  "previous": 139,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    140
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Ebglyss (lebrikizumab-lbkz), Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/15/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, methylnatrexone bromide (Relistor®), from 04/20/2009, until 12/31/2012"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    104
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Ebglyss (lebrikizumab-lbkz), Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/15/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, methylnatrexone bromide (Relistor®), from 04/20/2009, until 12/31/2012"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      ", from 05/19/2012, until 12/31/2012"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/15/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Ebglyss (lebrikizumab-lbkz), Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    74
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A52571",
+  "version": 139,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the January CPT/HCPCS Code Update.",
+   "The following codes have been deleted and therefore have been removed from the article: J2940, J3355, and J9212."
+  ],
+  "previous": 136,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J2940",
+    "INJECTION, SOMATREM, 1 MG"
+   ],
+   [
+    "J3355",
+    "INJECTION, UROFOLLITROPIN, 75 IU"
+   ],
+   [
+    "J9212",
+    "INJECTION, INTERFERON ALFACON-1, RECOMBINANT, 1 MICROGRAM"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    182
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2502, Injection Pasireotide long acting 1 mg, Apparent on its Face, from 10/31/2016, until 04/05/2021"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J2940, Protropin, Presumption of Long-Term Non-Acute Administration, from 11/29/2002"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2941, Genotropin, Humatrope, Norditropin, Nutropin, Omnitrope, Saizen, Serostim, Zomacton, Zorbtive, Apparent on its Face, from 12/20/1999"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3262, Actemra® (tocilizumab) subcutaneous use* , Apparent on its Face, from 12/02/2019, until 01/01/2021"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J3355, Bravelle, Apparent on its Face, from 10/31/2016"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3357, Stelara (ustekinumab) Subcutaneous , Acceptable Evidentiary Criteria Available, from 06/06/2022"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    133
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Cyltezo (adalimumab-adbm) , Apparent on its Face, from 12/02/2019"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J9212, N/A, Apparent on its Face, from 10/31/2016"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J9213, N/A, Apparent on its Face, from 10/31/2016"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

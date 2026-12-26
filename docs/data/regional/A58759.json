@@ -1,0 +1,93 @@
+[
+ {
+  "id": "A58759",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Posted 06/25/2026 Under CPT/HCPCS Codes Group 1: Paragraph added “ExoDX Prostate assay (PLA [code]), performed on non-DRE urine specimens”. Under CPT/HCPCS Codes Group 1: Codes added [code].",
+   "Under CPT/HCPCS Codes Group 2: Paragraph added “ExoDX Prostate assay (PLA [code]), performed on non-DRE urine specimens”. Under CPT/HCPCS Codes Group 2: Codes added [code].",
+   "This revision is effective 5/11/2026."
+  ],
+  "previous": 11,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- MyProstate Score 2.0 (MPS 2.0) (PLA [code]), performed on first catch urine specimens"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- ExoDX Prostate assay (PLA [code]), performed on non-DRE urine specimens"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following test may be billed in the pre biopsy setting as defined in the policy:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- MyProstate Score 2.0 (MPS 2.0) (PLA [code]), performed on first catch urine specimens"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- ExoDX Prostate assay (PLA [code]), performed on non-DRE urine specimens"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following codes are covered"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

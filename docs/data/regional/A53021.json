@@ -1,0 +1,477 @@
+[
+ {
+  "id": "A53021",
+  "version": 150,
+  "kind": "updated",
+  "note": [
+   "Under Coding Table Information, CPT/HCPCS Codes, added Wainua for code J3490 and C9399.",
+   "This change is effective 01/16/2027."
+  ],
+  "previous": 146,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    57
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, bimekizumab-bkzx (BIMZELX®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Wainua (eplontersen), Apparent on its Face, from 01/16/2027"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Efalizumab (Raptiva), Apparent on its Face, from 10/25/2013, until 03/17/2017"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    65
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, bimekizumab-bkzx (BIMZELX®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Wainua (eplontersen), Apparent on its Face, from 01/16/2027"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Tezepelumab-ekko (Tezspire™), Apparent on its Face, from 07/10/2022, until 07/10/2022"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    72
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A53021",
+  "version": 146,
+  "kind": "updated",
+  "note": [
+   "Clarrification: Effective 10/01/2026 J1941 has been deleted and upon reevaluation, it has been decided the subcutaneous furosemide will be removed from the SAD list."
+  ],
+  "previous": 144,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A53021",
+  "version": 144,
+  "kind": "updated",
+  "note": [
+   "Under Excluded CPT/HCPCS Codes, deleted: J1941, furosemide (furoscix), 20 mg"
+  ],
+  "previous": 141,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1941",
+    "INJECTION, FUROSEMIDE (FUROSCIX), 20 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    92
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J1830, Betaseron®, Apparent on its Face, from 10/25/2013"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J1941, Furoscix®, Apparent on its Face, from 08/20/2023"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2170, Increlex, Apparent on its Face, from 10/25/2013"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    104
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A53021",
+  "version": 141,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 140,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A53021",
+  "version": 140,
+  "kind": "updated",
+  "note": [
+   "Effective 08/29/2026: Under Excluded CPT/HCPCS Codes, added Q5164 ustekinumab-hmny ( starjezma) and J3490, J3590, C9399 Bimekizumab-bkzx (Bimzelx®)"
+  ],
+  "previous": 136,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5164",
+    "INJECTION, USTEKINUMAB-HMNY (STARJEMZA), BIOSIMILAR, 1 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    56
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Nemolizumab-ilto (Nemluvio®) , Apparent on its Face, from 06/13/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, bimekizumab-bkzx (BIMZELX®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Efalizumab (Raptiva), Apparent on its Face, from 10/25/2013, until 03/17/2017"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    65
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Nemolizumab-ilto (Nemluvio®) , Apparent on its Face, from 06/13/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, bimekizumab-bkzx (BIMZELX®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Tezepelumab-ekko (Tezspire™), Apparent on its Face, from 07/10/2022, until 07/10/2022"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Efalizumab (Raptiva), Apparent on its Face, from 10/25/2013, until 03/17/2017"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, BIMZELX®, Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Nemolizumab-ilto (Nemluvio®) , Apparent on its Face, from 06/13/2026"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    54
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q5145, ABRILADA™ , Apparent on its Face, from 01/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Q5164, Starjemza*, Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q9996, Pyzchiva® , Apparent on its Face, from 01/01/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A53021",
+  "version": 136,
+  "kind": "updated",
+  "note": [
+   "Effective 01/01/2023: Under Excluded CPT/HCPCS Codes, removed asterisk from C9399, J3490, J3590 Risankizumab-rzaa (Skyrizi™) subcutaneous use",
+   "Effective 06/13/2026: Under Excluded CPT/HCPCS Codes, added J3490, J3590, C9399 Nemolizumab-ilto (Nemluvio)"
+  ],
+  "previous": 132,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    55
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, lebrikizumab-lbkz (Ebglyss) , Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Nemolizumab-ilto (Nemluvio®) , Apparent on its Face, from 06/13/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Efalizumab (Raptiva), Apparent on its Face, from 10/25/2013, until 03/17/2017"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    64
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, lebrikizumab-lbkz (Ebglyss) , Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Nemolizumab-ilto (Nemluvio®) , Apparent on its Face, from 06/13/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Tezepelumab-ekko (Tezspire™), Apparent on its Face, from 07/10/2022, until 07/10/2022"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Efalizumab (Raptiva), Apparent on its Face, from 10/25/2013, until 03/17/2017"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, Nemolizumab-ilto (Nemluvio®) , Apparent on its Face, from 06/13/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, lebrikizumab-lbkz (Ebglyss) , Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    57
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

@@ -1,0 +1,457 @@
+[
+ {
+  "id": "A52498",
+  "version": 68,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 12/20/2026",
+   "NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES:",
+   "Revised: “PMD” to “power mobility devices (PMD)”",
+   "Revised: “POV” to “power operated vehicle (POV)”",
+   "Revised: “PWC” to “power wheelchair (PWC)”",
+   "Revised: “replacement during the 5-year useful lifetime of an item in the same performance group that was previously covered by Medicare, a face-to-face encounter is not required.” to “replacement during the 5-year useful lifetime of an identical (same HCPCS code) that was previously covered by Medicare, then a face-to-face encounter is not required.,” as clarification",
+   "Revised: “Replacement during an item’s useful lifetime is limited to situations involving loss or irreparable damage from a specific accident or natural disaster (e.g., fire, flood, etc.).” to “Replacement during an item’s useful lifetime is limited to situations involving loss, theft, or irreparable damage from a specific accident or natural disaster (e.g., fire, flood, etc.).,” as clarification",
+   "Added: Information pertaining to replacement of a wheelchair in the situation of the manufacturer having exited the wheelchair business which results in the wheelchair ceasing to exist on the market and there is no availability of aftermarket repair or replacement parts to make the manufacturer’s equipment operable; this information was added as clarification",
+   "Added: “If the POV or PWC is a replacement after the 5-year useful lifetime of an identical item (same HCPCS code) that was previously covered by Medicare, then a face-to-face encounter is not required.,” as clarification",
+   "POLICY SPECIFIC DOCUMENTATION:",
+   "Added: Information pertaining to that which must be included in documentation to support a non-complex Group 2 seat elevator power wheelchair",
+   "Added: “power seat elevation system” to the options or accessories for which the specialty evaluation provides detailed information explaining why it is needed to address the beneficiary’s mobility limitation",
+   "CODING GUIDELINES:",
+   "Revised: “power wheelchairs (PWCs)” to “PWCs”",
+   "Revised: “power operated vehicles” to “POVs”",
+   "11/05/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 64,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The Medicare Prescription Drug, Improvement, and Modernization Act of 2003, added section 1834(a)(1)(E)(iv) which provides that payment may not be made for a motorized or power wheelchair unless the treating practitioner conducts the face-to-face encounter and writes the Standard Written Order (SWO)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If the treating practitioner does not conduct the face-to-face encounter or write the SWO for the "
+     ],
+     [
+      "+",
+      "power mobility device ("
+     ],
+     [
+      " ",
+      "PMD"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "base item, the claim will be denied as statutorily noncovered."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A power mobility device may not be ordered by a podiatrist."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "FACE-TO-FACE ENCOUNTER:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If the "
+     ],
+     [
+      "+",
+      "power operated vehicle ("
+     ],
+     [
+      " ",
+      "POV"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "+",
+      "power wheelchair ("
+     ],
+     [
+      " ",
+      "PWC"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "is a replacement during the 5-year useful lifetime of an "
+     ],
+     [
+      "+",
+      "identical "
+     ],
+     [
+      " ",
+      "item "
+     ],
+     [
+      "-",
+      "in the "
+     ],
+     [
+      "+",
+      "("
+     ],
+     [
+      " ",
+      "same "
+     ],
+     [
+      "-",
+      "performance group "
+     ],
+     [
+      "+",
+      "HCPCS code) "
+     ],
+     [
+      " ",
+      "that was previously covered by Medicare, "
+     ],
+     [
+      "+",
+      "then "
+     ],
+     [
+      " ",
+      "a face-to-face encounter is not required."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Note: Replacement during an item’s useful lifetime is limited to situations involving loss"
+     ],
+     [
+      "+",
+      ", theft, "
+     ],
+     [
+      " ",
+      "or irreparable damage from a specific accident or natural disaster (e.g., fire, flood, etc.)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Replacement of a wheelchair in the following situation is handled as a loss of equipment and, therefore, does not require a face-to-face encounter for the replacement:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The wheelchair manufacturer has exited the wheelchair business resulting in the wheelchair ceasing to exist on the market and there is no availability of aftermarket repair or replacement parts to make the manufacturer’s equipment operable."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the POV or PWC is a replacement after the 5-year useful lifetime of an identical item (same HCPCS code) that was previously covered by Medicare, then a face-to-face encounter is not required."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The treating practitioner may conduct the entire mobility face-to-face encounter or may refer the beneficiary to a licensed/certified medical professional (LCMP), such as a physical therapist (PT) or occupational therapist (OT), who has experience and training in mobility evaluations to perform part of the face-to-face encounter."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    32
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The documentation must demonstrate that the K0013 is so different from another power wheelchair base that the two items cannot be grouped together for pricing purposes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If documentation of the medical necessity for a non-complex Group 2 seat elevator power wheelchair is requested, contractors must be able to determine that the power seat elevation system is medically reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Documentation must include a detailed description of the beneficiary’s daily mobility and functional limitations that necessitate a power seat elevation system."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This justification should demonstrate that the beneficiary requires substantial assistance (at least 50% of the effort required) to accomplish transfers or to perform one or more mobility-related activities of daily living (MRADLs) as measured on a standardized rating scale (e.g. [not all inclusive] the Functional Independence Measurement [FIM], Section GG of the Medicare Functional Assessment, or the International Classification of Functioning, Disability and Health [ICF] framework)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "SPECIALTY EVALUATION:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The specialty evaluation provides detailed information explaining why each specific option or accessory – i.e."
+     ],
+     [
+      "+",
+      ", power seat elevation system"
+     ],
+     [
+      " ",
+      ", power seating system, alternate drive control interface, or power assist system – is needed to address the beneficiary’s mobility limitation."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "There must be a written report of this evaluation available on request."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "DEFINITIONS:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Power Mobility Device (PMD) - Base codes include both integral frame and modular construction type "
+     ],
+     [
+      "-",
+      "power wheelchairs ("
+     ],
+     [
+      " ",
+      "PWCs "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "power operated vehicles ("
+     ],
+     [
+      " ",
+      "POVs"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Power Wheelchair - Chair-like battery powered mobility device for people with difficulty walking due to illness or disability, with integrated or modular seating system, electronic steering, and four or more wheel non-highway construction."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    296
+   ]
+  ],
+  "lines_changed": 11
+ },
+ {
+  "id": "A52498",
+  "version": 64,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2025",
+   "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS:",
+   "Added: Information pertaining to the assistive technology professional assessment, including “The supplier ATP assessment date must be on or after the beginning of the face-to-face process with the treating practitioner and/or LCMP.,” as clarification",
+   "04/09/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 61,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    51
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(Exception: If the supplier is owned by a hospital, the PT, OT, or practitioner working in the inpatient or outpatient hospital setting may perform the specialty evaluation.)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "ASSISTIVE TECHNOLOGY PROFESSIONAL (ATP) ASSESSMENT:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The documentation provides evidence that a Rehabilitation Engineering and Assistive Technology Society of North America (RESNA) certified professional, employed by the supplier, had direct in-person involvement in the selection of the power mobility device and accessories for the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The supplier ATP assessment date must be on or after the beginning of the face-to-face process with the treating practitioner and/or LCMP."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "MODIFIERS"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    309
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "id": "L33803",
+  "version": 61,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/01/2026",
+   "COVERAGE INDICATIONS, LIMITATIONS, AND/OR MEDICAL NECESSITY:",
+   "Revised: Information pertaining to the reasonable and necessary quantity of female external urinary collection devices, to include the Tibbe Female External Urinary Device (A4318) quantity",
+   "SUMMARY OF EVIDENCE:",
+   "Removed: Summary of evidence information, due to not being applicable to the non-discretionary updates",
+   "ANALYSIS OF EVIDENCE (RATIONALE FOR DETERMINATION):",
+   "Removed: Analysis of evidence information, due to not being applicable to the non-discretionary updates",
+   "HCPCS CODES:",
+   "Added: A4318 to Group 1 Codes",
+   "BIBLIOGRAPHY:",
+   "Removed: Bibliography information, due to not being applicable to the non-discretionary updates",
+   "04/09/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 57,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "A4318",
+    "FEMALE EXTERNAL URINARY COLLECTION CUP, WITH OR WITHOUT RING ATTACHMENT, PER DAY"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    140
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If documentation does not justify the medical need claims will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For female external urinary collection devices, more than "
+     ],
+     [
+      "-",
+      "one meatal cup (A4327) per week or more than one pouch (A4328) per day "
+     ],
+     [
+      "+",
+      "the following "
+     ],
+     [
+      " ",
+      "will be denied as not reasonable and necessary"
+     ],
+     [
+      "-",
+      "."
+     ],
+     [
+      "+",
+      ":"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- One meatal cup (A4327) per week; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- One pouch (A4328) per day; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- One Tibbe Female External Urinary Device (EUD) (A4318) per day."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "INITIAL COVERAGE FOR THE INFLOW DEVICE"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    85
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

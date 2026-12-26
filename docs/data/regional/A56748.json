@@ -1,0 +1,577 @@
+[
+ {
+  "id": "A56748",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added Q5169.",
+   "Under ICD-10-CM Codes that Support Medical Necessity Groups 1-11: Paragraph added Q5169.",
+   "This revision is due to the 2026 Q3 CPT/HCPCS Code Update and is effective for dates of service on or after 7/1/26."
+  ],
+  "previous": 29,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5169",
+    "INJECTION, PEGFILGRASTIM-UNNE (ARMLUPEG), BIOSIMILAR, 0.5 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "On or after April 1, 2018 no modifier is required to report Q5101."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1447, J1449, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Patients with Cancer Receiving Myelosuppressive Chemotherapy"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, J2506, J2820, Q5101, Q5108, Q5111, Q5120, Q5122, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Patients with Hematopoietic Syndrome of Acute Radiation Syndrome or Myeloid Reconstitution After Allogeneic Bone Marrow Transplantation or Bone Marrow Transplantation Failure or Engraftment Delay"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, J2506, J2820, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Acute Lymphocytic Leukemia (ALL) After Completion of the First Few Days of Initial Induction Chemotherapy"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, J2506, J2820, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Myelodysplastic Syndromes (MDS) with Severe Neutropenia"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, J2820, Q5101, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Adult Individuals with Acute Myeloid Leukemia (AML)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, J2820, Q5101, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "After a Hematopoietic Progenitor Stem Cell Transplant (HPCT/HSCT)"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, J2506, Q5101, Q5108, Q5110, Q5111, Q5120, Q5122, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Severe Chronic Neutropenia"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, J2506, Q5101, Q5108, Q5111, Q5120, Q5122, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Hairy Cell Leukemia"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, Q5101, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Drug-Induced Neutropenia"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, Q5101, Q5125, Q5127, Q5130, "
+     ],
+     [
+      "+",
+      "Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Glycogen Storage Disease Type 1B"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Z codes require a second diagnosis describing the condition that is requiring care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes are applicable to the following CPT® Codes: J1442, J1449, Q5101, Q5125, Q5127, Q5130"
+     ],
+     [
+      "+",
+      ", Q5148 "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Q5148"
+     ],
+     [
+      "+",
+      "Q5169"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HIV"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 11
+ }
+]

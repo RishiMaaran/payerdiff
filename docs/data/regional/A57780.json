@@ -1,0 +1,136 @@
+[
+ {
+  "id": "A57780",
+  "version": 30,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM code has been deleted and therefore removed from the article: Z87.890 in Group 1.",
+   "The following codes have been added to the article in ICD-10-CM Codes that Support Medical Necessity in Group 1: F64.A, Z87.8901, Z87.8902, Z87.8903, Z87.8904, and Z87.893.",
+   "Additionally, descriptive headings have been added to all groups within the CPT/HCPCS Codes and ICD-10-CM Codes that Support Medical Necessity sections to improve readability and facilitate easier navigation."
+  ],
+  "previous": 27,
+  "covered_added": [
+   [
+    "F64.A",
+    "Gender identity disorder, in remission"
+   ],
+   [
+    "Z87.8901",
+    "Personal history of social gender transition"
+   ],
+   [
+    "Z87.8902",
+    "Personal history of medical gender transition"
+   ],
+   [
+    "Z87.8903",
+    "Personal history of surgical gender transition"
+   ],
+   [
+    "Z87.8904",
+    "Personal history of intersex surgery"
+   ],
+   [
+    "Z87.893",
+    "Personal history of gender detransition"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "Z87.890",
+    "Personal history of sex reassignment"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    23
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Identity of person performing service."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Psychological and Developmental Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following CPT codes associated with the services outlined in this Billing and Coding Article will not have diagnosis code limitations applied at this time: [5 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT"
+     ],
+     [
+      "+",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "codes in their CPT"
+     ],
+     [
+      "+",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Psychological and Developmental Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

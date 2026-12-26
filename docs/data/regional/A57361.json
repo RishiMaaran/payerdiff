@@ -1,0 +1,288 @@
+[
+ {
+  "id": "A57361",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026, effective for dates of service on and after 10/01/2026, to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM codes have been deleted and therefore have been removed from the article in ICD-10-CM Codes that Support Medical Necessity in Group 1: I42.0, I42.8, and I49.8.",
+   "The following ICD-10-CM codes that Support Medical Necessity have been added to the article in Group 1: I42.01, I42.09, I42.81, I42.89, I49.89*, and K74.40A. Additional verbiage has been incorporated into the CPT/HCPCS Modifiers section, and the modifiers described in the Coding Guidance section have been added to the modifier table.",
+   "Minor formatting changes haven made throughout the article."
+  ],
+  "previous": 46,
+  "covered_added": [
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ],
+   [
+    "I49.89",
+    "Other specified cardiac arrhythmias not elsewhere classified"
+   ],
+   [
+    "K74.0A",
+    "Hepatic fibrosis, moderate fibrosis"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ],
+   [
+    "I49.8",
+    "Other specified cardiac arrhythmias"
+   ]
+  ],
+  "denied_added": [
+   [
+    "XX000",
+    "Not Applicable"
+   ]
+  ],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    29
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The submitted CPT/HCPCS code must describe the service performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Anesthesia Services"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Anesthesia Services"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT "
+     ],
+     [
+      "-",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "codes: [47 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Note: Use of the diagnosis codes A41.89-A41.9 must be representative of the patient’s acute sepsis condition."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Note: Use of the diagnosis code I45.9 must be representative of the patient’s significant life threatening arrhythmia condition, such as ventricular rhythms."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*Note: Use of the diagnosis code I49."
+     ],
+     [
+      "-",
+      "8"
+     ],
+     [
+      "+",
+      "89"
+     ],
+     [
+      " ",
+      ", R00.1 must be representative of the patient’s significant arrhythmic condition, supported by history and diagnosis and use of appropriate treatment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Note: Use of the diagnosis codes I50.810, I50.811, I50.812, I50.813, I50.814, I50.82, I50.83, I50.84, I50.89, and I50.9 must be representative of the patient’s significant heart failure condition supported by the patient being on pulmonary and/or cardiac medications."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All those not listed under the “ICD-10-CM Codes that Support Medical Necessity” section of this policy."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier G8"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier G9"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier P1"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier P2"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier P3"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier P4"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier P5"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 11
+ },
+ {
+  "id": "A57361",
+  "version": 46,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual Code Updates.",
+   "The following CPT codes have undergone short descriptor changes: from Group 1 codes [38 codes]."
+  ],
+  "previous": 43,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

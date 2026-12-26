@@ -1,0 +1,73 @@
+[
+ {
+  "id": "A55621",
+  "version": 17,
+  "kind": "updated",
+  "note": [
+   "Posted 04/30/2026: Biennial review completed 04/16/2026.",
+   "Minor formatting and grammatical changes made with no changes to coverage."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following instructions outline the correct reporting of recipient/donor testing for transplant services."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Chimerism analysis to identify appropriate donors and monitor engraftment success or disease "
+     ],
+     [
+      "-",
+      "reoccurrence "
+     ],
+     [
+      "+",
+      "recurrence "
+     ],
+     [
+      " ",
+      "is a covered Medicare service."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Code [code] should be reported with 1 unit of service (UOS)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    21
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "L35986",
+  "version": 38,
+  "kind": "updated",
+  "note": [
+   "R27",
+   "Revision Effective: 07/30/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 37,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L35986",
+  "version": 37,
+  "kind": "updated",
+  "note": [
+   "R26",
+   "Revision Effective: 03/05/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 36,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

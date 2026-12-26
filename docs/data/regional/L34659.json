@@ -1,0 +1,81 @@
+[
+ {
+  "id": "L34659",
+  "version": 32,
+  "kind": "updated",
+  "note": [
+   "Posted 07/30/2026: Biennial review completed 06/25/2026.",
+   "Minor grammatical and formatting changes were made throughout with no coverage changes."
+  ],
+  "previous": 30,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Clinical data from various studies are emerging."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "At this time"
+     ],
+     [
+      "+",
+      "Currently"
+     ],
+     [
+      " ",
+      ", open-label studies or patient registries with "
+     ],
+     [
+      "-",
+      "short term "
+     ],
+     [
+      "+",
+      "short-term "
+     ],
+     [
+      " ",
+      "follow-ups are the dominant source of data."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The overwhelming preponderance of reviewers remains equivocal in their support and have called for randomized controlled trials with long-term follow-ups."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

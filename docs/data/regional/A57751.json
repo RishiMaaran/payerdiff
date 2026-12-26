@@ -1,0 +1,613 @@
+[
+ {
+  "id": "A57751",
+  "version": 28,
+  "kind": "updated",
+  "note": [
+   "Article posted for notice on 07/23/2026 to become effective on 09/06/2026.",
+   "Draft article posted on 02/19/2026."
+  ],
+  "previous": 23,
+  "covered_added": [],
+  "covered_removed": [
+   [
+    "M53.82",
+    "Other specified dorsopathies, cervical region"
+   ],
+   [
+    "M54.2",
+    "Cervicalgia"
+   ],
+   [
+    "M54.59",
+    "Other low back pain"
+   ],
+   [
+    "M54.6",
+    "Pain in thoracic spine"
+   ],
+   [
+    "M60.80",
+    "Other myositis, unspecified site"
+   ],
+   [
+    "M60.811",
+    "Other myositis, right shoulder"
+   ],
+   [
+    "M60.812",
+    "Other myositis, left shoulder"
+   ],
+   [
+    "M60.819",
+    "Other myositis, unspecified shoulder"
+   ],
+   [
+    "M60.821",
+    "Other myositis, right upper arm"
+   ],
+   [
+    "M60.822",
+    "Other myositis, left upper arm"
+   ],
+   [
+    "M60.829",
+    "Other myositis, unspecified upper arm"
+   ],
+   [
+    "M60.831",
+    "Other myositis, right forearm"
+   ],
+   [
+    "M60.832",
+    "Other myositis, left forearm"
+   ],
+   [
+    "M60.839",
+    "Other myositis, unspecified forearm"
+   ],
+   [
+    "M60.841",
+    "Other myositis, right hand"
+   ],
+   [
+    "M60.842",
+    "Other myositis, left hand"
+   ],
+   [
+    "M60.849",
+    "Other myositis, unspecified hand"
+   ],
+   [
+    "M60.851",
+    "Other myositis, right thigh"
+   ],
+   [
+    "M60.852",
+    "Other myositis, left thigh"
+   ],
+   [
+    "M60.859",
+    "Other myositis, unspecified thigh"
+   ],
+   [
+    "M60.861",
+    "Other myositis, right lower leg"
+   ],
+   [
+    "M60.862",
+    "Other myositis, left lower leg"
+   ],
+   [
+    "M60.869",
+    "Other myositis, unspecified lower leg"
+   ],
+   [
+    "M60.871",
+    "Other myositis, right ankle and foot"
+   ],
+   [
+    "M60.872",
+    "Other myositis, left ankle and foot"
+   ],
+   [
+    "M60.879",
+    "Other myositis, unspecified ankle and foot"
+   ],
+   [
+    "M60.88",
+    "Other myositis, other site"
+   ],
+   [
+    "M60.89",
+    "Other myositis, multiple sites"
+   ],
+   [
+    "M60.9",
+    "Myositis, unspecified"
+   ],
+   [
+    "M75.80",
+    "Other shoulder lesions, unspecified shoulder"
+   ],
+   [
+    "M75.81",
+    "Other shoulder lesions, right shoulder"
+   ],
+   [
+    "M75.82",
+    "Other shoulder lesions, left shoulder"
+   ],
+   [
+    "M79.11",
+    "Myalgia of mastication muscle"
+   ],
+   [
+    "M79.7",
+    "Fibromyalgia"
+   ]
+  ],
+  "denied_added": [
+   [
+    "XX000",
+    "Not Applicable"
+   ]
+  ],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J0585",
+    "INJECTION, ONABOTULINUMTOXINA, 1 UNIT"
+   ],
+   [
+    "J0586",
+    "INJECTION, ABOBOTULINUMTOXINA, 5 UNITS"
+   ],
+   [
+    "J0587",
+    "INJECTION, RIMABOTULINUMTOXINB, 100 UNITS"
+   ],
+   [
+    "J0588",
+    "INJECTION, INCOBOTULINUMTOXIN A, 1 UNIT"
+   ],
+   [
+    "J0589",
+    "INJECTION, DAXIBOTULINUMTOXINA-LANM, 1 UNIT"
+   ],
+   [
+    "J0702",
+    "INJECTION, BETAMETHASONE ACETATE 3 MG AND BETAMETHASONE SODIUM PHOSPHATE 3 MG"
+   ],
+   [
+    "J1010",
+    "INJECTION, METHYLPREDNISOLONE ACETATE, 1 MG"
+   ],
+   [
+    "J1100",
+    "INJECTION, DEXAMETHASONE SODIUM PHOSPHATE, 1 MG"
+   ],
+   [
+    "J2919",
+    "INJECTION, METHYLPREDNISOLONE SODIUM SUCCINATE, 5 MG"
+   ],
+   [
+    "J3121",
+    "INJECTION, TESTOSTERONE ENANTHATE, 1 MG"
+   ],
+   [
+    "J3300",
+    "INJECTION, TRIAMCINOLONE ACETONIDE, PRESERVATIVE FREE, 1 MG"
+   ],
+   [
+    "J3301",
+    "INJECTION, TRIAMCINOLONE ACETONIDE, NOT OTHERWISE SPECIFIED, 10 MG"
+   ],
+   [
+    "J7040",
+    "INFUSION, NORMAL SALINE SOLUTION, STERILE (500 ML = 1 UNIT)"
+   ]
+  ],
+  "billing_removed": [
+   [
+    "M0076",
+    "PROLOTHERAPY"
+   ]
+  ],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coding Guidance"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Notice: "
+     ],
+     [
+      " ",
+      "It is not appropriate to bill Medicare for services that are not covered (as described by the entire LCD) as if they are covered."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When billing for non-covered services, use the appropriate modifier."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Pursuant to the provisions of the applicable LCD, CPT code [code] is not eligible for separate payment and will be denied when billed on the same date of service with CPT codes [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When a beneficiary receives four (4) TPI sessions within the same rolling 12-month period, the claim for the fourth session must include the KX modifier to attest that the service complies with all coverage requirements outlined in the LCD and all other applicable Medicare regulations."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Utilization Parameters"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Per the LCD, no more than 3 TPI sessions are expected within a rolling 12‑month period."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "However, in select circumstances, there may be a therapeutic benefit to an additional session."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Consistent with the LCD, reporting 4 TPI sessions in a rolling 12-month period will require attestation; however, 5 or more sessions will be denied."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Documentation Requirements"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- All documentation must be maintained in the patient's medical record and made available to the contractor upon request."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Every page of the record must be legible and include appropriate patient identification information (e.g., complete name, dates of service[s])."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The documentation must include the legible signature of the physician or non-physician practitioner responsible for and providing the care to the patient."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The submitted medical record must support the use of the selected ICD-10-CM code(s)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The submitted CPT/HCPCS code must describe the service performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- For the treatment of established trigger points, the patient’s medical record must have:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The evaluation/process of arriving at the diagnosis of the trigger point in an individual muscle or muscle group must be clearly documented in the patient’s medical record."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The reason for the trigger point injection, and whether it is being used as an initial or subsequent treatment for myofascial pain, as well as the appropriate diagnosis code, must be clearly documented in the patient's medical records."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Attestation for extended services (e.g., above 3 TPI sessions per rolling 12 months) must be supported by documentation that validates the therapeutic benefit of additional TPIs beyond what is typically expected, including:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Clinical indications for continued treatment,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Documentation of adherence to multi-modal therapy,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Evidence of prior response and ongoing medical necessity,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Compliance with frequency and duration limits,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- All required elements specified in the LCD."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Trigger Point Injections"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Only one code from [2 codes] should be reported on any particular day, no matter how many sites or regions are injected."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Injectates that will be Denied"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the HCPCS codes in their HCPCS book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "In accordance with the LCD, the following HCPCS codes will be denied when billed with CPT codes [2 codes]:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Trigger Point Injections and Appropriate Diagnoses"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "NOTE: M0076 is NON-Covered by Medicare"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10 CM codes support medical necessity and provide coverage for CPT "
+     ],
+     [
+      "-",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "codes [2 codes]:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "All those not listed under the “"
+     ],
+     [
+      "-",
+      "ICD-10 "
+     ],
+     [
+      "+",
+      "ICD-10-CM "
+     ],
+     [
+      " ",
+      "Codes that Support Medical Necessity” section of this "
+     ],
+     [
+      "-",
+      "policy"
+     ],
+     [
+      "+",
+      "article"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier KX"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 32
+ },
+ {
+  "id": "A57751",
+  "version": 23,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual HCPCS/CPT Code Updates.",
+   "Codes [2 codes] from Group 1 had short descriptor changes."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "A58250",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the January CPT/HCPCS Code Update.",
+   "The following CPT code has been deleted and therefore was removed from the article: [code].",
+   "Grammatical revisions were also made in the Documentation Requirements section."
+  ],
+  "previous": 14,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    36
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "23 "
+     ],
+     [
+      "+",
+      "22 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*The venous malformations ICD-10-CM diagnosis code (Q27.8, other specified congenital malformations of peripheral vascular system) only applies to the foam sclerotherapy CPT codes [4 codes]."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

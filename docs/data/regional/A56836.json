@@ -1,0 +1,69 @@
+[
+ {
+  "id": "A56836",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 05/07/2026",
+   "Revision Explanation: Annual review, correction to typographical error."
+  ],
+  "previous": 17,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    27
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For claims submitted to the Part A MAC: This coverage determination also applies within states outside the primary geographic jurisdiction with facilities that have nominated CGS Administrators, LLC to process their claims."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "he "
+     ],
+     [
+      "+",
+      "The "
+     ],
+     [
+      " ",
+      "patient's medical record must contain documentation that fully supports the medical necessity for services included within this LCD. When billing for MOHS on the trunk or extremities, please insert one or more of the qualifying terms in the notepad of the electronic claim."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(See \"Indications and Limitations of Coverage.\") This documentation includes, but is not limited to, relevant medical history, physical examination, and results of pertinent diagnostic tests or procedures."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

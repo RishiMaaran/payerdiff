@@ -1,0 +1,662 @@
+[
+ {
+  "id": "A58376",
+  "version": 71,
+  "kind": "updated",
+  "note": [
+   "Under Article Text subheading Additional Test-specific Indications, Limitations and Instructions revised second sentence to add \"hepatocellular caricinoma (HCC) (Signatera)\". This revision is due to a new covered test that has successfully completed a TA and is effective 8/3/2026."
+  ],
+  "previous": 69,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    46
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(1) the diagnosis of disease progression, recurrence, or relapse for advanced colorectal (Signatera, Guardant Reveal, and Oncodetect), muscle-invasive bladder and ovarian cancers (Signatera), neoadjuvant breast cancers (Signatera and NeXT Personal), and HPV-negative head and neck squamous cell carcinoma (RaDaR)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(2) the diagnosis of disease recurrence or relapse in patients with a personal history of cancer for "
+     ],
+     [
+      "+",
+      "hepatocellular carcinoma (HCC) (Signatera), "
+     ],
+     [
+      " ",
+      "non-small cell lung cancer (NSCLC) (Signatera, NeXT Personal), advanced breast cancer (NeXT Personal, Pathlight, RaDaR and Signatera), and HPV-driven oropharyngeal and anal squamous cell cancers (NavDx), and muscle invasive bladder cancer (TrueMRD)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(3) the monitoring of response to immune-checkpoint inhibitor therapy for advanced (Signatera), inoperable/metastatic (Guardant Response), or stage IV (NeXT Personal, RaDaR) solid tumors."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    41
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58376",
+  "version": 69,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [2 codes].",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Update and is effective 10/01/2026.",
+   "Under Article Text subheading Additional Test-specific Indications, Limitations and Instructions revised third sentence to add \"RaDaR\". This revision is due to a new covered test that has successfully completed a TA and is effective 4/9/2026."
+  ],
+  "previous": 67,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    47
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(2) the diagnosis of disease recurrence or relapse in patients with a personal history of cancer for non-small cell lung cancer (NSCLC) (Signatera, NeXT Personal), advanced breast cancer (NeXT Personal, Pathlight, RaDaR and Signatera), and HPV-driven oropharyngeal and anal squamous cell cancers (NavDx), and muscle invasive bladder cancer (TrueMRD)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(3) the monitoring of response to immune-checkpoint inhibitor therapy for advanced (Signatera), inoperable/metastatic (Guardant Response), or stage IV (NeXT Personal"
+     ],
+     [
+      "+",
+      ", RaDaR"
+     ],
+     [
+      " ",
+      ") solid tumors."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, the tests listed in the table may have only been approved for one or more (but not necessarily all) of these indications."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    40
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58376",
+  "version": 67,
+  "kind": "updated",
+  "note": [
+   "Under Article Text subheading Additional Test-specific Indications, Limitations and Instructions revised 1st sentence to read “neoadjuvant breast cancers (Signatera and NeXT Personal)”. Formatting was corrected throughout the article.",
+   "This revision is due to a new covered test that has successfully completed a TA and is effective for 04/06/2026."
+  ],
+  "previous": 64,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    45
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Intended uses that have met clinical validity (CV) criteria under the policy include:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(1) the diagnosis of disease progression, recurrence, or relapse for advanced colorectal (Signatera, Guardant Reveal, and Oncodetect), muscle-invasive bladder "
+     ],
+     [
+      "+",
+      "and ovarian cancers (Signatera)"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "ovarian and ("
+     ],
+     [
+      " ",
+      "neoadjuvant "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "breast cancers (Signatera "
+     ],
+     [
+      "+",
+      "and NeXT Personal"
+     ],
+     [
+      " ",
+      "), and HPV-negative head and neck squamous cell carcinoma (RaDaR)"
+     ],
+     [
+      "+",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(2) the diagnosis of disease recurrence or relapse in patients with a personal history of cancer for non-small cell lung cancer (NSCLC) (Signatera, NeXT Personal), advanced breast cancer (NeXT Personal, Pathlight, RaDaR and Signatera), and HPV-driven oropharyngeal and anal squamous cell cancers (NavDx), and muscle invasive bladder cancer (TrueMRD)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    42
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58376",
+  "version": 64,
+  "kind": "updated",
+  "note": [
+   "Under Article Text revised Table 1 row 3 to add “NeXT Personal – Personalized WGS Assay Design + Plasma Series Bundle (Personalis, Inc)”. Under subheading Additional Test-specific Indications, Limitations and Instructions revised 3rd sentence to add “or stage IV (NeXT Personal)”. This revision is due to a new covered test that has successfully completed a TA and is effective for 3/16/2026.",
+   "Under Article Text revised Table 1 row 9 to add “TrueMRD Assay Design + single Plasma Test (Veracyte, Inc)”. Revised Table 1 row 10 to add “TrueMRD single Plasma Test (Veracyte, Inc)”. Under subheading Additional Test-specific Indications, Limitations and Instructions revised 2nd sentence to add “and muscle invasive bladder cancer (TrueMRD)”. This revision is due to a new covered test that has successfully completed a TA and is effective for 11/24/2025."
+  ],
+  "previous": 62,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Oncodetect Bespoke Assay Design + Plasma Test Bundle (Exact Sciences Corp)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "NeXT Personal - Personalized WGS Assay Design + Plasma Series Bundle (Personalis, Inc)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- tumor naïve testing"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NeXT Personal: WGS Assay Design + Plasma Initial Test (Personalis, Inc)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "TrueMRD Assay Design + single Plasma Test (Veracyte, Inc)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Subsequent Test"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Pathlight Recurrence Monitoring single Plasma Test (SAGA Diagnostics)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "TrueMRD single Plasma Test (Veracyte, Inc)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Tumor Naïve Test"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(1) the diagnosis of disease progression, recurrence, or relapse for advanced colorectal (Signatera, Guardant Reveal, and Oncodetect), muscle-invasive bladder, ovarian and (neoadjuvant) breast cancers (Signatera), and HPV-negative head and neck squamous cell carcinoma (RaDaR)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(2) the diagnosis of disease recurrence or relapse in patients with a personal history of cancer for non-small cell lung cancer (NSCLC) (Signatera, NeXT Personal), advanced breast cancer (NeXT Personal, Pathlight, RaDaR and Signatera), and HPV-driven oropharyngeal and anal squamous cell cancers (NavDx)"
+     ],
+     [
+      "+",
+      ", and muscle invasive bladder cancer (TrueMRD)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(3) the monitoring of response to immune-checkpoint inhibitor therapy for advanced (Signatera)"
+     ],
+     [
+      "-",
+      "or "
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "inoperable/metastatic (Guardant Response)"
+     ],
+     [
+      "+",
+      ", or stage IV (NeXT Personal) "
+     ],
+     [
+      " ",
+      "solid tumors."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, the tests listed in the table may have only been approved for one or more (but not necessarily all) of these indications."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    40
+   ]
+  ],
+  "lines_changed": 5
+ },
+ {
+  "id": "A58376",
+  "version": 62,
+  "kind": "updated",
+  "note": [
+   "Under Article Text revised Table 1 row 9 to read “NeXT Personal: WGS Assay Design + Plasma Initial Test (Personalis, Inc)”. This revision is effective 3/12/2026.",
+   "Under subheading Additional Test-specific Indications, Limitations and Instructions revised 2nd sentence to read “(NSCLC) (Signatera, NeXT Personal)”. This revision is due to a new covered test that has successfully completed a TA and is effective for 1/9/2026."
+  ],
+  "previous": 59,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    29
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Pathlight Recurrence Monitoring Bespoke Assay Design + single Plasma Test (SAGA Diagnostics)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "NeXT Personal"
+     ],
+     [
+      "-",
+      "Dx Breast MRD Recurrence Monitoring Test"
+     ],
+     [
+      " ",
+      ": WGS Assay Design + Plasma Initial Test (Personalis, Inc)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Subsequent Test"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(1) the diagnosis of disease progression, recurrence, or relapse for advanced colorectal (Signatera, Guardant Reveal, and Oncodetect), muscle-invasive bladder, ovarian and (neoadjuvant) breast cancers (Signatera), and HPV-negative head and neck squamous cell carcinoma (RaDaR)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(2) the diagnosis of disease recurrence or relapse in patients with a personal history of cancer for non-small cell lung cancer (NSCLC) (Signatera"
+     ],
+     [
+      "+",
+      ", NeXT Personal"
+     ],
+     [
+      " ",
+      "), advanced breast cancer (NeXT Personal, Pathlight, RaDaR and Signatera), and HPV-driven oropharyngeal and anal squamous cell cancers (NavDx)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(3) the monitoring of response to immune-checkpoint inhibitor therapy for advanced (Signatera) or inoperable/metastatic (Guardant Response) solid tumors."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    41
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A58376",
+  "version": 59,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes the description was revised for [code].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective 1/1/2026.",
+   "Under Article Text subheading Additional Test-specific Indications, Limitations and Instructions revised 3rd sentence to read “the monitoring of response to immune-checkpoint inhibitor therapy for advanced (Signatera) or inoperable/metastatic (Guardant Response) solid tumors”. This revision is effective 4/6/2023.",
+   "Under ICD-10 Codes that Support Medical Necessity Group 1: Codes added Z85.89 and deleted C79.63.",
+   "Under ICD-10 Codes that Support Medical Necessity Group 2: Paragraph deleted “(or personal history of a solid tumor but still being treated with ICI therapy”. Under ICD-10 Codes that Support Medical Necessity Group 2: Codes deleted C79.63, Z85.01, Z85.020, Z85.028, Z85.030, Z85.038, Z85.040, Z85.048, Z85.05, Z85.060, Z85.068, Z85.07, Z85.09, Z85.110, Z85.118, Z85.12, Z85.21, Z85.22, Z85.230, Z85.238, Z85.29, Z85.3, Z85.41, Z85.42, Z85.43, Z85.44, Z85.46, Z85.47, Z85.48, Z85.4A, Z85.51, Z85.520, Z85.528, Z85.53, Z85.54, Z85.59, Z85.810, Z85.818, Z85.819, Z85.820, Z85.821, Z85.828, Z85.830, Z85.831, Z85.840, Z85.841, Z85.848, Z85.850, and Z85.858.",
+   "This revision is to remove contradictory verbiage that needed to be revised to be consistent with the policy and is effective 10/1/2022."
+  ],
+  "previous": 57,
+  "covered_added": [
+   [
+    "Z85.89",
+    "Personal history of malignant neoplasm of other organs and systems"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "C79.63",
+    "Secondary malignant neoplasm of bilateral ovaries"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 48,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    44
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(2) the diagnosis of disease recurrence or relapse in patients with a personal history of cancer for non-small cell lung cancer (NSCLC) (Signatera), advanced breast cancer (NeXT Personal, Pathlight, RaDaR and Signatera), and HPV-driven oropharyngeal and anal squamous cell cancers (NavDx)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(3) the monitoring of response to immune-checkpoint inhibitor therapy for "
+     ],
+     [
+      "-",
+      "colorectal cancer "
+     ],
+     [
+      "+",
+      "advanced (Signatera) or inoperable/metastatic "
+     ],
+     [
+      " ",
+      "(Guardant Response) "
+     ],
+     [
+      "-",
+      "or any "
+     ],
+     [
+      " ",
+      "solid "
+     ],
+     [
+      "-",
+      "tumor (Signatera)"
+     ],
+     [
+      "+",
+      "tumors"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, the tests listed in the table may have only been approved for one or more (but not necessarily all) of these indications."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    37
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10 codes can be used with MRD tests for the purpose of diagnosing disease progression, recurrence, or relapse."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Tests used to monitor the response to immune-checkpoint inhibitor (ICI) therapy are appropriate for use with any solid tumor cancer"
+     ],
+     [
+      "-",
+      "(or personal history of a solid tumor but still being treated with ICI therapy)"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10 codes can be used with MRD tests that do not use NGS for the purpose of diagnosing disease recurrence."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

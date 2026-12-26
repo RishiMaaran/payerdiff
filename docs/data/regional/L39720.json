@@ -1,0 +1,69 @@
+[
+ {
+  "id": "L39720",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Posted 05/28/2026: Biennial review completed 04/16/2026.",
+   "Grammatical changes made throughout with no coverage changes."
+  ],
+  "previous": 5,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- If the patient has multiple nodules, concurrent or reflex testing may be medically necessary, provided the above criteria are also met."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The results of the test will be used to aid in surgical decision making after "
+     ],
+     [
+      "-",
+      "a "
+     ],
+     [
+      " ",
+      "consideration of clinical, radiographic and cytologic features."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary is within the population and has the indication for which the test was developed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

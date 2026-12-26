@@ -1,0 +1,50 @@
+[
+ {
+  "id": "A57926",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "R14",
+   "Revision Effective: 04/02/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 24,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57926",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "R13",
+   "Revision Effective: 02/12/2026",
+   "Revision Explanation: Updated code [2 codes] in the group 1 ICD-10 paragraph to reflect the current code for this service as this was missed in revision 12."
+  ],
+  "previous": 22,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 2,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,758 @@
+[
+ {
+  "id": "DL33797",
+  "version": 11,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 50,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to the LCD-related Policy Article for additional information on statutory payment policy requirements."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for Groups I"
+     ],
+     [
+      "+",
+      ", II "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "II "
+     ],
+     [
+      "+",
+      "III "
+     ],
+     [
+      " ",
+      "if all of the following conditions are met:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The treating practitioner has ordered and evaluated the results of a qualifying blood gas study performed at the time of need; and,"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Group I criteria include any of the following:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- An arterial PO2 at or below 55 mm "
+     ],
+     [
+      "+",
+      "millimeters of mercury (mm "
+     ],
+     [
+      " ",
+      "Hg"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "or an arterial oxygen saturation at or below 88 percent taken at rest (awake) while breathing room air; or,"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- An arterial PO2 at or below 55 mm Hg, or an arterial oxygen saturation at or below 88 percent, taken during sleep for a beneficiary who demonstrates an arterial PO2 at or above 56 mm Hg or an arterial oxygen saturation at or above 89 percent while awake."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For details, please see Appendix A of the National Coverage Analysis (NCA) Decision Memo Home Use of Oxygen and Home Oxygen Use to Treat Cluster Headaches CAG-00296R2."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If all of the coverage conditions specified above for initial claims for beneficiaries in Groups I, II and III, or documentation requirements for continued payment of subsequent claims are not met, the oxygen therapy and oxygen equipment will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Please refer to the LCD-related Policy Article (A52514) for additional information regarding documentation requirements necessary for continued payment of oxygen and oxygen equipment claims."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Group IV criteria:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Terminal illnesses that do not affect the ability to breathe."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Group V criteria:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Topical Oxygen Therapy"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "INITIAL COVERAGE FOR TOPICAL OXYGEN THERAPY FOR THE FIRST MONTH"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Initial coverage for the first month of topical oxygen therapy for the treatment of nonhealing diabetic foot ulcers (DFUs) as an adjunct to optimized diabetic foot ulcer care will be considered reasonable and necessary if the treating practitioner has completed an in-person visit with the beneficiary and has documented that all the following criteria (1 – 5) have been met:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The beneficiary has a non-gestational type of diabetes mellitus; and,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The DFU has not experienced at least 50% reduction in ulcer area despite at least four (4) consecutive weeks of optimized diabetic foot ulcer care (See the POLICY SPECIFIC DOCUMENTATION REQUIREMENTS section in the LCD-related Policy Article); and,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The beneficiary has had a glycosylated hemoglobin (HbA1c) of < 12% within the three (3) months prior to the initiation of topical oxygen therapy for the current DFU; and,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The beneficiary has adequate arterial perfusion to support healing as indicated by one of the following:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Absolute toe systolic blood pressure of > 30 mm Hg; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Ankle brachial index (ABI) of > 0.7; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Normal pulse volume recordings on Doppler ultrasound; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Transcutaneous oxygen measurements of the dorsum of the foot > 30 mm Hg with a skin perfusion pressure of > 30 mm Hg; and,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The beneficiary will continue to adhere to a regimen of optimized diabetic foot ulcer care (Refer to POLICY SPECIFIC DOCUMENTATION REQUIREMENTS section of the LCD-related Policy Article)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If criteria 1 – 5 are not met, initial coverage for topical oxygen therapy will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CONTINUED TOPICAL OXYGEN THERAPY COVERAGE BEYOND THE FIRST MONTH OF INITIAL THERAPY"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For continued coverage of topical oxygen therapy for the treatment of nonhealing DFUs as an adjunct to optimized diabetic foot ulcer care beyond the initial first month to be considered as reasonable and necessary, the treating practitioner must complete an in-person visit with the beneficiary for each month of additional coverage and must document that all of the following criteria (1 and 2) are met:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The beneficiary is benefiting from topical oxygen therapy as defined by one of the following (see the POLICY SPECIFIC DOCUMENTATION REQUIREMENTS section of the LCD-related Policy Article):"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- A reduction in ulcer area (length x width) of ≥ 20% from the most recent month’s measurement as determined by one of the following:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- For the second month of continued coverage – measurements taken after initiation of optimized diabetic foot ulcer care but prior to initiation of TOT; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- For any additional month of continued coverage – measurements taken at the beginning and end of the prior month for continued coverage; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Improvement in the diabetic foot ulcer classification on a clinically validated standardized grading scale; and,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The beneficiary continues to adhere to a regimen of optimized diabetic foot ulcer care."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If criteria 1 and 2 are not met, continued coverage for topical oxygen therapy will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "WHEN COVERAGE ENDS"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For non-healing DFUs described under Group V above, topical oxygen therapy will be denied as not reasonable and necessary with any of the following, whichever occurs earliest:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Initial coverage criteria for topical oxygen therapy cease to occur;"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- In the judgment of the treating practitioner, adequate wound healing has occurred to the degree that topical oxygen therapy may be discontinued; or"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Once equipment or supplies are no longer being used by the beneficiary, whether or not by the treating practitioner’s order."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The use of topical oxygen therapy for indications other than nonhealing DFUs will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "OTHER EXCLUSIONS FROM INITIAL AND CONTINUED TOPICAL OXYGEN THERAPY COVERAGE"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Topical oxygen therapy will be denied as not reasonable and necessary if one or more of the following is present:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Diabetic foot ulcer-related:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Abscess; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Osteomyelitis; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Joint sepsis; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Gangrene; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Limb involvement on the same side as the DFU in the past three (3) months of:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Deep vein thrombosis; or,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Malignancy."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If all of the coverage conditions specified above for initial claims for beneficiaries in Groups I, II, III and V, or documentation requirements for continued payment of subsequent claims are not met, the oxygen therapy and oxygen equipment will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Please refer to the LCD-related Policy Article (A52514) for additional information regarding documentation requirements necessary for continued payment of oxygen and oxygen equipment claims."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "TESTING SPECIFICATIONS:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    78
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "MISCELLANEOUS:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Oxygen reimbursement is a bundled payment "
+     ],
+     [
+      "+",
+      "for both inhaled and topical modalities"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All options, supplies and accessories are considered included in the monthly rental payment for oxygen equipment."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Emergency or stand-by oxygen systems for beneficiaries who are not regularly using oxygen will be denied as not reasonable and necessary since they are precautionary and not therapeutic in nature."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Topical hyperbaric oxygen chambers (A4575) will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Topical oxygen delivery systems (E0446) will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "REFILLS OF OXYGEN CONTENTS:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For Durable Medical Equipment, Prosthetics, Orthotics, and Supplies (DMEPOS) items and supplies provided on a recurring basis, billing must be based on prospective, not retrospective use."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Oxygen contents "
+     ],
+     [
+      "+",
+      "(both inhaled and topical modalities) "
+     ],
+     [
+      " ",
+      "are reimbursed with a monthly allowance covering all contents necessary for the month."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Supply allowances are not subject to the refill monitoring and documentation requirements specified in Chapter 5 of the Medicare Program Integrity Manual."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "All other supplies, e.g. tubing, masks or cannulas, "
+     ],
+     [
+      "+",
+      "disposable hyperbaric oxygen chambers, "
+     ],
+     [
+      " ",
+      "etc., are included in the monthly rental payment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Supplies that are not separately payable are not subject to the refill monitoring and documentation requirements specified in Chapter 5 of the Medicare Program Integrity Manual."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "See the "
+     ],
+     [
+      "-",
+      "Non-Medical Coverage and Payment Rules "
+     ],
+     [
+      "+",
+      "NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES "
+     ],
+     [
+      " ",
+      "section of the LCD-related Policy Article for additional information about coverage of oxygen contents."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "GENERAL"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    38
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS MODIFIERS:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CG – Policy criteria applied"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "EY - No physician or other licensed health care provider order for this item or service"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ]
+  ],
+  "lines_changed": 52
+ }
+]

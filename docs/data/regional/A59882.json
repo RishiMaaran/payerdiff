@@ -1,0 +1,63 @@
+[
+ {
+  "id": "A59882",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/13/2025",
+   "Under CPT/HCPCS Codes, Group 1 Paragraph, added:",
+   "If using an unspecified CPT/HCPCS code, add the description of “intradiscal injection.” Both the procedure and associated drug(s) will be denied.",
+   "Use of CPT/HCPCS [code] for services defined in this policy will be considered incorrect coding.",
+   "Under CPT/HCPCS Codes, Group 1 Codes, added:",
+   "[2 codes]",
+   "06/04/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 2,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following CPT/HCPCS codes are noncovered."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If using an unspecified CPT/HCPCS code, add the description of “intradiscal injection.” Both the procedure and associated drug(s) will be denied."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Use of CPT/HCPCS [code] for services defined in this policy will be considered incorrect coding."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

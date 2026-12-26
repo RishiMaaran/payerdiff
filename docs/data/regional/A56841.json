@@ -1,0 +1,84 @@
+[
+ {
+  "id": "A56841",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following code has been added to the ICD-10-CM Codes that Support Medical Necessity in Group 1: K74.0A. Minor formatting changes were made throughout the article."
+  ],
+  "previous": 18,
+  "covered_added": [
+   [
+    "K74.0A",
+    "Hepatic fibrosis, moderate fibrosis"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This information includes, but is not limited to relevant medical history, physical examination, and results of pertinent diagnostic tests or procedures usually found in hospital/office progress notes and written laboratory reports."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Vitamin D Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Vitamin D Testing"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

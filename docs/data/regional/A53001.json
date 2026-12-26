@@ -1,0 +1,25 @@
+[
+ {
+  "id": "A53001",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on or after 01/01/2026 to reflect the January CPT/HCPCS Code Update.",
+   "The following code has a short descriptor change: [code]."
+  ],
+  "previous": 42,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

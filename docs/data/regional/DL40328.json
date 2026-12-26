@@ -1,0 +1,1032 @@
+[
+ {
+  "id": "DL40328",
+  "version": 4,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 5,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "Overview"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Allergy is a hyper-immunologic response to environmental substances, known as allergens, that commonly affect organs such as the skin, eyes, ears, nose, throat, and "
+     ],
+     [
+      "-",
+      "respiratory and "
+     ],
+     [
+      " ",
+      "gastrointestinal (GI) "
+     ],
+     [
+      "-",
+      "tracts"
+     ],
+     [
+      "+",
+      "tract"
+     ],
+     [
+      " ",
+      ".1-4 An allergen is an antigenic substance that triggers this immune response.5"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A Type I Hypersensitivity reaction is the primary mechanism driven by immunoglobulin E (IgE) antibodies."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It includes guidelines for in vivo testing (such as skin tests), organ challenge tests, serum specific IgE in vitro testing, and details on limitations and provider qualifications."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Notably, other diagnostic immunology testing for the evaluation of immune system function is outside the scope of this policy."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coverage Indications"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A comprehensive medical and immunologic history and physical examination with testing based on reasonable exposure to the suspected allergen(s) should be demonstrated in the documentation to support reasonable and necessary coverage requirements."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Unrelated multi-allergen panels are not considered reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Due to the possibility of unforeseen severe allergic reactions, medical supervision and resuscitative equipment must be available during in vivo testing."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In Vivo Testing"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "In vivo testing includes various skin tests "
+     ],
+     [
+      "-",
+      "and other organ specific testing "
+     ],
+     [
+      " ",
+      "to diagnose allergic reactions."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Findings must be correlated with clinical symptoms."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The use of positive and negative controls is required."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Percutaneous Testing - commonly used for suspected IgE-mediated allergic reactions to inhalants, Hymenoptera venoms (wasps, honeybees, yellow jackets, hornets, imported fire ants, and others), foods, and certain drugs and occupational"
+     ],
+     [
+      "-",
+      "exposures"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Intracutaneous/Intradermal Testing (IDT) - used when percutaneous tests are negative, yet suspicion remains high."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Delayed Hypersensitivity Skin Testing- commonly used for testing contact allergens (see skin patch testing) and infections with intracellular pathogens (such as tuberculin), or anergy tests."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Organ Challenge Testing/Allergen Provocation Testing - "
+     ],
+     [
+      "-",
+      "In "
+     ],
+     [
+      "+",
+      "Further in "
+     ],
+     [
+      " ",
+      "vivo testing via organ challenge is reserved for cases where clinical history suggests allergy, but initial skin or serum "
+     ],
+     [
+      "-",
+      "specific "
+     ],
+     [
+      " ",
+      "IgE testing is inconclusive"
+     ],
+     [
+      "-",
+      "and/or when objective confirmation of a clinically relevant allergic response is required"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Testing should be performed in a clinical setting in which immediate emergent response by the physician and/or clinical staff is readily available."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Testing "
+     ],
+     [
+      "-",
+      "may "
+     ],
+     [
+      "+",
+      "should "
+     ],
+     [
+      " ",
+      "be performed in "
+     ],
+     [
+      "-",
+      "an open"
+     ],
+     [
+      "+",
+      "a double-blinded"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "+",
+      "if not "
+     ],
+     [
+      " ",
+      "single-blinded "
+     ],
+     [
+      "-",
+      "or double-blinded "
+     ],
+     [
+      " ",
+      "fashion."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Nasal Mucous Membrane Challenge "
+     ],
+     [
+      "-",
+      "Test "
+     ],
+     [
+      "+",
+      "Tests "
+     ],
+     [
+      " ",
+      "- Confirms the cause of allergic rhinitis"
+     ],
+     [
+      "-",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Ophthalmic Mucous Membrane (Conjunctival) Challenge "
+     ],
+     [
+      "-",
+      "Test "
+     ],
+     [
+      "+",
+      "Tests "
+     ],
+     [
+      " ",
+      "- Assesses localized eye symptoms in the diagnosis of allergic conjunctivitis and may assist in the diagnosis of allergic rhinitis."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Inhalation/Bronchial Challenge Test - Measures airway hyperresponsiveness, often used in asthma cases"
+     ],
+     [
+      "-",
+      "and in identifying hypersensitivity reactions to environmental or occupational exposures"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Must be measured objectively, compared with a placebo control, usually involving some form of pulmonary function testing (e.g., measurement of FEV1 before and after introduction of suspected allergen"
+     ],
+     [
+      "-",
+      "or other direct/indirect stimuli"
+     ],
+     [
+      " ",
+      ")."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Generally, 3 measures of each determination (e.g., spirometry, prolonged post exposure evaluation of bronchospasm) are performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The best of the 3 is accepted and represents 1 unit of service."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "A unit is defined as each set of 3 measurements."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Pulmonary function studies are not included in the bronchial challenge test."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Oral Challenge Test - Administers food or drug allergens in increasing doses to monitor reactions."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The service is allowed once per patient encounter, regardless of the number of items tested, and includes evaluation of the patient’s response to the test items."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Oral challenge is not payable when used to diagnose rheumatoid arthritis, depression, or respiratory disorder."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Please refer to CMS Pub. 100-03, Medicare National Coverage Determinations (NCD) Manual, Chapter 1, Part 2, Section 110.12 for additional coverage details."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Food Challenge Test: Considered reasonable and necessary for the following indications: "
+     ],
+     [
+      "-",
+      "suspected IgE-mediated "
+     ],
+     [
+      " ",
+      "food allergy, anaphylactic shock due to an adverse food reaction, and suspected food-related dermatitis."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "-",
+      "The "
+     ],
+     [
+      "+",
+      "It is Palmetto GBA's expectation that the "
+     ],
+     [
+      " ",
+      "need for oral food challenge (OFC) would stem from non-confirmatory results after having performed more commonly utilized first line in vivo testing such as skin prick testing (SPT) or patch testing"
+     ],
+     [
+      "-",
+      ", "
+     ],
+     [
+      "+",
+      "; "
+     ],
+     [
+      " ",
+      "or in vitro testing such as serum "
+     ],
+     [
+      "+",
+      "food "
+     ],
+     [
+      " ",
+      "specific IgE testing"
+     ],
+     [
+      "-",
+      "; "
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "unless testing for suspected allergen is not readily available"
+     ],
+     [
+      "-",
+      "or unless there is further need to confirm the clinical relevance of the allergen hypersensitivity identified on skin and/or serum testing in order to avoid unnecessary food restriction"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- OFC testing is discontinued if objective reactions are identified, or the last dose of food tested does not elicit any reactive systems."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Testing performed by the patient in the home, and not in the office setting under medical supervision, will not be covered."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Challenge ingestion food testing is not payable when used to diagnose rheumatoid arthritis, depression, or respiratory disorder."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Please refer to CMS Pub. 100-03, Medicare National Coverage Determinations (NCD) Manual, Chapter 1, Part 2, Section 110.12 for additional coverage details."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Sublingual, intracutaneous and subcutaneous provocative and neutralization testing and neutralization therapy for food allergies are excluded from Medicare coverage."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Please refer to CMS Pub. 100-03, Medicare National Coverage Determinations (NCD) Manual, Chapter 1, Part 2, Section 110.11 for additional details."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Drug Challenge Testing: Gradual administration of suspected drug allergens under close medical supervision."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Used in the diagnosis of suspected IgE-mediated drug allergy, especially drugs such as nonsteroid anti-inflammatory drugs (NSAIDs), local anesthetics, non-beta lactam antibiotics, and other medications."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The need for oral drug challenge would stem from non-confirmatory results after having performed more commonly utilized first line in vivo testing such as SPT or patch testing, or in vitro testing such as serum specific IgE testing; unless testing for suspected allergen is not readily available or unless there is further need to confirm the clinical relevance of the allergen hypersensitivity identified on skin and/or serum testing in order to avoid unnecessary drug restriction."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Testing should only be performed when no alternative diagnostic method is available and/or there is no equally effective drug substitution."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Oral drug challenge may be appropriate for the evaluation of previously avoided drugs when there is a remote and/or questionable history of suspected drug allergy to determine whether the allergy labeling is accurate or whether there is need to resolve a drug allergy label (de-label), especially of essential medications (e.g. antibiotics, chemotherapeutics)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- It is Palmetto GBA's expectation that the need for oral drug challenge would stem from non-confirmatory results after having performed more commonly utilized first line in vivo testing such as SPT or patch testing; or in vitro testing such as serum IgE testing, unless testing for suspected allergen is not readily available."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In these instances, documentation to support medical necessity is warranted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In Vitro Testing"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Recurrent Pyogenic infections"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Evaluation for omalizumab therapy "
+     ],
+     [
+      "+",
+      "in the treatment of moderate-to-severe allergic asthma"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Note: The indications for Total Serum IgE testing are not confined to traditional allergy testing (i.e."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "IgE-mediated and delayed hypersensitivities to external allergens upon exposure), where its use is limited."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "It is also recognized that Total Serum IgE may have additional roles in the diagnostic evaluation of other immunologic disorders, malignancies, and parasitic infections."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "These uses fall outside the defined scope of this LCD and are therefore not all specifically addressed."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Any omission in this case should not be interpreted as a non‑coverage determination."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Allergen Specific Serum IgE: Covered for indications including:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Uncooperative patients secondary to age and/or mental and/or physical impairment"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Patients at significant risk of anaphylaxis"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Patients for whom the potential benefits of skin testing do not outweigh the associated anaphylactic risk"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Uncontrolled asthma"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Inhalant allergy evaluation may require up to 70 percutaneous tests and up to 40 intracutaneous tests if percutaneous tests are negative"
+     ],
+     [
+      "-",
+      "; therefore, greater than 70 percutaneous and 40 intracutaneous tests would not be reasonable and necessary"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Patch tests may require up to "
+     ],
+     [
+      "-",
+      "80-90 "
+     ],
+     [
+      "+",
+      "80 "
+     ],
+     [
+      " ",
+      "tests"
+     ],
+     [
+      "-",
+      "; therefore, greater than 90 tests would not be reasonable and necessary"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Routine repeat "
+     ],
+     [
+      "+",
+      "skin "
+     ],
+     [
+      " ",
+      "testing is not considered reasonable and necessary unless documentation supports the need (e.g., changes in environmental exposure, new clinical signs/symptoms, lack of efficacy of current immunotherapy)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The total number of tests"
+     ],
+     [
+      "-",
+      "performed ("
+     ],
+     [
+      "+",
+      ", i."
+     ],
+     [
+      " ",
+      "e. "
+     ],
+     [
+      "-",
+      "g. skin "
+     ],
+     [
+      " ",
+      "prick "
+     ],
+     [
+      "-",
+      ", "
+     ],
+     [
+      "+",
+      "or "
+     ],
+     [
+      " ",
+      "intracutaneous, "
+     ],
+     [
+      "-",
+      "patch testing, or serum testing) "
+     ],
+     [
+      " ",
+      "should not exceed generally accepted standards of testing set forth by professional associations."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Routine in vitro testing performed in addition to skin testing for the same antigen is not reasonable and necessary, except in the case of suspected latex sensitivity, Hymenoptera, or nut/peanut sensitivity where both the skin test and the in vitro test may be performed when indicated."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- IgE-mediated allergy testing for substances such as newsprint, sugar, cornstarch, orris root, tobacco smoke, cotton, formaldehyde, and smog is not supported by evidence and hence is not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Exceeding these parameters may be justified if preliminary testing failed and immunotherapy failed to control symptoms."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Allergen‑specific IgE:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "In this case, documentation of medical necessity is warranted."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Qualitative multiallergen screening tests (single result reported as positive or negative without identification or quantification of individual allergens) are not considered reasonable and necessary as the information they provide does not offer clinical utility in diagnosing allergen‑specific hypersensitivities."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- In-vitro testing performed in addition to skin testing for the same antigen is not usually necessary, except in the case of suspected latex sensitivity, Hymenoptera, or nut/peanut sensitivity where both the skin test and the in-vitro test may be performed."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Multiplex microarray test utilizing a single platform or chip to simultaneously assess multiple categories of allergens (e.g. aeroallergens, food allergens, venoms, latex) is considered screening and is therefore not reasonable and necessary when not clearly supported by the patient’s documented clinical history, presenting signs and symptoms, relevant exposures and/or differential diagnosis."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Allergy testing for substances such as newsprint, sugar, cornstarch, orris root, tobacco smoke, cotton, formaldehyde, and smog is not supported by evidence and hence is not covered."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Singleplex testing directed at suspected allergen(s) is considered reasonable and necessary when ordered based on the patient’s documented clinical history, presenting signs and symptoms, relevant exposures and/or differential diagnosis."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "-",
+      "Coverage "
+     ],
+     [
+      "+",
+      "Payment "
+     ],
+     [
+      " ",
+      "for all serum lab testing requires performance in CLIA (Clinical Laboratory Improvement Amendments of 1988) certified laboratories."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(42 CFR §493.3)"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 51
+ }
+]

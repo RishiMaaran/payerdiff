@@ -1,0 +1,604 @@
+[
+ {
+  "id": "A55639",
+  "version": 54,
+  "kind": "updated",
+  "note": [
+   "Posted 10/29/2026: Under Coding Table Information, CPT/HCPCS Codes, deleted J9190, Under ICD-10-CM Codes that Support Medical Necessity, deleted J9190 group 1 codes.",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Updates and is effective 10/01/2026."
+  ],
+  "previous": 51,
+  "covered_added": [],
+  "covered_removed": [
+   [
+    "H40.1111",
+    "Primary open-angle glaucoma, right eye, mild stage"
+   ],
+   [
+    "H40.1112",
+    "Primary open-angle glaucoma, right eye, moderate stage"
+   ],
+   [
+    "H40.1113",
+    "Primary open-angle glaucoma, right eye, severe stage"
+   ],
+   [
+    "H40.1114",
+    "Primary open-angle glaucoma, right eye, indeterminate stage"
+   ],
+   [
+    "H40.1121",
+    "Primary open-angle glaucoma, left eye, mild stage"
+   ],
+   [
+    "H40.1122",
+    "Primary open-angle glaucoma, left eye, moderate stage"
+   ],
+   [
+    "H40.1123",
+    "Primary open-angle glaucoma, left eye, severe stage"
+   ],
+   [
+    "H40.1124",
+    "Primary open-angle glaucoma, left eye, indeterminate stage"
+   ],
+   [
+    "H40.1131",
+    "Primary open-angle glaucoma, bilateral, mild stage"
+   ],
+   [
+    "H40.1132",
+    "Primary open-angle glaucoma, bilateral, moderate stage"
+   ],
+   [
+    "H40.1133",
+    "Primary open-angle glaucoma, bilateral, severe stage"
+   ],
+   [
+    "H40.1134",
+    "Primary open-angle glaucoma, bilateral, indeterminate stage"
+   ],
+   [
+    "H40.1211",
+    "Low-tension glaucoma, right eye, mild stage"
+   ],
+   [
+    "H40.1212",
+    "Low-tension glaucoma, right eye, moderate stage"
+   ],
+   [
+    "H40.1213",
+    "Low-tension glaucoma, right eye, severe stage"
+   ],
+   [
+    "H40.1214",
+    "Low-tension glaucoma, right eye, indeterminate stage"
+   ],
+   [
+    "H40.1221",
+    "Low-tension glaucoma, left eye, mild stage"
+   ],
+   [
+    "H40.1222",
+    "Low-tension glaucoma, left eye, moderate stage"
+   ],
+   [
+    "H40.1223",
+    "Low-tension glaucoma, left eye, severe stage"
+   ],
+   [
+    "H40.1224",
+    "Low-tension glaucoma, left eye, indeterminate stage"
+   ],
+   [
+    "H40.1231",
+    "Low-tension glaucoma, bilateral, mild stage"
+   ],
+   [
+    "H40.1232",
+    "Low-tension glaucoma, bilateral, moderate stage"
+   ],
+   [
+    "H40.1233",
+    "Low-tension glaucoma, bilateral, severe stage"
+   ],
+   [
+    "H40.1234",
+    "Low-tension glaucoma, bilateral, indeterminate stage"
+   ],
+   [
+    "H40.1311",
+    "Pigmentary glaucoma, right eye, mild stage"
+   ],
+   [
+    "H40.1312",
+    "Pigmentary glaucoma, right eye, moderate stage"
+   ],
+   [
+    "H40.1313",
+    "Pigmentary glaucoma, right eye, severe stage"
+   ],
+   [
+    "H40.1314",
+    "Pigmentary glaucoma, right eye, indeterminate stage"
+   ],
+   [
+    "H40.1321",
+    "Pigmentary glaucoma, left eye, mild stage"
+   ],
+   [
+    "H40.1322",
+    "Pigmentary glaucoma, left eye, moderate stage"
+   ],
+   [
+    "H40.1323",
+    "Pigmentary glaucoma, left eye, severe stage"
+   ],
+   [
+    "H40.1324",
+    "Pigmentary glaucoma, left eye, indeterminate stage"
+   ],
+   [
+    "H40.1331",
+    "Pigmentary glaucoma, bilateral, mild stage"
+   ],
+   [
+    "H40.1332",
+    "Pigmentary glaucoma, bilateral, moderate stage"
+   ],
+   [
+    "H40.1333",
+    "Pigmentary glaucoma, bilateral, severe stage"
+   ],
+   [
+    "H40.1334",
+    "Pigmentary glaucoma, bilateral, indeterminate stage"
+   ],
+   [
+    "H40.1411",
+    "Capsular glaucoma with pseudoexfoliation of lens, right eye, mild stage"
+   ],
+   [
+    "H40.1412",
+    "Capsular glaucoma with pseudoexfoliation of lens, right eye, moderate stage"
+   ],
+   [
+    "H40.1413",
+    "Capsular glaucoma with pseudoexfoliation of lens, right eye, severe stage"
+   ],
+   [
+    "H40.1414",
+    "Capsular glaucoma with pseudoexfoliation of lens, right eye, indeterminate stage"
+   ],
+   [
+    "H40.1421",
+    "Capsular glaucoma with pseudoexfoliation of lens, left eye, mild stage"
+   ],
+   [
+    "H40.1422",
+    "Capsular glaucoma with pseudoexfoliation of lens, left eye, moderate stage"
+   ],
+   [
+    "H40.1423",
+    "Capsular glaucoma with pseudoexfoliation of lens, left eye, severe stage"
+   ],
+   [
+    "H40.1424",
+    "Capsular glaucoma with pseudoexfoliation of lens, left eye, indeterminate stage"
+   ],
+   [
+    "H40.1431",
+    "Capsular glaucoma with pseudoexfoliation of lens, bilateral, mild stage"
+   ],
+   [
+    "H40.1432",
+    "Capsular glaucoma with pseudoexfoliation of lens, bilateral, moderate stage"
+   ],
+   [
+    "H40.1433",
+    "Capsular glaucoma with pseudoexfoliation of lens, bilateral, severe stage"
+   ],
+   [
+    "H40.1434",
+    "Capsular glaucoma with pseudoexfoliation of lens, bilateral, indeterminate stage"
+   ],
+   [
+    "H40.151",
+    "Residual stage of open-angle glaucoma, right eye"
+   ],
+   [
+    "H40.152",
+    "Residual stage of open-angle glaucoma, left eye"
+   ],
+   [
+    "H40.153",
+    "Residual stage of open-angle glaucoma, bilateral"
+   ],
+   [
+    "H40.211",
+    "Acute angle-closure glaucoma, right eye"
+   ],
+   [
+    "H40.212",
+    "Acute angle-closure glaucoma, left eye"
+   ],
+   [
+    "H40.213",
+    "Acute angle-closure glaucoma, bilateral"
+   ],
+   [
+    "H40.2211",
+    "Chronic angle-closure glaucoma, right eye, mild stage"
+   ],
+   [
+    "H40.2212",
+    "Chronic angle-closure glaucoma, right eye, moderate stage"
+   ],
+   [
+    "H40.2213",
+    "Chronic angle-closure glaucoma, right eye, severe stage"
+   ],
+   [
+    "H40.2214",
+    "Chronic angle-closure glaucoma, right eye, indeterminate stage"
+   ],
+   [
+    "H40.2221",
+    "Chronic angle-closure glaucoma, left eye, mild stage"
+   ],
+   [
+    "H40.2222",
+    "Chronic angle-closure glaucoma, left eye, moderate stage"
+   ],
+   [
+    "H40.2223",
+    "Chronic angle-closure glaucoma, left eye, severe stage"
+   ],
+   [
+    "H40.2224",
+    "Chronic angle-closure glaucoma, left eye, indeterminate stage"
+   ],
+   [
+    "H40.2231",
+    "Chronic angle-closure glaucoma, bilateral, mild stage"
+   ],
+   [
+    "H40.2232",
+    "Chronic angle-closure glaucoma, bilateral, moderate stage"
+   ],
+   [
+    "H40.2233",
+    "Chronic angle-closure glaucoma, bilateral, severe stage"
+   ],
+   [
+    "H40.2234",
+    "Chronic angle-closure glaucoma, bilateral, indeterminate stage"
+   ],
+   [
+    "H40.231",
+    "Intermittent angle-closure glaucoma, right eye"
+   ],
+   [
+    "H40.232",
+    "Intermittent angle-closure glaucoma, left eye"
+   ],
+   [
+    "H40.233",
+    "Intermittent angle-closure glaucoma, bilateral"
+   ],
+   [
+    "H40.241",
+    "Residual stage of angle-closure glaucoma, right eye"
+   ],
+   [
+    "H40.242",
+    "Residual stage of angle-closure glaucoma, left eye"
+   ],
+   [
+    "H40.243",
+    "Residual stage of angle-closure glaucoma, bilateral"
+   ],
+   [
+    "H40.31X1",
+    "Glaucoma secondary to eye trauma, right eye, mild stage"
+   ],
+   [
+    "H40.31X2",
+    "Glaucoma secondary to eye trauma, right eye, moderate stage"
+   ],
+   [
+    "H40.31X3",
+    "Glaucoma secondary to eye trauma, right eye, severe stage"
+   ],
+   [
+    "H40.31X4",
+    "Glaucoma secondary to eye trauma, right eye, indeterminate stage"
+   ],
+   [
+    "H40.32X1",
+    "Glaucoma secondary to eye trauma, left eye, mild stage"
+   ],
+   [
+    "H40.32X2",
+    "Glaucoma secondary to eye trauma, left eye, moderate stage"
+   ],
+   [
+    "H40.32X3",
+    "Glaucoma secondary to eye trauma, left eye, severe stage"
+   ],
+   [
+    "H40.32X4",
+    "Glaucoma secondary to eye trauma, left eye, indeterminate stage"
+   ],
+   [
+    "H40.33X1",
+    "Glaucoma secondary to eye trauma, bilateral, mild stage"
+   ],
+   [
+    "H40.33X2",
+    "Glaucoma secondary to eye trauma, bilateral, moderate stage"
+   ],
+   [
+    "H40.33X3",
+    "Glaucoma secondary to eye trauma, bilateral, severe stage"
+   ],
+   [
+    "H40.33X4",
+    "Glaucoma secondary to eye trauma, bilateral, indeterminate stage"
+   ],
+   [
+    "H40.41X1",
+    "Glaucoma secondary to eye inflammation, right eye, mild stage"
+   ],
+   [
+    "H40.41X2",
+    "Glaucoma secondary to eye inflammation, right eye, moderate stage"
+   ],
+   [
+    "H40.41X3",
+    "Glaucoma secondary to eye inflammation, right eye, severe stage"
+   ],
+   [
+    "H40.41X4",
+    "Glaucoma secondary to eye inflammation, right eye, indeterminate stage"
+   ],
+   [
+    "H40.42X1",
+    "Glaucoma secondary to eye inflammation, left eye, mild stage"
+   ],
+   [
+    "H40.42X2",
+    "Glaucoma secondary to eye inflammation, left eye, moderate stage"
+   ],
+   [
+    "H40.42X3",
+    "Glaucoma secondary to eye inflammation, left eye, severe stage"
+   ],
+   [
+    "H40.42X4",
+    "Glaucoma secondary to eye inflammation, left eye, indeterminate stage"
+   ],
+   [
+    "H40.43X1",
+    "Glaucoma secondary to eye inflammation, bilateral, mild stage"
+   ],
+   [
+    "H40.43X2",
+    "Glaucoma secondary to eye inflammation, bilateral, moderate stage"
+   ],
+   [
+    "H40.43X3",
+    "Glaucoma secondary to eye inflammation, bilateral, severe stage"
+   ],
+   [
+    "H40.43X4",
+    "Glaucoma secondary to eye inflammation, bilateral, indeterminate stage"
+   ],
+   [
+    "H40.51X1",
+    "Glaucoma secondary to other eye disorders, right eye, mild stage"
+   ],
+   [
+    "H40.51X2",
+    "Glaucoma secondary to other eye disorders, right eye, moderate stage"
+   ],
+   [
+    "H40.51X3",
+    "Glaucoma secondary to other eye disorders, right eye, severe stage"
+   ],
+   [
+    "H40.51X4",
+    "Glaucoma secondary to other eye disorders, right eye, indeterminate stage"
+   ],
+   [
+    "H40.52X1",
+    "Glaucoma secondary to other eye disorders, left eye, mild stage"
+   ],
+   [
+    "H40.52X2",
+    "Glaucoma secondary to other eye disorders, left eye, moderate stage"
+   ],
+   [
+    "H40.52X3",
+    "Glaucoma secondary to other eye disorders, left eye, severe stage"
+   ],
+   [
+    "H40.52X4",
+    "Glaucoma secondary to other eye disorders, left eye, indeterminate stage"
+   ],
+   [
+    "H40.53X1",
+    "Glaucoma secondary to other eye disorders, bilateral, mild stage"
+   ],
+   [
+    "H40.53X2",
+    "Glaucoma secondary to other eye disorders, bilateral, moderate stage"
+   ],
+   [
+    "H40.53X3",
+    "Glaucoma secondary to other eye disorders, bilateral, severe stage"
+   ],
+   [
+    "H40.53X4",
+    "Glaucoma secondary to other eye disorders, bilateral, indeterminate stage"
+   ],
+   [
+    "H40.61X1",
+    "Glaucoma secondary to drugs, right eye, mild stage"
+   ],
+   [
+    "H40.61X2",
+    "Glaucoma secondary to drugs, right eye, moderate stage"
+   ],
+   [
+    "H40.61X3",
+    "Glaucoma secondary to drugs, right eye, severe stage"
+   ],
+   [
+    "H40.61X4",
+    "Glaucoma secondary to drugs, right eye, indeterminate stage"
+   ],
+   [
+    "H40.62X1",
+    "Glaucoma secondary to drugs, left eye, mild stage"
+   ],
+   [
+    "H40.62X2",
+    "Glaucoma secondary to drugs, left eye, moderate stage"
+   ],
+   [
+    "H40.62X3",
+    "Glaucoma secondary to drugs, left eye, severe stage"
+   ],
+   [
+    "H40.62X4",
+    "Glaucoma secondary to drugs, left eye, indeterminate stage"
+   ],
+   [
+    "H40.63X1",
+    "Glaucoma secondary to drugs, bilateral, mild stage"
+   ],
+   [
+    "H40.63X2",
+    "Glaucoma secondary to drugs, bilateral, moderate stage"
+   ],
+   [
+    "H40.63X3",
+    "Glaucoma secondary to drugs, bilateral, severe stage"
+   ],
+   [
+    "H40.63X4",
+    "Glaucoma secondary to drugs, bilateral, indeterminate stage"
+   ],
+   [
+    "H40.811",
+    "Glaucoma with increased episcleral venous pressure, right eye"
+   ],
+   [
+    "H40.812",
+    "Glaucoma with increased episcleral venous pressure, left eye"
+   ],
+   [
+    "H40.813",
+    "Glaucoma with increased episcleral venous pressure, bilateral"
+   ],
+   [
+    "H40.821",
+    "Hypersecretion glaucoma, right eye"
+   ],
+   [
+    "H40.822",
+    "Hypersecretion glaucoma, left eye"
+   ],
+   [
+    "H40.823",
+    "Hypersecretion glaucoma, bilateral"
+   ],
+   [
+    "H40.831",
+    "Aqueous misdirection, right eye"
+   ],
+   [
+    "H40.832",
+    "Aqueous misdirection, left eye"
+   ],
+   [
+    "H40.833",
+    "Aqueous misdirection, bilateral"
+   ],
+   [
+    "H40.841",
+    "Neovascular secondary angle closure glaucoma, right eye"
+   ],
+   [
+    "H40.842",
+    "Neovascular secondary angle closure glaucoma, left eye"
+   ],
+   [
+    "H40.843",
+    "Neovascular secondary angle closure glaucoma, bilateral"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 432,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J9190",
+    "INJECTION, FLUOROURACIL, 500 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following drugs will be allowed for other therapy as indicated below."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J9190 Fluorouracil (5FU, Adrucil) 500 mg."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For the treatment of patients with glaucoma at high risk for filtering surgery failure."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J9215 Interferon, Alfa-N3, (human leukocyte derived) (Alferon N) 250,000 IU"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    32
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

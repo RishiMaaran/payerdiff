@@ -1,0 +1,74 @@
+[
+ {
+  "id": "A52434",
+  "version": 54,
+  "kind": "updated",
+  "note": [
+   "Due to the annual ICD-10-CM update, the following ICD-10-CM code was deleted from the ICD-10-CM Codes that DO NOT Support Medical Necessity section:",
+   "Z87.890 was deleted from Group 1 and replaced by: Z87.8901, Z87.8902, Z87.8903, Z87.8904, and Z87.8909."
+  ],
+  "previous": 51,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [
+   [
+    "Z87.8901",
+    "Personal history of social gender transition"
+   ],
+   [
+    "Z87.8902",
+    "Personal history of medical gender transition"
+   ],
+   [
+    "Z87.8903",
+    "Personal history of surgical gender transition"
+   ],
+   [
+    "Z87.8904",
+    "Personal history of intersex surgery"
+   ],
+   [
+    "Z87.8909",
+    "Personal history of unspecified gender transition"
+   ]
+  ],
+  "denied_removed": [
+   [
+    "Z87.890",
+    "Personal history of sex reassignment"
+   ]
+  ],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52434",
+  "version": 51,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 50,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

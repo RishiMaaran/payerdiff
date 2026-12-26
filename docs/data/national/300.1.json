@@ -45,16 +45,16 @@
    "B - Cardiovascular Tests",
    "Do not pay for the following phonocardiography and vectorcardiography diagnostic tests because they have been determined to be outmoded and of little clinical value.",
    "They include:",
+   "- CPT code [code], Phonocardiogram with or without ECG lead; with supervision during recording with interpretation and report (when equipment is supplied by the physician),",
+   "- CPT code [code], Phonocardiogram; tracing only, without interpretation and report (e.g., when equipment is supplied by the hospital, clinic),",
    "- CPT code [code]",
    "- CPT code [code]",
    "- CPT code [code]",
+   "- CPT code [code], Phonocardiogram; interpretation and report only,",
    "- CPT code [code]",
    "- CPT code [code]",
-   "- CPT code [code]",
-   "- CPT code [code]",
-   "- CPT code [code]",
-   "- CPT code [code]",
-   "- CPT code [code]"
+   "- CPT code [code], Vectorcardiogram; tracing only, without interpretation and report, and",
+   "- CPT code [code], Vectorcardiogram; interpretation and report only."
   ],
   "notes": [
    "04/01/1997 - Excluded coverage of 10 phonocardiography and vectorcardiography diagnostic tests.",

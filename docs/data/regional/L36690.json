@@ -1,0 +1,48 @@
+[
+ {
+  "id": "L36690",
+  "version": 39,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 09/03/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 38,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L36690",
+  "version": 38,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 01/29/2026",
+   "Revision Explanation: Updated link for #105 in bibliography section."
+  ],
+  "previous": 36,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

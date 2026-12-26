@@ -1,0 +1,34 @@
+[
+ {
+  "id": "L36850",
+  "version": 26,
+  "kind": "retired",
+  "note": [
+   "This policy is being retired due to the development of LCD L40267 Peripheral Nerve Injections and Procedures for Chronic Pain.",
+   "For services rendered on or after October 25, 2026 refer to L40267 Peripheral Nerve Injections and Procedures for Chronic Pain."
+  ]
+ },
+ {
+  "id": "L36850",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 24,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

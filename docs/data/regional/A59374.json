@@ -1,0 +1,187 @@
+[
+ {
+  "id": "A59374",
+  "version": 17,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 10/01/2026",
+   "Revision Explanation: Annual ICD-10 Update updates to the following range: M04.3 in M00.00 - M99.9, M67.A01 in M00.00 - M99.9, M67.A02 in M00.00 - M99.9, M67.A09 in M00.00 - M99.9, M72.20 in M00.00 - M99.9, M72.21 in M00.00 - M99.9, M72.22 in M00.00 - M99.9, M86.8X11 in M00.00 - M99.9, M86.8X12 in M00.00 - M99.9, M86.8X19 in M00.00 - M99.9, M86.8X21 in M00.00 - M99.9, M86.8X22 in M00.00 - M99.9, M86.8X29 in M00.00 - M99.9, M86.8X31 in M00.00 - M99.9, M86.8X32 in M00.00 - M99.9, M86.8X39 in M00.00 - M99.9, M86.8X41 in M00.00 - M99.9, M86.8X42 in M00.00 - M99.9, M86.8X49 in M00.00 - M99.9, M86.8X51 in M00.00 - M99.9, M86.8X52 in M00.00 - M99.9, M86.8X59 in M00.00 - M99.9, M86.8X61 in M00.00 - M99.9, M86.8X62 in M00.00 - M99.9, M86.8X69 in M00.00 - M99.9, M86.8X71 in M00.00 - M99.9, M86.8X72 in M00.00 - M99.9, M86.8X79 in M00.00 - M99.9, M86.8X80 in M00.00 - M99.9, M86.8X81 in M00.00 - M99.9, and M86.8X89 in M00.00 - M99.9"
+  ],
+  "previous": 14,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [
+   [
+    "M04.3",
+    "VEXAS syndrome"
+   ],
+   [
+    "M67.A01",
+    "Plantar fasciitis, right foot"
+   ],
+   [
+    "M67.A02",
+    "Plantar fasciitis, left foot"
+   ],
+   [
+    "M67.A09",
+    "Plantar fasciitis, unspecified foot"
+   ],
+   [
+    "M72.20",
+    "Plantar fascial fibromatosis, unspecified foot"
+   ],
+   [
+    "M72.21",
+    "Plantar fascial fibromatosis, right foot"
+   ],
+   [
+    "M72.22",
+    "Plantar fascial fibromatosis, left foot"
+   ],
+   [
+    "M86.8X11",
+    "Other osteomyelitis, right shoulder"
+   ],
+   [
+    "M86.8X12",
+    "Other osteomyelitis, left shoulder"
+   ],
+   [
+    "M86.8X19",
+    "Other osteomyelitis, unspecified shoulder"
+   ],
+   [
+    "M86.8X21",
+    "Other osteomyelitis, right upper arm"
+   ],
+   [
+    "M86.8X22",
+    "Other osteomyelitis, left upper arm"
+   ],
+   [
+    "M86.8X29",
+    "Other osteomyelitis, unspecified upper arm"
+   ],
+   [
+    "M86.8X31",
+    "Other osteomyelitis, right forearm"
+   ],
+   [
+    "M86.8X32",
+    "Other osteomyelitis, left forearm"
+   ],
+   [
+    "M86.8X39",
+    "Other osteomyelitis, unspecified forearm"
+   ],
+   [
+    "M86.8X41",
+    "Other osteomyelitis, right hand"
+   ],
+   [
+    "M86.8X42",
+    "Other osteomyelitis, left hand"
+   ],
+   [
+    "M86.8X49",
+    "Other osteomyelitis, unspecified hand"
+   ],
+   [
+    "M86.8X51",
+    "Other osteomyelitis, right thigh"
+   ],
+   [
+    "M86.8X52",
+    "Other osteomyelitis, left thigh"
+   ],
+   [
+    "M86.8X59",
+    "Other osteomyelitis, unspecified thigh"
+   ],
+   [
+    "M86.8X61",
+    "Other osteomyelitis, right lower leg"
+   ],
+   [
+    "M86.8X62",
+    "Other osteomyelitis, left lower leg"
+   ],
+   [
+    "M86.8X69",
+    "Other osteomyelitis, unspecified lower leg"
+   ],
+   [
+    "M86.8X71",
+    "Other osteomyelitis, right ankle and foot"
+   ],
+   [
+    "M86.8X72",
+    "Other osteomyelitis, left ankle and foot"
+   ],
+   [
+    "M86.8X79",
+    "Other osteomyelitis, unspecified ankle and foot"
+   ],
+   [
+    "M86.8X80",
+    "Other osteomyelitis, skull"
+   ],
+   [
+    "M86.8X81",
+    "Other osteomyelitis, face and sinuses"
+   ],
+   [
+    "M86.8X89",
+    "Other osteomyelitis, other site"
+   ]
+  ],
+  "denied_removed": [
+   [
+    "M72.2",
+    "Plantar fascial fibromatosis"
+   ],
+   [
+    "M86.8X1",
+    "Other osteomyelitis, shoulder"
+   ],
+   [
+    "M86.8X2",
+    "Other osteomyelitis, upper arm"
+   ],
+   [
+    "M86.8X3",
+    "Other osteomyelitis, forearm"
+   ],
+   [
+    "M86.8X4",
+    "Other osteomyelitis, hand"
+   ],
+   [
+    "M86.8X5",
+    "Other osteomyelitis, thigh"
+   ],
+   [
+    "M86.8X6",
+    "Other osteomyelitis, lower leg"
+   ],
+   [
+    "M86.8X7",
+    "Other osteomyelitis, ankle and foot"
+   ],
+   [
+    "M86.8X8",
+    "Other osteomyelitis, other site"
+   ]
+  ],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

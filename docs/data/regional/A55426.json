@@ -1,0 +1,444 @@
+[
+ {
+  "id": "A55426",
+  "version": 132,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2024",
+   "EQUIPMENT RETAINED FROM A PRIOR PAYER:",
+   "Added: “Unless otherwise specified in an LCD or NCD, the original documentation (including but not limited to an original order and practitioner records) completed prior to the beneficiary entering FFS Medicare may be used to support that all Medicare requirements are met (such as the SWO, WOPD, and face-to-face encounter requirements).",
+   "As a reminder, for items on the Required Face-to-Face Encounter and Written Order Prior to Delivery List, documentation used to satisfy the face-to-face encounter requirements must have been conducted within six months prior to the date on the WOPD.” as clarification",
+   "07/02/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 130,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    246
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For Medicare to provide payment, the beneficiary must meet all Medicare coverage, coding, and documentation requirements for the DMEPOS items in effect on the DOS of the initial Medicare claim."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Unless otherwise specified in an LCD or NCD, the original documentation (including but not limited to an original order and practitioner records) completed prior to the beneficiary entering FFS Medicare may be used to support that all Medicare requirements are met (such as the SWO, WOPD, and face-to-face encounter requirements)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "As a reminder, for items on the Required Face-to-Face Encounter and Written Order Prior to Delivery List, documentation used to satisfy the face-to-face encounter requirements must have been conducted within six months prior to the date on the WOPD."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A POD is required for all items, even those in the beneficiary’s possession provided by another insurer prior to Medicare eligibility."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    72
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A55426",
+  "version": 130,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2024",
+   "PROOF OF DELIVERY (POD):",
+   "Revised: “National Supplier Clearinghouse” to “National Provider Enrollment Contractors”",
+   "FACE-TO-FACE ENCOUNTER:",
+   "Revised: “The exception to this requirement is for items replaced with an identical item (same HCPCS code) following the expiration of the five-year RUL.” to “The exception to this requirement is for items replaced with an identical item (same HCPCS code) following the expiration of the RUL of the item.” as clarification",
+   "05/28/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 128,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    171
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All services that do not have appropriate POD from the supplier will be denied and overpayments will be requested."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Suppliers who consistently fail to provide documentation to support their services may be referred to the Office of Inspector General (OIG) or the National "
+     ],
+     [
+      "-",
+      "Supplier Clearinghouse "
+     ],
+     [
+      "+",
+      "Provider Enrollment Contractors "
+     ],
+     [
+      " ",
+      "for investigation and/or imposition of sanctions."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "As a general Medicare rule, the date of service shall be the date of delivery, unless otherwise specified in an LCD and/or LCD-related policy article."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    94
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A qualifying face-to-face encounter is required each time a new order/prescription for one of the specified items on the Required List is ordered."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The exception to this requirement is for items replaced with an identical item (same HCPCS code) following the expiration of the "
+     ],
+     [
+      "-",
+      "five-year "
+     ],
+     [
+      " ",
+      "RUL "
+     ],
+     [
+      "+",
+      "of the item"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CMS and the DME MACs will post on their websites the Required List of selected HCPCS codes, which will be published through the Federal Register Notice, and periodically updated."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    49
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A55426",
+  "version": 128,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2024",
+   "FACE-TO-FACE ENCOUNTER:",
+   "Added: “The exception to this requirement is for items replaced with an identical item (same HCPCS code) following the expiration of the five-year RUL.” as clarification",
+   "04/30/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 123,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The name and National Provider Identifier (NPI) of the treating practitioner on the order/prescription for the item or service shall be used on the claim submitted to the DME MAC. The order/prescription shall be kept on file and made available upon request."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Items dispensed and/or billed that do not meet these order/prescription requirements and those below must be submitted with an EY modifier added to each affected "
+     ],
+     [
+      "+",
+      "Healthcare Common Procedure Coding System ("
+     ],
+     [
+      " ",
+      "HCPCS"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "code."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Certain items require an order based on statute (e.g., therapeutic shoes for diabetics, oral anticancer drugs, and oral antiemetic drugs which are a replacement for intravenous antiemetic drugs)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    198
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CORRECT CODING"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HCPCS CODING"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Healthcare Common Procedure Coding System (HCPCS) CODING"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The Medicare Program Integrity Manual (CMS Pub. 100-08), Chapter 3, Sections 3.3.B and 3.6.2.4 specify that for Medicare claims, only CMS and the Durable Medical Equipment Medicare Administrative Contractors (DME MACs) have the authority to establish HCPCS Level II Coding Guidelines."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    31
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- A supplier attestation that the item meets Medicare requirements."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For the purposes of reasonable useful lifetime "
+     ],
+     [
+      "+",
+      "(RUL) "
+     ],
+     [
+      " ",
+      "and calculation of continuous use, the first day of the first rental month in which Medicare payments are made for the item (i.e., DOS) serves as the start date of the "
+     ],
+     [
+      "-",
+      "reasonable useful lifetime "
+     ],
+     [
+      "+",
+      "RUL "
+     ],
+     [
+      " ",
+      "and period of continuous use."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In these cases, the POD documentation serves as evidence that the beneficiary is already in possession of the item."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A qualifying face-to-face encounter is required each time a new order/prescription for one of the specified items on the Required List is ordered."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The exception to this requirement is for items replaced with an identical item (same HCPCS code) following the expiration of the five-year RUL."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CMS and the DME MACs will post on their websites the Required List of selected HCPCS codes, which will be published through the Federal Register Notice, and periodically updated."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    28
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Contractors may request documentation confirming details of the incident (e.g., police report, insurance claim report)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Replacement of items due to irreparable wear takes into consideration the "
+     ],
+     [
+      "-",
+      "Reasonable Useful Lifetime ("
+     ],
+     [
+      " ",
+      "RUL "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "of the item."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The RUL of DME is determined through program instructions."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ]
+  ],
+  "lines_changed": 6
+ }
+]

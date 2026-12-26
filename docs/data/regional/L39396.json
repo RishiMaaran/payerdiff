@@ -1,0 +1,163 @@
+[
+ {
+  "id": "L39396",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/05/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number.",
+   "Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L39396",
+  "version": 6,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/05/2023",
+   "COVERAGE INDICATIONS:",
+   "Revised sentence from \"Per the NCD, \"All other indications for stem cell transplantation not otherwise noted above as covered or non-covered remain at local Medicare Administrative Contractor (MAC) discretion.\" \"to \"Per the NCD, “Coverage of all other indications for stem cell transplantation not otherwise specified above as covered or non-covered will be made by local Medicare Administrative Contractors under sections 1862(a)(1)(A).\"\"",
+   "ANALYSIS OF EVIDENCE:",
+   "Added the acronym transplant-related mortality (TRM)",
+   "02/05/2026: Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    19
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(Please refer to CMS, Publication 100-03, Medicare National Coverage Determinations Manual (NCD), Chapter 1, Part 2, §110.23)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Per the NCD, "
+     ],
+     [
+      "-",
+      "\"All "
+     ],
+     [
+      "+",
+      "“Coverage of all "
+     ],
+     [
+      " ",
+      "other indications for stem cell transplantation not otherwise "
+     ],
+     [
+      "-",
+      "noted "
+     ],
+     [
+      "+",
+      "specified "
+     ],
+     [
+      " ",
+      "above as covered or non-covered "
+     ],
+     [
+      "-",
+      "remain at "
+     ],
+     [
+      "+",
+      "will be made by "
+     ],
+     [
+      " ",
+      "local Medicare Administrative "
+     ],
+     [
+      "-",
+      "Contractor "
+     ],
+     [
+      "+",
+      "Contractors under sections 1862"
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "MAC"
+     ],
+     [
+      "+",
+      "a"
+     ],
+     [
+      " ",
+      ")"
+     ],
+     [
+      "-",
+      "discretion"
+     ],
+     [
+      "+",
+      "(1)(A)"
+     ],
+     [
+      " ",
+      ".\""
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the intention of this Local Coverage Determination to formally notify Medicare enrolled providers of Noridian Medicare’s coverage and allowance for reimbursement of services related to Allogeneic Stem Cell Transplantation in compliance with NCD 110.23."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

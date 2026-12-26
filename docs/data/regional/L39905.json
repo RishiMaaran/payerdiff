@@ -1,0 +1,116 @@
+[
+ {
+  "id": "L39905",
+  "version": 5,
+  "kind": "updated",
+  "note": [
+   "Posted 07/30/2026: Biennial review completed 06/16/2026.",
+   "Formatting and grammatical changes made throughout with no coverage changes."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "As part of the aging process, the lens increases in thickness and weight causing hardening and compression on the nucleus eventually developing a yellow-brown color that changes the transparency of the lens."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Cataracts have several different types that have their own anatomical location, pathology, and risk factors which "
+     ],
+     [
+      "-",
+      "increases "
+     ],
+     [
+      "+",
+      "increase "
+     ],
+     [
+      " ",
+      "with each decade of life starting around age 40.6 Risk factors that can increase cataract development may include smoking, ultraviolet β radiation exposure, complications of diabetes, and drug and/or alcohol use.2"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Medicare coverage for cataract extraction, and cataract extraction with intraocular lens implant, is based on services that are reasonable and medically necessary for the treatment of beneficiaries with cataract(s)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coverage Indications"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "In the clinical presence of cataract(s), cataract surgery is considered medically necessary when the following conditions or circumstances "
+     ],
+     [
+      "-",
+      "exists"
+     ],
+     [
+      "+",
+      "exist"
+     ],
+     [
+      " ",
+      ", and are clearly documented in the medical record:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- After comprehensive medical eye evaluation6 AND"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    23
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

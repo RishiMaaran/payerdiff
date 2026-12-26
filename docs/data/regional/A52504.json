@@ -1,0 +1,335 @@
+[
+ {
+  "id": "A52504",
+  "version": 66,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 12/20/2026",
+   "NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES:",
+   "Revised: “See the related LCD” to “Refer to the related LCD,” as clarification",
+   "Added: Information pertaining to that which must be included in documentation to support a power seat elevation system added on to a Medicare-covered non-complex power wheelchair",
+   "Added: “power seat elevation system” to the options or accessories for which the specialty evaluation provides detailed information explaining why it is needed to address the beneficiary’s mobility limitation",
+   "Revised: “See section on Power Wheelchair Drive Control Systems” to “Refer to the section on Power Wheelchair Drive Control Systems,” as clarification",
+   "Revised: “For DOS on or after April 1, 2024, power seat elevation systems used with complex rehabilitation technology wheelchairs must be coded E2298 and a power seat elevation system used with Group 5 power driven wheelchairs must be coded K0108.” to “For DOS on or after April 1, 2024, power seat elevation systems used with complex rehabilitation technology wheelchairs must be coded E2298 and a power seat elevation system used with Group 2 No Power Option or Group 5 power driven wheelchairs must be coded K0108.,” as clarification",
+   "11/05/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 61,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    22
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If an attendant control (E2331) is provided in addition to a beneficiary-operated drive control system, it will be denied as non-covered."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "See "
+     ],
+     [
+      "+",
+      "Refer to "
+     ],
+     [
+      " ",
+      "the related LCD for situations in which it is provided in place of a beneficiary-operated system.)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "OTHER POWER WHEELCHAIR ACCESSORIES:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to the LCD-related Standard Documentation Requirements article, located at the bottom of this Policy Article under the Related Local Coverage Documents section for additional information regarding GENERAL DOCUMENTATION REQUIREMENTS and the POLICY SPECIFIC DOCUMENTATION REQUIREMENTS discussed below."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If documentation of the medical necessity for a power seat elevation system added on to a Medicare-covered non-complex power wheelchair is requested, contractors must be able to determine that the power seat elevation system is medically reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Documentation must include a detailed description of the beneficiary’s daily mobility and functional limitations that necessitate a power seat elevation system."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This justification should demonstrate that the beneficiary requires substantial assistance (at least 50% of the effort required) to accomplish transfers or to perform one or more mobility-related activities of daily living (MRADLs) as measured on a standardized assessment scale (e.g. [not all inclusive] the Functional Independence Measurement [FIM], Section GG of the Medicare Functional Assessment, or the International Classification of Functioning, Disability and Health [ICF] framework)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "SPECIALTY EVALUATION:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The specialty evaluation provides detailed information explaining why each option and accessory – e.g."
+     ],
+     [
+      "+",
+      ", power seat elevation system"
+     ],
+     [
+      " ",
+      ", power tilt and/or recline seating systems, or gear reduction drive wheel – is needed to address the beneficiary’s mobility limitation."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "There must be a written report of this evaluation available on request."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    72
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The RB modifier must not be used if the accessory is provided at the same time as the wheelchair base, even if the option/accessory is the same as one that the beneficiary had on a prior wheelchair."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "See "
+     ],
+     [
+      "+",
+      "Refer to the "
+     ],
+     [
+      " ",
+      "section on Power Wheelchair Drive Control Systems for instructions on the use of the KC replacement modifier.)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Miscellaneous options, accessories, or replacement parts for wheelchairs that do not have a specific HCPCS code and are not included in another code should be coded K0108."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    90
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For DOS on or before March 31, 2024, code E2300 described power seat elevation systems used with complex rehabilitation technology wheelchairs and Group 5 power driven wheelchairs."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For DOS on or after April 1, 2024, power seat elevation systems used with complex rehabilitation technology wheelchairs must be coded E2298 and a power seat elevation system used with Group "
+     ],
+     [
+      "+",
+      "2 No Power Option or Group "
+     ],
+     [
+      " ",
+      "5 power driven wheelchairs must be coded K0108."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "POWER WHEELCHAIR DRIVE CONTROL SYSTEMS:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    163
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers should contact the Pricing, Data Analysis, and Coding (PDAC) contractor for guidance on correct coding of these items."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 8
+ },
+ {
+  "id": "A52504",
+  "version": 61,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2025",
+   "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS:",
+   "Added: Information pertaining to the assistive technology professional assessment, including “The supplier ATP assessment date must be on or after the beginning of the face-to-face process with the treating practitioner and/or licensed/certified medical professional (LCMP).,” as clarification",
+   "04/09/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 59,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    51
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(Exception: If the supplier is owned by a hospital, the PT, OT, or practitioner working in the inpatient or outpatient hospital setting may perform the specialty evaluation.)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "ASSISTIVE TECHNOLOGY PROFESSIONAL (ATP) ASSESSMENT:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The documentation provides evidence that a Rehabilitation Engineering and Assistive Technology Society of North America (RESNA) certified professional, employed by the supplier, had direct in-person involvement in the selection of the power mobility device and accessories for the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The supplier ATP assessment date must be on or after the beginning of the face-to-face process with the treating practitioner and/or licensed/certified medical professional (LCMP)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "MODIFIERS"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    327
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

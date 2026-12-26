@@ -1,0 +1,64 @@
+[
+ {
+  "id": "A59371",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Under CMS National Coverage Policy removed the following verbiage from under the second regulation: “is not a barrier to coverage or to pricing/payment of the Category III Temporary CPT® codes for professional/facility services related to scalp cooling (CPT® Codes [2 codes]).",
+   "The NCD, while very old, serves as a benefit category/policy statement.",
+   "As indicated in the NCD, the cap itself is considered a supply.",
+   "Supplies are coverable “incident to” a physician’s professional service and/or hospital outpatient service, meaning that payment for supplies is packaged into the payment for professional services and hospital facility service.\" Under CPT/HCPCS Codes Group 1: Codes deleted [2 codes] and added [3 codes].",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Paragraph revised the last sentence to remove [2 codes] and add [3 codes].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is retroactive effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 3,
+  "hidden_removed": 2,
+  "lines": [
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Medicare is establishing the following limited coverage for CPT/HCPCS codes: ["
+     ],
+     [
+      "-",
+      "2 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

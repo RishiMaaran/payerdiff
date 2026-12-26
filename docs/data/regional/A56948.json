@@ -1,0 +1,73 @@
+[
+ {
+  "id": "A56948",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes added T52.891A, T52.891D, T52.891S, T52.892A, T52.892D, T52.892S, T52.893A, T52.893D, T52.893S, T52.894A, T52.894D and T52.894S. This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 23,
+  "covered_added": [
+   [
+    "T52.891A",
+    "Toxic effect of other organic solvents, accidental (unintentional), initial encounter"
+   ],
+   [
+    "T52.891D",
+    "Toxic effect of other organic solvents, accidental (unintentional), subsequent encounter"
+   ],
+   [
+    "T52.891S",
+    "Toxic effect of other organic solvents, accidental (unintentional), sequela"
+   ],
+   [
+    "T52.892A",
+    "Toxic effect of other organic solvents, intentional self-harm, initial encounter"
+   ],
+   [
+    "T52.892D",
+    "Toxic effect of other organic solvents, intentional self-harm, subsequent encounter"
+   ],
+   [
+    "T52.892S",
+    "Toxic effect of other organic solvents, intentional self-harm, sequela"
+   ],
+   [
+    "T52.893A",
+    "Toxic effect of other organic solvents, assault, initial encounter"
+   ],
+   [
+    "T52.893D",
+    "Toxic effect of other organic solvents, assault, subsequent encounter"
+   ],
+   [
+    "T52.893S",
+    "Toxic effect of other organic solvents, assault, sequela"
+   ],
+   [
+    "T52.894A",
+    "Toxic effect of other organic solvents, undetermined, initial encounter"
+   ],
+   [
+    "T52.894D",
+    "Toxic effect of other organic solvents, undetermined, subsequent encounter"
+   ],
+   [
+    "T52.894S",
+    "Toxic effect of other organic solvents, undetermined, sequela"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

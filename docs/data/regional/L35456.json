@@ -1,0 +1,37 @@
+[
+ {
+  "id": "L35456",
+  "version": 67,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 10/31/2026",
+   "This LCD and associated Billing and Coding article are being retired due to material now being addressed in the Peripheral Nerve Injections and Procedures for Chronic Pain LCD (L40265)."
+  ]
+ },
+ {
+  "id": "L35456",
+  "version": 66,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/05/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number.",
+   "Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 65,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

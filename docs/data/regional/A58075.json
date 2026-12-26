@@ -1,0 +1,275 @@
+[
+ {
+  "id": "A58075",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 2: Codes deleted Z68.1 and added Z68.18 and Z68.19.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 24,
+  "covered_added": [
+   [
+    "Z68.18",
+    "Body mass index [BMI] 18.4 or less, adult"
+   ],
+   [
+    "Z68.19",
+    "Body mass index [BMI] 18.5-19.9, adult"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "Z68.1",
+    "Body mass index [BMI] 19.9 or less, adult"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58075",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Paragraph added “Note: CPT® code [code] and C8009 will have no diagnosis to procedure code restriction at this time.”"
+  ],
+  "previous": 22,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    48
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report a primary diagnosis code from ICD-10-CM Codes that Support Medical Necessity Group 1: Codes and a secondary diagnosis code from ICD-10-CM Codes that Support Medical Necessity Group 2: Codes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: CPT® code [code] and C8009 will have no diagnosis to procedure code restriction at this time."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Primary Diagnosis"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58075",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Under Article Text revised text to reflect the addition of HCPCS codes C8007, C8008 and C8009.",
+   "Under CPT/HCPCS Codes Group 1: Codes added C8007, C8008 and C8009.",
+   "This revision is due to the 2026 Q2 CPT/HCPCS Code Update and is retroactive effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "C8007",
+    "OPEN IMPLANTATION OF HYPOGLOSSAL NERVE NEUROSTIMULATOR ARRAY AND PULSE GENERATOR, NOT REQUIRING INSERTION OF A SEPARATE DISTAL RESPIRATORY SENSOR ELECTRODE OR ELECTRODE ARRAY"
+   ],
+   [
+    "C8008",
+    "REVISION OR REPLACEMENT OF HYPOGLOSSAL NERVE NEUROSTIMULATOR ARRAY INCLUDING CONNECTION TO EXISTING PULSE GENERATOR"
+   ],
+   [
+    "C8009",
+    "REMOVAL OF HYPOGLOSSAL NERVE NEUROSTIMULATOR ARRAY AND PULSE GENERATOR"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Services with modifier GY will automatically deny."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "New implantation of a Hypoglossal Nerve Stimulator (HNS) for treatment of OSA code "
+     ],
+     [
+      "+",
+      "one of the following"
+     ],
+     [
+      " ",
+      ":"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT® code [code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS code C8007 - Open implantation of hypoglossal nerve neurostimulator array and pulse generator, not requiring an insertion of a separate distal respiratory sensor electrode or electrode array"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Revision or replacement during the life cycle of HNS components for treatment of OSA is reported with "
+     ],
+     [
+      "+",
+      "one of "
+     ],
+     [
+      " ",
+      "the following (as applicable):"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT® code [code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS code C8008 - Revision or replacement of hypoglossal nerve neurostimulator array including connection to existing pulse generator"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Append modifier 52 in instances where only a portion of the device listed in the description is revised (e.g., a lead revision procedure addressing only one lead)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Removal of component(s) of an HNS for treatment of OSA is reported with "
+     ],
+     [
+      "+",
+      "one of "
+     ],
+     [
+      " ",
+      "the following (as applicable):"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT® code [code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- HCPCS code C8009 - Removal of hypoglossal nerve neurostimulator array and pulse generator"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Append modifier 52 in instances where only a portion of the device listed in the description is removed (e.g., removal of generator only or both generator and stimulation lead or breathing sensor lead only or stimulation lead only)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    23
+   ]
+  ],
+  "lines_changed": 6
+ }
+]

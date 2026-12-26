@@ -1,0 +1,77 @@
+[
+ {
+  "id": "A57733",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Posted 04/30/2026: Biennial review completed 03/10/2026.",
+   "Minor grammatical changes made with no coverage changes."
+  ],
+  "previous": 10,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This is NOT a separate service, as pathology services include routine H&E staining."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Some physicians, groups, laboratories and hospitals submit global claims for the services described in the related LCD. In other instances, there are separate individuals or entities providing "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "professional and "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "technical services."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the obligation of each party to recognize that they are responsible for the medical necessity of the services submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    26
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "id": "A52492",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2020",
+   "ICD-10-CM CODES THAT SUPPORT MEDICAL NECESSITY:",
+   "Added: ICD-10-CM codes Z90.02 and Z96.3 to Group 1 Codes",
+   "05/14/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 20,
+  "covered_added": [
+   [
+    "Z90.02",
+    "Acquired absence of larynx"
+   ],
+   [
+    "Z96.3",
+    "Presence of artificial larynx"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

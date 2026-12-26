@@ -1,0 +1,388 @@
+[
+ {
+  "id": "DL40378",
+  "version": 27,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 38,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Covered Indications"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Urine-based biomarker "
+     ],
+     [
+      "+",
+      "UBB "
+     ],
+     [
+      " ",
+      "tests used to aid in risk stratification of patients with MH are considered reasonable and necessary when ALL of the following conditions are met:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The patient1:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Has not received a cystoscopy "
+     ],
+     [
+      "-",
+      "for hematuria "
+     ],
+     [
+      " ",
+      "in the previous 6 months;"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Documentation that establishes the clinical validity (CV) of the measured analytes in published, peer‑reviewed literature, demonstrating a clear and significant biological or molecular basis for stratifying patients and informing positive or negative clinical management decisions within a clearly defined population."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Equivalence or superiority for sensitivity or specificity of detecting "
+     ],
+     [
+      "+",
+      "urothelial carcinoma ("
+     ],
+     [
+      " ",
+      "UC"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "to other already accepted methods for the same intended-use measuring the same or comparable analytes."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following are considered not reasonable and necessary1:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Use of UBB testing when the patient has undergone cystoscopy "
+     ],
+     [
+      "-",
+      "for hematuria "
+     ],
+     [
+      " ",
+      "within the preceding 6 months."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Repeat use of the same or similar biomarker testing within a 6-month timeframe."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The ordering provider of a UBB test for a patient with MH must:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Be the treating clinician who is responsible for the patient "
+     ],
+     [
+      "-",
+      ";"
+     ],
+     [
+      "+",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Understand how the test result will impact the patient’s condition "
+     ],
+     [
+      "-",
+      ";"
+     ],
+     [
+      "+",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Have presented this information to the patient and confirmed patient understanding."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Contextual Policy Insights"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Microhematuria "
+     ],
+     [
+      "+",
+      "MH "
+     ],
+     [
+      " ",
+      "is a common clinical finding with a wide range of potential causes, most of which are benign."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Although the overall likelihood of UC is low, accurate evaluation remains important."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Current professional guidelines support a risk‑stratified approach, recognizing that many patients, particularly those at low risk, may not require immediate invasive testing."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Urine-based biomarkers "
+     ],
+     [
+      "+",
+      "UBBs "
+     ],
+     [
+      " ",
+      "have emerged as potential adjunctive tools to help refine risk assessment in select patients."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Because this policy addresses the use of UBBs in patients with MH, the evidence considered is focused primarily on studies conducted in MH populations."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Although some published studies have evaluated UBBs in broader populations that include patients with gross hematuria (GH), important differences exist between these groups with respect to cancer prevalence, underlying etiologies, patient characteristics, and diagnostic evaluation pathways."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "These differences may affect the extent to which diagnostic performance estimates observed in GH populations can be applied to patients undergoing evaluation for MH. Accordingly, greater emphasis is placed on evidence derived from MH populations because it more closely reflects the intended-use population and clinical setting in which UBB-guided risk stratification would be used."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This policy provides context for the limited circumstances under which such testing may be considered reasonable and necessary under Medicare and is intended to align with contemporary evidence and guideline‑based evaluation practices."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Please refer to the related "
+     ],
+     [
+      "+",
+      "Draft "
+     ],
+     [
+      " ",
+      "Local Coverage Article: Billing and Coding: Urine-based Biomarkers in Patients with Microhematuria ("
+     ],
+     [
+      "-",
+      "A60424"
+     ],
+     [
+      "+",
+      "DA60424"
+     ],
+     [
+      " ",
+      ") for documentation requirements, utilization parameters and all coding information as applicable."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 14
+ }
+]

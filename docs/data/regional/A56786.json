@@ -1,0 +1,523 @@
+[
+ {
+  "id": "A56786",
+  "version": 77,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 07/16/2026 effective for dates of service on and after 07/01/2026 to reflect the July Quarterly CPT/HCPCS Code Updates.",
+   "The following HCPCS code was added to Group 1 of CPT/HCPCS Codes: J1577.",
+   "For the following HCPCS code, either the short description and/or the long description was changed.",
+   "Depending on which description is used in this article, there may not be any change in how the code displays: J1569 in CPT/HCPCS Codes Group 1 and Group 2."
+  ],
+  "previous": 73,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J1577",
+    "INJECTION, IMMUNE GLOBULIN (QIVIGY), 100 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    52
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for HCPCS codes: J1459, J1552, J1553, J1554, J1556, J1557, J1561, J1566, J1568, J1569, J1572, "
+     ],
+     [
+      "+",
+      "J1576, "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "J1576"
+     ],
+     [
+      "+",
+      "J1577"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code C90.00 or C90.02 must be reported with ICD-10-CM code Z91.89 to indicate subprotective antibody levels following immunization against diphtheria, tetanus or pneumococcal infection."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A56786",
+  "version": 73,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 04/30/2026 effective for dates of service on and after 04/01/2026 to reflect the April Quarterly CPT/HCPCS Code Updates.",
+   "The following HCPCS code was added to Group 1 of CPT/HCPCS Codes: J1553.",
+   "The Group 1 CPT/HCPCS coding table was updated to reinstate documentation for J1572, and the reference stating the code would be added later was removed from the Group 1 paragraph."
+  ],
+  "previous": 71,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J1553",
+    "INJECTION, IMMUNE GLOBULIN (YIMMUGO), 100 MG"
+   ],
+   [
+    "J1572",
+    "INJECTION, IMMUNE GLOBULIN, (FLEBOGAMMA/FLEBOGAMMA DIF), INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), 500 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    46
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report HCPCS code J1566 for Injection intravenous, Carimune NF and Gammagard S/D"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "HCPCS code J1572 is a valid code and will be added to the table at a later date."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the HCPCS codes in their HCPCS book."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for HCPCS codes: J1459, J1552"
+     ],
+     [
+      "+",
+      ", J1553"
+     ],
+     [
+      " ",
+      ", J1554, J1556, J1557, J1561, J1566, J1568, J1569, J1572, and J1576."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code C90.00 or C90.02 must be reported with ICD-10-CM code Z91.89 to indicate subprotective antibody levels following immunization against diphtheria, tetanus or pneumococcal infection."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A56786",
+  "version": 71,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 03/05/2026 to add back to Group 1 the HCPCS code J1572.",
+   "This code was inadvertently deleted in response to a system issue.",
+   "Minor formatting changes were also made throughout the article."
+  ],
+  "previous": 67,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    43
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- An accurate weight in kilograms should be documented prior to the infusion since the dosage is based on mg/kg/dosage."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Intravenous Formulations of Immune Globulin"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When billing HCPCS code J1561 or J1569, append the JA modifier for the intravenous formulation."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Report HCPCS code J1566 for Injection intravenous, Carimune NF and Gammagard S/D"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HCPCS code J1572 is a valid code and will be added to the table at a later date."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the HCPCS codes in their HCPCS book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Subcutaneous Formulations of Immune Globulin"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When billing HCPCS code J1561 or J1569, append the JB modifier for the subcutaneous formulation."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the HCPCS codes in their HCPCS book."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Intravenous Formulations of Immune Globulin"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When billing HCPCS code J1561 or J1569, append the JA modifier for the intravenous formulation."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Report:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "HCPCS code J1566 for Injection intravenous, Carimune NF and Gammagard S/D"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Subcutaneous formulations of immune globulin."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When billing HCPCS code J1561 or J1569, append the JB modifier for the subcutaneous formulation."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Intravenous formulations of immune globulin."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for HCPCS codes: J1459, J1552, J1554, J1556, J1557, J1561, J1566, J1568, J1569, "
+     ],
+     [
+      "+",
+      "J1572, "
+     ],
+     [
+      " ",
+      "and J1576."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code C90.00 or C90.02 must be reported with ICD-10-CM code Z91.89 to indicate subprotective antibody levels following immunization against diphtheria, tetanus or pneumococcal infection."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ]
+  ],
+  "lines_changed": 14
+ },
+ {
+  "id": "A56786",
+  "version": 67,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual CPT/HCPCS Code Updates.",
+   "The following HCPCS codes have been deleted and therefore have been removed from the article: J1572 in Group 1 and J1562 in Group 2 of CPT/HCPCS Codes."
+  ],
+  "previous": 62,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1562",
+    "INJECTION, IMMUNE GLOBULIN (VIVAGLOBIN), 100 MG"
+   ],
+   [
+    "J1572",
+    "INJECTION, IMMUNE GLOBULIN, (FLEBOGAMMA/FLEBOGAMMA DIF), INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), 500 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    52
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for HCPCS codes: J1459, J1552, J1554, J1556, J1557, J1561, J1566, J1568, J1569, "
+     ],
+     [
+      "-",
+      "J1572, "
+     ],
+     [
+      " ",
+      "and J1576."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Dual diagnosis requirement: ICD-10-CM code C90.00 or C90.02 must be reported with ICD-10-CM code Z91.89 to indicate subprotective antibody levels following immunization against diphtheria, tetanus or pneumococcal infection."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for HCPCS codes: J1551, J1555, J1558, J1559, J1561, "
+     ],
+     [
+      "-",
+      "J1562, "
+     ],
+     [
+      " ",
+      "J1569, and J1575."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10-CM codes D80.7, D81.6, D81.7, D81.9, or D83.9 only for the diagnosis Primary Immune Deficiency Disease."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

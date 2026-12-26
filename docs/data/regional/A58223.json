@@ -1,0 +1,498 @@
+[
+ {
+  "id": "A58223",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2026",
+   "Under Article Text, revised: \"Append computed tomography cerebral perfusion analysis identified with CPT [2 codes] with the KX modifier to attest the CTP analysis was performed in a certified stroke center.\" to \"Append computed tomography cerebral perfusion analysis identified with CPT [code] with the KX modifier to attest the CTP analysis was performed in a certified stroke center.\"",
+   "Under Article Text, removed: \"Effective 1/1/26 CPT code [code] will be replaced with CPT code [code] & [code] for Computed Tomography Cerebral Perfusion Analysis (CTP).",
+   "Claims with date of service prior to 1/1/26 should still use [code].\"",
+   "Under Article Text, added the following clarification of acronyms: Cerebral Perfusion Analysis (CPA), Computed Tomography (CT), Artificial Intelligence QT interval Corrected Analysis (AI-QTC), Artificial Intelligence Cerebral Perfusion Analysis (AI-CPA, and Coronary CT Angiography (CCTA)",
+   "03/26/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination"
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For diagnostic tests, report the result of the test if known; otherwise, the symptoms prompting the performance of the test should be reported."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective 1/1/26 CPT code [code] will be replaced with CPT code [code] & [code] for Computed Tomography Cerebral Perfusion Analysis (CTP)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims with date of service prior to 1/1/26 should still use [code]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [code] is for "
+     ],
+     [
+      "+",
+      "Cerebral Perfusion Analysis ("
+     ],
+     [
+      " ",
+      "CPA"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "performed at the same time as CCTA and must be listed separately in addition to code for primary procedure."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Append computed tomography cerebral perfusion analysis identified with CPT ["
+     ],
+     [
+      "-",
+      "2 codes"
+     ],
+     [
+      "+",
+      "code"
+     ],
+     [
+      " ",
+      "] with the KX modifier to attest the CTP analysis was performed in a certified stroke center."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [code] is CPA performed without concurrent "
+     ],
+     [
+      "+",
+      "Computed Tomography ("
+     ],
+     [
+      " ",
+      "CT"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "or CT angiography."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The LCD requires that the "
+     ],
+     [
+      "+",
+      "Artificial Intelligence QT interval Corrected Analysis ("
+     ],
+     [
+      " ",
+      "AI-QTC"
+     ],
+     [
+      "+",
+      ")"
+     ],
+     [
+      " ",
+      "/ "
+     ],
+     [
+      "+",
+      "Artificial Intelligence Cerebral Perfusion Analysis ("
+     ],
+     [
+      " ",
+      "AI-CPA"
+     ],
+     [
+      "-",
+      "is "
+     ],
+     [
+      "+",
+      ") be "
+     ],
+     [
+      " ",
+      "performed on eligible patients based on "
+     ],
+     [
+      "+",
+      "Coronary CT Angiography ("
+     ],
+     [
+      " ",
+      "CCTA"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "results, therefore this code must be associated with the CCTA to be eligible for payment and documentation of previous CCTA is required."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Append computed tomography cerebral perfusion analysis identified with CPT [code] with the KX modifier to attest the CTP analysis was performed in a certified stroke center."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ]
+  ],
+  "lines_changed": 6
+ },
+ {
+  "id": "A58223",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2026",
+   "Under ICD-10-CM Codes that Support Medical Necessity, added R29.810 to Group 1 Codes.",
+   "02/19/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination"
+  ],
+  "previous": 17,
+  "covered_added": [
+   [
+    "R29.810",
+    "Facial weakness"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58223",
+  "version": 17,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2026",
+   "Deleted: [code]",
+   "Added: [2 codes] and coding information paragraph in the Article Text section",
+   "01/01/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination.",
+   "This revision is due to the 2026 January CPT/HCPCs updates",
+   "Added ICD-10 codes: G44.53 and I69.344 – new codes effective in 2025."
+  ],
+  "previous": 12,
+  "covered_added": [
+   [
+    "G44.53",
+    "Primary thunderclap headache"
+   ],
+   [
+    "I69.344",
+    "Monoplegia of lower limb following cerebral infarction affecting left non-dominant side"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For diagnostic tests, report the result of the test if known; otherwise, the symptoms prompting the performance of the test should be reported."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 1/1/26 CPT code [code] will be replaced with CPT code [code] & [code] for Computed Tomography Cerebral Perfusion Analysis (CTP)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims with date of service prior to 1/1/26 should still use [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CPT code [code] is for CPA performed at the same time as CCTA and must be listed separately in addition to code for primary procedure."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Append computed tomography cerebral perfusion analysis identified with CPT [2 codes] with the KX modifier to attest the CTP analysis was performed in a certified stroke center."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CPT code [code] is CPA performed without concurrent CT or CT angiography."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The LCD requires that the AI-QTC/AI-CPA is performed on eligible patients based on CCTA results, therefore this code must be associated with the CCTA to be eligible for payment and documentation of previous CCTA is required."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Append computed tomography cerebral perfusion analysis identified with CPT [code] with the KX modifier to attest the CTP analysis was performed in a certified stroke center."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This includes cases in which the patient was transferred to a certified stroke center after having the CT done and therefore only requiring the analysis to be performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the service is provided in the emergency room (POS 23) the ER must be part of the certified stroke center to qualify for coverage."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation Requirements:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "• Performance of the study in a stoke center"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The patient's medical record must contain documentation that fully supports the medical necessity for services included within "
+     ],
+     [
+      "-",
+      "the attached "
+     ],
+     [
+      "+",
+      "this "
+     ],
+     [
+      " ",
+      "LCD. (See \"Indications and Limitations of Coverage\""
+     ],
+     [
+      "-",
+      "of the LCD"
+     ],
+     [
+      "+",
+      ")"
+     ],
+     [
+      " ",
+      "."
+     ],
+     [
+      "-",
+      ") This documentation includes, but is not limited to, relevant medical history, physical examination, and results of pertinent diagnostic tests or procedures."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This documentation includes, but is not limited to, relevant medical history, physical examination, and results of pertinent diagnostic tests or procedures."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Each claim must be submitted with ICD-10-CM codes that reflect the condition of the patient and indicate the reason(s) for which the service was performed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The computerized image reconstruction data should also be maintained."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Documentation must be available to Medicare upon request."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The ICD-10-CM diagnosis codes in Group 1 support the medical necessity of CPT code ["
+     ],
+     [
+      "-",
+      "code"
+     ],
+     [
+      "+",
+      "2 codes"
+     ],
+     [
+      " ",
+      "] in the CPT/HCPCS Code section-Group 1 above."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 14
+ }
+]

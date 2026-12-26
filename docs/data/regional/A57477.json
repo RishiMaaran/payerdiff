@@ -1,0 +1,30 @@
+[
+ {
+  "id": "A57477",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Posted 07/30/2026.",
+   "Under ICD-10 Codes that Support Medical Necessity Group 1 Codes added diagnosis code C30.0."
+  ],
+  "previous": 12,
+  "covered_added": [
+   [
+    "C30.0",
+    "Malignant neoplasm of nasal cavity"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

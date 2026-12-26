@@ -1,0 +1,160 @@
+[
+ {
+  "id": "L34218",
+  "version": 28,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 11/01/2026",
+   "Administrative task to make conforming changes reflecting the policy in Peripheral Nerve Injections and Procedures for Chronic Pain (L40265), which was established through the notice and comment LCD process."
+  ],
+  "previous": 26,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This policy addresses the injection of chemical substances, such as local anesthetics, steroids, sclerosing agents and/or neurolytic agents into ganglion cysts, tendon sheaths, tendon origins/insertions, "
+     ],
+     [
+      "+",
+      "and "
+     ],
+     [
+      " ",
+      "ligaments "
+     ],
+     [
+      "-",
+      "or near nerves of the feet (e.g., Morton's neuroma) "
+     ],
+     [
+      " ",
+      "to affect therapy for a pathological condition."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Note: the term \"Morton's neuroma\" is used in this policy generically to refer to a swollen inflamed nerve in the ball of the foot, including the more specific conditions of Morton's neuroma (lesion within the third intermetatarsal space), Heuter's neuroma (first intermetatarsal space), Hauser's neuroma (second intermetatarsal space) and Iselin's neuroma (fourth intermetatarsal space)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This policy applies to each."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Injection of a carpal tunnel or tarsal tunnel is indicated for the patient with a mild case of these syndromes, with or without a trial of other conservative measures, such as oral non-steroidal anti-inflammatory drugs (NSAIDs) or orthoses."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Injection into tendon sheaths, ligaments, tendon origins or insertions, ganglion cysts "
+     ],
+     [
+      "-",
+      ", neuromas "
+     ],
+     [
+      " ",
+      "or other areas described by this policy may be indicated to relieve pain or dysfunction resulting from inflammation or other pathological changes."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Proper use of this modality with local anesthetics and/or steroids should be short-term, as part of an overall management plan including diagnostic evaluation, "
+     ],
+     [
+      "-",
+      "in order to "
+     ],
+     [
+      " ",
+      "clearly identify and properly treat the primary cause."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In some circumstances after diagnosis has been confirmed, injection of a sclerosing or neurolytic agent may be appropriate for longer-term management."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The signs or symptoms that justify these treatments should be resolved or reevaluated after one to three injections (see reference 2 below, under \"Sources of Information and Basis for Decision\")."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Injections beyond three to the same tendon origin/insertion, tendon sheath, ganglion"
+     ],
+     [
+      "-",
+      ", neuroma"
+     ],
+     [
+      " ",
+      ", ligament or local area in a six month period must be justified by the clinical record indicating a logical reason for failure of the prior therapy and why further treatment can reasonably be expected to succeed."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A recurrence may justify a second course of therapy."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 7
+ }
+]

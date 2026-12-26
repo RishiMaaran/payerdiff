@@ -1,0 +1,1539 @@
+[
+ {
+  "id": "DL33789",
+  "version": 12,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 49,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "GENERAL COVERAGE CRITERIA:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "All of the following "
+     ],
+     [
+      "-",
+      "general coverage "
+     ],
+     [
+      "+",
+      "basic "
+     ],
+     [
+      " ",
+      "criteria (A-C) must be met for a power mobility device (K0800, K0801, K0802, K0806, K0807, K0808, K0812, K0813, K0814, K0815, K0816, K0820, K0821, K0822, K0823, K0824, K0825, K0826, K0827, K0828, K0829"
+     ],
+     [
+      "-",
+      ", K0830, K0831"
+     ],
+     [
+      " ",
+      ", K0835, K0836, K0837, K0838, K0839, K0840, K0841, K0842, K0843, K0848, K0849, K0850, K0851, K0852, K0853, K0854, K0855, K0856, K0857, K0858, K0859, K0860, K0861, K0862, K0863, K0864, K0868, K0869, K0870, K0871, K0877, K0878, K0879, K0880, K0884, K0885, K0886, K0890, K0891, K0898) or a power assist system (E0986) to be covered."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Additional coverage criteria for specific devices are listed below."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "POWER OPERATED VEHICLES (K0800, K0801, K0802, K0806, K0807, K0808, K0812):"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A POV is covered if all of the "
+     ],
+     [
+      "-",
+      "general "
+     ],
+     [
+      "+",
+      "basic "
+     ],
+     [
+      " ",
+      "coverage criteria (A-C) have been met and if criteria D-I are also met."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary is able to:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therefore, if a Group 2 POV is provided it will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If a POV will only be used outside the home, "
+     ],
+     [
+      "-",
+      "refer to the LCD-related "
+     ],
+     [
+      "+",
+      "see related "
+     ],
+     [
+      " ",
+      "Policy Article for information concerning noncoverage."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "POWER WHEELCHAIRS (K0013, K0814, K0815, K0816, K0820, K0821, K0822, K0823, K0824, K0825, K0826, K0827, K0828, K0829"
+     ],
+     [
+      "-",
+      ", K0830, K0831"
+     ],
+     [
+      " ",
+      ", K0835, K0836, K0837, K0838, K0839, K0840, K0841, K0842, K0843, K0848, K0849, K0850, K0851, K0852, K0853, K0854, K0855, K0856, K0857, K0858, K0859, K0860, K0861, K0862, K0863, K0864, K0868, K0869, K0870, K0871, K0877, K0878, K0879, K0880, K0884, K0885, K0886, K0890, K0891, K0898):"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A power wheelchair is covered if:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- All of the "
+     ],
+     [
+      "-",
+      "general "
+     ],
+     [
+      "+",
+      "basic "
+     ],
+     [
+      " ",
+      "coverage criteria (A-C) are met; and"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary does not meet coverage criterion D, E, or F for a POV; and"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If a PWC will be used inside the home and if coverage criteria (a)-(e) are not met, it will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If a PWC will only be used outside the home, "
+     ],
+     [
+      "-",
+      "refer to the LCD-related "
+     ],
+     [
+      "+",
+      "see related "
+     ],
+     [
+      " ",
+      "Policy Article for information concerning noncoverage."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ADDITIONAL CRITERIA FOR SPECIFIC TYPES OF POWER WHEELCHAIRS:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- A Group 1 PWC (K0813, K0814, K0815, K0816) or a Group 2 PWC (K0820, K0821, K0822, K0823, K0824, K0825, K0826, K0827, K0828, K0829) is covered if all of the coverage criteria (a)-(e) for a PWC are met and the wheelchair is appropriate for the beneficiary’s weight."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- A non-complex Group 2 seat elevator PWC (K0830, K0831) is covered if all the following criteria (A-G) are met:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- All of the coverage criteria (a)-(e) for a PWC are met; and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The wheelchair is appropriate for the beneficiary's weight; and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary relies on a PWC as the primary means of mobility within the home; and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Criterion 1 or 2 is met:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary relies upon their upper extremities to perform transfers; or"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary performs reaching from the power wheelchair to perform one or more MRADLs such as toileting, feeding, dressing, grooming, and bathing in customary locations within the home; and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary needs substantial mobility assistance (at least 50% of the effort required), as determined by a standardized rating scale, to accomplish transfers or to perform one or more MRADLs (refer to the POLICY SPECIFIC DOCUMENTATION section in the LCD-related Policy Article); and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The beneficiary has had a specialty evaluation that was performed by a licensed/certified medical professional (LCMP), such as a physical therapist (PT) or occupational therapist (OT), or practitioner who has specific training and experience in rehabilitation wheelchair evaluations and that documents the medical necessity for the wheelchair and its special features including seat elevation (refer to the documentation requirements section)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The PT, OT, or practitioner may have no financial relationship with the supplier; and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The wheelchair is provided by a supplier that employs a Rehabilitation Engineering and Assistive Technology Society of North America (RESNA)-certified Assistive Technology Professional (ATP) who specializes in wheelchairs and who has direct, in-person involvement in the wheelchair selection for the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "If a non-complex "
+     ],
+     [
+      "+",
+      "• "
+     ],
+     [
+      " ",
+      "Group 2 "
+     ],
+     [
+      "+",
+      "PWC with "
+     ],
+     [
+      " ",
+      "seat "
+     ],
+     [
+      "-",
+      "elevator PWC is provided and if criteria II"
+     ],
+     [
+      "+",
+      "elevation systems "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "A"
+     ],
+     [
+      "+",
+      "K0830, K0831"
+     ],
+     [
+      " ",
+      ") "
+     ],
+     [
+      "-",
+      "– II(G) are not met, it "
+     ],
+     [
+      " ",
+      "will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- A Group 2 Single Power Option PWC (K0835, K0836, K0837, K0838, K0839, K0840) is covered if all of the coverage criteria (a)-(e) for a PWC are met and if:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary requires a drive control interface other than a hand or chin-operated standard proportional joystick (examples include but are not limited to head control, sip and puff, switch control)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary meets coverage criteria for a power tilt or a power recline seating system ("
+     ],
+     [
+      "-",
+      "refer to the "
+     ],
+     [
+      "+",
+      "see "
+     ],
+     [
+      " ",
+      "Wheelchair Options/Accessories "
+     ],
+     [
+      "-",
+      "LCD"
+     ],
+     [
+      "+",
+      "policy for coverage criteria"
+     ],
+     [
+      " ",
+      ") and the system is being used on the wheelchair."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary has had a specialty evaluation that was performed by "
+     ],
+     [
+      "-",
+      "an LCMP"
+     ],
+     [
+      "+",
+      "a licensed/certified medical professional"
+     ],
+     [
+      " ",
+      ", such as a "
+     ],
+     [
+      "+",
+      "physical therapist ("
+     ],
+     [
+      " ",
+      "PT"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "+",
+      "occupational therapist ("
+     ],
+     [
+      " ",
+      "OT"
+     ],
+     [
+      "+",
+      ")"
+     ],
+     [
+      " ",
+      ", or practitioner who has specific training and experience in rehabilitation wheelchair evaluations and that documents the medical necessity for the wheelchair and its special features ("
+     ],
+     [
+      "-",
+      "refer to the documentation requirements "
+     ],
+     [
+      "+",
+      "see Documentation Requirements "
+     ],
+     [
+      " ",
+      "section)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The PT, OT, or practitioner may have no financial relationship with the supplier."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The wheelchair is provided by a supplier that employs a RESNA-certified "
+     ],
+     [
+      "+",
+      "Assistive Technology Professional ("
+     ],
+     [
+      " ",
+      "ATP"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "who specializes in wheelchairs and who has direct, in-person involvement in the wheelchair selection for the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If a Group 2 Single Power Option PWC is provided and if criterion "
+     ],
+     [
+      "-",
+      "III"
+     ],
+     [
+      "+",
+      "II"
+     ],
+     [
+      " ",
+      "(A) or "
+     ],
+     [
+      "-",
+      "III"
+     ],
+     [
+      "+",
+      "II"
+     ],
+     [
+      " ",
+      "(B) is not met (including but not limited to situations in which it is only provided to accommodate a power seat elevation feature, a power standing feature, or power elevating legrests), it will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- A Group 2 Multiple Power Option PWC (K0841, K0842, K0843) is covered if all of the coverage criteria (a)-(e) for a PWC are met and if:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Criteria 3 and 4 are met."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary meets coverage criteria for a power tilt and recline seating system ("
+     ],
+     [
+      "-",
+      "refer to the "
+     ],
+     [
+      "+",
+      "see "
+     ],
+     [
+      " ",
+      "Wheelchair Options/Accessories "
+     ],
+     [
+      "-",
+      "LCD"
+     ],
+     [
+      "+",
+      "policy"
+     ],
+     [
+      " ",
+      ") and the system is being used on the wheelchair."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary uses a ventilator which is mounted on the wheelchair."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary has had a specialty evaluation that was performed by "
+     ],
+     [
+      "-",
+      "an LCMP"
+     ],
+     [
+      "+",
+      "a licensed/certified medical professional"
+     ],
+     [
+      " ",
+      ", such as a PT or OT, or practitioner who has specific training and experience in rehabilitation wheelchair evaluations and that documents the medical necessity for the wheelchair and its special features ("
+     ],
+     [
+      "-",
+      "refer to the documentation requirements "
+     ],
+     [
+      "+",
+      "see Documentation Requirements "
+     ],
+     [
+      " ",
+      "section)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The PT, OT, or practitioner may have no financial relationship with the supplier."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The wheelchair is provided by a supplier that employs a RESNA-certified "
+     ],
+     [
+      "+",
+      "Assistive Technology Professional ("
+     ],
+     [
+      " ",
+      "ATP"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "who specializes in wheelchairs and who has direct, in-person involvement in the wheelchair selection for the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If a Group 2 Multiple Power Option PWC is provided and if criterion "
+     ],
+     [
+      "-",
+      "IV"
+     ],
+     [
+      "+",
+      "III"
+     ],
+     [
+      " ",
+      "(A) or "
+     ],
+     [
+      "-",
+      "IV"
+     ],
+     [
+      "+",
+      "III"
+     ],
+     [
+      " ",
+      "(B) is not met, it will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- A Group 3 PWC with no power options (K0848, K0849, K0850, K0851, K0852, K0853, K0854, K0855) is covered if:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary's mobility limitation is due to a neurological condition, myopathy, or congenital skeletal deformity; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary has had a specialty evaluation that was performed by "
+     ],
+     [
+      "-",
+      "an LCMP"
+     ],
+     [
+      "+",
+      "a licensed/certified medical professional"
+     ],
+     [
+      " ",
+      ", such as a PT or OT, or practitioner who has specific training and experience in rehabilitation wheelchair evaluations and that documents the medical necessity for the wheelchair and its special features ("
+     ],
+     [
+      "-",
+      "refer to the documentation requirements "
+     ],
+     [
+      "+",
+      "see Documentation Requirements "
+     ],
+     [
+      " ",
+      "section)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The PT, OT, or practitioner may have no financial relationship with the supplier; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The wheelchair is provided by a supplier that employs a RESNA-certified "
+     ],
+     [
+      "+",
+      "Assistive Technology Professional ("
+     ],
+     [
+      " ",
+      "ATP"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "who specializes in wheelchairs and who has direct, in-person involvement in the wheelchair selection for the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If a Group 3 PWC is provided and if criteria "
+     ],
+     [
+      "-",
+      "V"
+     ],
+     [
+      "+",
+      "(IV)"
+     ],
+     [
+      " ",
+      "(A) – "
+     ],
+     [
+      "-",
+      "V"
+     ],
+     [
+      "+",
+      "(IV)"
+     ],
+     [
+      " ",
+      "(D) are not met, it will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- A Group 3 PWC with Single Power Option (K0856, K0857, K0858, K0859, K0860) or with Multiple Power Options (K0861, K0862, K0863, K0864) is covered if:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The Group 3 criteria "
+     ],
+     [
+      "-",
+      "V"
+     ],
+     [
+      "+",
+      "IV"
+     ],
+     [
+      " ",
+      "(A) and "
+     ],
+     [
+      "-",
+      "V"
+     ],
+     [
+      "+",
+      "IV"
+     ],
+     [
+      " ",
+      "(B) are met; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The Group 2 Single Power Option "
+     ],
+     [
+      "+",
+      "(criteria II[A] and II[B]) or Multiple Power Options "
+     ],
+     [
+      " ",
+      "(criteria III[A] and III[B]) "
+     ],
+     [
+      "-",
+      "or Multiple Power Options (criteria IV[A] and IV[B]) "
+     ],
+     [
+      " ",
+      "(respectively) are met."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If a Group 3 Single Power Option or Multiple Power Options PWC is provided and if criterion "
+     ],
+     [
+      "-",
+      "VI"
+     ],
+     [
+      "+",
+      "V"
+     ],
+     [
+      " ",
+      "(A) or "
+     ],
+     [
+      "-",
+      "VI"
+     ],
+     [
+      "+",
+      "(V)"
+     ],
+     [
+      " ",
+      "(B) is not met, it will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Group 4 PWCs (K0868, K0869, K0870, K0871, K0877, K0878, K0879, K0880, K0884, K0885, K0886) have added capabilities that are not needed for use in the home."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary is expected to grow in height; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The Group 2 Single Power Option "
+     ],
+     [
+      "+",
+      "(criteria II[A] and II[B]) or Multiple Power Options "
+     ],
+     [
+      " ",
+      "(criteria III[A] and III[B]) "
+     ],
+     [
+      "-",
+      "or Multiple Power Options (criteria IV[A] and IV[B]) "
+     ],
+     [
+      " ",
+      "(respectively) are met."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If a Group 5 PWC is provided and if criteria "
+     ],
+     [
+      "-",
+      "VIII"
+     ],
+     [
+      "+",
+      "(VII)"
+     ],
+     [
+      " ",
+      "(A) – "
+     ],
+     [
+      "-",
+      "VIII"
+     ],
+     [
+      "+",
+      "(VII)"
+     ],
+     [
+      " ",
+      "(C) are not met, it will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- A power assist system (E0986) for a manual wheelchair is covered if all of the following criteria are met:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- All of the criteria for a power mobility device listed in the "
+     ],
+     [
+      "-",
+      "general coverage criteria "
+     ],
+     [
+      "+",
+      "Basic Coverage Criteria "
+     ],
+     [
+      " ",
+      "section are met; and"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The beneficiary has been self-propelling in a manual wheelchair for at least one year; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary has had a specialty evaluation that was performed by "
+     ],
+     [
+      "-",
+      "an LCMP"
+     ],
+     [
+      "+",
+      "a licensed/certified medical professional"
+     ],
+     [
+      " ",
+      ", such as a PT or OT, or practitioner who has specific training and experience in rehabilitation wheelchair evaluations and that documents the need for the device in the beneficiary’s home."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The PT, OT, or practitioner may have no financial relationship with the supplier; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The wheelchair is provided by a supplier that employs a RESNA-certified "
+     ],
+     [
+      "+",
+      "Assistive Technology Professional ("
+     ],
+     [
+      " ",
+      "ATP"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "who specializes in wheelchairs and who has direct, in-person involvement in the wheelchair selection for the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If all of the coverage criteria are not met, it will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If coverage criterion 1 for K0013 is not met, the claim will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If coverage criterion 2 for K0013 is not met, the claim will be denied for incorrect coding ("
+     ],
+     [
+      "-",
+      "refer to the LCD-related "
+     ],
+     [
+      "+",
+      "see related "
+     ],
+     [
+      " ",
+      "Policy Article for additional information)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A custom motorized/power wheelchair base is not reasonable and necessary if the expected duration of need for the chair is less than three months (e.g., post-operative recovery)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A POV or power wheelchair with Captain's Chair is not appropriate for a beneficiary who needs a separate wheelchair seat and/or back cushion."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If a skin protection and/or positioning seat or back cushion that meets coverage criteria ("
+     ],
+     [
+      "-",
+      "refer to the "
+     ],
+     [
+      "+",
+      "see "
+     ],
+     [
+      " ",
+      "Wheelchair Seating LCD) is provided with a POV or a power wheelchair with Captain's Chair, the POV or PWC will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(Refer to "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "Wheelchair Seating LCD and "
+     ],
+     [
+      "-",
+      "LCD-related "
+     ],
+     [
+      " ",
+      "Policy Article for information concerning coverage of general use, skin protection, or positioning cushions when they are provided with a POV or power wheelchair with Captain's Chair.)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For beneficiaries who do not have special skin protection or positioning needs, a power wheelchair with Captain’s Chair provides appropriate support."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    48
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Review and sign their order."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Refer to the "
+     ],
+     [
+      "-",
+      "LCD-related "
+     ],
+     [
+      " ",
+      "Policy Article NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES section for additional information."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "FACE-TO-FACE ENCOUNTER:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The face-to-face encounter must be conducted within six (6) months prior to the order date on the WOPD for the PMD (base item)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The report of the face-to-face encounter ("
+     ],
+     [
+      "-",
+      "refer to the LCD-related "
+     ],
+     [
+      "+",
+      "see "
+     ],
+     [
+      " ",
+      "Policy Article) should provide information relating to the following questions."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For POVs, For PWCs, or For POVs and PWCs Question"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    39
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Upon request, suppliers shall provide notes from prior visits to give a historical perspective of the progression of disease over time and to corroborate the information in the face-to-face encounter."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If the report of "
+     ],
+     [
+      "-",
+      "an "
+     ],
+     [
+      "+",
+      "a licensed/certified medical professional ("
+     ],
+     [
+      " ",
+      "LCMP"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "examination is to be considered as part of the face-to-face encounter ("
+     ],
+     [
+      "-",
+      "refer to the LCD-related "
+     ],
+     [
+      "+",
+      "see "
+     ],
+     [
+      " ",
+      "Policy Article), there must be a signed and dated attestation by the supplier or LCMP that the LCMP has no financial relationship with the supplier."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(Note: Evaluations performed by an LCMP who has a financial relationship with the supplier may be submitted to provide additional clinical information, but will not be considered as part of the face-to-face encounter by the treating practitioner.)"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "SPECIALTY EVALUATION:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The specialty evaluation that is required for "
+     ],
+     [
+      "-",
+      "beneficiaries "
+     ],
+     [
+      "+",
+      "beneficiary's "
+     ],
+     [
+      " ",
+      "who receive "
+     ],
+     [
+      "-",
+      "non-complex Group 2 seat elevator PWCs, "
+     ],
+     [
+      "+",
+      "a "
+     ],
+     [
+      " ",
+      "Group 2 Single Power Option or Multiple Power Options PWC, any Group 3 "
+     ],
+     [
+      "-",
+      "PWC, any Group 5 "
+     ],
+     [
+      " ",
+      "PWC, or a power assist system is in addition to the requirement for the face-to-face encounter."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The specialty evaluation provides detailed information explaining why each specific option or accessory – i.e."
+     ],
+     [
+      "-",
+      ", power seat elevation system"
+     ],
+     [
+      " ",
+      ", power seating system, alternate drive control interface, or power assist system – is needed to address the beneficiary’s mobility limitation."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "There must be a written report of this evaluation available on request."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Miscellaneous"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Appendices"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Utilization Guidelines"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ]
+  ],
+  "lines_changed": 46
+ }
+]

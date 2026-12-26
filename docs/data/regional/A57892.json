@@ -1,0 +1,131 @@
+[
+ {
+  "id": "A57892",
+  "version": 37,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 02/05/2026",
+   "This final billing and coding (B&C) article is being retired and combined into the JE B&C article so that JE and JF will have one unified document."
+  ]
+ },
+ {
+  "id": "A57892",
+  "version": 36,
+  "kind": "updated",
+  "note": [
+   "Revision 9 (R9) incorrectly stated this revision is effective 2/10/2020.",
+   "The correct effective date of this revision is 5/17/2020."
+  ],
+  "previous": 34,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57892",
+  "version": 34,
+  "kind": "updated",
+  "note": [
+   "Under Article Text added “To submit a claim for ABL1 Kinase Domain Mutation Analysis by NGS for the detection of acquired imatinib tyrosine kinase inhibitor resistance, use CPT® [code] and one (1) UOS with the assigned DEX Z-Code.",
+   "See also Group 2 below”. Under CPT/HCPCS Codes Group 2: Paragraph added “The following should be reported for ABL1 Kinase Domain Mutation Analysis for the detection of acquired imatinib tyrosine kinase inhibitor resistance”. Under CPT/HCPCS Codes Group 2: Codes added [code].",
+   "Under ICD-10 Codes that Support Medical Necessity Group 2: Codes added C92.10 and C92.12.",
+   "This revision is effective 9/19/2024."
+  ],
+  "previous": 31,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 2,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Select the appropriate ICD-10-CM code"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "To submit a claim for ABL1 Kinase Domain Mutation Analysis by NGS for the detection of acquired imatinib tyrosine kinase inhibitor resistance, use CPT® [code] and one (1) UOS with the assigned DEX Z-Code."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "See also Group 2 below."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NOTE: When entering the DEX Z-Code® on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following should be reported for ABL1 Kinase Domain Mutation Analysis for the detection of acquired imatinib tyrosine kinase inhibitor resistance."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

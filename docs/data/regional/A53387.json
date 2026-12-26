@@ -1,0 +1,82 @@
+[
+ {
+  "id": "A53387",
+  "version": 35,
+  "kind": "updated",
+  "note": [
+   "Under Article Text added Q5170 to the bullet point under “To bill aflibercept services, submit the following claim information on CMS Form 1500.” Under CPT/HCPCS Codes Group 1: Codes added Q5170.",
+   "This revision is due to the 2026 Q3 CPT/HCPCS Code Update and is effective for dates of service on or after 7/1/26."
+  ],
+  "previous": 33,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5170",
+    "INJECTION, AFLIBERCEPT-BOAV (EYDENZELT), BIOSIMILAR, 1 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "To bill aflibercept services, submit the following claim information on CMS Form 1500:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "• J0177, J0178, Q5147, Q5149, Q5150, Q5153"
+     ],
+     [
+      "+",
+      ", Q5155 "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "-",
+      "Q5155"
+     ],
+     [
+      "+",
+      "Q5170"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "• [code] – Intravitreal injection of a pharmacologic agent (separate procedure)"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

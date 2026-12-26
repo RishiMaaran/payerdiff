@@ -1,0 +1,31 @@
+[
+ {
+  "id": "L40267",
+  "version": 8,
+  "kind": "updated",
+  "note": [
+   "Under Summary of Evidence subsection Genicular Nerve Injections and Procedures Genicular nerve ablation (GNA) revised letter i. to read, “There is a positive response of ≥50% improvement in pain, consistent pain relief or function for the expected duration of the local anesthetic used after a diagnostic GNI”."
+  ],
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L40267",
+  "version": 6,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

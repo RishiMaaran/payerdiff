@@ -1,0 +1,145 @@
+[
+ {
+  "id": "A59416",
+  "version": 14,
+  "kind": "updated",
+  "note": [
+   "Corrected the inadvertent omission of Z91.52 in Group 1, \"ICD-10-CM Diagnosis Codes That Support Medical Necessity\" section.",
+   "The effective date of Z91.52 is 11/1/2025."
+  ],
+  "previous": 13,
+  "covered_added": [
+   [
+    "Z91.52",
+    "Personal history of nonsuicidal self-harm"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A59416",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 12,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A59416",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Added the following ICD-10-CM diagnosis codes to the \"ICD-10-CM Diagnosis Codes That Support Medical Necessity\" section- Group 1, effective 06/01/2026: F11.120, F12.20, F12.10, F12.21, F13.20, F13.10, F13.21, F14.20, F14.10, F14.21, F14.120, F15.20, F15.10, F15.21, F19.10, F19.21."
+  ],
+  "previous": 9,
+  "covered_added": [
+   [
+    "F11.120",
+    "Opioid abuse with intoxication, uncomplicated"
+   ],
+   [
+    "F12.10",
+    "Cannabis abuse, uncomplicated"
+   ],
+   [
+    "F12.20",
+    "Cannabis dependence, uncomplicated"
+   ],
+   [
+    "F12.21",
+    "Cannabis dependence, in remission"
+   ],
+   [
+    "F13.10",
+    "Sedative, hypnotic or anxiolytic abuse, uncomplicated"
+   ],
+   [
+    "F13.20",
+    "Sedative, hypnotic or anxiolytic dependence, uncomplicated"
+   ],
+   [
+    "F13.21",
+    "Sedative, hypnotic or anxiolytic dependence, in remission"
+   ],
+   [
+    "F14.10",
+    "Cocaine abuse, uncomplicated"
+   ],
+   [
+    "F14.120",
+    "Cocaine abuse with intoxication, uncomplicated"
+   ],
+   [
+    "F14.20",
+    "Cocaine dependence, uncomplicated"
+   ],
+   [
+    "F14.21",
+    "Cocaine dependence, in remission"
+   ],
+   [
+    "F15.10",
+    "Other stimulant abuse, uncomplicated"
+   ],
+   [
+    "F15.20",
+    "Other stimulant dependence, uncomplicated"
+   ],
+   [
+    "F15.21",
+    "Other stimulant dependence, in remission"
+   ],
+   [
+    "F19.10",
+    "Other psychoactive substance abuse, uncomplicated"
+   ],
+   [
+    "F19.21",
+    "Other psychoactive substance dependence, in remission"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "Z91.52",
+    "Personal history of nonsuicidal self-harm"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,33 @@
+[
+ {
+  "id": "L38582",
+  "version": 12,
+  "kind": "retired",
+  "note": [
+   "This LCD is being retired because the information in this policy has been incorporated within the MolDX: Molecular Testing for Solid Organ Allograft Rejection L40140 LCD."
+  ]
+ },
+ {
+  "id": "L38582",
+  "version": 11,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 06/18/2026",
+   "Revision Explanation: Annual review, no changes made."
+  ],
+  "previous": 10,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

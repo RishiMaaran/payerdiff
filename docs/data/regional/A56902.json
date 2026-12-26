@@ -1,0 +1,281 @@
+[
+ {
+  "id": "A56902",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026 Under Coding Information CPT/HCPCS Codes deleted [code] from Group 1 Codes, deleted [code] Group 2 Paragraph and Group 2 Codes.",
+   "Revised Group Paragraph and Group Code numbers.",
+   "Under ICD-10 Codes that Support Medical Necessity deleted Group 2 Paragraph and Group 2 Codes.",
+   "Revised Group Paragraph and Group Code numbers.",
+   "This revision is due to the 2026 Annual CPT/HCPCS Code Update and is effective 01/01/2026."
+  ],
+  "previous": 47,
+  "covered_added": [],
+  "covered_removed": [
+   [
+    "G43.401",
+    "Hemiplegic migraine, not intractable, with status migrainosus"
+   ],
+   [
+    "G43.409",
+    "Hemiplegic migraine, not intractable, without status migrainosus"
+   ],
+   [
+    "G43.411",
+    "Hemiplegic migraine, intractable, with status migrainosus"
+   ],
+   [
+    "G43.419",
+    "Hemiplegic migraine, intractable, without status migrainosus"
+   ],
+   [
+    "G45.1",
+    "Carotid artery syndrome (hemispheric)"
+   ],
+   [
+    "G46.0",
+    "Middle cerebral artery syndrome"
+   ],
+   [
+    "G81.01",
+    "Flaccid hemiplegia affecting right dominant side"
+   ],
+   [
+    "G81.02",
+    "Flaccid hemiplegia affecting left dominant side"
+   ],
+   [
+    "G81.03",
+    "Flaccid hemiplegia affecting right nondominant side"
+   ],
+   [
+    "G81.04",
+    "Flaccid hemiplegia affecting left nondominant side"
+   ],
+   [
+    "G81.91",
+    "Hemiplegia, unspecified affecting right dominant side"
+   ],
+   [
+    "G81.92",
+    "Hemiplegia, unspecified affecting left dominant side"
+   ],
+   [
+    "G81.93",
+    "Hemiplegia, unspecified affecting right nondominant side"
+   ],
+   [
+    "G81.94",
+    "Hemiplegia, unspecified affecting left nondominant side"
+   ],
+   [
+    "H53.131",
+    "Sudden visual loss, right eye"
+   ],
+   [
+    "H53.132",
+    "Sudden visual loss, left eye"
+   ],
+   [
+    "H53.133",
+    "Sudden visual loss, bilateral"
+   ],
+   [
+    "H53.139",
+    "Sudden visual loss, unspecified eye"
+   ],
+   [
+    "I63.031",
+    "Cerebral infarction due to thrombosis of right carotid artery"
+   ],
+   [
+    "I63.032",
+    "Cerebral infarction due to thrombosis of left carotid artery"
+   ],
+   [
+    "I63.131",
+    "Cerebral infarction due to embolism of right carotid artery"
+   ],
+   [
+    "I63.132",
+    "Cerebral infarction due to embolism of left carotid artery"
+   ],
+   [
+    "I63.231",
+    "Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries"
+   ],
+   [
+    "I63.232",
+    "Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries"
+   ],
+   [
+    "I63.311",
+    "Cerebral infarction due to thrombosis of right middle cerebral artery"
+   ],
+   [
+    "I63.312",
+    "Cerebral infarction due to thrombosis of left middle cerebral artery"
+   ],
+   [
+    "I63.411",
+    "Cerebral infarction due to embolism of right middle cerebral artery"
+   ],
+   [
+    "I63.412",
+    "Cerebral infarction due to embolism of left middle cerebral artery"
+   ],
+   [
+    "I63.511",
+    "Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery"
+   ],
+   [
+    "I63.512",
+    "Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery"
+   ],
+   [
+    "I69.320",
+    "Aphasia following cerebral infarction"
+   ],
+   [
+    "I69.321",
+    "Dysphasia following cerebral infarction"
+   ],
+   [
+    "I69.322",
+    "Dysarthria following cerebral infarction"
+   ],
+   [
+    "I69.323",
+    "Fluency disorder following cerebral infarction"
+   ],
+   [
+    "I69.351",
+    "Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side"
+   ],
+   [
+    "I69.352",
+    "Hemiplegia and hemiparesis following cerebral infarction affecting left dominant side"
+   ],
+   [
+    "I69.353",
+    "Hemiplegia and hemiparesis following cerebral infarction affecting right non-dominant side"
+   ],
+   [
+    "I69.354",
+    "Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side"
+   ],
+   [
+    "I69.992",
+    "Facial weakness following unspecified cerebrovascular disease"
+   ],
+   [
+    "R26.0",
+    "Ataxic gait"
+   ],
+   [
+    "R41.4",
+    "Neurologic neglect syndrome"
+   ],
+   [
+    "R47.01",
+    "Aphasia"
+   ],
+   [
+    "R47.02",
+    "Dysphasia"
+   ],
+   [
+    "R47.1",
+    "Dysarthria and anarthria"
+   ],
+   [
+    "R47.81",
+    "Slurred speech"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [
+   [
+    "XX000",
+    "Not Applicable"
+   ]
+  ],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 2,
+  "lines": [
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For services addressed in a separate LCD and associated Billing and Coding Article, all criteria addressed in that LCD and associated Billing and Coding Article must be met."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Applies for CPT codes [2 codes]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Applies for CPT codes [2 codes]"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

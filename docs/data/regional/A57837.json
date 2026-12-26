@@ -1,0 +1,263 @@
+[
+ {
+  "id": "A57837",
+  "version": 32,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10 Codes that Support Medical Necessity Group 1: Codes: added M04.3.",
+   "This revision is due to the Annual ICD-10-CM Code Update and is effective 10/1/2026.",
+   "Under CPT/HCPCS Codes Group 1: Paragraph added “Inclusion does not imply coverage.",
+   "Note: While [2 codes] are genomic sequencing CPT® codes, they do not adequately define any particular service.” Under CPT/HCPCS Codes Group 1: Codes added [2 codes].",
+   "This revision is effective 02/10/2020."
+  ],
+  "previous": 30,
+  "covered_added": [
+   [
+    "M04.3",
+    "VEXAS syndrome"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Inclusion does not imply coverage."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: While [2 codes] are genomic sequencing CPT® codes, they do not adequately define any particular service."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following should be reported for ABL1 Kinase Domain Mutation Analysis for the detection of acquired imatinib tyrosine kinase inhibitor resistance."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A57837",
+  "version": 30,
+  "kind": "updated",
+  "note": [
+   "Under Article Text revised 2nd sentence to remove “[code]” and replace with “code”. Added “Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com”. Under CPT/HCPCS Codes Group 2: Codes added [code].",
+   "Under ICD-10 Codes that Support Medical Necessity Group 1: Codes deleted C92.01, C92.11, C92.21, C92.31, C92.41, C92.51, C92.61, C92.A1, C92.Z1, C92.91, C93.01, C94.01, C94.21, and C94.41.",
+   "These codes were included in error.",
+   "Testing of patients clinically in remission is governed under a separate policy (MolDX: Minimal Residual Disease Testing for Cancer)."
+  ],
+  "previous": 28,
+  "covered_added": [],
+  "covered_removed": [
+   [
+    "C92.01",
+    "Acute myeloblastic leukemia, in remission"
+   ],
+   [
+    "C92.11",
+    "Chronic myeloid leukemia, BCR/ABL-positive, in remission"
+   ],
+   [
+    "C92.21",
+    "Atypical chronic myeloid leukemia, BCR/ABL-negative, in remission"
+   ],
+   [
+    "C92.31",
+    "Myeloid sarcoma, in remission"
+   ],
+   [
+    "C92.41",
+    "Acute promyelocytic leukemia, in remission"
+   ],
+   [
+    "C92.51",
+    "Acute myelomonocytic leukemia, in remission"
+   ],
+   [
+    "C92.61",
+    "Acute myeloid leukemia with 11q23-abnormality in remission"
+   ],
+   [
+    "C92.91",
+    "Myeloid leukemia, unspecified in remission"
+   ],
+   [
+    "C92.A1",
+    "Acute myeloid leukemia with multilineage dysplasia, in remission"
+   ],
+   [
+    "C92.Z1",
+    "Other myeloid leukemia, in remission"
+   ],
+   [
+    "C93.01",
+    "Acute monoblastic/monocytic leukemia, in remission"
+   ],
+   [
+    "C94.01",
+    "Acute erythroid leukemia, in remission"
+   ],
+   [
+    "C94.21",
+    "Acute megakaryoblastic leukemia, in remission"
+   ],
+   [
+    "C94.41",
+    "Acute panmyelosis with myelofibrosis, in remission"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NOTE: When entering the DEX Z-Code® on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following should be reported for ABL1 Kinase Domain Mutation Analysis for the detection of acquired imatinib tyrosine kinase inhibitor resistance."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A57837",
+  "version": 28,
+  "kind": "updated",
+  "note": [
+   "Under Article Text added “To submit a claim for ABL1 Kinase Domain Mutation Analysis by NGS for the detection of acquired imatinib tyrosine kinase inhibitor resistance, use CPT® [code] and one (1) UOS with the assigned DEX Z-Code.",
+   "See also Group 2 below”. Under CPT/HCPCS Codes Group 2: Paragraph added “The following should be reported for ABL1 Kinase Domain Mutation Analysis for the detection of acquired imatinib tyrosine kinase inhibitor resistance”. Under CPT/HCPCS Codes Group 2: Codes added [code].",
+   "Under ICD-10 Codes that Support Medical Necessity Group 2: Codes added C92.10 and C92.12.",
+   "This revision is effective 9/19/2024."
+  ],
+  "previous": 26,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 2,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Select the appropriate ICD-10-CM code"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "To submit a claim for ABL1 Kinase Domain Mutation Analysis by NGS for the detection of acquired imatinib tyrosine kinase inhibitor resistance, use CPT® [code] and one (1) UOS with the assigned DEX Z-Code."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "See also Group 2 below."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NOTE: When entering the DEX Z-Code® on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following should be reported for ABL1 Kinase Domain Mutation Analysis for the detection of acquired imatinib tyrosine kinase inhibitor resistance."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

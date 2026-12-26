@@ -1,0 +1,181 @@
+[
+ {
+  "id": "A54799",
+  "version": 67,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes added F11.120, F12.10, F12.20, F12.21, F13.10, F13.20, F13.21, F14.10, F14.120, F14.20, F14.21, F15.10, F15.20, F15.21, F19.10 and F19.21."
+  ],
+  "previous": 65,
+  "covered_added": [
+   [
+    "F11.120",
+    "Opioid abuse with intoxication, uncomplicated"
+   ],
+   [
+    "F12.10",
+    "Cannabis abuse, uncomplicated"
+   ],
+   [
+    "F12.20",
+    "Cannabis dependence, uncomplicated"
+   ],
+   [
+    "F12.21",
+    "Cannabis dependence, in remission"
+   ],
+   [
+    "F13.10",
+    "Sedative, hypnotic or anxiolytic abuse, uncomplicated"
+   ],
+   [
+    "F13.20",
+    "Sedative, hypnotic or anxiolytic dependence, uncomplicated"
+   ],
+   [
+    "F13.21",
+    "Sedative, hypnotic or anxiolytic dependence, in remission"
+   ],
+   [
+    "F14.10",
+    "Cocaine abuse, uncomplicated"
+   ],
+   [
+    "F14.120",
+    "Cocaine abuse with intoxication, uncomplicated"
+   ],
+   [
+    "F14.20",
+    "Cocaine dependence, uncomplicated"
+   ],
+   [
+    "F14.21",
+    "Cocaine dependence, in remission"
+   ],
+   [
+    "F15.10",
+    "Other stimulant abuse, uncomplicated"
+   ],
+   [
+    "F15.20",
+    "Other stimulant dependence, uncomplicated"
+   ],
+   [
+    "F15.21",
+    "Other stimulant dependence, in remission"
+   ],
+   [
+    "F19.10",
+    "Other psychoactive substance abuse, uncomplicated"
+   ],
+   [
+    "F19.21",
+    "Other psychoactive substance dependence, in remission"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A54799",
+  "version": 65,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes added M25.511, M25.512, M25.521, M25.522, M25.531, M25.532, M25.541, M25.542, M25.551, M25.552, M25.561, M25.562, M25.571, M25.572, M25.59 and deleted M54.51, M54.9."
+  ],
+  "previous": 62,
+  "covered_added": [
+   [
+    "M25.511",
+    "Pain in right shoulder"
+   ],
+   [
+    "M25.512",
+    "Pain in left shoulder"
+   ],
+   [
+    "M25.521",
+    "Pain in right elbow"
+   ],
+   [
+    "M25.522",
+    "Pain in left elbow"
+   ],
+   [
+    "M25.531",
+    "Pain in right wrist"
+   ],
+   [
+    "M25.532",
+    "Pain in left wrist"
+   ],
+   [
+    "M25.541",
+    "Pain in joints of right hand"
+   ],
+   [
+    "M25.542",
+    "Pain in joints of left hand"
+   ],
+   [
+    "M25.551",
+    "Pain in right hip"
+   ],
+   [
+    "M25.552",
+    "Pain in left hip"
+   ],
+   [
+    "M25.561",
+    "Pain in right knee"
+   ],
+   [
+    "M25.562",
+    "Pain in left knee"
+   ],
+   [
+    "M25.571",
+    "Pain in right ankle and joints of right foot"
+   ],
+   [
+    "M25.572",
+    "Pain in left ankle and joints of left foot"
+   ],
+   [
+    "M25.59",
+    "Pain in other specified joint"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "M54.51",
+    "Vertebrogenic low back pain"
+   ],
+   [
+    "M54.9",
+    "Dorsalgia, unspecified"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

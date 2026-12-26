@@ -1,0 +1,85 @@
+[
+ {
+  "id": "L36000",
+  "version": 21,
+  "kind": "updated",
+  "note": [
+   "Posted 05/28/2026 Review completed 04/29/2026 with no change to coverage.",
+   "Updates made throughout to AMA formatting."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "3. Imaging of the lumbar spine (CT or MRI) to rule out neural compression or other degenerative condition that can be causing low back or buttock pain;"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "g) At least 75"
+     ],
+     [
+      "-",
+      "percent "
+     ],
+     [
+      "+",
+      "% "
+     ],
+     [
+      " ",
+      "reduction of pain for the expected duration of the anesthetic used following an image-guided, contrast-enhanced SIJ injection on "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "separate occasions."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

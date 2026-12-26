@@ -1,0 +1,39 @@
+[
+ {
+  "id": "A55717",
+  "version": 29,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes deleted D69.1 and added D69.11 and D69.19.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 26,
+  "covered_added": [
+   [
+    "D69.11",
+    "Glanzmann thrombasthenia"
+   ],
+   [
+    "D69.19",
+    "Other qualitative platelet defects"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "D69.1",
+    "Qualitative platelet defects"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

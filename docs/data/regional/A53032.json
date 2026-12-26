@@ -1,0 +1,744 @@
+[
+ {
+  "id": "A53032",
+  "version": 150,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/16/2027",
+   "Under Excluded CPT/HCPCS Codes, added C9399, J3490, J3590 eplontersen (WAINUA)",
+   "Adding clarification of R48: Effective 10/01/2026 J1941 has been deleted and upon reevaluation, it has been decided the subcutaneous furosemide will be removed from the SAD list.",
+   "12/03/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 148,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following SAD list is current as of "
+     ],
+     [
+      "-",
+      "09"
+     ],
+     [
+      "+",
+      "11"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "02"
+     ],
+     [
+      "+",
+      "10"
+     ],
+     [
+      " ",
+      "/2026."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, the Noridian Contractor Medical Directors (CMDs) review the list on an ongoing basis and may update and republish at their discretion."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    134
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, bimekizumab-bkzx (Bimzelx®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Eplontersen (WAINUA), Apparent on its Face, from 01/16/2027"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Mirikizumab-mrkz (Omvoh™) subcutaneous use*, Apparent on its Face, from 01/14/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    47
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, ustekinumab-auub* (Wezlana) , Apparent on its Face, from 03/17/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Eplontersen (WAINUA), Apparent on its Face, from 01/16/2027"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, bimekizumab-bkzx (Bimzelx®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    73
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, bimekizumab-bkzx (Bimzelx®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, Eplontersen (WAINUA), Apparent on its Face, from 01/16/2027"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, ustekinumab-auub* (Wezlana), Apparent on its Face, from 03/17/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    25
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A53032",
+  "version": 148,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "Under Excluded CPT/HCPCS Codes, deleted: J1941 Injection, furosemide (furoscix), 20 mg",
+   "10/01/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 145,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1941",
+    "INJECTION, FUROSEMIDE (FUROSCIX), 20 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following SAD list is current as of "
+     ],
+     [
+      "-",
+      "07"
+     ],
+     [
+      "+",
+      "09"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "01"
+     ],
+     [
+      "+",
+      "02"
+     ],
+     [
+      " ",
+      "/2026."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, the Noridian Contractor Medical Directors (CMDs) review the list on an ongoing basis and may update and republish at their discretion."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    167
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J1830, Betaseron® , Apparent on its Face|Presumption of Long-Term Non-Acute Administration, from 09/16/2013"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J1941, furosemide (Furoscix®), Apparent on its Face, from 08/20/2023"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2170, Increlex®, Iplex , Apparent on its Face|Presumption of Long-Term Non-Acute Administration, from 09/16/2013"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    116
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A53032",
+  "version": 145,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 08/29/2026",
+   "Under Excluded CPT/HCPCS Codes, added Q5164 Injection, ustekinumab-hmny (starjemza), biosimilar, 1 mg* and J3490, J3590, C9399 bimekizumab-bkzx (Bimzelx®)",
+   "07/16/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 143,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5164",
+    "INJECTION, USTEKINUMAB-HMNY (STARJEMZA), BIOSIMILAR, 1 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following SAD list is current as of "
+     ],
+     [
+      "-",
+      "04"
+     ],
+     [
+      "+",
+      "07"
+     ],
+     [
+      " ",
+      "/01/2026."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, the Noridian Contractor Medical Directors (CMDs) review the list on an ongoing basis and may update and republish at their discretion."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    133
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/06/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, bimekizumab-bkzx (Bimzelx®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Mirikizumab-mrkz (Omvoh™) subcutaneous use*, Apparent on its Face, from 01/14/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    48
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, ustekinumab-auub* (Wezlana) , Apparent on its Face, from 03/17/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, bimekizumab-bkzx (Bimzelx®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/06/2026"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    71
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/06/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, bimekizumab-bkzx (Bimzelx®), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, ustekinumab-auub* (Wezlana), Apparent on its Face, from 03/17/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    20
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q5145, adalimumab-afzb (abrilada), Apparent on its Face, from 01/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Q5164, ustekinumab-hmny (starjemza)*, Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q9996, ustekinumab-ttwe (pyzchiva), Acceptable Evidentiary Criteria Available, from 01/01/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 5
+ },
+ {
+  "id": "A53032",
+  "version": 143,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 09/16/2013",
+   "Under Excluded CPT/HCPCS Codes, added J3110 Injection, Teriparatide, 10 MCG, back to the SAD listing as it was removed in error with the previous revision.",
+   "06/04/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 141,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J3110",
+    "INJECTION, TERIPARATIDE, 10 MCG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    179
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3031, Fremanezumab-vfrm (Ajovy), Apparent on its Face|Presumption of Long-Term Non-Acute Administration, from 09/18/2019"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3110, Forteo®, Presumption of Long-Term Non-Acute Administration, from 09/16/2013"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3357, Stelara® , Apparent on its Face|Presumption of Long-Term Non-Acute Administration, from 10/15/2021"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    102
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A53032",
+  "version": 141,
+  "kind": "updated",
+  "note": [
+   "Effective 01/01/2023: Under Excluded CPT/HCPCS Codes, removed asterisk from C9399, J3490, J3590 Risankizumab-rzaa (Skyrizi™) subcutaneous use",
+   "Effective 06/13/2026: Under Excluded CPT/HCPCS Codes, added J3490, J3590, C9399 Nemolizumab-ilto (Nemluvio)",
+   "04/30/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 138,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J3110",
+    "INJECTION, TERIPARATIDE, 10 MCG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following SAD list is current as of "
+     ],
+     [
+      "-",
+      "10"
+     ],
+     [
+      "+",
+      "04"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "02"
+     ],
+     [
+      "+",
+      "01"
+     ],
+     [
+      " ",
+      "/"
+     ],
+     [
+      "-",
+      "2025"
+     ],
+     [
+      "+",
+      "2026"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, the Noridian Contractor Medical Directors (CMDs) review the list on an ongoing basis and may update and republish at their discretion."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    132
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, lebrikizumab-lbkz (Ebglyss), Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/06/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Mirikizumab-mrkz (Omvoh™) subcutaneous use*, Apparent on its Face, from 01/14/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    42
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3031, Fremanezumab-vfrm (Ajovy), Apparent on its Face|Presumption of Long-Term Non-Acute Administration, from 09/18/2019"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J3110, Forteo®, Presumption of Long-Term Non-Acute Administration, from 09/16/2013"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3357, Stelara® , Apparent on its Face|Presumption of Long-Term Non-Acute Administration, from 10/15/2021"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, ustekinumab-auub* (Wezlana) , Apparent on its Face, from 03/17/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/06/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, lebrikizumab-lbkz (Ebglyss), Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    69
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, lebrikizumab-lbkz (Ebglyss), Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, Nemolizumab-ilto (Nemluvio), Apparent on its Face, from 06/06/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, ustekinumab-auub* (Wezlana), Apparent on its Face, from 03/17/2024, until 06/30/2024"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    24
+   ]
+  ],
+  "lines_changed": 5
+ }
+]

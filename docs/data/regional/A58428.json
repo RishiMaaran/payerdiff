@@ -1,0 +1,115 @@
+[
+ {
+  "id": "A58428",
+  "version": 29,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 04/09/2026 effective for dates of service on and after 02/04/2026.",
+   "The following ICD-10-CM codes that Support Medical Necessity have been added to the article: K50.012 and K50.014 in Group 1.",
+   "This revision is in response to an inquiry."
+  ],
+  "previous": 24,
+  "covered_added": [
+   [
+    "K50.012",
+    "Crohn's disease of small intestine with intestinal obstruction"
+   ],
+   [
+    "K50.014",
+    "Crohn's disease of small intestine with abscess"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The patient’s medical record should contain documentation to support an incomplete procedure."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Colonoscopy"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Colonoscopy"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide limited coverage for CPT codes [29 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "All those not listed under the “"
+     ],
+     [
+      "-",
+      "ICD-10 "
+     ],
+     [
+      "+",
+      "ICD-10-CM "
+     ],
+     [
+      " ",
+      "Codes that Support Medical Necessity” section of this article."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

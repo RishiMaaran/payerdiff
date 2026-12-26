@@ -1,0 +1,219 @@
+[
+ {
+  "id": "A56505",
+  "version": 46,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM codes have been deleted and therefore have been removed from the article in ICD-10-CM Codes that Support Medical Necessity in Group 1: I42.0, I42.8.",
+   "The following codes have been added to ICD-10-CM Codes that Support Medical Necessity in Group 1: I42.01, I42.09, I42.81, I42.89.",
+   "Minor formatting changes have been made throughout the article."
+  ],
+  "previous": 41,
+  "covered_added": [
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The submitted CPT/HCPCS code must describe the service performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Transesophageal Echocardiography Services"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT"
+     ],
+     [
+      "-",
+      "code "
+     ],
+     [
+      "+",
+      "/HCPS codes "
+     ],
+     [
+      " ",
+      "in their CPT"
+     ],
+     [
+      "+",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "books."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Transesophageal Echocardiography Services"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A56505",
+  "version": 41,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 02/26/2026.",
+   "Language regarding Ambulatory Surgery Center (ASC) billing and coding was added to the Coding Guidance section of the article."
+  ],
+  "previous": 37,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Real-time image acquisition, measurements, and interpretation of image(s), documentation of completion of the intervention, and final written report are included in this code."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [code] (HCPCS code C8925 for Outpatient Prospective Payment System [OPPS"
+     ],
+     [
+      "+",
+      "] and Ambulatory Surgery Center [ASC"
+     ],
+     [
+      " ",
+      "]) should be billed when contrast is used or CPT code [code] (HCPCS code C8926 for OPPS "
+     ],
+     [
+      "+",
+      "and ASC "
+     ],
+     [
+      " ",
+      "billing when contrast is used) for the complete procedure, including probe placement, image acquisition, interpretation and report."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT code [code] (HCPCS code C8926 for OPPS "
+     ],
+     [
+      "+",
+      "and ASC "
+     ],
+     [
+      " ",
+      "billing when contrast is used) should be used for congenital anomalies only."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Hospitals should use guidelines and descriptors associated with the applicable Level 1 CPT code(s) to bill for echocardiograms without contrast."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "id": "A56905",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026 Under Coding Information CPT/HCPCS Codes revised description for Group 1 Codes [2 codes].",
+   "This revision is due to the 2026 Annual CPT/HCPCS Code Update and is effective 01/01/2026."
+  ],
+  "previous": 17,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "A56448",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "R15",
+   "Revision Effective: 12/03/2026",
+   "Revision Explanation: Revision due to previous revision updated Bill Type Codes in error."
+  ],
+  "previous": 23,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56448",
+  "version": 23,
+  "kind": "updated",
+  "note": [
+   "R15",
+   "Revision Effective: 12/03/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 22,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

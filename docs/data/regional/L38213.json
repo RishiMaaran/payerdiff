@@ -1,0 +1,205 @@
+[
+ {
+  "id": "L38213",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Posted 07/30/2026 Review completed 06/24/2026.",
+   "Grammatical and typographical changes made throughout.",
+   "Bibliography updated to AMA formatting.",
+   "No changes made to coverage."
+  ],
+  "previous": 11,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The decision for treatment should take into consideration the local and general extent of the disease, the spinal level involved, the severity of pain experienced by the patient as well as "
+     ],
+     [
+      "-",
+      "his or her "
+     ],
+     [
+      "+",
+      "their "
+     ],
+     [
+      " ",
+      "neurologic condition, previous treatments and their outcomes, the general state of health, and life expectancy."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Percutaneous Vertebroplasty or Vertebral Augmentation, including cavity creation, is not to be considered a prophylactic procedure for osteoporosis of the spine."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Osteoporotic Conditions"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Painful"
+     ],
+     [
+      "+",
+      "Osteoporotic conditions are defined as painful"
+     ],
+     [
+      " ",
+      ", debilitating, osteoporotic vertebral collapse/compression fractures, that have not responded to non-surgical management (e.g. narcotic and/or non-narcotic medication, physical therapy modalities) with or without methods of immobility (e.g. bed rest, bracing)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Both PVP and PVA will be considered reasonable and necessary for osteoporotic conditions when ALL of the following criteria are met:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Acute (< 6 weeks) or subacute (6-12 weeks) osteoporotic VCF (T1 – L5) based on symptom onset, and documented by recent (within 30 days) advanced imaging (bone marrow edema on MRI or bone-scan/SPECT/CT uptake)1-3, 10,25,27 and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The beneficiary is symptomatic and is hospitalized with severe pain (Numeric Rating Scale [NRS] or visual Analog Scale [VAS] pain score ≥ 8)4-7 or is non-hospitalized with moderate to severe pain (NRS or VAS ≥ 5) despite optimal non-surgical management (NSM)8 with "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "of the following:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Worsening pain or"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Continuum of Care"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "All patients presenting with vertebral compression fractures (VCF) should be referred for "
+     ],
+     [
+      "+",
+      "an "
+     ],
+     [
+      " ",
+      "evaluation of bone mineral density and osteoporosis education for subsequent treatment as indicated and instructed to take part in an osteoporosis prevention/treatment program.8"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Malignant Vertebral Fractures"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Osteolytic vertebral metastasis or myeloma with severe back pain related to "
+     ],
+     [
+      "-",
+      "a "
+     ],
+     [
+      " ",
+      "destruction of the vertebral body, not involving the major part of the cortical bone."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Painful osteolytic metastasis"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    25
+   ]
+  ],
+  "lines_changed": 5
+ }
+]

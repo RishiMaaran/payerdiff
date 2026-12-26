@@ -1,0 +1,109 @@
+[
+ {
+  "id": "L33686",
+  "version": 46,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "COVERAGE INDICATIONS, LIMITATIONS, AND/OR MEDICAL NECESSITY:",
+   "Added: L1972 to the HCPCS codes that describe ankle-foot orthoses (AFOs) that are covered for ambulatory beneficiaries with weakness or deformity of the foot and ankle who meet specified criteria",
+   "HCPCS CODES:",
+   "Revised: Long description of L1971, in Group 1 Codes",
+   "Added: L1972 to Group 1 Codes",
+   "10/01/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 43,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "L1972",
+    "ANKLE FOOT ORTHOSIS, PLASTIC OR OTHER MATERIAL WITH ANKLE JOINT, WITH OR WITHOUT DORSIFLEXION ASSIST, PREFABRICATED, OFF-THE SHELF"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    26
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AFOs AND KAFOs USED DURING AMBULATION:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Ankle-foot orthoses (AFO) described by codes L1900, L1902, L1904, L1906, L1907, L1910, L1920, L1930, L1932, L1933, L1940, L1945, L1950, L1951, L1952, L1960, L1970, L1971, "
+     ],
+     [
+      "+",
+      "L1972, "
+     ],
+     [
+      " ",
+      "L1980, L1990, L2106, L2108, L2112, L2114, L2116, L4350, L4360, L4361, L4386, L4387 and L4631 are covered for ambulatory beneficiaries with weakness or deformity of the foot and ankle, who:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Require stabilization for medical reasons, and,"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    59
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "L33686",
+  "version": 43,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/01/2026",
+   "HCPCS CODES:",
+   "Added: L2221 to Group 1 Codes",
+   "04/09/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 41,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "L2221",
+    "ADDITION TO LOWER EXTREMITY ORTHOSIS, ANKLE SYSTEM, MICROPROCESSOR-CONTROLLED FEATURE PLANTARFLEXION AND/OR DORSIFLEXION, INCLUDES POWER SOURCE"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

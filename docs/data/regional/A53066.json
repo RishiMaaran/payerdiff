@@ -1,0 +1,787 @@
+[
+ {
+  "id": "A53066",
+  "version": 104,
+  "kind": "updated",
+  "note": [
+   "Under Excluded CPT/HCPCS Codes – Table Format added C9399 and J3490 for Wainua™ (eplontersen).",
+   "This revision will become effective on 1/16/27.",
+   "J1941 was deleted with Revision 53 and upon reevaluation, it has been decided the subcutaneous furosemide will be removed from the SAD list."
+  ],
+  "previous": 102,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    94
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Bimzelx® (bimekizumab-bkzx), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Wainua™ (eplontersen), Apparent on its Face, from 01/16/2027"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J0129, Abatacept, Orencia®, subcutaneous use*, Presumption of Long-Term Non-Acute Administration, from 10/03/2013"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    71
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Bimzelx® (bimekizumab-bkzx), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Wainua™ (eplontersen), Apparent on its Face, from 01/16/2027"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Nitroglycerine Lingual spray, Nitrolingual®, Nitromist®, Apparent on its Face|Acceptable Evidentiary Criteria Available, from 05/16/2016, until 07/17/2017"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    71
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A53066",
+  "version": 102,
+  "kind": "updated",
+  "note": [
+   "Under Excluded CPT/HCPCS Codes – Table Format deleted J1941.",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Update and is effective for dates of service on or after 10/1/26."
+  ],
+  "previous": 99,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1941",
+    "INJECTION, FUROSEMIDE (FUROSCIX), 20 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In the absence of objective data specific to the Medicare beneficiary population who are capable of self-administration of an injectable drug, this A/B MAC will consider the following factors listed below, weighted on a per indication basis, to estimate, whether an injectable drug in the outpatient setting is \"usually or not usually self-administered\":"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "1. "
+     ],
+     [
+      "+",
+      "- "
+     ],
+     [
+      " ",
+      "Route: Intravenous (IV) route and Intramuscular (IM) route of administration will be presumed to meet \"not usually self-administered\" requirements and therefore meets Medicare benefit category requirements."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Palmetto GBA may consider the depth and nature of the particular injection in applying this presumption."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subcutaneous (SQ) route of administration will not be presumed to meet the \"not usually self-administered by the patient.\""
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "2. "
+     ],
+     [
+      "+",
+      "- "
+     ],
+     [
+      " ",
+      "Acuity of condition being treated: In accordance with CMS instructions, if the condition being treated is for a short-term acute basis (e.g., less than 2 weeks), the drug for this indication is considered \"not usually self-administered\". If the condition being treated is for a longer term (e.g., more than 2 weeks), the drug for this indication is considered \"usually self-administered by the patient\"."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "3. "
+     ],
+     [
+      "+",
+      "- "
+     ],
+     [
+      " ",
+      "Setting of condition being treated: To the extent an injectable drug for a particular indication is given (e.g., only in an emergency department setting, pre-operative outpatient setting, or in the context of chemotherapy administration), the drug for that indication would be presumed to be for an acute situation and therefore \"not usually self-administered\"."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "4. "
+     ],
+     [
+      "+",
+      "- "
+     ],
+     [
+      " ",
+      "Frequency of administration: In accordance with CMS instructions, if a drug is administered once per month, it is less likely to be self-administered by the patient."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If a drug is administered once or more per week, it is likely that the drug is administered by the patient."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    45
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Basis for Non-Coverage"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "A. "
+     ],
+     [
+      "+",
+      "- "
+     ],
+     [
+      " ",
+      "Apparent due to the nature of the condition(s) for which they are administered,"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "B. "
+     ],
+     [
+      "+",
+      "- "
+     ],
+     [
+      " ",
+      "Presumption: Long-Term Non-Acute Administration,"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "C. "
+     ],
+     [
+      "+",
+      "- "
+     ],
+     [
+      " ",
+      "Acceptable Evidentiary Criteria Available"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coding of Unclassified Drugs"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    50
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J1830, Betaseron®, Acceptable Evidentiary Criteria Available, from 12/01/2002"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J1941, Furoscix®, Apparent on its Face, from 07/01/2023"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2170, Increlex® , Acceptable Evidentiary Criteria Available, from 07/16/2007"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    115
+   ]
+  ],
+  "lines_changed": 8
+ },
+ {
+  "id": "A53066",
+  "version": 99,
+  "kind": "updated",
+  "note": [
+   "Under Excluded CPT/HCPCS Codes – Table Format added Q5164* subcutaneous use.",
+   "This revision is due to the 2026 Q3 CPT/HCPCS Code Update and is effective for dates of service on or after 7/1/26.",
+   "Under Excluded CPT/HCPCS Codes – Table Format added C9399, J3490, J3590 for Bimzelx® (bimekizumab-bkzx).",
+   "This revision is effective 8/29/26."
+  ],
+  "previous": 97,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5164",
+    "INJECTION, USTEKINUMAB-HMNY (STARJEMZA), BIOSIMILAR, 1 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    93
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/01/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Bimzelx® (bimekizumab-bkzx), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J0129, Abatacept, Orencia®, subcutaneous use*, Presumption of Long-Term Non-Acute Administration, from 10/03/2013"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    71
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/01/2026"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Bimzelx® (bimekizumab-bkzx), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Nitroglycerine Lingual spray, Nitrolingual®, Nitromist®, Apparent on its Face|Acceptable Evidentiary Criteria Available, from 05/16/2016, until 07/17/2017"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Tezspire™ (tezepelumab-ekko)., Apparent on its Face, from 07/01/2022, until 07/01/2022"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, Bimzelx® (bimekizumab-bkzx), Apparent on its Face, from 08/29/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/01/2026"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    52
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q5145, Abrilada™ (adalimumab-afzb), Apparent on its Face, from 01/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Q5164, Starjemza™ (ustekinumab-hmny) subcutaneous use*, Apparent on its Face, from 07/01/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Q9996, Pyzchiva® (ustekinumab-ttwe), Apparent on its Face, from 01/01/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A53066",
+  "version": 97,
+  "kind": "updated",
+  "note": [
+   "Under Excluded CPT/HCPCS Codes – Table Format added C9399, J3490, J3590 for Nemluvio (nemolizumab-ilto) and deleted the asterisk for Skyrizi™ (risankizumab-rzaa) using CPT codes C9399, J3490, J3590."
+  ],
+  "previous": 95,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    92
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C9399, Ebglyss™ (lebrikizumab-lbkz), Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "C9399, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/01/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J0129, Abatacept, Orencia®, subcutaneous use*, Presumption of Long-Term Non-Acute Administration, from 10/03/2013"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    70
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Steqeyma® (ustekinumab-stba) subcutaneous use* , Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3490, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/01/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3490, Nitroglycerine Lingual spray, Nitrolingual®, Nitromist®, Apparent on its Face|Acceptable Evidentiary Criteria Available, from 05/16/2016, until 07/17/2017"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Tezspire™ (tezepelumab-ekko)., Apparent on its Face, from 07/01/2022, until 07/01/2022"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J3590, Nemluvio (nemolizumab-ilto), Apparent on its Face, from 06/01/2026"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, Steqeyma® (ustekinumab-stba) subcutaneous use* , Apparent on its Face, from 06/01/2025"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    59
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A53066",
+  "version": 95,
+  "kind": "updated",
+  "note": [
+   "Under Excluded CPT/HCPCS Codes – Table Format deleted J3355.",
+   "Under Non-Excluded CPT/HCPCS Codes – Table Format deleted J1562, J2940 and J9212.",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is retroactive effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 92,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1562",
+    "INJECTION, IMMUNE GLOBULIN (VIVAGLOBIN), 100 MG"
+   ],
+   [
+    "J2940",
+    "INJECTION, SOMATREM, 1 MG"
+   ],
+   [
+    "J3355",
+    "INJECTION, UROFOLLITROPIN, 75 IU"
+   ],
+   [
+    "J9212",
+    "INJECTION, INTERFERON ALFACON-1, RECOMBINANT, 1 MICROGRAM"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    108
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Hizentra, from 09/03/2013, until 09/03/2013"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J1562, Vivaglobin®, Acceptable Evidentiary Criteria Available, from 09/03/2013, until 03/23/2017"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J1575, HyQvia, Presumption of Long-Term Non-Acute Administration, from 11/14/2016, until 08/06/2018"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2760, Regitine®, Acceptable Evidentiary Criteria Available, from 09/03/2013, until 07/17/2017"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J2940, Protropin®, Presumption of Long-Term Non-Acute Administration, from 12/01/2002, until 07/17/2017"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J2941, Biotropin®, Genotropin® Nutropin®, Humatrope®, Genotropin®, Genotropin Miniquick®, Norditropin®, Nutropin®, Nutropin AQ®, Omnitrope®, Saizen®, Saizen Somatropin RDNA Origin®, Serostim RDNA Origin®, Zorbtive®, Serostim®, Accretropin™, Presumption of Long-Term Non-Acute Administration, from 12/01/2002"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3262, Actemra®, Presumption of Long-Term Non-Acute Administration, from 07/17/2017, until 07/03/2017"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J3355, Bravelle®, Fertinex®, Metrodin®, Acceptable Evidentiary Criteria Available, from 01/01/2006"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3357, Stelara®, Acceptable Evidentiary Criteria Available, from 10/15/2021"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    75
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J3590, BESREMi® (ropeginterferon alfa-2b-njft), Presumption of Long-Term Non-Acute Administration, from 04/24/2022"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J9212, Infergen®, from 05/01/2003, until 09/01/2013"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J9213, Roferon-A®, from 06/18/2012, until 03/23/2016"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    22
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

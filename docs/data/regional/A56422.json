@@ -1,0 +1,300 @@
+[
+ {
+  "id": "A56422",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual CPT/HCPCS Code Updates.",
+   "For the following CPT codes, either the short description and/or the long description was changed.",
+   "Depending on which description is used in this article, there may not be any change in how the code displays: [6 codes] in Group 1 CPT/HCPCS Codes.",
+   "Coding guidance for CPTs [3 codes] were removed from the article text section as it conflicted with the non-covered CPT statement.",
+   "Minor grammatical corrections and formatting changes were made throughout the article."
+  ],
+  "previous": 42,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This Billing and Coding Article provides billing and coding guidance for Local Coverage Determination (LCD) L35022, Bariatric Surgical Management "
+     ],
+     [
+      "+",
+      "of Morbid Obesity"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Please refer to the LCD for reasonable and necessary requirements."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CPT code [code] should be used when BOTH the gastric band and subcutaneous port components were removed AND replaced."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "CPT code [code] should be used to bill the following test and a note should be added to identify the specific test performed in the Remarks area of the claim for Part A and the Narrative area of the claim for Part B:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Open-sleeve gastrectomy"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Not otherwise classified (NOC) CPT code [code] should be used to bill the following tests and a note should be added to identify the specific test performed in the Remarks area of the claim for Part A and the Narrative area of the claim for Part B:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Laparoscopic vertical-banded gastroplasty"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Open adjustable gastric banding"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Coverage for selected bariatric surgery procedures on patients who meet national and local coverage criteria set forth in the LCD "
+     ],
+     [
+      "-",
+      "requires "
+     ],
+     [
+      "+",
+      "require "
+     ],
+     [
+      " ",
+      "reporting "
+     ],
+     [
+      "+",
+      "of "
+     ],
+     [
+      " ",
+      "three appropriate diagnoses."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Report the primary diagnosis as E66.01 (morbid obesity)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report the primary diagnosis as one of the following ICD-10-CM codes: E66.01 (morbid obesity); or E66.812 (obesity, class 2); or E66.813 (obesity, class 3)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Report a secondary diagnosis from Group 1 of ICD-10-CM Codes that Support Medical Necessity."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Report a tertiary diagnosis from Group 2 of ICD-10-CM Codes that Support Medical Necessity."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Report a secondary diagnosis from ICD-10-CM Code group 1 and a tertiary diagnosis from ICD-10-CM code group 2."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following "
+     ],
+     [
+      "-",
+      "services "
+     ],
+     [
+      "+",
+      "CPTs "
+     ],
+     [
+      " ",
+      "are non-covered: [3 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Secondary Diagnoses"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT "
+     ],
+     [
+      "-",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "codes: [8 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*ICD-10-CM codes K21.00 and K21.01 are not covered for CPT code [code]."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT "
+     ],
+     [
+      "-",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "codes: [8 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All those not listed under the “ICD-10-CM Codes that Support Medical Necessity” section of this article."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 15
+ }
+]

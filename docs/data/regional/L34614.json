@@ -1,0 +1,70 @@
+[
+ {
+  "id": "L34614",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Posted 08/27/2026: Biennial review completed 07/02/2026.",
+   "Corrections made to formatting and grammar throughout.",
+   "No coverage changes."
+  ],
+  "previous": 43,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    39
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "After evidence of total excision without return of the polyp, repeat colonoscopy yearly."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Patients undergoing curative resection for colon or rectal cancer should undergo a colonoscopy 1 year after the resection (or 1 year following the "
+     ],
+     [
+      "-",
+      "performance of the "
+     ],
+     [
+      " ",
+      "colonoscopy that was performed to clear the colon of synchronous disease)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "B. A diagnostic colonoscopy is not considered medically necessary for the following conditions:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "id": "L39240",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/16/2026",
+   "Under Bibliography, reference #31, additional update was made to the broken link.",
+   "05/14/2026: Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in the LCD."
+  ],
+  "previous": 13,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L39240",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/16/2026",
+   "Under Bibliography, reference #31, updated broken link",
+   "04/16/2026: Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in the LCD."
+  ],
+  "previous": 11,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L39240",
+  "version": 11,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 06/19/2022",
+   "Coverage Indications, Limitations and/or Medical Necessity:",
+   "Revised: “Repeat ESI when the first injection directly and significantly provided improvement of the condition being treated may be considered medically reasonable and necessary when the medical record documents at least 50% of sustained improvement in pain relief and/or improvement in function measured from baseline using SAME scale* for at least three months.” to “Repeat ESI when the first injection directly and significantly provided improvement of the condition being treated may be considered medically reasonable and necessary when the medical record documents a minimum of consistent 50% improvement in pain for at least three (3) months or at least 50% consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the same scale.”",
+   "04/09/2026: Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in the LCD."
+  ],
+  "previous": 8,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    34
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "5. It is medically reasonable and necessary to perform TFESIs bilaterally only when clinically indicated."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "6. Repeat ESI when the first injection directly and significantly provided improvement of the condition being treated may be considered medically reasonable and necessary when the medical record documents "
+     ],
+     [
+      "+",
+      "a minimum of consistent 50% improvement in pain for at least three (3) months or "
+     ],
+     [
+      " ",
+      "at least 50% "
+     ],
+     [
+      "-",
+      "of sustained "
+     ],
+     [
+      "+",
+      "consistent "
+     ],
+     [
+      " ",
+      "improvement in "
+     ],
+     [
+      "-",
+      "pain relief "
+     ],
+     [
+      "+",
+      "the ability to perform previously painful movements "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "/or improvement in function measured from "
+     ],
+     [
+      "+",
+      "ADLs as compared to "
+     ],
+     [
+      " ",
+      "baseline "
+     ],
+     [
+      "+",
+      "measurement "
+     ],
+     [
+      " ",
+      "using "
+     ],
+     [
+      "-",
+      "SAME "
+     ],
+     [
+      "+",
+      "the same "
+     ],
+     [
+      " ",
+      "scale"
+     ],
+     [
+      "-",
+      "* for at least three months"
+     ],
+     [
+      " ",
+      ".7,8 If a patient fails to respond well to the initial ESI, a repeat ESI after 14 days can be performed, using a different approach, level and/or medication if appropriate, with the rationale and medical necessity for the second ESI documented in the medical record."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "7. An initial injection of contrast is required to confirm epidural placement, unless the patient has a contraindication to contrast."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    79
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "id": "A55147",
+  "version": 32,
+  "kind": "updated",
+  "note": [
+   "Posted 08/27/2026.",
+   "Biennial review completed 08/03/2026.",
+   "Updated Article Text.",
+   "Under Article Text deleted the third bullet.",
+   "Formatting changes made throughout."
+  ],
+  "previous": 30,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Effective November 19, 2012, Cancer TYPE ID, an RT-PCR 92-gene assay, has been assigned a "
+     ],
+     [
+      "-",
+      "new "
+     ],
+     [
+      "+",
+      "DEX Z-Code® "
+     ],
+     [
+      " ",
+      "identifier"
+     ],
+     [
+      "-",
+      "to reflect the changes in the test"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "To bill for Cancer TYPE ID"
+     ],
+     [
+      "-",
+      "services"
+     ],
+     [
+      " ",
+      ", please provide the following claim information:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT code: [code]- Oncology (tumor of unknown origin) mRNA gene expression of 92 genes"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Enter “1” in the Days/Unit field"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Labs may either use the SV101-7 or SV202-7 (preferred) or the NTE field to submit this required information"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Enter "
+     ],
+     [
+      "-",
+      "the appropriate "
+     ],
+     [
+      " ",
+      "DEX Z-Code® "
+     ],
+     [
+      "-",
+      "Identifier "
+     ],
+     [
+      "+",
+      "identifier "
+     ],
+     [
+      " ",
+      "adjacent to the CPT code in the comment/narrative field for the following Part B claim field/types:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Loop 2400 or SV101-7 for the 5010A1 837P"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Box 19 for paper claim"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Enter "
+     ],
+     [
+      "-",
+      "the appropriate "
+     ],
+     [
+      " ",
+      "DEX Z-Code® identifier adjacent to the CPT code in the comment/narrative field for the following Part A claim field/types:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Line SV202-7 for 837I electronic claim"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 6
+ }
+]

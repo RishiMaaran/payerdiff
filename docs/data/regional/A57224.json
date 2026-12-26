@@ -1,0 +1,128 @@
+[
+ {
+  "id": "A57224",
+  "version": 70,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "Under ICD-10 codes that Support Medical Necessity, Group 1 Codes:",
+   "Added: C78.31, C78.32",
+   "10/01/2026 – At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 68,
+  "covered_added": [
+   [
+    "C78.31",
+    "Secondary malignant neoplasm of larynx"
+   ],
+   [
+    "C78.32",
+    "Secondary malignant neoplasm of pharynx"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57224",
+  "version": 68,
+  "kind": "updated",
+  "note": [
+   "Added the following statement under Article Text Section:",
+   "For Type of Bill (TOB) 018X, Respiratory care is included in Payment Driven Payment Model (PDPM);",
+   "Exception allows CAH to be paid separately."
+  ],
+  "previous": 66,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    34
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "See Indications and Limitations."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For Type of Bill (TOB) 018X, Respiratory care is included in Payment Driven Payment Model (PDPM);"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Exception allows CAH to be paid separately."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If billing only the pulmonary function testing CPT® code [code] alone, the diagnosis codes with one (1) asterisk are allowed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A57224",
+  "version": 66,
+  "kind": "updated",
+  "note": [
+   "Removed Type of Bill (TOB) 022X, Skilled Nursing – Inpatient (Medicare Part B Only) to align with Internet Only Manual (IOM) 100-04, Chapter 7, Section 10.1.1."
+  ],
+  "previous": 64,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

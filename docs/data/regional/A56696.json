@@ -1,0 +1,1455 @@
+[
+ {
+  "id": "A56696",
+  "version": 44,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 09/03/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 43,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56696",
+  "version": 43,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 03/12/2026",
+   "Revision Explanation: Update to article texts and covered codes."
+  ],
+  "previous": 35,
+  "covered_added": [
+   [
+    "E08.621",
+    "Diabetes mellitus due to underlying condition with foot ulcer"
+   ],
+   [
+    "E09.621",
+    "Drug or chemical induced diabetes mellitus with foot ulcer"
+   ],
+   [
+    "E10.621",
+    "Type 1 diabetes mellitus with foot ulcer"
+   ],
+   [
+    "E11.621",
+    "Type 2 diabetes mellitus with foot ulcer"
+   ],
+   [
+    "E13.621",
+    "Other specified diabetes mellitus with foot ulcer"
+   ],
+   [
+    "I83.011",
+    "Varicose veins of right lower extremity with ulcer of thigh"
+   ],
+   [
+    "I83.012",
+    "Varicose veins of right lower extremity with ulcer of calf"
+   ],
+   [
+    "I83.013",
+    "Varicose veins of right lower extremity with ulcer of ankle"
+   ],
+   [
+    "I83.014",
+    "Varicose veins of right lower extremity with ulcer of heel and midfoot"
+   ],
+   [
+    "I83.015",
+    "Varicose veins of right lower extremity with ulcer other part of foot"
+   ],
+   [
+    "I83.018",
+    "Varicose veins of right lower extremity with ulcer other part of lower leg"
+   ],
+   [
+    "I83.021",
+    "Varicose veins of left lower extremity with ulcer of thigh"
+   ],
+   [
+    "I83.022",
+    "Varicose veins of left lower extremity with ulcer of calf"
+   ],
+   [
+    "I83.023",
+    "Varicose veins of left lower extremity with ulcer of ankle"
+   ],
+   [
+    "I83.024",
+    "Varicose veins of left lower extremity with ulcer of heel and midfoot"
+   ],
+   [
+    "I83.025",
+    "Varicose veins of left lower extremity with ulcer other part of foot"
+   ],
+   [
+    "I83.028",
+    "Varicose veins of left lower extremity with ulcer other part of lower leg"
+   ],
+   [
+    "I83.211",
+    "Varicose veins of right lower extremity with both ulcer of thigh and inflammation"
+   ],
+   [
+    "I83.212",
+    "Varicose veins of right lower extremity with both ulcer of calf and inflammation"
+   ],
+   [
+    "I83.213",
+    "Varicose veins of right lower extremity with both ulcer of ankle and inflammation"
+   ],
+   [
+    "I83.214",
+    "Varicose veins of right lower extremity with both ulcer of heel and midfoot and inflammation"
+   ],
+   [
+    "I83.215",
+    "Varicose veins of right lower extremity with both ulcer other part of foot and inflammation"
+   ],
+   [
+    "I83.218",
+    "Varicose veins of right lower extremity with both ulcer of other part of lower extremity and inflammation"
+   ],
+   [
+    "I83.221",
+    "Varicose veins of left lower extremity with both ulcer of thigh and inflammation"
+   ],
+   [
+    "I83.222",
+    "Varicose veins of left lower extremity with both ulcer of calf and inflammation"
+   ],
+   [
+    "I83.223",
+    "Varicose veins of left lower extremity with both ulcer of ankle and inflammation"
+   ],
+   [
+    "I83.224",
+    "Varicose veins of left lower extremity with both ulcer of heel and midfoot and inflammation"
+   ],
+   [
+    "I83.225",
+    "Varicose veins of left lower extremity with both ulcer other part of foot and inflammation"
+   ],
+   [
+    "I83.228",
+    "Varicose veins of left lower extremity with both ulcer of other part of lower extremity and inflammation"
+   ],
+   [
+    "I87.011",
+    "Postthrombotic syndrome with ulcer of right lower extremity"
+   ],
+   [
+    "I87.012",
+    "Postthrombotic syndrome with ulcer of left lower extremity"
+   ],
+   [
+    "I87.013",
+    "Postthrombotic syndrome with ulcer of bilateral lower extremity"
+   ],
+   [
+    "I87.031",
+    "Postthrombotic syndrome with ulcer and inflammation of right lower extremity"
+   ],
+   [
+    "I87.032",
+    "Postthrombotic syndrome with ulcer and inflammation of left lower extremity"
+   ],
+   [
+    "I87.033",
+    "Postthrombotic syndrome with ulcer and inflammation of bilateral lower extremity"
+   ],
+   [
+    "I87.311",
+    "Chronic venous hypertension (idiopathic) with ulcer of right lower extremity"
+   ],
+   [
+    "I87.312",
+    "Chronic venous hypertension (idiopathic) with ulcer of left lower extremity"
+   ],
+   [
+    "I87.313",
+    "Chronic venous hypertension (idiopathic) with ulcer of bilateral lower extremity"
+   ],
+   [
+    "I87.331",
+    "Chronic venous hypertension (idiopathic) with ulcer and inflammation of right lower extremity"
+   ],
+   [
+    "I87.332",
+    "Chronic venous hypertension (idiopathic) with ulcer and inflammation of left lower extremity"
+   ],
+   [
+    "I87.333",
+    "Chronic venous hypertension (idiopathic) with ulcer and inflammation of bilateral lower extremity"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "A2001",
+    "INNOVAMATRIX AC, PER SQUARE CENTIMETER"
+   ],
+   [
+    "A2002",
+    "MIRRAGEN ADVANCED WOUND MATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "A2004",
+    "XCELLISTEM, 1 MG"
+   ],
+   [
+    "A2008",
+    "THERAGENESIS, PER SQUARE CENTIMETER"
+   ],
+   [
+    "A2009",
+    "SYMPHONY, PER SQUARE CENTIMETER"
+   ],
+   [
+    "C5271",
+    "APPLICATION OF LOW COST SKIN SUBSTITUTE GRAFT TO TRUNK, ARMS, LEGS, TOTAL WOUND SURFACE AREA UP TO 100 SQ CM; FIRST 25 SQ CM OR LESS WOUND SURFACE AREA"
+   ],
+   [
+    "C5272",
+    "APPLICATION OF LOW COST SKIN SUBSTITUTE GRAFT TO TRUNK, ARMS, LEGS, TOTAL WOUND SURFACE AREA UP TO 100 SQ CM; EACH ADDITIONAL 25 SQ CM WOUND SURFACE AREA, OR PART THEREOF (LIST SEPARATELY IN ADDITION TO CODE FOR PRIMARY PROCEDURE)"
+   ],
+   [
+    "C5273",
+    "APPLICATION OF LOW COST SKIN SUBSTITUTE GRAFT TO TRUNK, ARMS, LEGS, TOTAL WOUND SURFACE AREA GREATER THAN OR EQUAL TO 100 SQ CM; FIRST 100 SQ CM WOUND SURFACE AREA, OR 1% OF BODY AREA OF INFANTS AND CHILDREN"
+   ],
+   [
+    "C5274",
+    "APPLICATION OF LOW COST SKIN SUBSTITUTE GRAFT TO TRUNK, ARMS, LEGS, TOTAL WOUND SURFACE AREA GREATER THAN OR EQUAL TO 100 SQ CM; EACH ADDITIONAL 100 SQ CM WOUND SURFACE AREA, OR PART THEREOF, OR EACH ADDITIONAL 1% OF BODY AREA OF INFANTS AND CHILDREN, OR PART THEREOF (LIST SEPARATELY IN ADDITION TO CODE FOR PRIMARY PROCEDURE)"
+   ],
+   [
+    "C5275",
+    "APPLICATION OF LOW COST SKIN SUBSTITUTE GRAFT TO FACE, SCALP, EYELIDS, MOUTH, NECK, EARS, ORBITS, GENITALIA, HANDS, FEET, AND/OR MULTIPLE DIGITS, TOTAL WOUND SURFACE AREA UP TO 100 SQ CM; FIRST 25 SQ CM OR LESS WOUND SURFACE AREA"
+   ],
+   [
+    "C5276",
+    "APPLICATION OF LOW COST SKIN SUBSTITUTE GRAFT TO FACE, SCALP, EYELIDS, MOUTH, NECK, EARS, ORBITS, GENITALIA, HANDS, FEET, AND/OR MULTIPLE DIGITS, TOTAL WOUND SURFACE AREA UP TO 100 SQ CM; EACH ADDITIONAL 25 SQ CM WOUND SURFACE AREA, OR PART THEREOF (LIST SEPARATELY IN ADDITION TO CODE FOR PRIMARY PROCEDURE)"
+   ],
+   [
+    "C5277",
+    "APPLICATION OF LOW COST SKIN SUBSTITUTE GRAFT TO FACE, SCALP, EYELIDS, MOUTH, NECK, EARS, ORBITS, GENITALIA, HANDS, FEET, AND/OR MULTIPLE DIGITS, TOTAL WOUND SURFACE AREA GREATER THAN OR EQUAL TO 100 SQ CM; FIRST 100 SQ CM WOUND SURFACE AREA, OR 1% OF BODY AREA OF INFANTS AND CHILDREN"
+   ],
+   [
+    "C5278",
+    "APPLICATION OF LOW COST SKIN SUBSTITUTE GRAFT TO FACE, SCALP, EYELIDS, MOUTH, NECK, EARS, ORBITS, GENITALIA, HANDS, FEET, AND/OR MULTIPLE DIGITS, TOTAL WOUND SURFACE AREA GREATER THAN OR EQUAL TO 100 SQ CM; EACH ADDITIONAL 100 SQ CM WOUND SURFACE AREA, OR PART THEREOF, OR EACH ADDITIONAL 1% OF BODY AREA OF INFANTS AND CHILDREN, OR PART THEREOF (LIST SEPARATELY IN ADDITION TO CODE FOR PRIMARY PROCEDURE)"
+   ],
+   [
+    "Q4100",
+    "SKIN SUBSTITUTE, NOT OTHERWISE SPECIFIED"
+   ],
+   [
+    "Q4101",
+    "APLIGRAF, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4102",
+    "OASIS WOUND MATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4103",
+    "OASIS BURN MATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4104",
+    "INTEGRA BILAYER MATRIX WOUND DRESSING (BMWD), PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4105",
+    "INTEGRA DERMAL REGENERATION TEMPLATE (DRT) OR INTEGRA OMNIGRAFT DERMAL REGENERATION MATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4106",
+    "DERMAGRAFT, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4107",
+    "GRAFTJACKET, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4108",
+    "INTEGRA MATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4110",
+    "PRIMATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4111",
+    "GAMMAGRAFT, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4115",
+    "ALLOSKIN, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4117",
+    "HYALOMATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4118",
+    "MATRISTEM MICROMATRIX, 1 MG"
+   ],
+   [
+    "Q4121",
+    "THERASKIN, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4122",
+    "DERMACELL, DERMACELL AWM OR DERMACELL AWM POROUS, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4123",
+    "ALLOSKIN RT, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4124",
+    "OASIS ULTRA TRI-LAYER WOUND MATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4126",
+    "MEMODERM, DERMASPAN, TRANZGRAFT OR INTEGUPLY, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4127",
+    "TALYMED, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4128",
+    "FLEX HD, OR ALLOPATCH HD, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4132",
+    "GRAFIX CORE AND GRAFIXPL CORE, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4133",
+    "GRAFIX PRIME, GRAFIXPL PRIME, STRAVIX AND STRAVIXPL, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4134",
+    "HMATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4135",
+    "MEDISKIN, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4136",
+    "EZ-DERM, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4137",
+    "AMNIOEXCEL, AMNIOEXCEL PLUS OR BIODEXCEL, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4140",
+    "BIODFENCE, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4141",
+    "ALLOSKIN AC, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4146",
+    "TENSIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4147",
+    "ARCHITECT, ARCHITECT PX, OR ARCHITECT FX, EXTRACELLULAR MATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4148",
+    "NEOX CORD 1K, NEOX CORD RT, OR CLARIX CORD 1K, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4151",
+    "AMNIOBAND OR GUARDIAN, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4152",
+    "DERMAPURE, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4153",
+    "DERMAVEST AND PLURIVEST, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4154",
+    "BIOVANCE, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4156",
+    "NEOX 100 OR CLARIX 100, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4157",
+    "REVITALON, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4158",
+    "KERECIS OMEGA3, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4159",
+    "AFFINITY, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4160",
+    "NUSHIELD, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4161",
+    "BIO-CONNEKT WOUND MATRIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4163",
+    "WOUNDEX, BIOSKIN, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4164",
+    "HELICOLL, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4165",
+    "KERAMATRIX OR KERASORB, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4166",
+    "CYTAL, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4169",
+    "ARTACENT WOUND, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4170",
+    "CYGNUS, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4173",
+    "PALINGEN OR PALINGEN XPLUS, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4175",
+    "MIRODERM, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4176",
+    "NEOPATCH OR THERION, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4178",
+    "FLOWERAMNIOPATCH, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4180",
+    "REVITA, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4186",
+    "EPIFIX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4187",
+    "EPICORD, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4188",
+    "AMNIOARMOR, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4195",
+    "PURAPLY, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4196",
+    "PURAPLY AM, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4197",
+    "PURAPLY XT, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4201",
+    "MATRION, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4203",
+    "DERMA-GIDE, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4232",
+    "CORPLEX, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4236",
+    "CAREPATCH, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4253",
+    "ZENITH AMNIOTIC MEMBRANE, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4254",
+    "NOVAFIX DL, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4262",
+    "DUAL LAYER IMPAX MEMBRANE, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4278",
+    "EPIEFFECT, PER SQUARE CENTIMETER"
+   ],
+   [
+    "Q4304",
+    "GRAFIX PLUS, PER SQUARE CENTIMETER"
+   ]
+  ],
+  "swapped": 3,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "This article gives guidance for billing, coding, and other guidelines in relation to local coverage policy Wound Application of Cellular and/or Tissue Based Products (CTPs), Lower Extremities L36690."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Coding Guidance"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "We are no longer publishing a list of HCPCS codes because it is not necessary to adjudicate the claim."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Do not report non-graft wound dressings or injected skin substitute HCPCS codes with skin substitute graft/cellular and/or tissue-based products (CTP) and HCPCS application codes as this would be considered incorrect coding."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Such products are bundled into other standard management procedures if medically necessary and are not separately payable."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Removal of a current graft and/or simple cleansing of the wound and other surgical preparation services are included in the skin substitute graft/CTP and HCPCS application codes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Active wound care management (CPT code [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Removal of devitalized tissue from wound(s), non-selective debridement, without anesthesia (e.g., wet-to-moist dressings, enzymatic, abrasion, larval therapy), including topical application(s), wound assessment, and instruction(s) for ongoing care, per session procedures should never be reported in conjunction with skin substitute graft/CTP and HCPCS application codes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "An evaluation and management (E/M) service should only be reported with a skin replacement therapy (application of skin substitute graft/CTP) if the patient required a service that was separate and distinct from the skin replacement service."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Do not report [2 codes] when a skin substitute is used for anything other than skin replacement."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If reporting a skin substitute product with HCPCS code A4100 (Skin substitute, FDA cleared as a device, not otherwise specified code, Q4431 (Unlisted PMA skin substitute product), Q4432 (Unlisted 501k skin substitute product) or Q4433 (Unlisted 361 HCT/P skin substitute product), the product name, package size purchased, amount applied and amount wasted must be reported in the claim narrative/remarks or the claim will be returned to the provider/rejected."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Part A:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Line Level Remarks for 837I Electronic Claim: 837I 2400 SV202-7"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claim Level Remarks for 837I Electronic Claim: 837I 2300 NTE*ADD"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Block 80 for the UB04 claim form"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "“REMARKS” field for a DDE claim"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Part B:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Loop 2400 or SV101-7 for the 5010A1 837P"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Box 19 for paper claim"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The name of the product, size, and the amount used must appear in the Documentation Field."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For codes that are not reimbursed at a standardized payment per the CY 2026 Medicare Physician Fee Schedule (PFS) Final Rule if the charge matches the actual invoice cost, note \"Actual Invoice Cost\" in the Documentation Field."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "You are not required to submit invoice information with the claim; however, it must be available if requested."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- If you are submitting a charge greater than the actual invoice cost, please include the following information in the Documentation Field, using these abbreviations:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Des = Description/Name of skin sub/product ()"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- QS = Quantity shipped (e.g., QS=3 boxes)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- TA = Total amount charged for quantity shipped (e.g., TA=$437.50)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- UP = Unit Price (e.g., UP = $17.50 per 5X5 cm) (Optional)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "General Guidelines for Claims submitted to Part A or Part B MAC:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- DG = Amount used (e.g., 25 cm)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Procedure codes may be subject to National Correct Coding Initiative (NCCI) edits or OPPS packaging edits."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The appropriate CPT or HCPCS application code must be reported on the same claim as the skin substitute graft/CTP HCPCS code."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Refer to NCCI and OPPS requirements prior to billing Medicare."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The claim will be returned to provider or denied if the application code and skin substitute graft/CTP code are not submitted on the same claim."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For services requiring a referring/ordering physician, the name and NPI of the referring/ordering physician must be reported on the claim."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When the skin substitute graft/CTP HCPCS code is denied, the related application code will also be denied."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "A claim submitted without a valid ICD-10-CM diagnosis code will be returned to the provider as an incomplete claim under Section 1833(e) of the Social Security Act."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CGS Administrators expects that where multiple sizes of a specific product are available, the size that best fits the wound with the least amount of wastage will be utilized."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The diagnosis code(s) must best describe the patient's condition for which the service was performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Each product material is for a single-use only and is not for use on a multiple patients."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For diagnostic tests, report the result of the test if known; otherwise the symptoms prompting the performance of the test should be reported."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Advance Beneficiary Notice of Non-coverage (ABN) Modifier Guidelines"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "It is not appropriate to bill Medicare for services that are not covered as if they are covered."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When billing for non-covered services, use the appropriate modifier."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For Part A and Part B use the use GY (Item or service statutorily excluded, does not meet the definition of any Medicare benefit or, for non-Medicare insurers, is not a contract benefit) or GZ (Item or service expected to be denied as not reasonable and necessary) modifier."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "An ABN may be used for services which are likely to be non-covered, whether for medical necessity or for other reasons."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    26
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Documentation of smoking history, and that the patient has received counseling on the effects of smoking on surgical outcomes and treatment for smoking cessation (if applicable) as well as outcome of counselling must be in the medical record."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The amount of utilized and wasted skin substitute must be clearly documented in the procedure note with the following minimum information:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Date, time and location of ulcer treated;"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Name of skin substitute and how product supplied;"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Amount of product unit used;"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Amount of product unit discarded;"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Reason for the wastage;"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Manufacturer’s serial/lot/batch or other unit identification number of graft material."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When manufacturer does not supply unit identification, record must document such."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- An operative note must support the procedure (e.g., application of skin substitute graft/CTPs to legs) for the relevant date of service (first application starts the 12 week episode of care) and include the reason for the procedure and a complete description of the procedure including product used (with identifying package label in the chart), and relevant findings."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Note: CGS Administrators expects that where multiple sizes of a specific product are available, the size that best fits the wound with the least amount of wastage will be utilized."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The HCPCS code of the applicable skin substitute graft/CTP and the units billed must be consistent with the medical record regarding wound description and size."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Each product material is for a single-use only and is not for use on a multiple patients."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Utilization Guidelines"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- A maximum of 10 skin substitute graft/CTP applications per ulcer will be allowed for the episode of skin replacement surgery (defined as 12 weeks from the first application of a skin substitute graft/CTP)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Product change within the episode of skin replacement surgery may be appropriate."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In accordance with CMS Ruling 95-1 (V), utilization of these services should be consistent with locally acceptable standards of practice."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When more than 1 specific product is used during the 12-week period, it is expected that the total number of applications or treatments will still not exceed 10."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "It is the expectation that a specific CTP product will be used for the episode of each documented wound, and in compliance with FDA assessments and submitted guidelines for the specific product."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Greater than ten (10) applications for the treatment of a single wound within a 12-week period of time, will be considered Not Reasonable and Necessary"
+     ],
+     [
+      "-",
+      "and will be subject to review"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Separately billed repeated use of the skin substitute after 12 weeks for a single wound or episode is non-covered."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Alternative or additional skin substitute products used within the 12 week initial wound episode are similarly non-covered when the sum of applications of all Skin Substitutes is greater than ten (10) for a single wound."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The utilization of a CTP non-compliant with medical necessity or designated guidelines for that specific product may necessitate review or non-coverage as not medically necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Labeling for most skin substitute grafts include language suggesting multiple applications; however, Medicare does not expect that every ulcer in every patient will require the"
+     ],
+     [
+      "-",
+      "maximum number of applications listed on the product label or allowed for reimbursement."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "maximum number of applications listed on the product label or allowed for reimbursement."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Utilization rates that exceed peer norms, identified through data analysis may prompt prepayment or post payment medical review."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Multiple Wounds"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- To determine the surface area for application of skin substitute graft code selection for multiple wounds, all areas within the same anatomic grouping should be added."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the surgeon applies skin grafts to wounds on a different anatomic area, they should bill the corresponding application code for legs or feet."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Do not code modifier -59 on skin substitute, graft application or skin substitute product codes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Skin substitute graft application codes are appropriately coded based upon total surface area of anatomical locations and not by number of ulcers."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Modifier -50 and modifiers -LT and -RT are not appropriately appended to skin substitute codes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Coding for skin substitute graft application is based upon total surface area of the ulcers; therefore, Modifiers -50, -LT and -RT are not required for proper claim adjudication."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Incident-to-Supply Classification"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective January 1, 2026, most skin substitutes will no longer be treated as “biologics” and will not be reimbursed under the Average Sales Price (ASP) methodology."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Instead, they will be classified as incident-to supplies, receiving a flat-rate payment per sq cm, regardless of brand or product type."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This change applies across physician offices and outpatient settings to standardize reimbursement and reduce cost variability."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Wastage Policy"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Under the incident-to supply classification:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Medicare will not provide separate payment for discarded or unused portions of skin substitute products."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Only the amount actually applied to the patient will be eligible for reimbursement at the per-square-centimeter rate."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Providers must:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Accurately calculate the amount needed before opening a product."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Document the exact amount applied in the medical record."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Avoid over-ordering or unnecessary product wastage, as this will result in unreimbursed cost."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Providers are encouraged to adopt scheduling practices that minimize single-use or limited-shelf-life product waste and unnecessary resource use."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Optimizing scheduling not only improves clinical efficiency but also supports sustainable, cost-effective healthcare delivery."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "HCPCS codes included in this list are FDA approved/ meeting necessary regulatory requirements for CTPs for chronic ulcer treatment as of publication."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Each product has specific designated approved usage."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This is not an all-inclusive list of CTPs as new products and HCPCS codes will be considered for coverage if meeting the regulatory requirements and criteria."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "We are no longer publishing a list of HCPCS codes because it is not necessary for adjudicating the claim."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Therefore, any HCPCS code that is not included in this list will not be separately reimbursed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following ICD-10 codes align with the coverage criteria in the LCD. Select the most appropriate and specific code that aligns with the care provided."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "New codes Q4237, Q4238, and Q4239 are effective 07/01/2020"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 91
+ }
+]

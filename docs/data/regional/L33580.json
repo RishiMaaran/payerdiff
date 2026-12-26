@@ -1,0 +1,195 @@
+[
+ {
+  "id": "L33580",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Effective 1/1/2025 - Added clarifying language for signature requirements under Evaluation of Language Disorders and added subsection Initial Certification Signature Exception."
+  ],
+  "previous": 41,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Evaluation of Language Disorders:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The order or referral for the evaluation and any specific testing in areas of concern should be designated by the referring physician in consultation with an SLP. The "
+     ],
+     [
+      "-",
+      "physician's "
+     ],
+     [
+      "+",
+      "physician/NPP's "
+     ],
+     [
+      " ",
+      "certification of the need for care (e.g., approval of the plan of care) may substitute for "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      "+",
+      "an "
+     ],
+     [
+      " ",
+      "order "
+     ],
+     [
+      "+",
+      "or referral"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For a therapist-established initial plan of treatment on or after January 1, 2025, a qualifying written order or referral may also satisfy the physician/NPP signature requirement for initial certification when the requirements of 42 CFR 424.24(c)(5) are met, as described below."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The documentation of the evaluation or re-evaluation by the SLP should demonstrate that an actual hands-on assessment occurred to support the medical necessity for reimbursement of the evaluation or re-evaluation."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The brief cognitive assessment may also determine the need for more comprehensive cognitive performance testing."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Initial Certification Signature Exception"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the plan of treatment is established by a speech-language pathologist and there is a written order or referral from the individual's physician, nurse practitioner, physician assistant, or clinical nurse specialist in the patient's record, and the SLP has documented evidence that the plan of treatment was delivered to the physician/NPP within 30 days of completion of the initial evaluation, the initial certification does not require a separate physician/NPP signature on the plan of treatment."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If there is no qualifying written order or referral, or the requirements of 42 CFR 424.24(c)(5) are otherwise not met, the physician/NPP signature must be obtained in accordance with 42 CFR 424.24(c)(3)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The exception applies to initial certification only and does not eliminate applicable recertification signature requirements."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For additional information on Medicare requirements for PT, OT, and Speech-Language Pathology evaluation and re-evaluation of services see CMS Publication 100-02, Medicare Benefit Policy Manual, Chapter 15, Section 220. "
+     ],
+     [
+      "+",
+      "42 CFR, Section 424.24(c) describes certification and recertification requirements for outpatient therapy plans of treatment, including the initial-certification signature exception at paragraph (c)(5)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Skilled Procedures and Modalities:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    64
+   ]
+  ],
+  "lines_changed": 7
+ },
+ {
+  "id": "L33580",
+  "version": 41,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 40,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

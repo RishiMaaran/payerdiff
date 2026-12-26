@@ -1,0 +1,371 @@
+[
+ {
+  "id": "A60152",
+  "version": 10,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [code].",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Update and is effective 10/1/2026.",
+   "Under Article Text subheading Billing Information 5th bullet replaced “month” with “30 days”. This revision is for clarity and is effective 8/30/2026."
+  ],
+  "previous": 8,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Frequency limits for surveillance testing apply as outlined in the LCD."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- As stated in the LCD, surveillance testing will not be reimbursed if for-cause testing has been performed within the prior "
+     ],
+     [
+      "-",
+      "month"
+     ],
+     [
+      "+",
+      "30 days"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The medical record must support the services billed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    101
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A60152",
+  "version": 8,
+  "kind": "updated",
+  "note": [
+   "Updated Article Text: Billing information: Second paragraph; replaced word \"cannot\" with \"should not\". Added bullets to include sentences \"Frequency limits for surveillance testing apply as outlined in the LCD.\" and \"As stated in the LCD, surveillance testing will not be reimbursed if for-cause testing has been performed within the prior month.\" Removed sentences: \"If the service billed is series of assays, use CPT code [code] and the assigned Z-Code.",
+   "If the service is billed as a single assay/timepoint, use [code] or the appropriate CPT/PLA code and the assigned Z-Code.\" and \"If the service billed is a single assay/timepoint, frequency limits for surveillance testing outlined in the LCD apply.",
+   "Any tests billed above those frequency limits must be billed with modifier KX and may be subject to medical review and denial.\" Under subheading: Solid Organ Allograft Rejection Tests that meet coverage criteria of Policy L40060; corrected first bullet to read \" The tests below have completed a MolDX technical assessment and are deemed compliant with policy only for the specific indications listed; they must be billed in compliance with the policy requirements.\" Under subheading: ADDITIONAL NOTES: Corrected first bullet to read \" To-date, NO test has met policy criteria for surveillance testing past 5 years post-transplantation.",
+   "Such claims will be denied but may be appealed to allow for manual review."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Any additional molecular services billed after the first will be denied."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- As noted in the LCD, a molecular test and biopsy "
+     ],
+     [
+      "-",
+      "cannot "
+     ],
+     [
+      "+",
+      "should not "
+     ],
+     [
+      " ",
+      "be billed on the same date of service (DOS) or within a timeframe that will not reasonably allow the results of one test to inform the other."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, for the rare case that fulfills the exemption outlined in the LCD, an automated denial will be issued for a molecular test performed on the same DOS as biopsy."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Additional information is provided below."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- If the service billed is series of assays, use CPT code [code] and the assigned Z-Code."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If the service is billed as a single assay/timepoint, use [code] or the appropriate CPT/PLA code and the assigned Z-Code."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "-",
+      "If the service billed is a single assay/timepoint, frequency "
+     ],
+     [
+      "+",
+      "Frequency "
+     ],
+     [
+      " ",
+      "limits for surveillance testing "
+     ],
+     [
+      "+",
+      "apply as "
+     ],
+     [
+      " ",
+      "outlined in the LCD"
+     ],
+     [
+      "-",
+      "apply"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- As stated in the LCD, surveillance testing will not be reimbursed if for-cause testing has been performed within the prior month."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Any tests billed above those frequency limits must be billed with modifier KX and may be subject to medical review and denial."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The medical record must support the services billed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Solid Organ Allograft Rejection Tests that meet coverage criteria of policy L40060"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "· The tests below have completed a MolDX technical assessment and are deemed compliant with policy "
+     ],
+     [
+      "+",
+      "only for the specific indications listed; they must be billed in compliance with the policy requirements"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "They have been approved only for the specific indications listed and must be billed in compliance with the policy requirements."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "· The UOS = 1."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ADDITIONAL NOTES:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "· To-date, NO test has met policy criteria for surveillance testing past 5 years "
+     ],
+     [
+      "+",
+      "post-transplantation"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Such claims will be denied "
+     ],
+     [
+      "-",
+      "and "
+     ],
+     [
+      "+",
+      "but "
+     ],
+     [
+      " ",
+      "may be appealed to allow for manual review."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "· Unless otherwise specified, tests that are comprised only of dd-cfDNA must be performed at least 2 weeks post-transplantation."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    80
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 11
+ },
+ {
+  "id": "A60152",
+  "version": 4,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

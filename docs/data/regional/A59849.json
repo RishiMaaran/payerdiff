@@ -1,0 +1,99 @@
+[
+ {
+  "id": "A59849",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10 Codes that Support Medical Necessity Group 1: Codes deleted I42.0 and I42.8.",
+   "Added I42.01, I42.09, I42.81, and I42.89.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/2026.",
+   "Under Article Text added “Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com.” This revision is effective 10/1/2026.",
+   "Under ICD-10 Codes that Support Medical Necessity Group 1: Codes added I42.1 and I42.2.",
+   "This revision is effective 9/25/2025."
+  ],
+  "previous": 8,
+  "covered_added": [
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.1",
+    "Obstructive hypertrophic cardiomyopathy"
+   ],
+   [
+    "I42.2",
+    "Other hypertrophic cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NOTE: When entering the DEX Z-Code® on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

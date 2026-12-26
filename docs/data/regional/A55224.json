@@ -1,0 +1,73 @@
+[
+ {
+  "id": "A55224",
+  "version": 37,
+  "kind": "updated",
+  "note": [
+   "Posted 06/25/2026: Biennial review completed 05/08/2026.",
+   "Minor formatting changes made with no changes to coverage."
+  ],
+  "previous": 35,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Block 80 for the UB04 claim form"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Select at least "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "ICD-10-CM diagnosis code."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CPT® code that is also referenced in other articles"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

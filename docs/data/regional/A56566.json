@@ -1,0 +1,500 @@
+[
+ {
+  "id": "A56566",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Effective 1/1/25 - For clarification, updates made to signature requirements and supervision requirements within the Article Text to subsections;",
+   "Supervision Levels, Therapy Provided by Physicians and Physician Employees, and Certifications and Recertifications."
+  ],
+  "previous": 46,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    38
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Supervision levels for outpatient therapy services depend on the setting where they are provided."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Direct supervision (in the office suite) by a physician/NPP is required for therapists and qualified auxiliary personnel when therapy services are provided incident to the services of a physician/NPP. "
+     ],
+     [
+      "-",
+      "Also"
+     ],
+     [
+      "+",
+      "Effective January 1"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "direct "
+     ],
+     [
+      "+",
+      "2025, general "
+     ],
+     [
+      " ",
+      "supervision by a physical therapist (for PTAs) or occupational therapist (for OTAs) is required when assistants provide "
+     ],
+     [
+      "+",
+      "outpatient "
+     ],
+     [
+      " ",
+      "therapy services in the private practice setting or in the office of a physician/NPP. "
+     ],
+     [
+      "-",
+      "General "
+     ],
+     [
+      "+",
+      "Accordingly, PTAs and OTAs are subject to general "
+     ],
+     [
+      " ",
+      "supervision "
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      "by "
+     ],
+     [
+      " ",
+      "the supervising "
+     ],
+     [
+      "-",
+      "therapist "
+     ],
+     [
+      "+",
+      "PT or OT in all outpatient therapy settings, unless a different level of supervision "
+     ],
+     [
+      " ",
+      "is "
+     ],
+     [
+      "-",
+      "available but not necessarily on the premises) is "
+     ],
+     [
+      "+",
+      "otherwise "
+     ],
+     [
+      " ",
+      "required by "
+     ],
+     [
+      "-",
+      "a physical therapist (for PTAs) "
+     ],
+     [
+      "+",
+      "applicable law "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "-",
+      "occupational therapist (for OTAs) when therapy services are provided in any other setting"
+     ],
+     [
+      "+",
+      "regulation"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Private Practice Therapy Services"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The services of PTAs and OTAs also may not be billed incident to a physician’s/NPP’s service."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "However, if a PT and PTA (or an OT and OTA) are both employed in a physician’s office, the services of the PTA, "
+     ],
+     [
+      "-",
+      "when directly supervised by "
+     ],
+     [
+      "+",
+      "with general supervision of "
+     ],
+     [
+      " ",
+      "the PT or the services of the OTA, "
+     ],
+     [
+      "-",
+      "when directly supervised by "
+     ],
+     [
+      "+",
+      "with general supervision of "
+     ],
+     [
+      " ",
+      "the OT may be billed by the physician group as PT or OT services using the PIN/NPI of the enrolled PT (or OT)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(See Section 230.4 for private practice rules on billing services performed in a physician’s office.) If the PT or OT is not enrolled, Medicare shall not pay for the services of a PTA or OTA billed incident to the physician’s service, because they do not meet the qualification standards in 42CFR484.4."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    988
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Certification, which is a coverage condition for therapy payment, requires a dated physician/NPP signature on the therapy plan of care or some other document that indicates approval of the plan of care."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "As of January 1, 2025, where the signature on an order or referral from a physician/NPP for physical therapy or occupational therapy is accepted as the signature for the initial plan of care."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "A certification often differs from an order or referral in that it must contain all required elements of a plan of care."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "To assist medical review in determining that the certification requirements are met, certifications/recertifications should include the following elements(CMS required elements are italicized):"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Signature, date and professional identity of the therapist who established the plan; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Dated physician/NPP signature indicating that the therapy service is or was in progress and the physician/NPP makes no record of disagreement with the plan"
+     ],
+     [
+      "+",
+      ", except when the initial certification signature requirement is satisfied under the exception described below"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(Note: The CORF benefit does not recognize an NPP for certification"
+     ],
+     [
+      "+",
+      ", and the signature exception described below does not apply to POCs in a CORF"
+     ],
+     [
+      " ",
+      ".)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective January 1, 2025, for an initial plan of care established by a physical therapist or occupational therapist, the physician/NPP signature requirement for initial certification may be satisfied by the physician’s/NPP’s dated signature on a written order or referral when all of the following conditions are met:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "· The written order or referral is included in the patient’s medical record;"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "· The order or referral is signed and dated by the physician/NPP, identifies the patient and the physician/NPP, and indicates the type of therapy needed;"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "· The therapist has documented evidence that the plan of care was delivered to the physician/NPP within 30 calendar days after completion of the initial evaluation; and"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "· The physician/NPP has not signed and returned the plan of care within that 30-day period."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When these conditions are met, the physician’s/NPP’s signature on the order or referral is accepted as satisfying the signature requirement for the initial plan of care."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If there is no written order or referral in the patient’s record, the therapist must obtain the physician/NPP signature on the plan of care in accordance with 42 CFR § 424.24(c)(3)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "An order or referral is not otherwise required for outpatient therapy services."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This exception applies only to initial certification; recertifications continue to require the physician/NPP signature."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective January 1, 2008, the interval length shall be determined by the patient’s needs, not to exceed 90 days."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    188
+   ]
+  ],
+  "lines_changed": 15
+ },
+ {
+  "id": "A56566",
+  "version": 46,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 45,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56566",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "The article has been updated to remove MedX from the list of Non-Surgical Spinal Decompression devices under the Article Text.",
+   "CMS NCD 160.16 is not applicable to the MedX Lumbar Extension Device.",
+   "A typographical error was corrected from Accua-Spina System to Accu-SPINA® System."
+  ],
+  "previous": 41,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    113
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therefore, non-surgical spinal decompression is not covered by Medicare (CMS Publication 100-03, Medicare National Coverage Determinations (NCD) Manual: Section 160.16)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Examples of this type of non-covered procedure include, but are not limited to, VAX-D™, DRX-3000, DRX9000, Decompression Reduction Stabilization (DRS) System, IDD, "
+     ],
+     [
+      "-",
+      "MedX., "
+     ],
+     [
+      " ",
+      "Spina System, "
+     ],
+     [
+      "-",
+      "Accua-Spina "
+     ],
+     [
+      "+",
+      "Accu-SPINA® "
+     ],
+     [
+      " ",
+      "System, SpineMED Decompression Table, Lordex Traction Unit, Triton DTS, and Z-Grav."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If billed for purpose of receiving a denial, these services should be billed using CPT code [code] and not with CPT [code]."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1125
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

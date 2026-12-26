@@ -1,0 +1,61 @@
+[
+ {
+  "id": "A58921",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Due to the annual ICD-10-CM update, ICD-10-CM codes I42.81 and I42.89 were added to code range I42.1- I42.9 Group 1 in the \" ICD-10-CM Codes that Support Medical Necessity \" section."
+  ],
+  "previous": 11,
+  "covered_added": [
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58921",
+  "version": 11,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 10,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

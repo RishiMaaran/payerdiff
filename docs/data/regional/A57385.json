@@ -1,0 +1,86 @@
+[
+ {
+  "id": "A57385",
+  "version": 46,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 03/05/2026",
+   "This final billing and coding (B&C) article is being retired and combined into the JE B&C article so that JE and JF will have one unified document."
+  ]
+ },
+ {
+  "id": "A57385",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Under Article Text revised Table 2 APOE row to add donanemab.",
+   "This revision is due to FDA guidelines and is effective 7/2/2024."
+  ],
+  "previous": 43,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    387
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "APOE"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "[code] lecanemab"
+     ],
+     [
+      "+",
+      ", donanemab "
+     ],
+     [
+      " ",
+      "Leqembi"
+     ],
+     [
+      "+",
+      ", Kisunla "
+     ],
+     [
+      " ",
+      "Alzheimer’s Disease FDA"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CACNA1S [code] desflurane, enflurane, halothane, isoflurane, methoxyflurane, sevoflurane, succinylcholine Suprane, Ethrane, Fluothane, Forane, Penthrox, Ultane, Anectine, Quelicin Volatile anesthetic"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    215
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

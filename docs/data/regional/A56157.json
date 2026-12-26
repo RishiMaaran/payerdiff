@@ -1,0 +1,392 @@
+[
+ {
+  "id": "A56157",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Posted 06/25/2026 Under Billing the injection procedure deleted “The procedure code (CPT code) [2 codes] may be billed for the intraarticular injection” from the first bullet point.",
+   "Added clarifying statement to the first bullet point that the drug or biological must represent an expense to the physician incident to the physician’s professional services in association with the intraarticular injection billed on the claim (i.e., CPT codes [2 codes]).",
+   "Grammatical changes were made throughout.",
+   "Review completed 06/08/2026."
+  ],
+  "previous": 17,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- All procedures are furnished by and administered by a physician and/or appropriately trained providers in the appropriate setting."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Documentation in the patient's medical record must support the patient "
+     ],
+     [
+      "-",
+      "failed "
+     ],
+     [
+      "+",
+      "failure "
+     ],
+     [
+      " ",
+      "to respond adequately over a "
+     ],
+     [
+      "-",
+      "three-month "
+     ],
+     [
+      "+",
+      "3-month "
+     ],
+     [
+      " ",
+      "period to a past history of treatment with analgesics and conservative nonpharmacological therapy (exercise or physical therapy, weight loss if appropriate, use of assistive devices)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- A radiological exam to support the clinical diagnosis of osteoarthritis of the knee will be available in the patient’s medical record."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims submitted without requested supporting evidence in the medical record will be denied as being not medically necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Repeat treatments are considered medically necessary for patients being treated for "
+     ],
+     [
+      "-",
+      "osteoarthritis "
+     ],
+     [
+      "+",
+      "OA "
+     ],
+     [
+      " ",
+      "of the knee, who meet both of the following criteria:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Significant improvement in knee pain and known improvement in functional capacity resulted from the previous series of injections which "
+     ],
+     [
+      "-",
+      "has "
+     ],
+     [
+      "+",
+      "have "
+     ],
+     [
+      " ",
+      "been documented in the record; and"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- At least 6 months have elapsed since the last injection in the series."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    68
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Billing the injection procedure"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The procedure code (CPT code) [2 codes] may be billed for the intraarticular injection."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "- "
+     ],
+     [
+      " ",
+      "The charge, if any, for the drug or biological must be included in the physician’s bill and the cost of the drug or biological must represent an expense to the physician "
+     ],
+     [
+      "+",
+      "incident to the physician’s professional services in association with the intraarticular injection billed on the claim (i"
+     ],
+     [
+      " ",
+      "."
+     ],
+     [
+      "+",
+      "e., CPT codes [2 codes])."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- If an aspiration and an injection procedure are performed at the same session, bill only 1 unit for CPT code [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    25
+   ]
+  ],
+  "lines_changed": 5
+ },
+ {
+  "id": "A56157",
+  "version": 17,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026 Under Article Guidance added guidance for billing Hymovis or Hymovis One under Billing of Viscosupplements.",
+   "Under HYALURONAN Drug Dosing Tables #2 added Hymovis One information.",
+   "Under Coding Information CPT/HCPCS Codes revised description for Group 1 Code J7322.",
+   "This revision is due to the 2026 Annual CPT/HCPCS Code Update and is effective 01/01/2026."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    34
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Providers are responsible for determining the code that most accurately describes the intraarticular agent furnished."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When billing J7322 for Hymovis or Hymovis One, you must indicate the NDC number on the claim form."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For Paper Claims - CMS 1500 Claim Form:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "• Submit the NDC code in Block 19, Additional Claim Information"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "• Submit the units in Field G Days or Units field"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For Electronic Claims:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "• Submit the NDC code in Loop 2410 — The NDC is to be preceded with the qualifier N4 and followed immediately by the 11-digit NDC code"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "• Submit the units in the Nation Drug Unit Count field"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HYALURONAN Drug Dosing Tables"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    31
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J7322 per 1 mg Hymovis 2 weekly injections 24 mg once weekly 24 units"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J7322 per 1 mg Hymovis One Single injection** 32 mg x 1 dose 32 units"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J7331 per 1 mg Synojoynt 3 weekly injections 20 mg once weekly 20 units"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Note: Dose frequency and dose listed is from package insert or is FDA approved dosing."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "**Note: "
+     ],
+     [
+      "+",
+      "Hymovis One, "
+     ],
+     [
+      " ",
+      "Synvisc-One and Durolane are administered through a single intra-articular injection."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Billing subsequent injections in a series (EJ modifier)"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    37
+   ]
+  ],
+  "lines_changed": 9
+ }
+]

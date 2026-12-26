@@ -1,0 +1,27 @@
+[
+ {
+  "id": "L37210",
+  "version": 21,
+  "kind": "updated",
+  "note": [
+   "Posted 05/28/2026.",
+   "Biennial review completed 05/01/2026.",
+   "No change in coverage.",
+   "Minor grammatical changes were made throughout."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

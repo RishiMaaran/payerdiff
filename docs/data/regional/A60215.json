@@ -1,0 +1,37 @@
+[
+ {
+  "id": "A60215",
+  "version": 6,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 10/01/2026",
+   "Revision Explanation: Under ICD-10 Codes that Support Medical Necessity Group 1: Codes added K74.0A. This revision is due to the Annual ICD-10-CM Code Update and will become effective 10/1/2026."
+  ],
+  "previous": 4,
+  "covered_added": [
+   [
+    "K74.0A",
+    "Hepatic fibrosis, moderate fibrosis"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A60215",
+  "version": 4,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

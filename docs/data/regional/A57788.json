@@ -1,0 +1,192 @@
+[
+ {
+  "id": "A57788",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following codes have been added to ICD-10-CM Codes that Support Medical Necessity in Group 1 and Group 2: C78.31, C78.32, and C79.83.",
+   "Additionally, descriptive headings have been added to all groups within the CPT/HCPCS Codes and ICD-10-CM Codes that Support Medical Necessity sections to improve readability and facilitate easier navigation."
+  ],
+  "previous": 41,
+  "covered_added": [
+   [
+    "C78.31",
+    "Secondary malignant neoplasm of larynx"
+   ],
+   [
+    "C78.32",
+    "Secondary malignant neoplasm of pharynx"
+   ],
+   [
+    "C79.83",
+    "Secondary malignant neoplasm of oral cavity"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    19
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The rationale for this approach must be clearly documented in the medical record."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Injection of Somatic Nerves including: Trigeminal, Occipital, Brachial Plexus, Axillary, Suprascapular, Intercostal, Ilioinguinal, Pudendal, Sciatic, Femoral, Lumbar, or Genicular Regions"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report CPT code [code] for injections of anesthetic agents and/or steroids to the facial nerve or cervical plexus"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Injection of Other Peripheral Plexus, Nerve, or Branch"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Injection of Plantar Common Digital Nerve(s)/Morton’s Neuroma"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Injection of Somatic Nerves including: Trigeminal, Occipital, Brachial Plexus, Axillary, Suprascapular, Intercostal, Ilioinguinal, Pudendal, Sciatic, Femoral, Lumbar, or Genicular Regions"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: [17 codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Injection of Other Peripheral Plexus, Nerve, or Branch"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT code: [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Injection of Plantar Common Digital Nerve(s)/Morton’s Neuroma"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 6
+ }
+]

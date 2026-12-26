@@ -1,0 +1,150 @@
+[
+ {
+  "id": "A58277",
+  "version": 16,
+  "kind": "updated",
+  "note": [
+   "Under Article Text under Coding Guidance removed the sensor wear durations of 90, 180 or 365-days.",
+   "No coding changes were made to the article."
+  ],
+  "previous": 13,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coding Guidance"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Implantation of an implantable continuous glucose monitor (I-CGM) that meets the appropriate criteria as mentioned in LCD L38743 Implantable Continuous Glucose Monitors (I-CGM) is reported "
+     ],
+     [
+      "-",
+      "for either the 90, 180 or 365-day implantable glucose sensors."
+     ],
+     [
+      "+",
+      "as follows:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Implantation of "
+     ],
+     [
+      "-",
+      "a 90, 180 or 365-day "
+     ],
+     [
+      "+",
+      "an "
+     ],
+     [
+      " ",
+      "implantable glucose sensor is reported with:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT®/HCPCS code [code] - Creation of subcutaneous pocket with insertion of implantable interstitial glucose sensor, including system activation and patient training"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Removal of "
+     ],
+     [
+      "-",
+      "a 90, 180 or 365-day "
+     ],
+     [
+      "+",
+      "an "
+     ],
+     [
+      " ",
+      "implantable glucose senor is reported with:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT®/HCPCS code [code] - Removal of implantable interstitial glucose sensor from subcutaneous pocket via incision"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Removal of "
+     ],
+     [
+      "-",
+      "a 90, 180 or 365-day "
+     ],
+     [
+      "+",
+      "an "
+     ],
+     [
+      " ",
+      "implantable glucose sensor with immediate insertion of a new implantable sensor is reported with:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT®/HCPCS code [code] - Removal of implantable interstitial glucose sensor with creation of subcutaneous pocket at different anatomic site and insertion of new implantable sensor, including system activation"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

@@ -1,0 +1,73 @@
+[
+ {
+  "id": "A56796",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual CPT/HCPCS Code Updates.",
+   "The following CPT code has been deleted and therefore has been removed from the article: [code] in Group 2 CPT/HCPCS Codes."
+  ],
+  "previous": 26,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: ICD-10-CM codes Z89.521, Z89.522, Z96.651, Z96.652, Z96.653 and Z96.659 are considered status codes and should not be used with a diagnosis code from one of the body system chapters, if the diagnosis code includes the information provided by the status code."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

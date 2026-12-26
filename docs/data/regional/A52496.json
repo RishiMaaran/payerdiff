@@ -1,0 +1,1074 @@
+[
+ {
+  "id": "A52496",
+  "version": 64,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 08/01/2026",
+   "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS:",
+   "Removed: K-level modifier information that pertained to claims submitted for knee, foot, ankle, and hip HCPCS codes",
+   "Revised: “This expectation of functional ability information must be clearly documented and retained in the prosthetist's records.” to “Functional ability information must be clearly documented and retained in the prosthetist's records.,” as clarification",
+   "Revised: “The simple entry of a K modifier in those records is not sufficient.” to “The simple entry of a K-level modifier in those records is not sufficient.,” as clarification",
+   "MODIFIERS:",
+   "Revised: “GA, GY, GZ, KX, LT, and RT MODIFIERS:” to “GA, GY, GZ, K0, K1, K2, K3, K4, KX, LT, and RT MODIFIERS:”",
+   "Added: “K-level modifiers are K0, K1, K2, K3, and K4.",
+   "These modifiers are used to indicate the expected beneficiary functional level.",
+   "Information to support the K-level modifier must be retained in the supplier’s files and available to the DME MAC upon request.,” as clarification",
+   "Added: K-level modifier information that pertains to claims submitted for knee, foot, ankle, and hip HCPCS codes (relocated from the POLICY SPECIFIC DOCUMENTATION REQUIREMENTS section)",
+   "Added: L5827 to the HCPCS codes that must be submitted with a K-level modifier, as clarification",
+   "Added: L5845, L5850, L5855, L5925, L5926, L5968, and L5988 as HCPCS codes that must be submitted with a K-level modifier (as of dates of service on or after 08/01/2026)",
+   "Added: “Claim lines billed for these lower limb prosthetic HCPCS codes without a K-level modifier will be rejected as missing information.,” as clarification",
+   "CODING GUIDELINES:",
+   "Revised: “Codes L5940, L5950, and L5960 for ultra-light materials may only be used when materials such as carbon fiber, fiberglass, Kevlar, or other advanced composite lamination materials are used in the fabrication of a socket for an endoskeletal prosthesis.” to “Codes L5940, L5950, and L5960 for ultra-light materials may only be used when materials such as carbon fiber, fiberglass, Kevlar, or other advanced composite lamination materials are used in the fabrication of a socket for an endoskeletal prosthesis (i.e., L5301, L5312, L5321, L5331, L5341, L5700, L5701, L5702, or L5703).,” as clarification",
+   "Revised: “microprocessor controlled knee” to “microprocessor-controlled knee”",
+   "Revised: \"K-Level modifier” to “K-level modifier”",
+   "Revised: “Included features in the code are described by L5845 and L5848.” to “Features included in the code are described by L5845 and L5848.”",
+   "Revised: “The use of these codes can be used to fully describe additional features or functions not found in the prosthetic foot system (L5969, L5970, L5971, L5972, L5973, L5974, L5975, L5976, L5978, L5979 L5980, L5981 and L5987).” to “These codes can be used to fully describe additional features or functions not found in the prosthetic foot system (L5970, L5971, L5972, L5973, L5974, L5975, L5976, L5978, L5979, L5980, L5981, and L5987).,” as clarification",
+   "Revised: “Use of L5968, L5982, L5984 or L5986 is based on the beneficiary’s K-level modifier (K0-K4), as referenced in the LCD.” to “Use of L5982, L5984, L5985, or L5986 is based on the beneficiary’s K-level modifier (K0-K4), as referenced in the LCD.,” as clarification",
+   "Revised: “L5968, L5982, L5984, L5985, L5986, L5988, L5990 are additional features and/or functions that do not describe a complete prosthetic foot and may be used in combination with L5970, L5971, L5972, L5974, L5975, L5976, L5978, L5979, L5980, L5981, and L5987.” to “L5968, L5969, L5982, L5984, L5985, L5986, L5988, L5990 are additional features and/or functions that do not describe a complete prosthetic foot and may be used in combination with L5970, L5971, L5972, L5973, L5974, L5975, L5976, L5978, L5979, L5980, L5981, and L5987.,” as clarification",
+   "Revised: “microprocessor controlled foot” to “microprocessor-controlled foot”",
+   "Revised: “There is no separate payment for batteries (L7360, L7364, and L7367) and/or battery chargers (L7362, L7366, and L7368) billed concurrently with a powered base item.” to “There is no separate payment for batteries (L7360, L7364, and L7367) and/or battery chargers (L7362, L7366, and L7368) billed concurrently with a powered base item (L5781, L5782, L5856, L5857, L5858, L5859, and L5973).,” as clarification",
+   "Revised: The format of the table that pertains to items in Column II which are included in the payment for each Column I code, as clarification",
+   "06/18/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 61,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    104
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Based on Social Security Act §1834(h)(5), for purposes of determining the reasonableness and medical necessity of orthotics and prosthetics, documentation created by an orthotist or prosthetist shall be considered part of the individual’s medical record to support documentation created by the treating practitioner."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When submitting a prosthetic claim, the billed code for knee, foot, ankle and hip (HCPCS codes L5610, L5611, L5613, L5614, L5615, L5616, L5710, L5711, L5712, L5714, L5716, L5718, L5722, L5724, L5726, L5728, L5780, L5810, L5811, L5812, L5814, L5816, L5818, L5822, L5824, L5826, L5828, L5830, L5840, L5841, L5848, L5856, L5857, L5858, L5859, L5930, L5961, L5970, L5971, L5972, L5973, L5974, L5975, L5976, L5978, L5979, L5980, L5981, L5982, L5984, L5985, L5986, L5987) components must be submitted with modifiers K0 - K4, indicating the expected beneficiary functional level."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "This expectation of functional "
+     ],
+     [
+      "+",
+      "Functional "
+     ],
+     [
+      " ",
+      "ability information must be clearly documented and retained in the prosthetist's records."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The simple entry of a "
+     ],
+     [
+      "-",
+      "K "
+     ],
+     [
+      "+",
+      "K-level "
+     ],
+     [
+      " ",
+      "modifier in those records is not sufficient."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "There must be information about the beneficiary’s history and current condition which supports the designation of the functional level by the prosthetist."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For L5610, L5613, L5614, L5615, L5722, L5724, L5726, L5728, L5780, L5814, L5822, L5824, L5826, L5828, L5830, L5840, L5841, L5848, L5856, L5857, L5858 for beneficiaries whose functional level is 2, the medical records must include all of the following:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Documentation of a clinical evaluation of the beneficiary’s potential functional abilities by a treating practitioner or the prosthetist which designates a functional level of 2 ("
+     ],
+     [
+      "-",
+      "If "
+     ],
+     [
+      "+",
+      "if "
+     ],
+     [
+      " ",
+      "completed by a prosthetist, "
+     ],
+     [
+      "+",
+      "then "
+     ],
+     [
+      " ",
+      "the treating practitioner's medical records must support the functional level assigned); and,"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Discussion of the beneficiary’s overall medical health and the rationale for selection of a fluid, pneumatic, or electronic/microprocessor-control addition to a prosthetic knee system."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    25
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "MODIFIERS"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "GA, GY, GZ"
+     ],
+     [
+      "+",
+      ", K0, K1, K2, K3, K4"
+     ],
+     [
+      " ",
+      ", KX, LT, and RT MODIFIERS:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers must add the KX modifier to claim lines billed for lower limb prosthetics only if all of the coverage criteria in the “Coverage Indications, Limitations, and/or Medical Necessity” section in the related LCD have been met and evidence of such is retained in the supplier’s files and available to the DME MAC upon request."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Do not use the RTLT modifier on the same claim line and billed with 2 UOS. Claim lines billed without the RT and/or LT modifiers, or with RTLT on the same claim line and 2 UOS, will be rejected as incorrect coding."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "K-level modifiers are K0, K1, K2, K3, and K4."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "These modifiers are used to indicate the expected beneficiary functional level."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Information to support the K-level modifier must be retained in the supplier’s files and available to the DME MAC upon request."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claim lines billed for the following hip, knee, ankle, and foot HCPCS codes must be submitted with a K-level modifier: L5610, L5611, L5613, L5614, L5615, L5616, L5710, L5711, L5712, L5714, L5716, L5718, L5722, L5724, L5726, L5728, L5780, L5810, L5811, L5812, L5814, L5816, L5818, L5822, L5824, L5826, L5827, L5828, L5830, L5840, L5841, L5845, L5848, L5850, L5855, L5856, L5857, L5858, L5859, L5925, L5926, L5930, L5961, L5968, L5970, L5971, L5972, L5973, L5974, L5975, L5976, L5978, L5979, L5980, L5981, L5982, L5984, L5985, L5986, L5987, and L5988."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claim lines billed for these lower limb prosthetic HCPCS codes without a K-level modifier will be rejected as missing information."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CODING GUIDELINES"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    86
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Ultra-Light Materials"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Codes L5940, L5950, and L5960 for ultra-light materials may only be used when materials such as carbon fiber, fiberglass, Kevlar, or other advanced composite lamination materials are used in the fabrication of a socket for an endoskeletal prosthesis "
+     ],
+     [
+      "+",
+      "(i"
+     ],
+     [
+      " ",
+      "."
+     ],
+     [
+      "+",
+      "e., L5301, L5312, L5321, L5331, L5341, L5700, L5701, L5702, or L5703)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "They are not used for ultralight materials used in other components of a prosthesis – e.g., knee/shin system, pylon, ankle, foot."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    52
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This HCPCS code can fully describe a complete prosthetic knee-shin system commonly referred to as a “base” knee code."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Included features "
+     ],
+     [
+      "+",
+      "Features included "
+     ],
+     [
+      " ",
+      "in the code are described by L5845 and L5848."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The product uses an electro-mechanical system to provide basic swing and stance phase control."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    32
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Codes L5968, L5982, L5984, L5985, L5986, and L5988 describe separate products which provide either a single motion or a combination of motions generally attributed to functional movement of the lower limb during ambulation."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "The use of these "
+     ],
+     [
+      "+",
+      "These "
+     ],
+     [
+      " ",
+      "codes can be used to fully describe additional features or functions not found in the prosthetic foot system ("
+     ],
+     [
+      "-",
+      "L5969, "
+     ],
+     [
+      " ",
+      "L5970, L5971, L5972, L5973, L5974, L5975, L5976, L5978, L5979"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "L5980, L5981"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "and L5987)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "L5968 describes a product that is used as an addition to L-code foot systems for lower limb prosthesis construction."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The predicate product is a device that was manufactured by Medical Center Prosthetic, which is represented in the coding narrative by “MCP.”"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Use of "
+     ],
+     [
+      "-",
+      "L5968, "
+     ],
+     [
+      " ",
+      "L5982, L5984"
+     ],
+     [
+      "+",
+      ", L5985, "
+     ],
+     [
+      " ",
+      "or L5986 is based on the beneficiary’s K-level modifier (K0-K4), as referenced in the LCD."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "L5988 describes an endoskeletal pylon device that allows vertical shock reduction between the foot and pelvis during ambulation."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The beneficiary may qualify for an upgraded prosthetic foot based on their assigned K-level modifier (K0-K4) and any additional coverage criteria that must be met, as referenced in the LCD. A single addition code (L5970, L5971, L5972, L5974, L5975, L5976, L5978, L5979, L5980, L5981, L5987) can fully describe a complete foot and thus the use of more than one code would be considered incorrect coding (unbundling)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "L5968"
+     ],
+     [
+      "+",
+      ", L5969"
+     ],
+     [
+      " ",
+      ", L5982, L5984, L5985, L5986, L5988, L5990 are additional features and/or functions that do not describe a complete prosthetic foot and may be used in combination with L5970, L5971, L5972, "
+     ],
+     [
+      "+",
+      "L5973, "
+     ],
+     [
+      " ",
+      "L5974, L5975, L5976, L5978, L5979, L5980, L5981, and L5987."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The use of additional feature L-codes may also depend on the assigned K-level modifier (K0-K4) and any additional coverage criteria that must be met, as referenced in the LCD."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    44
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "At the time that a base item is billed, all necessary batteries and/or battery chargers are considered as included in the payment for the powered base item."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "There is no separate payment for batteries (L7360, L7364, and L7367) and/or battery chargers (L7362, L7366, and L7368) billed concurrently with a powered base item "
+     ],
+     [
+      "+",
+      "(L5781, L5782, L5856, L5857, L5858, L5859, and L5973)"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Payments for items listed in Column II are included in the payment for each Column I code."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Column I Column II"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Base codes with battery, charger and/or power included Batteries"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L5781 L7360"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L5782 L7364"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L5856 L7367"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L5857"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L5858"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L5859 Chargers"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L5973 L7362"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L7366"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L5781, L5782, L5856, L5857, L5858, L5859, L5973 L7360, L7362, L7364, L7366, L7367, L7368"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "L7368"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers should contact the DME PDAC contractor for guidance on the correct coding of these items."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ]
+  ],
+  "lines_changed": 27
+ },
+ {
+  "id": "A52496",
+  "version": 61,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/01/2026",
+   "CODING GUIDELINES:",
+   "Added: Coding guideline information for L5910, L5920, L5629, L5631, L5649, L5643, L5645, L5651, L5637, and L5650, as clarification",
+   "Revised: “For codes L5940, L5950, and L5960, the unit of service is per limb.” to “The unit of service for codes L5940, L5950, and L5960 is one per limb.” in the coding guideline information for L5940, L5950, and L5960, as clarification",
+   "Added: “The unit of service is one per limb.” to the coding guideline information for L5783, as clarification",
+   "Added: Coding guideline information for L5992",
+   "04/09/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 59,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    223
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "L5312, L5321, L5331, and L5341 include a molded prosthetic socket, an endoskeletal single axis knee-shin system, and a SACH foot."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "ALIGNABLE SYSTEM"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L5910 and L5920 describe the adjustable alignment and positioning of below or above knee prosthetic components in an endoskeletal pylon prosthetic system."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Common positional changes include rotational, angular, and length (not all-inclusive)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The unit of service for codes L5910 and L5920 is one per limb."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "PROSTHETIC CONNECTORS"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "SOCKETS"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Ultra-Light Materials"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Codes L5940, L5950, and L5960 for ultra-light materials may only be used when materials such as carbon fiber, fiberglass, Kevlar, or other advanced composite lamination materials are used in the fabrication of a socket for an endoskeletal prosthesis."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "They are not used for ultralight materials used in other components of a prosthesis – e.g., knee/shin system, pylon, ankle, foot."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "For "
+     ],
+     [
+      "+",
+      "The unit of service for "
+     ],
+     [
+      " ",
+      "codes L5940, L5950, and L5960 "
+     ],
+     [
+      "-",
+      ", the unit of service "
+     ],
+     [
+      " ",
+      "is "
+     ],
+     [
+      "+",
+      "one "
+     ],
+     [
+      " ",
+      "per limb."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Acrylic Socket"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L5629 and L5631 describe an addition to a prosthetic socket."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The fabrication includes acrylic resin which binds to ultra-light materials during the prosthetic socket fabrication process to create a rigid prosthetic socket."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The unit of service for L5629 and L5631 is one per limb."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Adjustable Residual Limb Volume Management"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "L5783 describes a complete mechanical product used as an addition to current lower extremity prosthetic base socket and socket replacement codes."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The predicate product is the RevoFit manufactured by Click Medical."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The unit of service is one per limb."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Ischial Containment/Narrow M-L"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L5649 describes an addition to an above knee prosthetic socket where the socket design includes containment of the ischial tuberosity and a proximal narrow mediolateral socket dimension to provide mediolateral socket stability during single-limb support."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The unit of service is one per limb."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Flexible Inner Socket, External Frame"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L5643, L5645, and L5651 describe an addition to a prosthetic socket that includes a flexible inner socket with a rigid outer/external frame."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The flexible inner socket is made of materials that allow for movement around the residual limb, materials can be elastic, flexible thermoplastic, or silicone-based materials (not all inclusive)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The rigid external frame provides stability to the flexible inner socket and a rigid connection to other components."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The unit of service for codes L5643, L5645, and L5651 is one per limb."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Total Contact"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L5637 and L5650 describe an addition to a prosthetic socket where the entire inner surface of the prosthetic socket maintains consistent contact with the entire surface of the residual limb."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The unit of service for codes L5637 and L5650 is one per limb."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Replacements"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Foot covers are included in the codes for a prosthetic foot component and are not separately payable."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L5992 (ALL LOWER EXTREMITY PROSTHESIS, FOOT SHELL FOR MODULAR FOOT/NON-SOLID ANKLE CUSHION HEEL (SACH) REPLACEMENT ONLY) describes a replacement external prosthetic foot shell that provides a protective covering for the internal keel structure of a prosthetic foot."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "At the initial issue of a prosthetic foot, this replacement external prosthetic foot shell is not separately payable."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The HCPCS code includes any materials (L7510) or repair labor (L7520) associated with the delivery of the foot shell."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "KNEES"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    139
+   ]
+  ],
+  "lines_changed": 26
+ }
+]

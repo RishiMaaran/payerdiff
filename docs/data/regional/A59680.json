@@ -1,0 +1,90 @@
+[
+ {
+  "id": "A59680",
+  "version": 5,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/05/2026",
+   "CODING GUIDELINES:",
+   "Revised: E0734 coding guideline information, by changing “electrical stimulation” to “stimulation” (in regard to the stimulation delivered to the nerves)",
+   "Revised: A4542 coding guideline information, by changing “integrated electrodes” to “integrated electrodes or actuators” (in regard to components included in the wrist band)",
+   "12/03/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    38
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CODING GUIDELINES"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Code E0734 describes an external upper limb tremor stimulator that delivers customized "
+     ],
+     [
+      "-",
+      "electrical "
+     ],
+     [
+      " ",
+      "stimulation transcutaneously to the nerves of the upper extremity."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Code A4542 describes related accessories and supplies used with an external upper limb tremor stimulator and includes, but is not limited to, the wrist band with integrated electrodes "
+     ],
+     [
+      "+",
+      "or actuators"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code A4542 is separately billed at initial issue of the external upper limb tremor stimulator of the peripheral nerves of the wrist (E0734) and can be billed every ninety (90) days thereafter."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

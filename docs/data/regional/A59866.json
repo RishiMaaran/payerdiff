@@ -1,0 +1,60 @@
+[
+ {
+  "id": "A59866",
+  "version": 6,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Paragraph added the following verbiage:",
+   "“If using an unspecified CPT/HCPCS code, add the description of “intradiscal injection.” Both the procedure and associated drug(s) will be denied.",
+   "Use of CPT/HCPCS [code] for services defined in this policy will be considered incorrect coding.”",
+   "Under CPT/HCPCS Codes Group 1: Codes added [2 codes].",
+   "This revision is retroactive effective for dates of service on or after 4/13/25."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 2,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following CPT/HCPCS codes are noncovered."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If using an unspecified CPT/HCPCS code, add the description of “intradiscal injection.” Both the procedure and associated drug(s) will be denied."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Use of CPT/HCPCS [code] for services defined in this policy will be considered incorrect coding."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "id": "A56938",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM code has been deleted and therefore removed from the article: Z68.1 in ICD-10-CM codes Group 2.",
+   "The following ICD-10-CM codes that Support Medical Necessity have been added to the article in Group 2: Z68.18 and Z68.19.",
+   "Minor formatting changes have been made throughout the article."
+  ],
+  "previous": 46,
+  "covered_added": [
+   [
+    "Z68.18",
+    "Body mass index [BMI] 18.4 or less, adult"
+   ],
+   [
+    "Z68.19",
+    "Body mass index [BMI] 18.5-19.9, adult"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "Z68.1",
+    "Body mass index [BMI] 19.9 or less, adult"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The submitted CPT/HCPCS code must describe the service performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Implantation, Replacement, and Removal of Hypoglossal Nerve Stimulation"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Primary Diagnosis for Implantation and Replacement of Hypoglossal Nerve Stimulation"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Secondary Diagnosis for Implantation and Replacement of Hypoglossal Nerve Stimulation"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Primary Diagnosis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Secondary Diagnosis"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All those not listed under the \"ICD-10 Codes that Support Medical Necessity\" section of this article."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 6
+ }
+]

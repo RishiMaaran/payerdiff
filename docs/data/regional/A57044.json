@@ -1,0 +1,35 @@
+[
+ {
+  "id": "A57044",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 08/06/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 21,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57044",
+  "version": 21,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 12/04/2025",
+   "Revision Explanation: Removed codes L85.0-L85.2 and L85.8 from group 2 ICD-10 code list as they were included in error."
+  ],
+  "first": false
+ }
+]

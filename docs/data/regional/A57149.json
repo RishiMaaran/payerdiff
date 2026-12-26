@@ -1,0 +1,63 @@
+[
+ {
+  "id": "A57149",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 10/01/2026",
+   "Revision Explanation: Annual ICD -10 Update.",
+   "Deleted Z68.1 and added Z68.18 and Z68.19 to Support Medical Necessity, Group 2."
+  ],
+  "previous": 20,
+  "covered_added": [
+   [
+    "Z68.18",
+    "Body mass index [BMI] 18.4 or less, adult"
+   ],
+   [
+    "Z68.19",
+    "Body mass index [BMI] 18.5-19.9, adult"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "Z68.1",
+    "Body mass index [BMI] 19.9 or less, adult"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57149",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 03/05/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

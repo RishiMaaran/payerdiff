@@ -1,0 +1,34 @@
+[
+ {
+  "id": "L34074",
+  "version": 39,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 03/05/2026",
+   "This final LCD is being retired and combined into the JE LCD so that JE and JF will have one unified document and policy number"
+  ]
+ },
+ {
+  "id": "L34074",
+  "version": 38,
+  "kind": "updated",
+  "note": [
+   "Policy was updated to correct typographical errors.",
+   "Under Coverage Indications, Limitations and/or Medical Necessity, corrected ‘nonresponsiveness’ to ‘non-responsiveness.’ Under Associated Information, corrected ‘and An’ to ‘and an.’"
+  ],
+  "previous": 33,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,139 @@
+[
+ {
+  "id": "A57189",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "Under Coding Information: CPT/HPCPS Codes: Group 1 codes: Group 1 Paragraph.",
+   "Removed “The Section titled “Does the 'CPT 30% Rule' apply?” needs clarification.",
+   "This rule comes from the AMA (American Medical Association), the organization that holds the copyrights for all CPT codes.",
+   "The rule states that if, in a given section (e.g., surgery) or subsection (e.g., surgery, integumentary) of the CPT Manual, more than 30% of the codes are listed in the LCD, then the short descriptors must be used rather than the long descriptors found in the CPT Manual,” and replaced with “Providers are reminded to refer to the long descriptors of the CPT ®codes in the CPT® book.”",
+   "Under ICD-10-CM Codes that Support Medical Necessity;",
+   "Group 1 added I42.00, I42.09, I42.81, I42.89, I49.81, I49.82, I49.89, deleted I42.0, I42.8, I49.8.",
+   "This is due to October 2026 ICD10 Updates and is effective 10/1/2026."
+  ],
+  "previous": 28,
+  "covered_added": [
+   [
+    "I42.00",
+    "Dilated cardiomyopathy, unspecified"
+   ],
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ],
+   [
+    "I49.81",
+    "Brugada syndrome"
+   ],
+   [
+    "I49.82",
+    "Ventricular bigeminy"
+   ],
+   [
+    "I49.89",
+    "Other specified cardiac arrhythmias not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ],
+   [
+    "I49.8",
+    "Other specified cardiac arrhythmias"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "At a minimum two (2) Phase II studies (human feasibility studies suggesting efficacy, pilots) or one (1) Phase III study (primary evidence of safety and efficacy, pivotal) must be submitted for the Medical Director's review."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The Section titled “Does the 'CPT 30% Rule' apply?” needs clarification."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This rule comes from the AMA (American Medical Association), the organization that holds the copyrights for all CPT codes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Providers are reminded to refer to the long descriptors of the CPT ®codes in the CPT® book."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The rule states that if, in a given section (e.g., surgery) or subsection (e.g., surgery, integumentary) of the CPT Manual, more than 30% of the codes are listed in the LCD, then the short descriptors must be used rather than the long descriptors found in the CPT Manual."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*“Use T45.1X5A T45.1X5D and T45.1X5S in addition to the code that indicates the nature of the condition”"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

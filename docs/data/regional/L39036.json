@@ -1,0 +1,207 @@
+[
+ {
+  "id": "L39036",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 23,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L39036",
+  "version": 23,
+  "kind": "updated",
+  "note": [
+   "Corrected link for #31 in the bibliography."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L39036",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 4/09/2026",
+   "Under the \"Coverage Indications\" section, #6 was updated as follows:",
+   "6. Repeat ESI when the first injection directly and significantly provided improvement of the condition being treated may be considered medically reasonable and necessary when the medical record documents a minimum of consistent 50% improvement in pain for at least three (3) months or at least 50% consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the same scale.7,8 If a patient fails to respond well to the initial ESI, a repeat ESI after 14 days can be performed, using a different approach, level and/or medication if appropriate, with the rationale and medical necessity for the second ESI documented in the medical record.",
+   "Under *Note: revised “and/or” to “or.”"
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    32
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "5. It is medically reasonable and necessary to perform TFESIs bilaterally only when clinically indicated."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "6. Repeat ESI when the first injection directly and significantly provided improvement of the condition being treated may be considered medically reasonable and necessary when the medical record documents "
+     ],
+     [
+      "+",
+      "a minimum of consistent 50% improvement in pain for at least three (3) months or "
+     ],
+     [
+      " ",
+      "at least 50% "
+     ],
+     [
+      "-",
+      "of sustained "
+     ],
+     [
+      "+",
+      "consistent "
+     ],
+     [
+      " ",
+      "improvement in "
+     ],
+     [
+      "-",
+      "pain relief "
+     ],
+     [
+      "+",
+      "the ability to perform previously painful movements "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "/or improvement in function measured from "
+     ],
+     [
+      "+",
+      "ADLs as compared to "
+     ],
+     [
+      " ",
+      "baseline "
+     ],
+     [
+      "+",
+      "measurement "
+     ],
+     [
+      " ",
+      "using the same scale"
+     ],
+     [
+      "-",
+      "* for at least three months"
+     ],
+     [
+      " ",
+      ".7,8 If a patient fails to respond well to the initial ESI, a repeat ESI after 14 days can be performed, using a different approach, level and/or medication if appropriate, with the rationale and medical necessity for the second ESI documented in the medical record."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "7. An initial injection of contrast is required to confirm epidural placement, unless the patient has a contraindication to contrast."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "9. Patient’s should be part of an active rehabilitation program, home exercise program or functional restoration program.10,12"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*Note: The scales used to measure pain "
+     ],
+     [
+      "-",
+      "and/"
+     ],
+     [
+      " ",
+      "or disability must be documented in the medical record."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Acceptable scales include but are not limited to: verbal rating scales, Numerical Rating Scale (NRS) and Visual Analog Scale (VAS) for pain assessment, and Pain Disability Assessment Scale (PDAS), Oswestry Disability Index (ODI), Oswestry Low Back Pain Disability Questionnaire (OSW), Quebec Back Pain Disability Scale (QUE), Roland Morris Pain Scale, Back Pain Functional Scale (BPFS), and the PROMIS profile domains to assess function."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    73
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

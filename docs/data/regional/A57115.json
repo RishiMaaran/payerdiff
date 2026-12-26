@@ -1,0 +1,25 @@
+[
+ {
+  "id": "A57115",
+  "version": 10,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual Code Updates.",
+   "The following CPT codes had short descriptor changes: from Group 1 codes [2 codes] and from Group 2 code [code]."
+  ],
+  "previous": 7,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

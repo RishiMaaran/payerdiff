@@ -1,0 +1,353 @@
+[
+ {
+  "id": "A57554",
+  "version": 52,
+  "kind": "updated",
+  "note": [
+   "Posted 07/30/2026 Under ICD-10 Codes that Support Medical Necessity, removed J1577 from Group 14 Paragraph as it was added in error."
+  ],
+  "previous": 50,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10 code I78.8 for Systemic Capillary Leak Syndrome (SCLS), also referred to as Clarkson Disease."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J1575"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J1575, J1577"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "WPS GHA Part B will cover the cost as “incident to” for a maximum of 2 episodes to provide teaching in the office setting, effective 12/15/2016."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A57554",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Posted 07/09/2026 Under CPT/HCPCS Codes Group 1 Paragraph added CPT code J1577, and changed code description for J1569.",
+   "Under ICD-10 Codes that Support Medical Necessity added CPT code J1577 to Group 13 Paragraph and Group 14 Paragraph.",
+   "These revisions are due to the 2026 Q3 CPT/HCPCS code updates and are effective 07/01/2026."
+  ],
+  "previous": 47,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J1577",
+    "INJECTION, IMMUNE GLOBULIN (QIVIGY), 100 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    19
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "J0840"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "J1459, J1554, J1556, J1557, J1561, J1566, J1568, J1569, J1572, "
+     ],
+     [
+      "+",
+      "J1577, "
+     ],
+     [
+      " ",
+      "J1599"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Report ICD-10 code I78.8 for Systemic Capillary Leak Syndrome (SCLS), also referred to as Clarkson Disease."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "J1575, J1577"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "J1575"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "WPS GHA Part B will cover the cost as “incident to” for a maximum of 2 episodes to provide teaching in the office setting, effective 12/15/2016."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A57554",
+  "version": 47,
+  "kind": "updated",
+  "note": [
+   "Posted 04/09/2026 HCPCS code J1572 was added back to CPT/HCPCS Codes Group 1 Codes."
+  ],
+  "previous": 45,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J1572",
+    "INJECTION, IMMUNE GLOBULIN, (FLEBOGAMMA/FLEBOGAMMA DIF), INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), 500 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Medical Records must be made available to the Contractor upon request."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "HCPCS code J1572 is a valid code and will be added to the table at a later date."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Diagnosis codes must be coded to the highest level of specificity."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A57554",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Posted 03/26/2026 Article revised to add back to Group 1 Paragraph HCPCS code J1572.",
+   "This code was not deleted with the 2026 Annual CPT/HCPCS Code Update and deleted due to system error.",
+   "This is effective 01/01/2026.",
+   "Correction to revision history on 02/26/2026.",
+   "Under ICD-10 Codes that Support Medical Necessity added G35.C2, not C35.C2."
+  ],
+  "previous": 41,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Medical Records must be made available to the Contractor upon request."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HCPCS code J1572 is a valid code and will be added to the table at a later date."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Diagnosis codes must be coded to the highest level of specificity."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A57554",
+  "version": 41,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2025 Under CMS National Coverage Policy removed CR references to Publication 100-04.",
+   "Under ICD-10 Codes that Support Medical Necessity added G35.A, G35.B1, G35.B2, G35.C1, and C35.C2 to Group 13 Codes Group 13 Codes effective 10/01/2025.",
+   "Biennial review completed 1/15/2026."
+  ],
+  "previous": 38,
+  "covered_added": [
+   [
+    "G35.A",
+    "Relapsing-remitting multiple sclerosis"
+   ],
+   [
+    "G35.B1",
+    "Active primary progressive multiple sclerosis"
+   ],
+   [
+    "G35.B2",
+    "Non-active primary progressive multiple sclerosis"
+   ],
+   [
+    "G35.C1",
+    "Active secondary progressive multiple sclerosis"
+   ],
+   [
+    "G35.C2",
+    "Non-active secondary progressive multiple sclerosis"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1572",
+    "INJECTION, IMMUNE GLOBULIN, (FLEBOGAMMA/FLEBOGAMMA DIF), INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), 500 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

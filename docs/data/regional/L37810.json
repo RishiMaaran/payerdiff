@@ -1,0 +1,69 @@
+[
+ {
+  "id": "L37810",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 25,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L37810",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "Deactivated the broken links which are now present as historical in Bibliography #15 and #16 under \"Next-Generation Sequence (NGS) Comprehensive Genomic Profile (CGP) Testing\" section, effective May 15, 2026."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L37810",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Under Bibliography section Next-Generation Sequence (NGS) Comprehensive Genomic Profile (CGP) Testing broken link #9 corrected."
+  ],
+  "previous": 17,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

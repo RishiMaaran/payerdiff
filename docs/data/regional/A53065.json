@@ -1,0 +1,110 @@
+[
+ {
+  "id": "A53065",
+  "version": 80,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added L1972.",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Update and is effective for dates of service on or after 10/1/26."
+  ],
+  "previous": 79,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "L1972",
+    "ANKLE FOOT ORTHOSIS, PLASTIC OR OTHER MATERIAL WITH ANKLE JOINT, WITH OR WITHOUT DORSIFLEXION ASSIST, PREFABRICATED, OFF-THE SHELF"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A53065",
+  "version": 79,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes deleted M72.2, S23.420A, S23.420D and S23.420S and added M67.A01, M67.A02, M72.21 and M72.22.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 76,
+  "covered_added": [
+   [
+    "M67.A01",
+    "Plantar fasciitis, right foot"
+   ],
+   [
+    "M67.A02",
+    "Plantar fasciitis, left foot"
+   ],
+   [
+    "M72.21",
+    "Plantar fascial fibromatosis, right foot"
+   ],
+   [
+    "M72.22",
+    "Plantar fascial fibromatosis, left foot"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "M72.2",
+    "Plantar fascial fibromatosis"
+   ],
+   [
+    "S23.420A",
+    "Sprain of sternoclavicular (joint) (ligament), initial encounter"
+   ],
+   [
+    "S23.420D",
+    "Sprain of sternoclavicular (joint) (ligament), subsequent encounter"
+   ],
+   [
+    "S23.420S",
+    "Sprain of sternoclavicular (joint) (ligament), sequela"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A53065",
+  "version": 76,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes the description was revised for [13 codes].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is retroactive effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 72,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

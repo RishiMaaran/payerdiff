@@ -1,0 +1,34 @@
+[
+ {
+  "id": "L33791",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "CMS NATIONAL COVERAGE POLICY:",
+   "Added: “280.1,” as clarification",
+   "HCPCS CODES:",
+   "Added: E0150 to Group 1 Codes",
+   "10/01/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "E0150",
+    "COMBINATION WHEELED WALKER WITH SEAT AND TRANSPORT CHAIR, FOLDING, ADJUSTABLE OR FIXED HEIGHT"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

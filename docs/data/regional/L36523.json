@@ -1,0 +1,116 @@
+[
+ {
+  "id": "L36523",
+  "version": 35,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2026 Biennial review complete 01/23/2026.",
+   "Minor formatting changes were made throughout."
+  ],
+  "previous": 33,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    38
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "During the last two decades, the interest in CV biomarkers as early screening tools has risen dramatically, largely fueled by the recognition that traditional CV risk factors (diabetes, smoking, hypertension and hyperlipidemia) do not fully explain individual variation in CV risk, and by advances in genetic and molecular research."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Risk assessment for determining the 10-year risk for developing coronary heart disease (CHD) is traditionally carried out using the Framingham risk score "
+     ],
+     [
+      "+",
+      "(http://www"
+     ],
+     [
+      " ",
+      "."
+     ],
+     [
+      "+",
+      "nhlbi.nih.gov/guidelines/cholesterol/atp3xsum.pdf) or other classification that incorporates a lipid profile in the calculation."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Despite the Framingham risk-scoring tool, clinicians have sought non-traditional lipid and other biomarker measurements to predict CV events."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    56
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Patient has LDL-C between 100-130 mg/dL; and"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Patient has "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "or more CHD major risk factors, including"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Age (Men > 50 years;"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    219
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

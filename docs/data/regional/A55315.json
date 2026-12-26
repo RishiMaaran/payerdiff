@@ -1,0 +1,49 @@
+[
+ {
+  "id": "A55315",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: This is retro effective to 10/16/2016",
+   "Revision Explanation: Corrected typo for CPT from [2 codes] under coding section for complex proton therapy.",
+   "Complex - Proton treatment delivery to one or more treatment areas utilizing two or more ports per treatment area with matching or patching fields and/or multiple isocenters, with custom blocks and compensators (CPT [code])."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 2,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A55315",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 10/02/2025",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 17,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

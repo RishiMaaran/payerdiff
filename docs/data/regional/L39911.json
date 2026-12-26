@@ -1,0 +1,896 @@
+[
+ {
+  "id": "L39911",
+  "version": 10,
+  "kind": "updated",
+  "note": [
+   "Posted 09/03/2026 Typographical errors corrected throughout."
+  ],
+  "previous": 9,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    42
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Conservative treatment as clinically appropriate for the patient’s current episode of care typically include 1 or more of the following: anti-inflammatory medications, analgesics, flexibility and muscle strengthening exercises, supervised physical therapy (ADLs diminished despite completing a plan of care), activity restrictions as is reasonable, assistive device use, weight reduction as appropriate, and/or therapeutic injections into the knee as appropriate."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "When non-surgical management is not appropriate, the medical record must clearly document the bases for that conclusion.1,2,"
+     ],
+     [
+      "-",
+      "19"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Replacement/Revision of TKA"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    47
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "L39911",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Posted 08/27/2026 Biennial review completed 07/21/2026.",
+   "Grammatical and typographical changes were made throughout with no change in coverage."
+  ],
+  "previous": 7,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Joint replacement surgery has been performed on millions of people over the past several decades."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "There are roughly over 1.2 million total knee and hip replacements performed annually in the Unites States and this number will continue to rise as our population ages"
+     ],
+     [
+      "-",
+      "(rheumatology"
+     ],
+     [
+      " ",
+      "."
+     ],
+     [
+      "-",
+      "org/patients/joint-replacement-surgery)"
+     ],
+     [
+      "+",
+      "20 Total joint replacement has proven to be an important medical advancement in the field of orthopedic surgery with the hip and the knee being the most commonly replaced joints"
+     ],
+     [
+      " ",
+      "."
+     ],
+     [
+      "+",
+      "5"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Total joint replacement has proven to be an important medical advancement in the field of orthopedic surgery with the hip and the knee being the most commonly replaced joints.5"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The knee is the largest joint in the body and is vital to movement."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The hip is comprised of 2 compartments, the femoral head which is the ball, and the acetabulum which is the socket."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These are covered with articular cartilage, the bursa, and "
+     ],
+     [
+      "-",
+      "is "
+     ],
+     [
+      "+",
+      "are "
+     ],
+     [
+      " ",
+      "lubricated by synovial fluid produced by the synovial membrane."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The most common reason people seek knee replacement surgery is for arthritis of the knee joint."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Type "
+     ],
+     [
+      "+",
+      "Types "
+     ],
+     [
+      " ",
+      "of arthritis include osteoarthritis (OA), rheumatoid arthritis "
+     ],
+     [
+      "+",
+      "(RA)"
+     ],
+     [
+      " ",
+      ", and traumatic arthritis."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Pain is most prevalent with activity, but immobility can cause difficulty in mobilizing after being seated for a long time."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Arthritis can cause severe "
+     ],
+     [
+      "-",
+      "limitation "
+     ],
+     [
+      "+",
+      "limitations "
+     ],
+     [
+      " ",
+      "when performing activities of daily living (ADL) such as but not limited to walking, squatting, and climbing stairs."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Other findings that prompt consideration of "
+     ],
+     [
+      "-",
+      "total knee arthroplasty "
+     ],
+     [
+      "+",
+      "TKA "
+     ],
+     [
+      " ",
+      "include chronic knee inflammation or swelling not relieved by rest, knee stiffness, lack of pain relief after taking non-steroidal anti-inflammatory medications, and failure to achieve symptom improvement with other conservative therapies such as steroid injections and physical therapy."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Osteonecrosis "
+     ],
+     [
+      "+",
+      "(ON)"
+     ],
+     [
+      " ",
+      ", fracture and malignancy are additional reasons to proceed with total knee replacement surgery."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The goal of total knee replacement surgery is to relieve pain and improve or increase patient function."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Total hip replacement surgery is most often performed due to severe pain caused by OA of the hip joint."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Rheumatoid Arthritis"
+     ],
+     [
+      "+",
+      "RA"
+     ],
+     [
+      " ",
+      ", traumatic arthritis, malignancy involving the hip joint, fracture and "
+     ],
+     [
+      "-",
+      "osteonecrosis "
+     ],
+     [
+      "+",
+      "ON "
+     ],
+     [
+      " ",
+      "of the femoral head are also causes for hip replacement surgery."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Pain from the damaged hip joint can cause disruption of sleep due to the inability to lie on the affected hip, and "
+     ],
+     [
+      "+",
+      "can "
+     ],
+     [
+      " ",
+      "also cause "
+     ],
+     [
+      "-",
+      "limitation "
+     ],
+     [
+      "+",
+      "limitations "
+     ],
+     [
+      " ",
+      "to ADLs such as walking, bathing and cooking."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When pain is not relieved with conservative therapies such as non-steroidal anti-inflammatories (NSAIDS), physical therapy, activity modification, or assistive devices, hip replacement may be indicated."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Avascular necrosis of the knee;6,7 or"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Advanced joint disease demonstrated by all "
+     ],
+     [
+      "-",
+      "of "
+     ],
+     [
+      " ",
+      "the following:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Radiographic supported evidence or when conventional radiography is not adequate, magnetic resonance imaging (MRI) and/or computed tomography (CT) (in situations when MRI is non-diagnostic or not able to be performed) supported evidence (subchondral cysts, subchondral sclerosis, periarticular osteophytes, joint subluxation, joint space narrowing, avascular necrosis);7 and"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Non-surgical medical management is usually implemented for 3-months or more to assess effectiveness."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Conservative treatment as clinically appropriate for the patient’s current episode of care typically include "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "or more of the following"
+     ],
+     [
+      "-",
+      "” "
+     ],
+     [
+      "+",
+      ": "
+     ],
+     [
+      " ",
+      "anti-inflammatory medications, analgesics, flexibility and muscle strengthening exercises, supervised physical therapy "
+     ],
+     [
+      "-",
+      "[Activities of daily living "
+     ],
+     [
+      " ",
+      "(ADLs "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "diminished despite completing a plan of care"
+     ],
+     [
+      "-",
+      "]"
+     ],
+     [
+      "+",
+      ")"
+     ],
+     [
+      " ",
+      ", activity restrictions as is reasonable"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "assistive device use, weight reduction as appropriate, "
+     ],
+     [
+      "+",
+      "and/or "
+     ],
+     [
+      " ",
+      "therapeutic injections into the knee as appropriate."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When non-surgical management is not appropriate, the medical record must clearly document the bases for that conclusion.1,2,19"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Progressive or substantial periprosthetic bone loss;7 or"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Fracture or mechanic failure of "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "or more components;7 or"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Infection;7 or"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Aseptic loosening of "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "or more components;7 or"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Failure and wear of the prosthetic components leading to symptomatic synovitis,7 or"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Malignancy of the joint involving the bones or soft tissues of the pelvis or proximal femur;10 or"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Avascular necrosis ("
+     ],
+     [
+      "-",
+      "osteonecrosis "
+     ],
+     [
+      "+",
+      "ON "
+     ],
+     [
+      " ",
+      "of femoral head);10,15 or"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Fracture of the femoral neck;10 or"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Mal-union of acetabular or proximal femur fracture;10 or"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Advanced joint disease as evidenced by all "
+     ],
+     [
+      "-",
+      "of "
+     ],
+     [
+      " ",
+      "the following:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Radiographic, or MRI evidence supporting the advanced joint disease;12 and"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Non-surgical medical management is usually implemented for 3 months or more to assess effectiveness."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Conservative treatment as clinically appropriate for the patient’s current episode of care typically include "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "or more of the following: unsupervised exercise ("
+     ],
+     [
+      "-",
+      "ie: "
+     ],
+     [
+      "+",
+      "i.e., "
+     ],
+     [
+      " ",
+      "aerobic, strengthening, stretching, Tai-chi, etc.) or completion of a supervised physical therapy program (land or aquatic based), topical or oral anti-inflammatory medications, analgesics, assistive device use, weight reduction as appropriate, acupuncture or therapeutic intraarticular injections as appropriate."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "When non-surgical management is not appropriate, the medical record must clearly document the "
+     ],
+     [
+      "-",
+      "bases "
+     ],
+     [
+      "+",
+      "basis "
+     ],
+     [
+      " ",
+      "for that conclusion.1,10,19"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Replacement/Revision THA"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Instability of "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "or both components;14 or"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Fracture or mechanical failure of the implant;14 or"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "TKA or THA is not considered medically reasonable and necessary when any of the above criteria are not met."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "TKA or THA is not considered medically reasonable and necessary when "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "or more of the following contraindications are present:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Active infection of the hip or knee joint or active systemic bacteremia7,10"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This local coverage determination (LCD) is only addressing medical necessity criteria for performing total knee and hip replacement surgery."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The indications in this LCD are not to be applied for unicompartmental knee replacement surgery which is only contained to "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "compartment of the knee."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "However, failed previous unicompartmental joint replacement is an indication for performing TKA."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The devices/implants for total knee and total hip replacement surgeries are regulated by the "
+     ],
+     [
+      "+",
+      "Food and Drug Administration ("
+     ],
+     [
+      " ",
+      "FDA"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "as medical devices."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The devices used should be class II or class III devices that meet the requirements as outlined in the CFR, Title 21, Volume 8, Chapter I, Subchapter H, Part 888 Orthopedic Devices."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 21
+ }
+]

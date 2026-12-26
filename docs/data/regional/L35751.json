@@ -1,0 +1,147 @@
+[
+ {
+  "id": "L35751",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2026: Biennial review completed 01/20/2026.",
+   "Formatting and grammatical changes made with no coverage changes."
+  ],
+  "previous": 47,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The information is necessary for appropriate medical and/or surgical management;"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The test is not redundant "
+     ],
+     [
+      "+",
+      "because "
+     ],
+     [
+      " ",
+      "of other diagnostic procedures that must be performed."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Definitions:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    110
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If a more current preoperative scan is indicated for a patient with multiple comorbidities having difficulty being stabilized for surgery or a change in condition, the medical record would need to support the medical necessity of the second scan."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Only "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "limited study is considered reasonable and necessary post operatively within 72 hours of a saphenous vein ablation, whether surgery is performed on 1 side or bilaterally."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Pre-surgical conduit mapping of the radial artery(ies) should only be accompanied by vein-mapping studies when the arterial studies demonstrate a non-acceptable conduit, or an insufficient conduit is available for multiple bypass procedures."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Duplex scanning and physiologic studies may be reimbursed during the same encounter if the physiologic studies are abnormal and/or to evaluate vascular trauma, thromboembolic events or aneurysmal disease."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The documentation must support "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "medical necessity."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation must be provided supporting the need for more than 1 imaging study Doppler flow or vessel mapping and arteriogram."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

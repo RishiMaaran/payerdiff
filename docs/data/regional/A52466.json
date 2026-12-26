@@ -1,0 +1,716 @@
+[
+ {
+  "id": "A52466",
+  "version": 91,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/01/2026",
+   "MODIFIERS:",
+   "Added: KO, KP, and KQ modifier information (relocated from the CODING GUIDELINES section)",
+   "CODING GUIDELINES:",
+   "Removed: KO, KP, and KQ modifier information",
+   "ICD-10-CM CODES THAT SUPPORT MEDICAL NECESSITY:",
+   "Added: ICD-10-CM code E84.0 to Group 8 Codes, as clarification",
+   "Added: ICD-10-CM code E84.9 to Groups 1, 2, 3, 5, 7, 8, 9, 10, 12, 13, and 15 Codes, as clarification",
+   "Added: HCPCS code A7006 to Group 1 Paragraph, as clarification Added: HCPCS code A7005 to Group 3 Paragraph, as clarification",
+   "12/03/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 87,
+  "covered_added": [
+   [
+    "E84.9",
+    "Cystic fibrosis, unspecified"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 1,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    117
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Both claim lines would be processed for payment."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "KO, KP, AND KQ MODIFIERS:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When there is a single drug in a unit dose container, the KO modifier is added to the unit dose form code."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "(Exception: The KO modifier is not used with code J2545 or Q4074.)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Except for code J7620, when two or more drugs are combined and dispensed to the beneficiary in the same unit dose container, each of the drugs is billed using its unit dose form code."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The KP modifier is added to only one of the unit dose form codes and the KQ modifier is added to the other unit dose code(s)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Whenever a unit dose form code is billed, it must have a KO, KP or KQ modifier."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "(Exception: The KO, KP and KQ modifiers should not be used with code J7620.) If a unit dose code does not have one of these modifiers, it will be denied as an invalid code."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The KO, KP, and KQ modifiers are not used with the concentrated form codes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The only FDA-approved unit dose preparation containing more than one drug is J7620, the combination of albuterol and ipratropium."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Therefore, if the following FDA-approved unit dose codes are billed with a KP or KQ modifier, they will be rejected as invalid for claim submission: J2545, J7601, J7605, J7606, J7608, J7613, J7614, J7626, J7631, J7639, J7644, J7669, J7682, J7686, and Q4074."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "KX, GA, AND GZ MODIFIERS:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    57
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For example, if a pharmacist takes a concentrated form of a single inhalation drug (e.g., 0.5% albuterol) and dilutes it to a ready-to-use concentration (e.g., 0.083% albuterol), which is then dispensed to the beneficiary in a single-dose bottles/vials/ampules, the inhalation solution is billed as the compounded unit dose form, not the concentrated form."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When there is a single drug in a unit dose container, the KO modifier is added to the unit dose form code."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(Exception: The KO modifier is not used with code J2545 or Q4074.)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Except for code J7620, when two or more drugs are combined and dispensed to the beneficiary in the same unit dose container, each of the drugs is billed using its unit dose form code."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The KP modifier is added to only one of the unit dose form codes and the KQ modifier is added to the other unit dose code(s)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Whenever a unit dose form code is billed, it must have a KO, KP or KQ modifier."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(Exception: The KO, KP and KQ modifiers should not be used with code J7620.) If a unit dose code does not have one of these modifiers, it will be denied as an invalid code."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The KO, KP, and KQ modifiers are not used with the concentrated form codes."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The only FDA-approved unit dose preparation containing more than one drug is J7620, the combination of albuterol and ipratropium."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Therefore, if the following FDA-approved unit dose codes are billed with a KP or KQ modifier, they will be rejected as invalid for claim submission: J2545, J7601, J7605, J7606, J7608, J7613, J7614, J7626, J7631, J7639, J7644, J7669, J7682, J7686, and Q4074."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The billing unit of service for inhalation drug codes varies."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    23
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to the LCD section on “Coverage Indications, Limitations, and/or Medical Necessity” for other coverage criteria and payment information."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For HCPCS codes A4619, "
+     ],
+     [
+      "+",
+      "A7006, "
+     ],
+     [
+      " ",
+      "E0565, E0572:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For HCPCS codes A7015, A7525:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For HCPCS codes A7003, A7004, "
+     ],
+     [
+      "+",
+      "A7005, "
+     ],
+     [
+      " ",
+      "E0570:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For HCPCS codes A7006, J2545:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ]
+  ],
+  "lines_changed": 21
+ },
+ {
+  "id": "A52466",
+  "version": 87,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/01/2026",
+   "ICD-10-CM CODES THAT SUPPORT MEDICAL NECESSITY:",
+   "Added: ICD-10-CM codes Z90.02 and Z96.3 to Group 5 Codes",
+   "06/18/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 85,
+  "covered_added": [
+   [
+    "Z90.02",
+    "Acquired absence of larynx"
+   ],
+   [
+    "Z96.3",
+    "Presence of artificial larynx"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52466",
+  "version": 85,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/01/2026",
+   "MODIFIERS:",
+   "Added: “dispensing fees” to KX modifier information, as clarification",
+   "03/05/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 83,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    118
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "KX, GA, AND GZ MODIFIERS:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Suppliers must add a KX modifier to claims billed for the nebulizer, drugs"
+     ],
+     [
+      "+",
+      ", supplies, "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "supplies "
+     ],
+     [
+      "+",
+      "dispensing fees "
+     ],
+     [
+      " ",
+      "only if all of the criteria in the \"Coverage Indications, Limitations, and/or Medical Necessity” section of the related LCD have been met."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Evidence supporting the use of the KX modifier must be retained in the supplier’s files and available to the DME MAC upon request."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    109
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A52466",
+  "version": 83,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/01/2026",
+   "CODING GUIDELINES:",
+   "Added: Long description for J7699",
+   "Removed: Billing information for claims with dates of service from January 1, 2008 through March 31, 2008 pertaining to J7602 and J7603, due to timely filing limit",
+   "Revised: “Suppliers must be sure that they use the correct billing unit or the code when calculating the number of units of service to enter on the claim.” to “Suppliers must be sure that they use the correct billing unit of the code when calculating the number of units of service to enter on the claim.”",
+   "Revised: Billing unit of service language regarding J7626 for a 0.25 mg vial and a 0.5 mg vial, as clarification",
+   "Added: Billing unit of service information regarding J7626 for a 1 mg vial, as clarification",
+   "Removed: J7627 from the billing unit of service information (budesonide, unit dose), due to non-coverage of compounded solutions",
+   "Removed: Billing information for claims with dates of service on or after November 9, 2018, through June 30, 2019 pertaining to revefenacin, due to timely filing limit",
+   "02/19/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 80,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    169
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS codes J2545 (pentamidine), J7608 (acetylcysteine), J7631 (cromolyn), J7639 (dornase alfa) and Q4074 (iloprost) may only be used for inhalation solutions which are FDA-approved."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If compounded versions of these drugs are provided, they must be billed using code J7699 "
+     ],
+     [
+      "+",
+      "(NOC DRUGS, INHALATION SOLUTION ADMINISTERED THROUGH DME)"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "There are no FDA-approved final products that are described by the following codes: J7633 (budesonide, concentrate), J7648 (isoetharine, concentrate), J7649 (isoetharine, unit dose), J7658 (isoproterenol, concentrate), J7659 (isoproterenol, unit dose), and J7668 (metaproterenol, concentrate)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These codes are invalid for claim submission."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "HCPCS codes J7602 (Albuterol, all formulations including separated isomers, inhalation solution, FDA-approved final product, non-compounded, administered through DME, concentrated form, per 1 mg (albuterol) or per 0.5 mg (levalbuterol)) and J7603 (Albuterol, all formulations including separated isomers, inhalation solution, FDA-approved final product, non-compounded, administered through DME, unit dose, per 1 mg (albuterol) or per 0.5 mg (levalbuterol)) were effective for claims with dates of service from 1/1/2008 – 3/31/2008."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "They are invalid for claim submission for dates of service on or after 4/1/2008."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Unit dose form of an inhalation drug or a combination of drugs is one in which the medication is dispensed to a beneficiary (1) in a bottle/vial/ampule which contains the dose usually used for a single inhalation treatment, and (2) in a concentration which is dilute enough that it may be administered to a beneficiary without adding any separate diluent."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The billing unit of service for inhalation drug codes varies."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Suppliers must be sure that they use the correct billing unit "
+     ],
+     [
+      "-",
+      "or "
+     ],
+     [
+      "+",
+      "of "
+     ],
+     [
+      " ",
+      "the code when calculating the number of units of service to enter on the claim."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following is guidance on a few codes where errors are commonly seen:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "HCPCS code J7620 is used for an FDA-approved combination of albuterol and ipratropium which contains 3 "
+     ],
+     [
+      "-",
+      ".0 "
+     ],
+     [
+      " ",
+      "mg of albuterol sulfate (which is 2.5 mg of albuterol base) and 0.5 mg of ipratropium bromide in each unit dose vial."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For these products, 1 unit of service of J7620 equals 1 unit dose vial."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The long description of HCPCS code J7626 (budesonide, unit dose) indicates the unit dose form with a strength up to 0.5 mg is considered one unit of service."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This means:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- if a 0.25 mg vial is dispensed, then 1 unit of service is billed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- if a 0.5 mg vial is dispensed, then 1 unit of service is billed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- if a 1 mg vial is dispensed, then 2 units of service are billed."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For HCPCS codes J7626 and J7627 (budesonide, unit dose), bill one unit of service for each vial dispensed, regardless of whether a 0.25 mg vial or a 0.5 mg vial is dispensed."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The concentration of the drug in the dispensed solution can be converted to mg or gm as follows: A solution with a labeled concentration of 1% has ten (10) mg of drug in each milliliter (ml) of solution."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When a drug is provided in a concentration which is dilute enough that it may be administered to the beneficiary without adding any separate diluent and is dispensed in a multidose container, use J7699."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claims for revefenacin for dates of service on or after November 9, 2018, through June 30, 2019, must be submitted using the HCPCS code J7699 (NOC DRUGS, INHALATION SOLUTION ADMINISTERED THROUGH DME)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for revefenacin for dates of service on or after July 1, 2019, must be submitted using HCPCS code J7677 (REVEFENACIN INHALATION SOLUTION, FDA-APPROVED FINAL PRODUCT, NON-COMPOUNDED, ADMINISTERED THROUGH DME, 1 MICROGRAM)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    24
+   ]
+  ],
+  "lines_changed": 12
+ }
+]

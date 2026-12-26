@@ -1,0 +1,198 @@
+[
+ {
+  "id": "L33631",
+  "version": 55,
+  "kind": "updated",
+  "note": [
+   "Effective 1/1/2025 - For clarification purposes, added references to certification requirements 42 CFR 424.24(c), added clarification for signature requirements under Coverage Indications, Limitations and/or Medical Necessity section and updates to supervision requirements under Private Practice Therapy Services."
+  ],
+  "previous": 52,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A therapy plan of care is developed either by the physician/NPP, or by the physical therapist who will provide the physical therapy services, or the occupational therapist who will provide the occupational therapy services, (only a physician may develop the plan of care in a CORF)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The plan is subject to the certification requirements of 42 CFR 424.24(c)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The plan must be certified by a physician/NPP."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- If the goal of the plan of care is to improve functioning, the documentation must establish that the patient needs the unique skills of a therapist to improve functioning."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- If the goal of the plan of care is to maintain, prevent or slow further deterioration of functional status function or prevent deterioration, the documentation must establish that the patient needs the unique skills of a therapist to maintain, prevent or slow further deterioration of functional status."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For plans of treatment established by a physical therapist or occupational therapist on or after January 1, 2025, the physician/NPP signature requirement for initial certification is satisfied without a separate signature on the plan when: (1) a written order or referral from the individual's physician, nurse practitioner, physician assistant, or clinical nurse specialist is in the patient's record; and (2) the therapist documents that the plan of treatment was delivered to that physician/NPP within 30 days of completion of the initial evaluation."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If these conditions are not met, the physician/NPP signature on the plan of treatment is required in accordance with 42 CFR 424.24(c)(3)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This exception applies to initial certification only; required recertifications remain subject to the physician/NPP signature requirement."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All services provided are to be specific and effective treatments for the patient’s condition according to accepted standards of medical practice; and the amount, frequency, and duration of the services must be reasonable."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    39
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All therapy medical necessity, certification, documentation and coding guidelines of this LCD apply to all outpatient settings, including therapy services provided by private practitioners."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "In addition, in the private practice setting, all services not performed by the therapist must be performed by an assistant who is an employee of the practice and must be under "
+     ],
+     [
+      "-",
+      "direct "
+     ],
+     [
+      "+",
+      "general "
+     ],
+     [
+      " ",
+      "supervision of the therapist."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective January 1, 2025, a physical therapist in private practice may generally supervise services furnished by a physical therapist assistant, and an occupational therapist in private practice may generally supervise services furnished by an occupational therapy assistant, subject to applicable State law."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Services performed by an unenrolled physical therapist or occupational therapist remain subject to direct supervision as provided in 42 CFR 410.60(c)(2) and 410.59(c)(2), respectively."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapy Provided by Physicians and Physician Employees"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    526
+   ]
+  ],
+  "lines_changed": 8
+ },
+ {
+  "id": "L33631",
+  "version": 52,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 51,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

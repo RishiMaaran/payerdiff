@@ -1,0 +1,190 @@
+[
+ {
+  "id": "A58350",
+  "version": 27,
+  "kind": "updated",
+  "note": [
+   "Under Article Text under Region: added “For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes]”, and under Levels: added “or [code] for neurolytic destruction of two levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints” to the end of the second paragraph."
+  ],
+  "previous": 24,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    48
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For neurolytic destruction of the nerves innervating the T12-L1 paravertebral facet joint, use [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Levels:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[2 codes] describes a single level destruction by neurolytic agent performed with image guidance (fluoroscopy or CT)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "[2 codes] describes each additional level which should be reported separately in addition to the code for the primary procedure. [code] should be used in conjunction with [2 codes] should be used in conjunction with ["
+     ],
+     [
+      "-",
+      "code"
+     ],
+     [
+      "+",
+      "2 codes"
+     ],
+     [
+      " ",
+      "] "
+     ],
+     [
+      "+",
+      "for neurolytic destruction of two levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Laterality:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    28
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A58350",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Paragraph added “injection/aspiration (not ablation)” to the sentence “To be used for facet cyst: M53.82*, M53.83*, M53.84*, M53.85*, M53.86*, and M53.87*.” Under ICD-10-CM Codes that Support Medical Necessity Group 1: Medical Necessity ICD-10 Codes Asterisk Explanation added “injection/aspiration (not ablation)” to the sentence “To be used for facet cyst.”"
+  ],
+  "previous": 22,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    75
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Medicare is establishing the following limited coverage for CPT/HCPCS codes: [8 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "To be used for facet cyst "
+     ],
+     [
+      "+",
+      "injection/aspiration (not ablation)"
+     ],
+     [
+      " ",
+      ": M53.82*, M53.83*, M53.84*, M53.85*, M53.86*, and M53.87*."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "To be used for facet cyst "
+     ],
+     [
+      "+",
+      "injection/aspiration (not ablation)"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier KX"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

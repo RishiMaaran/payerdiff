@@ -1,0 +1,227 @@
+[
+ {
+  "id": "A59811",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Posted 08/27/2026 Typographical and grammatical changes made throughout with no change in coverage.",
+   "Review completed 07/22/2026."
+  ],
+  "previous": 5,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Bilateral knee or hip replacement surgery during the same encounter is subject to bilateral pricing."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Generally, there are 2 surgeons acting as co-surgeons, with each "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "operating on a distinct knee or hip."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier – 50 (bilateral procedure) and – 62 (co-surgeon) should be appended to the appropriate CPT procedure code."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The documentation should demonstrate a history of a reasonable attempt (usually 3 months or more) at conservative therapy as appropriate for the patient in their current episode of care."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Clinically appropriate non-surgical medical management typically includes "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "or more of the following:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- anti-inflammatory medications and/or analgesics; and/or"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- therapeutic injections into the joint as appropriate."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Non-surgical medical management may be inappropriate, ineffective or counterproductive when "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "or more of the following is present:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- bone on bone articulation; and/or"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A59811",
+  "version": 5,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026 Under Coding Information CPT/HCPCS Codes deleted Group 1 Code [code].",
+   "Under ICD-10-CM Codes that Support Medical Necessity deleted [code] from Group 1: Paragraph.",
+   "This revision is due to the 2026 Annual CPT/HCPCS Code Update and is effective 01/01/2026."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    48
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These procedure codes represent total hip arthroplasty and revision of total hip arthroplasty"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for the Total Knee Arthroplasty CPT codes: ["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM Codes support medical necessity and provide coverage for the Total Hip Arthroplasty CPT codes: [5 codes]."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

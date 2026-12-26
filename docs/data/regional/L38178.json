@@ -1,0 +1,91 @@
+[
+ {
+  "id": "L38178",
+  "version": 11,
+  "kind": "updated",
+  "note": [
+   "Posted 04/30/2026: Biennial review completed 04/06/2026.",
+   "Minor formatting and grammatical changes made with no changes in coverage."
+  ],
+  "previous": 9,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The specific characteristics that the lesion must have are as follows:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The lesion must meet "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "or more ABCDE criteria (Asymmetry, Border, Color, Diameter, Evolving)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Primary melanocytic skin lesions between 5mm and 19mm"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    35
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The evaluation with the PLA is limited to order by a physician or other qualified healthcare professional."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "NA"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

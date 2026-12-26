@@ -1,0 +1,217 @@
+[
+ {
+  "id": "A57187",
+  "version": 41,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2026",
+   "Under Group 1: Medical Necessity ICD-10-CM Codes, added: H35.89 with Asterisk Explanation “H35.89 - use only for autoimmune retinopathy”",
+   "10/15/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 39,
+  "covered_added": [
+   [
+    "H35.89",
+    "Other specified retinal disorders"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*G61.81 is not payable when associated with diabetes mellitus, dysproteinemias, renal failure, or malnutrition."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "*H35.89 - use only for autoimmune retinopathy"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*I78.8 - use only for Idiopathic Systemic Capillary Leak Syndrome (Clarkson's disease)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A57187",
+  "version": 39,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 07/01/2026",
+   "Under CPT/HCPCS Codes, Group 1: Codes:",
+   "J1577 Injection, immune globulin (qivigy), 100 mg, was added",
+   "J1569 Injection, immune globulin, (gammagard liquid), non-lyophilized, (e.g. liquid), 500 mg, descriptor was changed to injection, immune globulin, (gammagard liquid/gammagard liquid ERC), 500 mg",
+   "Please Note: Depending on which descriptor was used, there may not be any changes to the code display in this document",
+   "07/02/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 36,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J1577",
+    "INJECTION, IMMUNE GLOBULIN (QIVIGY), 100 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57187",
+  "version": 36,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/01/2026",
+   "Under CPT/HCPCS Codes, Group 1: Codes, added: J1553 Injection, immune globulin (yimmugo), 100 mg",
+   "04/02/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 34,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J1553",
+    "INJECTION, IMMUNE GLOBULIN (YIMMUGO), 100 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57187",
+  "version": 34,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/05/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number."
+  ],
+  "previous": 33,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57187",
+  "version": 33,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/22/2026",
+   "Under Group 1 Paragraph, added: When billing Gammagard Liquid or Gammagard Liquid ERC, utilize HCPCS J1569.",
+   "02/19/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 31,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "• Test results with written interpretation; and An accurate weight in kilograms should be documented prior to the infusion since the dosage is based mg/kg/dosage."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When billing Gammagard Liquid or Gammagard Liquid ERC, utilize HCPCS J1569."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*B20 is only payable for children under 13 years of age."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

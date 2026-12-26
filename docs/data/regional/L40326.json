@@ -1,0 +1,100 @@
+[
+ {
+  "id": "L40326",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 10/04/2026",
+   "Revision Explanation: Correction made to #5 under limitations to add in vitro testing performed as this was left off in error."
+  ],
+  "previous": 5,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    74
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The total number of tests performed (e.g. skin prick, intracutaneous, patch testing, or serum testing) should not exceed generally accepted standards of testing set forth by professional associations."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Routine "
+     ],
+     [
+      "+",
+      "in vitro testing performed "
+     ],
+     [
+      " ",
+      "in addition to skin testing for the same antigen is not reasonable and necessary, except in the case of suspected latex sensitivity, or nut/peanut sensitivity where both the skin test and the in vitro test may be performed when indicated."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- IgE-mediated allergy testing for substances such as newsprint, sugar, cornstarch, orris root, tobacco smoke, cotton, formaldehyde, and smog is not supported by evidence and hence is not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "L40326",
+  "version": 5,
+  "kind": "updated",
+  "note": [
+   "R1",
+   "Revision Date: 10/04/2026",
+   "Revision Explanation: Update link to Bibliography # 40 reference."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L40326",
+  "version": 4,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

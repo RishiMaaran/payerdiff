@@ -1,0 +1,118 @@
+[
+ {
+  "id": "A55233",
+  "version": 23,
+  "kind": "updated",
+  "note": [
+   "Posted 08/27/2026.",
+   "Biennial review completed 08/06/2026.",
+   "Updated Article Text.",
+   "Formatting changes made throughout.",
+   "Under Article Text revised hyperlink."
+  ],
+  "previous": 21,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to Billing and Coding: MolDX: Testing of Multiple Genes A57880 for additional information regarding single-gene and panel testing of genes."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Labs may either use the SV101-7 or SV202-7 (preferred) or the NTE field to submit this required information."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Enter the appropriate DEX Z-Code™ identifier adjacent to the CPT code in the comment/narrative field for the following Part B claim field/types:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Loop 2400 or SV101-7 for the 5010A1 837P"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Box 19 for paper claim"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Enter the appropriate DEX Z-Code™ identifier adjacent to the CPT code in the comment/narrative field for the following Part A claim field/types:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Line SV202-7 for 837I electronic claim"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Block 80 for the UB04 claim form"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following should be reported for ABL1 Kinase Domain Mutation Analysis for the detection of acquired imatinib tyrosine kinase inhibitor resistance."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 7
+ }
+]

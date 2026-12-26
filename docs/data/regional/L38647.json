@@ -1,0 +1,51 @@
+[
+ {
+  "id": "L38647",
+  "version": 14,
+  "kind": "updated",
+  "note": [
+   "Under Bibliography revised the broken hyperlink for the 4th reference, deleted duplicate reference #16, and changes were made to citations to reflect AMA citation guidelines.",
+   "Formatting, punctuation, and typographical errors were corrected throughout the LCD. This revision is effective on 04/16/2026."
+  ],
+  "previous": 12,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L38647",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/05/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number.",
+   "Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 11,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

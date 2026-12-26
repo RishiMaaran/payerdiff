@@ -1,0 +1,97 @@
+[
+ {
+  "id": "A55595",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Under Article Text revised hyperlink."
+  ],
+  "previous": 17,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "See also Group 2 below."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Refer to Billing and Coding: MolDX: Testing of Multiple Genes "
+     ],
+     [
+      "-",
+      "A57503 "
+     ],
+     [
+      "+",
+      "A58120 "
+     ],
+     [
+      " ",
+      "for additional information regarding single-gene and panel testing of genes."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A55595",
+  "version": 17,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/19/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number."
+  ],
+  "previous": 16,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

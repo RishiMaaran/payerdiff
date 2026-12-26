@@ -1,0 +1,117 @@
+[
+ {
+  "id": "A57204",
+  "version": 51,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 10/01/2026",
+   "The \"*\" was not added to the new codes when they became effective 10/1/2026.",
+   "It has been added to the following ICD-10 codes:",
+   "M86.8X80*, M86.8X81*, M86.8X89*"
+  ],
+  "previous": 49,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 3,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57204",
+  "version": 49,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 10/01/2026",
+   "Under ICD-10 Codes that support Medical Necessity Group 1:",
+   "The following ICD-10 code was deleted - M86.8X8",
+   "The following ICD-10 codes were added:",
+   "M86.8X80, M86.8X81, M86.8X89",
+   "Effective 01/01/2024 – ICD-10 codes were added to Group 1:",
+   "F32.2 and F33.2"
+  ],
+  "previous": 45,
+  "covered_added": [
+   [
+    "F32.2",
+    "Major depressive disorder, single episode, severe without psychotic features"
+   ],
+   [
+    "F33.2",
+    "Major depressive disorder, recurrent severe without psychotic features"
+   ],
+   [
+    "M86.8X80",
+    "Other osteomyelitis, skull"
+   ],
+   [
+    "M86.8X81",
+    "Other osteomyelitis, face and sinuses"
+   ],
+   [
+    "M86.8X89",
+    "Other osteomyelitis, other site"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "M86.8X8",
+    "Other osteomyelitis, other site"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57204",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 01/01/2026",
+   "Under ICD-10 codes that Support Medical Necessity Group 1 added: S01.01XA, S01.01XD and S01.01XS"
+  ],
+  "previous": 43,
+  "covered_added": [
+   [
+    "S01.01XA",
+    "Laceration without foreign body of scalp, initial encounter"
+   ],
+   [
+    "S01.01XD",
+    "Laceration without foreign body of scalp, subsequent encounter"
+   ],
+   [
+    "S01.01XS",
+    "Laceration without foreign body of scalp, sequela"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,404 @@
+[
+ {
+  "id": "A55239",
+  "version": 67,
+  "kind": "updated",
+  "note": [
+   "Updated pricing for Prialt (Ziconotide) and Ropivacaine per quarterly ASP Drug File Update:",
+   "Effective 10/01/2026 – 12/31/2026",
+   "Prialt (Ziconotide) = $10.656",
+   "Ropivacaine = $0.040"
+  ],
+  "previous": 65,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- 1.The patient has a known allergy or hypersensitivity to the drug being used;"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- 2."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "2. "
+     ],
+     [
+      " ",
+      "Patients who have an infection in particular an infection at or near the implantation site; and"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- 3."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "3. "
+     ],
+     [
+      " ",
+      "Patients whose body size is insufficient to support the weight and bulk of the device."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The patient’s medical record documentation must support the reasonable and necessary requirements as outlined under the indications and limitations of coverage."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    43
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Morphine Sulfate $0.0500 per mg"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Ropivacaine $0."
+     ],
+     [
+      "-",
+      "039 "
+     ],
+     [
+      "+",
+      "040 "
+     ],
+     [
+      " ",
+      "per mg"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Sufentanyl $0.0900 per mcg"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Tetracaine $0.0400 per mg"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Ziconotide $10."
+     ],
+     [
+      "-",
+      "793 "
+     ],
+     [
+      "+",
+      "656 "
+     ],
+     [
+      " ",
+      "per mcg"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Compounding Fee $60.000 per cartridge"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    23
+   ]
+  ],
+  "lines_changed": 6
+ },
+ {
+  "id": "A55239",
+  "version": 65,
+  "kind": "updated",
+  "note": [
+   "Updated pricing for Prialt (Ziconotide) and Ropivacaine per quarterly ASP Drug File Update:",
+   "Effective 07/01/2026 – 09/30/2026",
+   "Prialt (Ziconotide) = $10.793",
+   "Ropivacaine = $0.039"
+  ],
+  "previous": 63,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    68
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Morphine Sulfate $0.0500 per mg"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Ropivacaine $0."
+     ],
+     [
+      "-",
+      "046 "
+     ],
+     [
+      "+",
+      "039 "
+     ],
+     [
+      " ",
+      "per mg"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Sufentanyl $0.0900 per mcg"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Tetracaine $0.0400 per mg"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Ziconotide $10."
+     ],
+     [
+      "-",
+      "464 "
+     ],
+     [
+      "+",
+      "793 "
+     ],
+     [
+      " ",
+      "per mcg"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Compounding Fee $60.000 per cartridge"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    23
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A55239",
+  "version": 63,
+  "kind": "updated",
+  "note": [
+   "Updated pricing for Prialt (Ziconotide) and Ropivacaine per quarterly ASP Drug File Update:",
+   "Effective 04/01/2026 – 06/30/2026",
+   "Prialt (Ziconotide) = $10.464",
+   "Ropivacaine = $0.046"
+  ],
+  "previous": 61,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    68
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Morphine Sulfate $0.0500 per mg"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Ropivacaine $0."
+     ],
+     [
+      "-",
+      "050 "
+     ],
+     [
+      "+",
+      "046 "
+     ],
+     [
+      " ",
+      "per mg"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Sufentanyl $0.0900 per mcg"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Tetracaine $0.0400 per mg"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Ziconotide $10."
+     ],
+     [
+      "-",
+      "565 "
+     ],
+     [
+      "+",
+      "464 "
+     ],
+     [
+      " ",
+      "per mcg"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Compounding Fee $60.000 per cartridge"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    23
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

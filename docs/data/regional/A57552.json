@@ -1,0 +1,108 @@
+[
+ {
+  "id": "A57552",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Posted 10/29/2026: Under ICD-10 Codes that Support Medical Necessity, Group 1 Codes, added I97.0, I97.110, I97.120, I97.130, R06.00, R68.84, and R93.1.",
+   "These changes are effective 10/29/2026."
+  ],
+  "previous": 22,
+  "covered_added": [
+   [
+    "I97.0",
+    "Postcardiotomy syndrome"
+   ],
+   [
+    "I97.110",
+    "Postprocedural cardiac insufficiency following cardiac surgery"
+   ],
+   [
+    "I97.120",
+    "Postprocedural cardiac arrest following cardiac surgery"
+   ],
+   [
+    "I97.130",
+    "Postprocedural heart failure following cardiac surgery"
+   ],
+   [
+    "R06.00",
+    "Dyspnea, unspecified"
+   ],
+   [
+    "R68.84",
+    "Jaw pain"
+   ],
+   [
+    "R93.1",
+    "Abnormal findings on diagnostic imaging of heart and coronary circulation"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57552",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Posted 09/24/2026: Under ICD-10 Codes that Support Medical Necessity, Group 1 Codes, deleted I42.0 and I42.8.",
+   "Under ICD-10 Codes that Support Medical Necessity, Group 1 Codes, added I42.00, I42.01, I42.09, I42.81, and I42.89.",
+   "These changes are due to the 2027 annual ICD-10 code updates and are effective 10/01/2026."
+  ],
+  "previous": 19,
+  "covered_added": [
+   [
+    "I42.00",
+    "Dilated cardiomyopathy, unspecified"
+   ],
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

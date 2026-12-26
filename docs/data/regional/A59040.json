@@ -1,0 +1,66 @@
+[
+ {
+  "id": "A59040",
+  "version": 14,
+  "kind": "updated",
+  "note": [
+   "Under CMS National Coverage Policy added the regulations, CMS Internet-Only Manual, Pub. 100-02, Medicare Benefit Policy Manual, Chapter 15, §80.5 Bone Mass Measurements (BMMs) and CMS Internet-Only Manual, Pub. 100-03, Medicare National Coverage Determinations Manual, Chapter 1, Part 2, §150.3 Bone (Mineral) Density Studies.",
+   "Under Article Text added the last sentence in the first paragraph."
+  ],
+  "previous": 12,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "The information in this article contains billing, coding or other guidelines that complement the Local Coverage Determination (LCD) for Bone Mass Measurement L39268."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "It does not replace, modify, or supersede existing Medicare applicable National Coverage Determinations (NCDs)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For additional guidance please see NCD 150.3, Medicare Benefit Policy Manual Chapter 15, §80.5, and Medicare Claims Processing Manual, Chapter 13, §140 linked at the bottom of the page."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Coding Guidelines"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

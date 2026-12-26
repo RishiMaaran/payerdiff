@@ -1,0 +1,33 @@
+[
+ {
+  "id": "L37421",
+  "version": 37,
+  "kind": "retired",
+  "note": [
+   "This LCD is being retired due to low service utilization, and the procedure has become an accepted treatment option for patients with moderate to severe essential tremor where other options for treatment are limited."
+  ]
+ },
+ {
+  "id": "L37421",
+  "version": 36,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 35,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

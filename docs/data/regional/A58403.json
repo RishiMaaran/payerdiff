@@ -1,0 +1,207 @@
+[
+ {
+  "id": "A58403",
+  "version": 29,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 09/17/2026:",
+   "Under Article Text:",
+   "Added: “For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes].”",
+   "Revised: “[code] should be used in conjunction with [2 codes] should be used in conjunction with [code]” to “[code] should be used in conjunction with [2 codes] should be used in conjunction with [2 codes] for neurolytic destruction of two levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints.”",
+   "09/17/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 27,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    48
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For neurolytic destruction of the nerves innervating the T12-L1 paravertebral facet joint, use [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Levels:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[2 codes] describes a single level destruction by neurolytic agent performed with image guidance (fluoroscopy or CT)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "[2 codes] describes each additional level which should be reported separately in addition to the code for the primary procedure. [code] should be used in conjunction with [2 codes] should be used in conjunction with ["
+     ],
+     [
+      "-",
+      "code"
+     ],
+     [
+      "+",
+      "2 codes"
+     ],
+     [
+      " ",
+      "] "
+     ],
+     [
+      "+",
+      "for neurolytic destruction of two levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Laterality:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    27
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A58403",
+  "version": 27,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 05/21/2026:",
+   "Under Group 1: Medical Necessity ICD-10-CM Codes Asterisk Explanation, added “injection/aspiration (not ablation)” to the following statement:",
+   "*To be used for facet cyst injection/aspiration (not ablation).",
+   "05/21/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 25,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    75
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Medicare is establishing the following limited coverage for CPT/HCPCS codes: [8 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*To be used for facet cyst "
+     ],
+     [
+      "+",
+      "injection/aspiration (not ablation)"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier KX"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58403",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/16/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number."
+  ],
+  "previous": 24,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

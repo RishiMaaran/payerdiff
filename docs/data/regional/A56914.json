@@ -1,0 +1,24 @@
+[
+ {
+  "id": "A56914",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026 Under CPT/HCPCS Codes Group 1 Codes deleted CPT code [code].This revision is due to the 2026 Annual CPT/HCPCS Code Update and is effective 01/01/2026."
+  ],
+  "previous": 16,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

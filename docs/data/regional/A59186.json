@@ -1,0 +1,43 @@
+[
+ {
+  "id": "A59186",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes deleted I49.8 and added I49.81, I49.82 and I49.89.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 22,
+  "covered_added": [
+   [
+    "I49.81",
+    "Brugada syndrome"
+   ],
+   [
+    "I49.82",
+    "Ventricular bigeminy"
+   ],
+   [
+    "I49.89",
+    "Other specified cardiac arrhythmias not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I49.8",
+    "Other specified cardiac arrhythmias"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,195 @@
+[
+ {
+  "id": "L38613",
+  "version": 16,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/05/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number.",
+   "Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L38613",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 09/18/2022",
+   "Added: JE contractor information.",
+   "This update is to restore JE contractor information from R2.",
+   "Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 14,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L38613",
+  "version": 14,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 09/18/2022",
+   "Updated typographical errors under the following sections:",
+   "Issue Description, Coverage Indications (paragraphs 1 and 2), and Summary of Evidence (paragraphs 1 and 7).",
+   "02/05/2026: Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 11,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "FDA-approved FFRct technology may be considered reasonable and necessary in the management of patients with:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "a. Intermediate-risk* patients with acute or stable chest pain"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "with no known history coronary artery stenosis "
+     ],
+     [
+      "+",
+      "and "
+     ],
+     [
+      " ",
+      "with finding of 40-90% in proximal or middle coronary artery on CCTA1 OR"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "b. Intermediate risk* patients with acute chest pain and known non-obstructive (<50%) CAD coronary artery stenosis with finding of "
+     ],
+     [
+      "-",
+      "of "
+     ],
+     [
+      " ",
+      "40-90% stenosis in proximal or middle coronary artery on CCTA1 OR"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "c. Stable non-obstructive coronary artery disease (<50% stenosis) with persistent** symptoms requiring further test, and finding of 40-90% stenosis on CCTA1"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Not in conjunction with stress testing* (unless CCTA was not sufficient quality for FFRCT, and an alternative study "
+     ],
+     [
+      "+",
+      "is "
+     ],
+     [
+      " ",
+      "needed)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*Intermediate and high-risk and stress test "
+     ],
+     [
+      "-",
+      "as "
+     ],
+     [
+      " ",
+      "as defined in the 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain1"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "**Persistent symptoms are unacceptable ischemia-related symptoms despite maximally tolerated medical therapy."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    32
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

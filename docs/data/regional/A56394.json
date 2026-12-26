@@ -1,0 +1,134 @@
+[
+ {
+  "id": "A56394",
+  "version": 32,
+  "kind": "updated",
+  "note": [
+   "Biennial review completed 07/16/2026 with no coverage changes."
+  ],
+  "previous": 31,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56394",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "Posted 07/16/2026: The previous revision history dated 06/25/2026 includes the incorrect effective date.",
+   "The previous changes (Under ICD-10 Codes that Support Medical Necessity, Group 1 Paragraph, added Z85.030, Z85.040, Z85.05, Z85.060 and Z85.068 to the second sentence clarifying the requirements of the primary diagnosis of ICD-10-CM code Z08) are effective for dates of service on or after 08/29/2024."
+  ],
+  "previous": 29,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56394",
+  "version": 29,
+  "kind": "updated",
+  "note": [
+   "Posted 06/25/2026: Under ICD-10 Codes that Support Medical Necessity, Group 1 Paragraph, added Z85.030, Z85.040, Z85.05, Z85.060 and Z85.068 to the second sentence clarifying the requirements of the primary diagnosis of ICD-10-CM code Z08.",
+   "This change is effective for dates of service on or after 08/24/2024."
+  ],
+  "previous": 27,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ICD-10 codes must be coded to the highest level of specificity"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Surveillance of colonic neoplasia requires the primary diagnosis of ICD-10-CM code Z08 and secondary diagnosis of Z85."
+     ],
+     [
+      "+",
+      "030, Z85."
+     ],
+     [
+      " ",
+      "038"
+     ],
+     [
+      "+",
+      ", Z85.040, Z85.048, Z85.05, Z85.060 "
+     ],
+     [
+      " ",
+      "or Z85."
+     ],
+     [
+      "-",
+      "048"
+     ],
+     [
+      "+",
+      "068"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ICD-10-CM code Z09 requires a secondary diagnosis of Z86.0100, Z86.0101, Z86.0102, or Z86.0109."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

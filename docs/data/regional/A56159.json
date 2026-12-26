@@ -1,0 +1,79 @@
+[
+ {
+  "id": "A56159",
+  "version": 23,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 03/05/2026",
+   "Revision Explanation: Annual review, added coding details from the policy."
+  ],
+  "previous": 22,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    33
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Please see L37575 for Documentation Requirements and Utilization Guidelines."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Notice: Services performed for any given diagnosis must meet all of the indications and limitations stated in this policy and associated A56159, Billing and Coding: Frequency of Hemodialysis;"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The general requirements for medical necessity as stated in CMS payment policy manuals; any and all existing CMS national coverage determinations; and all Medicare payment rules."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The redetermination process may be utilized for consideration of services performed outside of the reasonable and necessary requirements in this LCD."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

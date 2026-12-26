@@ -1,0 +1,73 @@
+[
+ {
+  "id": "A59028",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes the description was revised for [4 codes].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 8,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* Note: Report "
+     ],
+     [
+      "-",
+      "ICD-10 "
+     ],
+     [
+      "+",
+      "ICD-10-CM "
+     ],
+     [
+      " ",
+      "code L60.8 for the indication of subungual abscess, subungual tumor, subungual hematoma, or melanoma."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier F1"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

@@ -1,0 +1,533 @@
+[
+ {
+  "id": "A52370",
+  "version": 137,
+  "kind": "updated",
+  "note": [
+   "Effective 12/01/2026, Article has been updated to include J3590 to report bevacizumab-vikg (LYTENAVA) in the \"ICD-10-CM Codes that Support Medical Necessity\" Paragraph- Group 2",
+   "Based on the annual CPT/HCPCS code update, Q5174 has been added to the CPT/HCPCS Codes section and the “ICD-10-CM Codes that Support Medical Necessity” Group 1 and Group 2 paragraphs, effective 01/01/2027"
+  ],
+  "previous": 135,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "Q5174",
+    "INJECTION, BEVACIZUMAB-TNJN, BIOSIMILAR, 10 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 01/01/2026, HCPCS code Q5160 should be used to report bevacizumab-nwgd (jobevneTM), 10mg."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 01/01/2027, HCPCS code Q5174 should be used to report bevacizumab-tnjn (Avzivi®), 10mg."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "OPHTHALMOLOGIC GUIDELINES"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS code C9257 (injection, bevacizumab, 0.25 mg) should be reported for treatment of approved ophthalmologic indications when billed in an ambulatory surgical center setting."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective for dates of service on or after 12/01/2026, bevacizumab-vikg (LYTENAVA) should be reported using HCPCS code J3590 (unclassified biologics) for physician-office claims submitted to the Part B MAC when a product-specific HCPCS code is not available for the date of service."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "LYTENAVA is indicated for the treatment of patients with neovascular (wet) age-related macular degeneration (nAMD)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The claim for the intravitreal injection should be coded using CPT code [code]."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 09/27/2022 through 03/31/2023 HCPCS code J3590 should be reported."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 01/01/2027, HCPCS code Q5174 should be used to report bevacizumab-tnjn (Avzivi®), 10mg."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "OPHTHALMOLOGIC GUIDELINES"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 10/01/2022 through 12/31/2022, bevacizumab-maly should be reported with HCPCS code C9142 (injection, bevacizumab-maly, biosimilar, (ALYMSYS®), 10 mg)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective for dates of service on or after 12/01/2026, bevacizumab-vikg (LYTENAVA) should be reported using HCPCS code J3590 (unclassified biologics) for claims submitted to the Part A MAC when a product-specific HCPCS code is not available for the date of service."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "LYTENAVA is indicated for the treatment of patients with neovascular (wet) age-related macular degeneration (nAMD)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The claim for the intravitreal injection should be coded using CPT code [code]."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "United States Pharmacopoeia (USP), Volume I; Drug Information for the Health Care Professional, 2007."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 01/01/2027, HCPCS code Q5174 should be used to report bevacizumab-tnjn (Avzivi®), 10mg."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 12/01/2026, HCPCS code J3590 should be used to report bevacizumab-vikg (LYTENAVA), 10mg."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 01/01/2026, HCPCS code Q5160 should be used to report bevacizumab-nwgd (jobevneTM), 10mg"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Intravitreal injection code"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 01/01/2027, HCPCS code Q5174 should be used to report bevacizumab-tnjn (Avzivi®)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 01/01/2026, HCPCS code Q5160 should be used to report bevacizumab-nwgd (jobevneTM)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*ICD-10-CM code G96.89 must be billed with ICD-10-CM code T66.XXXA, T66.XXXD or T66.XXXS."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 01/01/2027, HCPCS code Q5174 should be used to report bevacizumab-tnjn (Avzivi®)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 12/01/2026, HCPCS code J3590 should be used to report bevacizumab-vikg (LYTENAVA) should be reported for the applicable ICD-10-CM code for neovascular (wet) age-related macular degeneration."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Effective 01/01/2026, HCPCS code Q5160 should be used to report bevacizumab-nwgd (jobevneTM)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 11
+ },
+ {
+  "id": "A52370",
+  "version": 135,
+  "kind": "updated",
+  "note": [
+   "Article has been updated to include the following inadvertently omitted ICD-10 codes in the Group1 ”ICD-10 Codes that Support Medical Necessity” section: C94.30 – C94.32 and D37.3, effective 07/01/2026."
+  ],
+  "previous": 131,
+  "covered_added": [
+   [
+    "C94.30",
+    "Mast cell leukemia not having achieved remission"
+   ],
+   [
+    "C94.31",
+    "Mast cell leukemia, in remission"
+   ],
+   [
+    "C94.32",
+    "Mast cell leukemia, in relapse"
+   ],
+   [
+    "D37.3",
+    "Neoplasm of uncertain behavior of appendix"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52370",
+  "version": 131,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 130,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52370",
+  "version": 130,
+  "kind": "updated",
+  "note": [
+   "Based on compendia review, the ICD-10-CM codes C52, C61, C72.0-C72.1, C73, C78.01-C78.02, C78.6, C78.7, C79.31, C79.51, C83.59, C83.79, C84.49, C90.00-C90.32, C94.30-C94.32, C96.20-C96.29, D05.11-D05.12, D05.81-D05.82, D37.3, D47.02, D48.0, Q85.02, Q85.03, Q85.83, Z79.810, Z85.46, Z85.831, Z85.841, and Z85.848 were added to the \"ICD-10 Codes that Support Medical Necessity\" Group 1."
+  ],
+  "previous": 128,
+  "covered_added": [
+   [
+    "C52",
+    "Malignant neoplasm of vagina"
+   ],
+   [
+    "C61",
+    "Malignant neoplasm of prostate"
+   ],
+   [
+    "C72.1",
+    "Malignant neoplasm of cauda equina"
+   ],
+   [
+    "C73",
+    "Malignant neoplasm of thyroid gland"
+   ],
+   [
+    "C78.01",
+    "Secondary malignant neoplasm of right lung"
+   ],
+   [
+    "C78.02",
+    "Secondary malignant neoplasm of left lung"
+   ],
+   [
+    "C78.6",
+    "Secondary malignant neoplasm of retroperitoneum and peritoneum"
+   ],
+   [
+    "C78.7",
+    "Secondary malignant neoplasm of liver and intrahepatic bile duct"
+   ],
+   [
+    "C79.31",
+    "Secondary malignant neoplasm of brain"
+   ],
+   [
+    "C79.51",
+    "Secondary malignant neoplasm of bone"
+   ],
+   [
+    "C83.59",
+    "Lymphoblastic (diffuse) lymphoma, extranodal and solid organ sites"
+   ],
+   [
+    "C83.79",
+    "Burkitt lymphoma, extranodal and solid organ sites"
+   ],
+   [
+    "C84.49",
+    "Peripheral T-cell lymphoma, not elsewhere classified, extranodal and solid organ sites"
+   ],
+   [
+    "C90.00",
+    "Multiple myeloma not having achieved remission"
+   ],
+   [
+    "C90.01",
+    "Multiple myeloma in remission"
+   ],
+   [
+    "C90.02",
+    "Multiple myeloma in relapse"
+   ],
+   [
+    "C90.20",
+    "Extramedullary plasmacytoma not having achieved remission"
+   ],
+   [
+    "C90.21",
+    "Extramedullary plasmacytoma in remission"
+   ],
+   [
+    "C90.22",
+    "Extramedullary plasmacytoma in relapse"
+   ],
+   [
+    "C90.30",
+    "Solitary plasmacytoma not having achieved remission"
+   ],
+   [
+    "C90.31",
+    "Solitary plasmacytoma in remission"
+   ],
+   [
+    "C90.32",
+    "Solitary plasmacytoma in relapse"
+   ],
+   [
+    "C96.20",
+    "Malignant mast cell neoplasm, unspecified"
+   ],
+   [
+    "C96.21",
+    "Aggressive systemic mastocytosis"
+   ],
+   [
+    "C96.22",
+    "Mast cell sarcoma"
+   ],
+   [
+    "C96.29",
+    "Other malignant mast cell neoplasm"
+   ],
+   [
+    "D05.11",
+    "Intraductal carcinoma in situ of right breast"
+   ],
+   [
+    "D05.12",
+    "Intraductal carcinoma in situ of left breast"
+   ],
+   [
+    "D05.81",
+    "Other specified type of carcinoma in situ of right breast"
+   ],
+   [
+    "D05.82",
+    "Other specified type of carcinoma in situ of left breast"
+   ],
+   [
+    "D47.02",
+    "Systemic mastocytosis"
+   ],
+   [
+    "D48.0",
+    "Neoplasm of uncertain behavior of bone and articular cartilage"
+   ],
+   [
+    "Q85.02",
+    "Neurofibromatosis, type 2"
+   ],
+   [
+    "Q85.03",
+    "Schwannomatosis"
+   ],
+   [
+    "Q85.83",
+    "Von Hippel-Lindau syndrome"
+   ],
+   [
+    "Z79.810",
+    "Long term (current) use of selective estrogen receptor modulators (SERMs)"
+   ],
+   [
+    "Z85.46",
+    "Personal history of malignant neoplasm of prostate"
+   ],
+   [
+    "Z85.831",
+    "Personal history of malignant neoplasm of soft tissue"
+   ],
+   [
+    "Z85.841",
+    "Personal history of malignant neoplasm of brain"
+   ],
+   [
+    "Z85.848",
+    "Personal history of malignant neoplasm of other parts of nervous tissue"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

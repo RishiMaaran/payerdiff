@@ -1,0 +1,135 @@
+[
+ {
+  "id": "L38773",
+  "version": 32,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 07/23/2026",
+   "Revision Explanation: Corrected typo of medical branch block to medial branch block in the issue description section."
+  ],
+  "previous": 31,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L38773",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 06/04/2026",
+   "Revision Explanation: Annual review, no changes"
+  ],
+  "previous": 30,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L38773",
+  "version": 30,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 04/09/2026",
+   "Revision Explanation: Under C. Facet Joint Denervation removed for at least six (6) months."
+  ],
+  "previous": 27,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    33
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Initial thermal radiofrequency destruction after the patient has had at least two (2) medically reasonable and necessary diagnostic MBBs, with each one providing a consistent minimum of 80% sustained relief of primary (index) pain (with the duration of relief being consistent with the agent used)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Repeat thermal facet joint RFA at the same anatomic site is considered medically reasonable and necessary provided the patient had a minimum of consistent 50% improvement in pain "
+     ],
+     [
+      "+",
+      "for at least six (6) months "
+     ],
+     [
+      " ",
+      "or consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the "
+     ],
+     [
+      "-",
+      "same "
+     ],
+     [
+      "+",
+      "SAME "
+     ],
+     [
+      " ",
+      "scale"
+     ],
+     [
+      "-",
+      "for at least six (6) months"
+     ],
+     [
+      "+",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Frequency Limitation: For each covered spinal region, no more than two (2) radiofrequency sessions will be reimbursed per rolling 12 months."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    120
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

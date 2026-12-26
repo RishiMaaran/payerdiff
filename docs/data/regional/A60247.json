@@ -1,0 +1,125 @@
+[
+ {
+  "id": "A60247",
+  "version": 6,
+  "kind": "updated",
+  "note": [
+   "Under Article Text added the following verbiage:",
+   "The intent of the LCD provisions for office-based surgery centers qualifications and coverage limitations of endovascular revascularization (EVR) services is to regulate performance of those procedures when performed under conscious sedation or higher levels of anesthesia.",
+   "They are as follows:",
+   "Provider Qualifications",
+   "Office-based surgery center that meets state guidelines and, if required by the state, national accreditation standards when performing EVR procedures under conscious sedation or higher levels of anesthesia.",
+   "For states that allow national accreditation in lieu of state requirements, national accreditation by a recognized accrediting body for office-based surgery, when conscious sedation or higher levels of anesthesia are provided for EVR procedures, would be sufficient for this site of service.",
+   "Under Limitations for Endovascular Revascularization",
+   "Performance of an endovascular revascularization in an office setting that has not met their state requirements or, if required by the state, national accreditation standards for EVR procedures when conscious sedation or higher levels of anesthesia are utilized.",
+   "This revision is retroactive effective for dates of service on or after 4/12/26."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "The information in this article contains billing, coding or other guidelines that complement the Local Coverage Determination (LCD) for Endovascular Management for Peripheral Arterial Disease of the Upper and Lower Extremities L40228."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The intent of the LCD provisions for office-based surgery centers qualifications and coverage limitations of endovascular revascularization (EVR) services is to regulate performance of those procedures when performed under conscious sedation or higher levels of anesthesia."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "They are as follows:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Provider Qualifications"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Office-based surgery center that meets state guidelines and, if required by the state, national accreditation standards when performing EVR procedures under conscious sedation or higher levels of anesthesia."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For states that allow national accreditation in lieu of state requirements, national accreditation by a recognized accrediting body for office-based surgery, when conscious sedation or higher levels of anesthesia are provided for EVR procedures, would be sufficient for this site of service."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Under Limitations for Endovascular Revascularization"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Performance of an endovascular revascularization in an office setting that has not met their state requirements or, if required by the state, national accreditation standards for EVR procedures when conscious sedation or higher levels of anesthesia are utilized."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation Requirements:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    19
+   ]
+  ],
+  "lines_changed": 7
+ },
+ {
+  "id": "A60247",
+  "version": 4,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

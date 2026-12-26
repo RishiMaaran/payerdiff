@@ -1,0 +1,38 @@
+[
+ {
+  "id": "A56916",
+  "version": 33,
+  "kind": "updated",
+  "note": [
+   "Posted 04/30/2026: Under ICD-10 Codes that Support Medical Necessity Group 3 Codes, added H43.811, H43.812 and H43.813.",
+   "These changes are effective for dates of service on or after 01/01/2026."
+  ],
+  "previous": 31,
+  "covered_added": [
+   [
+    "H43.811",
+    "Vitreous degeneration, right eye"
+   ],
+   [
+    "H43.812",
+    "Vitreous degeneration, left eye"
+   ],
+   [
+    "H43.813",
+    "Vitreous degeneration, bilateral"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

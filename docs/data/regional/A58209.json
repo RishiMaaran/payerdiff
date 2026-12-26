@@ -1,0 +1,26 @@
+[
+ {
+  "id": "A58209",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026.",
+   "Under CPT/HCPC Codes Group 1 Codes deleted [code], added [code].",
+   "This revision is due to the Annual 2026 CPT/HCPC Code Updates."
+  ],
+  "previous": 5,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 1,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

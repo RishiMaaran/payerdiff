@@ -1,0 +1,38 @@
+[
+ {
+  "id": "A56421",
+  "version": 42,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes added K6A.01, K6A.09 and K6A.8, and the description was revised for L03.312 and L03.322.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 40,
+  "covered_added": [
+   [
+    "K6A.01",
+    "Prevesical abscess"
+   ],
+   [
+    "K6A.09",
+    "Other pelvic abscess"
+   ],
+   [
+    "K6A.8",
+    "Other diseases of the pelvis, not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

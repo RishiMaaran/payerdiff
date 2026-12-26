@@ -1,0 +1,41 @@
+[
+ {
+  "id": "DL39385",
+  "version": 7,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This is a NON-coverage policy for non-contact near-infrared spectroscopy "
+     ],
+     [
+      "+",
+      "(NIRS) "
+     ],
+     [
+      " ",
+      "use in acute or chronic wound assessment and management and for use in flap or micro-flap assessment intra- or post-operatively."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

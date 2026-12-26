@@ -1,0 +1,166 @@
+[
+ {
+  "id": "A58136",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 09/10/2026 effective for dates of service on and after 09/10/2026.",
+   "Language discussing 90, 180, and 360-day sensors was removed from the coding guidance section in response to a national workgroup collaborative decision and pursuit of multi-MAC uniform policies."
+  ],
+  "previous": 22,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When billing for non-covered services, use the appropriate modifier."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For "
+     ],
+     [
+      "-",
+      "90-day, 180-day, and 365-day "
+     ],
+     [
+      " ",
+      "implantable glucose sensors report:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- CPT code [code]"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Do not report CPT code [code] in conjunction with CPT code(s) [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Note: Replacement of the "
+     ],
+     [
+      "-",
+      "90-day sensor with the 365-day "
+     ],
+     [
+      " ",
+      "sensor should be performed for the following reasons:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The patient requires a new interstitial glucose sensor due to discomfort or the need for a different anatomical site for optimal patient monitoring;"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The submitted CPT/HCPCS code must describe the service performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Insertion and Removal of I-CGM"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT/HCPCS codes in their CPT/HCPCS book."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following CPT code associated with the services outlined in this Billing and Coding Article will not have diagnosis code limitations applied at this time: [code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Insertion and Removal of I-CGM"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

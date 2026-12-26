@@ -1,0 +1,116 @@
+[
+ {
+  "id": "L37537",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2026 Biennial review completed on 02/02/2026.",
+   "Minor grammatical changes made."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    39
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Those treatment sessions furnished to the beneficiary are paid by Medicare as 3 times per week."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If more than "
+     ],
+     [
+      "-",
+      "three "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "sessions per week are furnished, such as 4-6 sessions per week, Medicare will pay the 3 times per week amount unless there is a covered indication, appropriate use of the KX modifier occurs, and it is supported by medical documentation."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to Local Coverage Article A55703, Billing and Coding: Frequency of Hemodialysis for more information on appropriate use of the KX modifier."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    20
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This should be available for each and every additional session outside the usual 13/14 treatments per month with the CG modifier appended as well as those described in this LCD with the KX modifier appended."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Should the records not show the order and evaluation leading to additional "
+     ],
+     [
+      "-",
+      "session"
+     ],
+     [
+      "+",
+      "sessions"
+     ],
+     [
+      " ",
+      ", denials will occur."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Documentation should be available on request and may include: the updated Plan of Care, documents from recent hospital care, office visits, dialysis progress notes, or Monthly Capitation Payment (MCP) visits reflecting the clinician’s assessment and changes as indicated."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

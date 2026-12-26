@@ -1,0 +1,398 @@
+[
+ {
+  "id": "A59350",
+  "version": 29,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes and Group 3: Codes and under Group 3: Medical Necessity ICD-10-CM Codes Asterisk Explanation added C78.31, C78.32, and C79.83.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 27,
+  "covered_added": [
+   [
+    "C78.31",
+    "Secondary malignant neoplasm of larynx"
+   ],
+   [
+    "C78.32",
+    "Secondary malignant neoplasm of pharynx"
+   ],
+   [
+    "C79.83",
+    "Secondary malignant neoplasm of oral cavity"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    64
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for Group 3 CPT®/HCPCS codes for Stereotactic Body Radiation Therapy (SBRT)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*"
+     ],
+     [
+      "-",
+      "ICD—CM "
+     ],
+     [
+      "+",
+      "ICD-10-CM "
+     ],
+     [
+      " ",
+      "codes C00.0, C00.1, C00.2, C00.3, C00.4, C00.5, C00.6, C00.8, C01, C02.0, C02.1, C02.2, C02.3, C02.4, C02.8, C03.0, C03.1, C04.0, C04.1, C04.8, C05.0, C05.1, C05.2, C05.8, C06.0, C06.1, C06.2, C06.89, C07, C08.0, C08.1, C09.0, C09.1, C09.8, C10.0, C10.1, C10.2, C10.3, C10.4, C10.8, C11.0, C11.1, C11.2, C11.3, C11.8, C12, C13.0, C13.1, C13.2, C13.8, C14.2, C14.8, C30.0, C30.1, C31.0, C31.1, C31.2, C31.3, C31.8, C32.0, C32.1, C32.2, C32.3, C32.8, C73, "
+     ],
+     [
+      "-",
+      "and "
+     ],
+     [
+      " ",
+      "C75.0"
+     ],
+     [
+      "+",
+      ", C78.31, C78.32, and C79.83 "
+     ],
+     [
+      " ",
+      "are all limited to use for head and neck tumors that have recurred after primary irradiation and meet coverage criteria in the LCD. Thus Z92.3 must be present as a secondary diagnosis code."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*ICD-10-CM codes C19, C20, C21.1, C21.2, C21.8, C51.1-C51.8, C52, C53.0, C53.1, C53.8, C54.0, C54.1, C54.2, C54.3, C54.8, C56.1, C56.2, C56.3, C57.01, C57.02, C57.11, C57.12, C57.21, C57.22, C57.3, C57.7, C57.8, C7A.026, and C76.3, are all limited to use for pelvic tumors that have recurred after primary irradiation and meet coverage criteria in the LCD. Thus Z92.3 must be present as a secondary diagnosis code."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A59350",
+  "version": 27,
+  "kind": "updated",
+  "note": [
+   "The effective date for revision 9 should be retroactive effective for dates of service on or after 1/1/26 not 4/1/26."
+  ],
+  "previous": 26,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A59350",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "Under Article Text added verbiage “Scope: The guidance provided by this billing and coding article applies to IMRT, SRS, and SBRT. Guidance does not apply to radiation services not specifically enumerated within policy L39553 Radiation Therapies (e.g. conventional radiation, 3D CRT).” Under CPT/HCPCS Codes Group 1: Codes deleted [code].",
+   "This revision is retroactive effective for dates of service on or after 4/1/26."
+  ],
+  "previous": 24,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "The information in this article contains billing, coding or other guidelines that complement the Local Coverage Determination (LCD) for Radiation Therapies L39553."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Scope:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The guidance provided by this billing and coding article applies to IMRT, SRS, and SBRT. Guidance does not apply to radiation services not specifically enumerated within policy L39553 Radiation Therapies (e.g. conventional radiation, 3D CRT)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation Requirements"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    68
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A59350",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [3 codes] and deleted [2 codes], G6015 and G6016.",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Paragraph revised verbiage in second sentence to read “The following ICD-10-CM codes support medical necessity and coverage for Group 1 CPT®/HCPCS codes for Intensity Modulated Radiation Therapy (IMRT).” Under ICD-10-CM Codes that Support Medical Necessity Group 2: Paragraph revised verbiage in second paragraph to read “The following ICD-10-CM codes support medical necessity and provide coverage for Group 2 CPT®/HCPCS codes for Stereotactic Radiosurgery (SRS).” Under ICD-10-CM Codes that Support Medical Necessity Group 3: Paragraph revised verbiage in second paragraph to read “The following ICD-10-CM codes support medical necessity and provide coverage for Group 3 CPT®/HCPCS codes for Stereotactic Body Radiation Therapy (SBRT).” This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "G6015",
+    "INTENSITY MODULATED TREATMENT DELIVERY, SINGLE OR MULTIPLE FIELDS/ARCS,VIA NARROW SPATIALLY AND TEMPORALLY MODULATED BEAMS, BINARY, DYNAMIC MLC, PER TREATMENT SESSION"
+   ],
+   [
+    "G6016",
+    "COMPENSATOR-BASED BEAM MODULATION TREATMENT DELIVERY OF INVERSE PLANNED TREATMENT USING 3 OR MORE HIGH RESOLUTION (MILLED OR CAST) COMPENSATOR, CONVERGENT BEAM MODULATED FIELDS, PER TREATMENT SESSION"
+   ]
+  ],
+  "swapped": 15,
+  "hidden_added": 3,
+  "hidden_removed": 2,
+  "lines": [
+   [
+    "skip",
+    51
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and coverage for "
+     ],
+     [
+      "+",
+      "Group 1 "
+     ],
+     [
+      " ",
+      "CPT®/HCPCS codes "
+     ],
+     [
+      "-",
+      ": [5 codes], G6015, and G6016"
+     ],
+     [
+      "+",
+      "for Intensity Modulated Radiation Therapy (IMRT)"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*ICD-10-CM Z92.3 would not support a need for IMRT unless used in conjunction with a primary or metastatic cancer diagnosis code to describe the clinical scenario in which previously irradiated tissue would be at high risk for excess damage thereby necessitating the chosen radiation therapy."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for "
+     ],
+     [
+      "+",
+      "Group 2 "
+     ],
+     [
+      " ",
+      "CPT®/HCPCS codes "
+     ],
+     [
+      "-",
+      ": [15 codes], G0339, and G0340 "
+     ],
+     [
+      " ",
+      "for "
+     ],
+     [
+      "+",
+      "Stereotactic Radiosurgery ("
+     ],
+     [
+      " ",
+      "SRS"
+     ],
+     [
+      "+",
+      ")"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*ICD-10-CM codes G20.A1, G20.A2, G20.B1, G20.B2, G21.4, G25.0, G25.1, and G25.2 are limited to the patient who is refractory to conventional therapy, has major systemic disease or coagulopathy, and who is unwilling or unsuited for an invasive surgical procedure."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for "
+     ],
+     [
+      "+",
+      "Group 3 "
+     ],
+     [
+      " ",
+      "CPT®/HCPCS codes "
+     ],
+     [
+      "-",
+      ": [7 codes], G0339, and G0340 "
+     ],
+     [
+      " ",
+      "for "
+     ],
+     [
+      "+",
+      "Stereotactic Body Radiation Therapy ("
+     ],
+     [
+      " ",
+      "SBRT"
+     ],
+     [
+      "+",
+      ")"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*ICD—CM codes C00.0, C00.1, C00.2, C00.3, C00.4, C00.5, C00.6, C00.8, C01, C02.0, C02.1, C02.2, C02.3, C02.4, C02.8, C03.0, C03.1, C04.0, C04.1, C04.8, C05.0, C05.1, C05.2, C05.8, C06.0, C06.1, C06.2, C06.89, C07, C08.0, C08.1, C09.0, C09.1, C09.8, C10.0, C10.1, C10.2, C10.3, C10.4, C10.8, C11.0, C11.1, C11.2, C11.3, C11.8, C12, C13.0, C13.1, C13.2, C13.8, C14.2, C14.8, C30.0, C30.1, C31.0, C31.1, C31.2, C31.3, C31.8, C32.0, C32.1, C32.2, C32.3, C32.8, C73, and C75.0 are all limited to use for head and neck tumors that have recurred after primary irradiation and meet coverage criteria in the LCD. Thus Z92.3 must be present as a secondary diagnosis code."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "A59847",
+  "version": 10,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10 Codes that Support Medical Necessity Group 1: Codes added Q87.A. This revision is due to the Annual ICD-10-CM Code Update and will become effective 10/1/2026.",
+   "Under Article Text added “Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com.” This revision is effective 10/1/2026."
+  ],
+  "previous": 8,
+  "covered_added": [
+   [
+    "Q87.A",
+    "Loeys-Dietz syndrome"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NOTE: When entering the DEX Z-Code® on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

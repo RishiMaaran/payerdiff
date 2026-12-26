@@ -1,0 +1,103 @@
+[
+ {
+  "id": "A58734",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 08/06/2026",
+   "Revision Explanation: Under Article Text added “Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com”. Under CPT/HCPCS Codes Group 1: Paragraph added “Single genes and solid tumor panels”. Under CPT/HCPCS Codes Group 2: Paragraph added “Hematologic neoplasm panels”. Under ICD-10 Codes that Support Medical Necessity Group 1: Paragraph added “Solid tumors”. Under ICD-10 Codes that Support Medical Necessity Group 2: Paragraph added “Hematologic neoplasms”. Relocated Group 2 codes to Group 3 and updated Group 2 codes.",
+   "This revision is effective 8/6/2026.",
+   "Under CPT/HCPCS Codes Group 3: Codes added [2 codes].",
+   "This revision is effective 7/3/2022."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Tier 1 and/or Tier 2 individual biomarker CPT® codes should not be used for a single gene or any combination of genes when testing is performed as part of a NGS or other multiplexing technology panel."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Single genes and solid tumor panels."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Hematologic neoplasm panels"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These "
+     ],
+     [
+      "+",
+      "code(s) "
+     ],
+     [
+      " ",
+      "are non-covered"
+     ],
+     [
+      "-",
+      ":"
+     ],
+     [
+      "+",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

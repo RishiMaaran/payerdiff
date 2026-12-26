@@ -1,0 +1,198 @@
+[
+ {
+  "id": "A56818",
+  "version": 55,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 05/07/2026",
+   "Revision Explanation: Added the following ICD-10 code in group 1 under the ICD-10 that support medical necessity section retro effective to 01/01/2026 that was left off in error:",
+   "M25.511"
+  ],
+  "previous": 53,
+  "covered_added": [
+   [
+    "M25.511",
+    "Pain in right shoulder"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56818",
+  "version": 53,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 04/16/2026",
+   "Revision Explanation: Added the following ICD-10 codes in group 1 under the ICD-10 that support medical necessity section retro effective to 01/01/2026:",
+   "M25.512, Pain in left shoulder",
+   "M25.519, Pain in unspecified shoulder",
+   "M25.521, Pain in right elbow",
+   "M25.522, Pain in left elbow",
+   "M25.529, Pain in unspecified elbow",
+   "M25.531, Pain in right wrist",
+   "M25.532, Pain in left wrist",
+   "M25.539, Pain in unspecified wrist",
+   "M25.541, Pain in joints of right hand",
+   "M25.542, Pain in joints of left hand",
+   "M25.549, Pain in joints of unspecified hand",
+   "M25.551, Pain in the right hip",
+   "M25.552, Pain in the left hip",
+   "M25.559, Pain in unspecified hip",
+   "M25.561, Pain in right knee",
+   "M25.562, Pain in left knee",
+   "M25.569, Pain in unspecified knee",
+   "M25.571, Pain in right ankle and joints of right foot",
+   "M25.572, Pain in left ankle and joints of left foot",
+   "M25.579, Pain in unspecified ankle and joints of unspecified foot",
+   "M25.59, Pain in other specified joint",
+   "M54.50, Low back pain, unspecified",
+   "M54.59, Other low back pain",
+   "M54.6, Pain in thoracic spine"
+  ],
+  "previous": 51,
+  "covered_added": [
+   [
+    "M25.512",
+    "Pain in left shoulder"
+   ],
+   [
+    "M25.519",
+    "Pain in unspecified shoulder"
+   ],
+   [
+    "M25.521",
+    "Pain in right elbow"
+   ],
+   [
+    "M25.522",
+    "Pain in left elbow"
+   ],
+   [
+    "M25.529",
+    "Pain in unspecified elbow"
+   ],
+   [
+    "M25.531",
+    "Pain in right wrist"
+   ],
+   [
+    "M25.532",
+    "Pain in left wrist"
+   ],
+   [
+    "M25.539",
+    "Pain in unspecified wrist"
+   ],
+   [
+    "M25.541",
+    "Pain in joints of right hand"
+   ],
+   [
+    "M25.542",
+    "Pain in joints of left hand"
+   ],
+   [
+    "M25.549",
+    "Pain in joints of unspecified hand"
+   ],
+   [
+    "M25.551",
+    "Pain in right hip"
+   ],
+   [
+    "M25.552",
+    "Pain in left hip"
+   ],
+   [
+    "M25.559",
+    "Pain in unspecified hip"
+   ],
+   [
+    "M25.561",
+    "Pain in right knee"
+   ],
+   [
+    "M25.562",
+    "Pain in left knee"
+   ],
+   [
+    "M25.569",
+    "Pain in unspecified knee"
+   ],
+   [
+    "M25.571",
+    "Pain in right ankle and joints of right foot"
+   ],
+   [
+    "M25.572",
+    "Pain in left ankle and joints of left foot"
+   ],
+   [
+    "M25.579",
+    "Pain in unspecified ankle and joints of unspecified foot"
+   ],
+   [
+    "M25.59",
+    "Pain in other specified joint"
+   ],
+   [
+    "M54.50",
+    "Low back pain, unspecified"
+   ],
+   [
+    "M54.59",
+    "Other low back pain"
+   ],
+   [
+    "M54.6",
+    "Pain in thoracic spine"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56818",
+  "version": 51,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 03/05/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 50,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

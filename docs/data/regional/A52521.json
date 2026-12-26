@@ -1,0 +1,64 @@
+[
+ {
+  "id": "A52521",
+  "version": 55,
+  "kind": "updated",
+  "note": [
+   "Revised Effective Date: 04/01/2026",
+   "CODING GUIDELINES:",
+   "Added: “The Tibbe Female External Urinary Device (EUD) (A4318) is a device which is attached to the periurethral area with adhesive and which funnels urine into a closed collection system and can be used with either suction or gravity for drainage.”",
+   "04/09/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 51,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    84
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A pouch type female external collection device (A4328) is a plastic pouch which is attached to the periurethral area with adhesive and which can be connected to a urinary drainage container such as a bag or bottle."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The Tibbe Female External Urinary Device (EUD) (A4318) is a device which is attached to the periurethral area with adhesive and which funnels urine into a closed collection system and can be used with either suction or gravity for drainage."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A urinary catheter-anchoring device described by code A4333 has an adhesive surface, which attaches to the beneficiary's skin and a mechanism for releasing and re-anchoring the catheter multiple times without changing the anchoring device."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    77
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

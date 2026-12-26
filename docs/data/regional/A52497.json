@@ -1,0 +1,569 @@
+[
+ {
+  "id": "A52497",
+  "version": 41,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES:",
+   "Added: E0150 benefit category coverage information for dates of service on or after October 1, 2025 through September 30, 2026 and for dates of service on or after October 1, 2026",
+   "MODIFIERS:",
+   "Added: KX modifier information for E0150 for claims with dates of service on or after October 1, 2026 when coverage criteria in the Walkers LCD (L33791) and in the Manual Wheelchair Bases LCD (L33788) have been met",
+   "Revised: GY modifier information, to include that the GY modifier must be appended to E0150 if E0150 is only to be used for mobility outside the home",
+   "CODING GUIDELINES:",
+   "Revised: “Manual Wheelchair Bases” to “Other Manual Wheelchairs,” as clarification",
+   "Added: “Combination wheeled walker with seat and transport chair (E0150)” to the list of manual wheelchair bases that describe a complete product",
+   "Revised: “Adult manual wheelchairs (K0001, K0002, K0003, K0004, K0005, K0006, K0007, K0008, K0009, E1161) are” to “Adult manual wheelchairs described by HCPCS codes K0001, K0002, K0003, K0004, K0005, K0006, K0007, K0008, K0009, E1161 are,” as clarification",
+   "Revised: “Manual wheelchair bases (K0001, K0002, K0003, K0004, K0005, K0006, K0007, K0008, and K0009) include” to “Manual wheelchair bases coded K0001, K0002, K0003, K0004, K0005, K0006, K0007, K0008, and K0009 include,” as clarification",
+   "Added: Coding guideline information for E0150",
+   "10/01/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 35,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    11
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "See 42 CFR Section 414.224, and Internet-Only Manual, Publication 100-04, Medicare Claims Processing Manual, Chapter 20, Section 30.3 for more information on customized DME."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For dates of service on or after October 1, 2025 through September 30, 2026, a combination wheeled walker with seat and transport chair (E0150) is noncovered as it does not meet the definition of DME. For dates of service on or after October 1, 2026, a combination wheeled walker with seat and transport chair (E0150) has been determined to meet the definition of DME."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "REQUIREMENTS FOR SPECIFIC DMEPOS ITEMS PURSUANT TO Final Rule 1713 (84 Fed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    34
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "KX, GA, GY, AND GZ MODIFIERS:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Suppliers must "
+     ],
+     [
+      "-",
+      "add "
+     ],
+     [
+      "+",
+      "append "
+     ],
+     [
+      " ",
+      "a KX modifier to the code for the manual wheelchair base only if all of the coverage criteria in the "
+     ],
+     [
+      "+",
+      "\""
+     ],
+     [
+      " ",
+      "Coverage Indications, Limitations, and/or Medical Necessity"
+     ],
+     [
+      "+",
+      "\" "
+     ],
+     [
+      " ",
+      "section of the related LCD have been met and evidence of such is retained in the supplier’s files and available to the DME MAC upon request."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For claims with dates of service on or after October 1, 2026, the KX modifier must be appended to the claim line for the combination wheeled walker with seat and transport chair (E0150) only if all of the standard walker coverage criteria (1-3) in the Walkers LCD (L33791) and the transport chair coverage criteria in the Manual Wheelchair Bases LCD (L33788) are met."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Evidence supporting the use of the KX modifier must be retained in the supplier’s files and available to the DME MAC upon request."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If the coverage criteria are not met, the KX modifier must not be used."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If "
+     ],
+     [
+      "-",
+      "all "
+     ],
+     [
+      "+",
+      "any "
+     ],
+     [
+      " ",
+      "of the "
+     ],
+     [
+      "+",
+      "manual wheelchair base "
+     ],
+     [
+      " ",
+      "coverage criteria in the "
+     ],
+     [
+      "+",
+      "\""
+     ],
+     [
+      " ",
+      "Coverage Indications, Limitations, and/or Medical Necessity"
+     ],
+     [
+      "+",
+      "\" "
+     ],
+     [
+      " ",
+      "section of the related LCD "
+     ],
+     [
+      "-",
+      "have "
+     ],
+     [
+      "+",
+      "or any of the coverage criteria for the combination wheeled walker with seat and transport chair (E0150) are "
+     ],
+     [
+      " ",
+      "not "
+     ],
+     [
+      "-",
+      "been "
+     ],
+     [
+      " ",
+      "met, "
+     ],
+     [
+      "+",
+      "then the KX modifier must not be appended and instead "
+     ],
+     [
+      " ",
+      "the GA or GZ modifier must be "
+     ],
+     [
+      "-",
+      "added to the code"
+     ],
+     [
+      "+",
+      "appended"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "When there is an expectation of a medical necessity denial, suppliers must "
+     ],
+     [
+      "-",
+      "enter "
+     ],
+     [
+      "+",
+      "append "
+     ],
+     [
+      " ",
+      "the GA modifier "
+     ],
+     [
+      "-",
+      "on "
+     ],
+     [
+      "+",
+      "to "
+     ],
+     [
+      " ",
+      "the claim line if they have obtained a properly executed Advance Beneficiary Notice "
+     ],
+     [
+      "+",
+      "of Non-coverage "
+     ],
+     [
+      " ",
+      "(ABN) or the GZ modifier if they have not obtained a valid ABN."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If the "
+     ],
+     [
+      "+",
+      "manual "
+     ],
+     [
+      " ",
+      "wheelchair "
+     ],
+     [
+      "+",
+      "or combination wheeled walker with seat and transport chair (E0150) "
+     ],
+     [
+      " ",
+      "is only to be used for mobility outside the home, "
+     ],
+     [
+      "+",
+      "then "
+     ],
+     [
+      " ",
+      "the GY modifier must be "
+     ],
+     [
+      "-",
+      "added "
+     ],
+     [
+      "+",
+      "appended "
+     ],
+     [
+      " ",
+      "to the code."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claim lines billed without a KX, GA, GY, or GZ modifier will be rejected as missing information."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Transport Chairs (E1037, E1038, E1039)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "Other "
+     ],
+     [
+      " ",
+      "Manual "
+     ],
+     [
+      "-",
+      "Wheelchair Bases "
+     ],
+     [
+      "+",
+      "Wheelchairs "
+     ],
+     [
+      " ",
+      "(E1161, E1229, E1231, E1232, E1233, E1234, E1235, E1236, E1237, E1238, K0001, K0002, K0003, K0004, K0005, K0006, K0007, K0009)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Combination wheeled walker with seat and transport chair (E0150)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A complete manual wheelchair base includes:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Safety accessories (other than those separately billable in the Wheelchair Accessories Local Coverage Determination)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Adult manual wheelchairs "
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      "described by HCPCS codes "
+     ],
+     [
+      " ",
+      "K0001, K0002, K0003, K0004, K0005, K0006, K0007, K0008, K0009, E1161 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "are those which have a seat width and a seat depth of 15” or greater."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For codes K0001, K0002, K0003, K0004, K0005, K0006, K0007, K0008, K0009, the wheels must be large enough and positioned such that the wheelchair could be propelled by the user."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    37
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Codes K0003, K0004, K0005, K0006, K0007, K0008 and E1161 include any seat height."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Manual wheelchair bases "
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      "coded "
+     ],
+     [
+      " ",
+      "K0001, K0002, K0003, K0004, K0005, K0006, K0007, K0008, and K0009 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "include construction of any type material, including but not limited to, titanium, carbon, or any other lightweight high strength material."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers must not bill HCPCS code K0108 in addition to the base wheelchair for construction materials or for a “heavy duty package” reflecting the type of material used to construct the manual wheelchair base."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(Refer to the Wheelchair Options and Accessories policy.)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HCPCS code E0150 (COMBINATION WHEELED WALKER WITH SEAT AND TRANSPORT CHAIR, FOLDING, ADJUSTABLE OR FIXED HEIGHT) describes mobility assistive equipment that integrates the function of multiple types of equipment into a single device."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Code E0150 combines the function of a standard, folding wheeled walker and a transport chair."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the single device does not include the functions of a standard, folding wheeled walker and transport chair, then the device must not be coded as E0150."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following HCPCS codes for individual items are included in the functionality of the combination device coded E0150."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following HCPCS codes represent similar equipment used for the same or similar purpose of E0150:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Transport chair HCPCS codes E1037, E1038, and E1039"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Standard walker HCPCS codes E0141 and E0143"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers should contact the PDAC contractor for guidance on the correct coding of these items."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 19
+ }
+]

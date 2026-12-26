@@ -1,0 +1,181 @@
+[
+ {
+  "id": "A57205",
+  "version": 46,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM codes that Support Medical Necessity have been added to the article in Group 1: T52.891A, T52.892A, T52.893A, and T52.894A. The following ICD-10-CM codes have been deleted and therefore have been removed from the article in Group 1: T52.8X1A, T52.8X2A, T52.8X3A, and T52.8X4A. Minor formatting changes and grammatical corrections have been made throughout the article."
+  ],
+  "previous": 39,
+  "covered_added": [
+   [
+    "T52.891A",
+    "Toxic effect of other organic solvents, accidental (unintentional), initial encounter"
+   ],
+   [
+    "T52.892A",
+    "Toxic effect of other organic solvents, intentional self-harm, initial encounter"
+   ],
+   [
+    "T52.893A",
+    "Toxic effect of other organic solvents, assault, initial encounter"
+   ],
+   [
+    "T52.894A",
+    "Toxic effect of other organic solvents, undetermined, initial encounter"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "T52.8X1A",
+    "Toxic effect of other organic solvents, accidental (unintentional), initial encounter"
+   ],
+   [
+    "T52.8X2A",
+    "Toxic effect of other organic solvents, intentional self-harm, initial encounter"
+   ],
+   [
+    "T52.8X3A",
+    "Toxic effect of other organic solvents, assault, initial encounter"
+   ],
+   [
+    "T52.8X4A",
+    "Toxic effect of other organic solvents, undetermined, initial encounter"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Overnight oximetry should be reported with CPT code [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Pulse Oximetry Monitoring"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Overnight Pulse Oximetry Monitoring"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Pulse Oximetry Monitoring"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider's responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT codes: [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Overnight Pulse Oximetry Monitoring"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 5
+ },
+ {
+  "id": "A57205",
+  "version": 39,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual Code Updates.",
+   "The following CPT codes have undergone short descriptor changes: from Group 1 codes [2 codes] and from Group 2 code [code]."
+  ],
+  "previous": 36,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

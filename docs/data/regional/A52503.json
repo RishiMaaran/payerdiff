@@ -1,0 +1,475 @@
+[
+ {
+  "id": "A52503",
+  "version": 34,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES:",
+   "Revised: E0150 benefit category information (which noted that E0150 was noncovered), to include dates of service on or after October 1, 2025 through September 30, 2026",
+   "Added: E0150 benefit category information for dates of service on or after October 1, 2026",
+   "MODIFIERS:",
+   "Revised: KX modifier information for heavy duty walker claims, by revising “the beneficiary's weight (within one month of providing the walker) is greater than 300 pounds” to “only if all of the standard walker coverage criteria (1-3) have been met and the beneficiary's weight (within one month of providing the walker) is greater than 300 pounds,” as clarification",
+   "Added: KX modifier information for E0150 for claims with dates of service on or after October 1, 2026 when coverage criteria in the Walkers LCD (L33791) and in the Manual Wheelchair Bases LCD (L33788) have been met",
+   "Revised: GY modifier information, to include that the GY modifier must be appended to E0150 if E0150 is only to be used for mobility outside the home",
+   "Revised: “Claims lines billed with codes E0148 and E0149 without a KX, GA, GY or GZ modifier will be rejected as missing information.” to “Claim lines billed with codes E0148, E0149, and E0150 without a KX, GA, GY, or GZ modifier will be rejected as missing information.”",
+   "CODING GUIDELINES:",
+   "Added: Coding guideline information for E0150",
+   "Revised: Information describing the table that contains Column I and Column II codes, by revising “A Column II code is included in the allowance for the corresponding Column I code when provided at the same time and must not be billed separately at the time of billing the Column I code.” to “A Column II code must not be billed at the time of billing the Column I code.,” as clarification",
+   "Revised: The table that contains Column I and Column II codes, by adding a row that contains E0150 in Column I and that contains A4636, A4637, E0130, E0135, E0140, E0141, E0143, E0144, E0155, E0156, E0159, E1031, E1037, E1038, and E1039 in Column II",
+   "10/01/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 26,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A powered walker (E0152) is noncovered as it does not meet the definition of DME."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "A "
+     ],
+     [
+      "+",
+      "For dates of service on or after October 1, 2025 through September 30, 2026, a "
+     ],
+     [
+      " ",
+      "combination wheeled walker with seat and transport chair (E0150) is noncovered as it does not meet the definition of DME. "
+     ],
+     [
+      "+",
+      "For dates of service on or after October 1, 2026, a combination wheeled walker with seat and transport chair (E0150) has been determined to meet the definition of DME."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "REQUIREMENTS FOR SPECIFIC DMEPOS ITEMS PURSUANT TO Final Rule 1713 (84 Fed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "KX, GA, GY AND GZ MODIFIERS:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The KX modifier must be appended to the claim line for the heavy duty walker (E0148, E0149) only if all of the standard walker coverage criteria (1-3) have been met and the beneficiary's weight (within one month of providing the walker) is greater than 300 pounds."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Evidence supporting the use of the KX modifier must be retained in the supplier’s files and available to the DME MAC upon request."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For claims with dates of service on or after October 1, 2026, the KX modifier must be appended to the claim line for the combination wheeled walker with seat and transport chair (E0150) only if all of the standard walker coverage criteria (1-3) in the Walkers LCD (L33791) and the transport chair coverage criteria in the Manual Wheelchair Bases LCD (L33788) are met."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Evidence supporting the use of the KX modifier must be retained in the supplier’s files and available to the DME MAC upon request."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If any of the coverage criteria for the heavy duty walker (E0148, E0149) or any of the coverage criteria for the combination wheeled walker with seat and transport chair (E0150) are not met, then the KX modifier must not be appended and instead the GA or GZ modifier must be appended."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If a heavy duty walker (E0148, E0149) is provided and if the supplier has documentation in their records that the beneficiary's weight (within one month of providing the walker) is greater than 300 pounds, the KX modifier should be added to the code."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When there is an expectation of a medical necessity denial, suppliers must append the GA modifier to the claim line if they have obtained a properly executed Advance Beneficiary Notice of Non-coverage (ABN) or the GZ modifier if they have not obtained a valid ABN."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If the above criterion has not been met, the GA or GZ modifier must be added to the code."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If a walker is only needed for mobility outside the home, then the GY modifier must be appended to the codes for the item and all accessories."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When there is an expectation of a medical necessity denial, suppliers must enter the GA modifier on the claim line if they have obtained a properly executed Advance Beneficiary Notice (ABN) or the GZ modifier if they have not obtained a valid ABN."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      "+",
+      "a combination wheeled "
+     ],
+     [
+      " ",
+      "walker "
+     ],
+     [
+      "-",
+      "that is provided "
+     ],
+     [
+      "+",
+      "with seat and transport chair (E0150) "
+     ],
+     [
+      " ",
+      "is only needed for mobility outside the home, "
+     ],
+     [
+      "+",
+      "then "
+     ],
+     [
+      " ",
+      "the GY modifier must be "
+     ],
+     [
+      "-",
+      "added "
+     ],
+     [
+      "+",
+      "appended "
+     ],
+     [
+      " ",
+      "to the "
+     ],
+     [
+      "-",
+      "codes "
+     ],
+     [
+      "+",
+      "code "
+     ],
+     [
+      " ",
+      "for the item"
+     ],
+     [
+      "-",
+      "and all accessories"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Claims "
+     ],
+     [
+      "+",
+      "Claim "
+     ],
+     [
+      " ",
+      "lines billed with codes E0148"
+     ],
+     [
+      "+",
+      ", E0149, "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "E0149 "
+     ],
+     [
+      "+",
+      "E0150 "
+     ],
+     [
+      " ",
+      "without a KX, GA, GY"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "or GZ modifier will be rejected as missing information."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CODING GUIDELINES"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It may be rigid or folding."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "HCPCS code E0150 (COMBINATION WHEELED WALKER WITH SEAT AND TRANSPORT CHAIR, FOLDING, ADJUSTABLE OR FIXED HEIGHT) describes mobility assistive equipment that integrates the function of multiple types of equipment into a single device."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Code E0150 combines the function of a standard, folding wheeled walker and a transport chair."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the single device does not include the functions of a standard, folding wheeled walker and transport chair, then the device must not be coded as E0150."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following HCPCS codes for individual items are included in the functionality of the combination device coded E0150."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following HCPCS codes represent similar equipment used for the same or similar purpose of E0150:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Transport chair HCPCS codes E1037, E1038, and E1039"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Standard walker HCPCS codes E0141 and E0143"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Code E0147 describes a 4-wheeled, adjustable height, folding-walker that has all of the following characteristics:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS code E0159 (Brake attachment for wheeled walker, replacement, each) is applicable for replacement brakes only."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A Column II code "
+     ],
+     [
+      "-",
+      "is included in the allowance for the corresponding Column I code when provided at the same time and "
+     ],
+     [
+      " ",
+      "must not be billed "
+     ],
+     [
+      "-",
+      "separately "
+     ],
+     [
+      " ",
+      "at the time of billing the Column I code."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Column I Column II"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "E0149 A4636, A4637, E0155, E0159"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "E0150 A4636, A4637, E0130, E0135, E0140, E0141, E0143, E0144, E0155, E0156, E0159, E1031, E1037, E1038, E1039"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers should contact the Pricing, Data Analysis and Coding (PDAC) Contractor for guidance on the correct coding of these items."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 22
+ }
+]

@@ -1,0 +1,131 @@
+[
+ {
+  "id": "A56867",
+  "version": 55,
+  "kind": "updated",
+  "note": [
+   "PLA code [code] has been added to the CPT/HCPCS section-Group1, effective 1/1/2027.",
+   "The description was changed for PLA code [code]- Group 1, effective 1/1/2027.",
+   "There is no change in coverage."
+  ],
+  "previous": 51,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56867",
+  "version": 51,
+  "kind": "updated",
+  "note": [
+   "PLA code [code] has been added to the CPT/HCPCS section-Group1, effective 10/1/2026."
+  ],
+  "previous": 48,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56867",
+  "version": 48,
+  "kind": "updated",
+  "note": [
+   "08/06/2026 - The following ICD-10-CM codes were added to these code ranges in the ICD-10-CM Codes that Support Medical Necessity field:",
+   "C78.31 was added to code range C78.00 - C78.89 in Group 1",
+   "C78.32 was added to code range C78.00 - C78.89 in Group 1",
+   "C79.83 was added to code range C79.00 - C79.9 in Group 1"
+  ],
+  "previous": 45,
+  "covered_added": [
+   [
+    "C78.31",
+    "Secondary malignant neoplasm of larynx"
+   ],
+   [
+    "C78.32",
+    "Secondary malignant neoplasm of pharynx"
+   ],
+   [
+    "C79.83",
+    "Secondary malignant neoplasm of oral cavity"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56867",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 44,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56867",
+  "version": 44,
+  "kind": "updated",
+  "note": [
+   "The following PLA codes have been added to the CPT/HCPCS section-Group1, effective 2/26/2026: [5 codes]."
+  ],
+  "previous": 42,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 5,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,33 @@
+[
+ {
+  "id": "A58019",
+  "version": 46,
+  "kind": "retired",
+  "note": [
+   "This article is being retired because the information in this article has been incorporated within the Billing and Coding: MolDX: Molecular Testing for Solid Organ Allograft Rejection A60146 article."
+  ]
+ },
+ {
+  "id": "A58019",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes deleted [3 codes].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective 1/1/2026."
+  ],
+  "previous": 42,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 3,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

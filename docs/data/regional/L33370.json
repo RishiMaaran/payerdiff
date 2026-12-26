@@ -1,0 +1,193 @@
+[
+ {
+  "id": "L33370",
+  "version": 58,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/01/2026",
+   "COVERAGE INDICATIONS, LIMITATIONS, AND/OR MEDICAL NECESSITY:",
+   "Revised: “The following table represents the maximum milligrams/per month of inhalation drugs that are reasonable and necessary for each nebulizer drug.” to “The following table represents the maximum per month of inhalation drugs that are reasonable and necessary for each nebulizer drug.,” as clarification",
+   "Revised: “Maximum Milligrams/Month” to “Maximum Per Month” in the header of the second column within the tables that pertain to the maximums per month of inhalation drugs and solutions, as clarification",
+   "Revised: “When albuterol, levalbuterol, or metaproterenol are prescribed as rescue/supplemental medication for beneficiaries who are taking formoterol or arformoterol, the maximum milligrams/per month that are reasonably billed are:” to “When albuterol, levalbuterol, or metaproterenol are prescribed as rescue/supplemental medication for beneficiaries who are taking formoterol or arformoterol, the maximum per month that are reasonably billed are:,” as clarification",
+   "Revised: “Albuterol/Ipratroprium combination” to “Albuterol/Ipratropium combination” in the first column of the second table pertaining to inhalation drugs and solutions",
+   "02/19/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary."
+  ],
+  "previous": 55,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    89
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "INHALATION DRUGS AND SOLUTIONS:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following table represents the maximum "
+     ],
+     [
+      "-",
+      "milligrams/"
+     ],
+     [
+      "+",
+      "per "
+     ],
+     [
+      " ",
+      "month of inhalation drugs that are reasonable and necessary for each nebulizer drug."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Inhalation Drugs and Solutions Maximum "
+     ],
+     [
+      "-",
+      "Milligrams/"
+     ],
+     [
+      "+",
+      "Per "
+     ],
+     [
+      " ",
+      "Month"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Acetylcysteine 74 grams/month"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claims for more than these amounts of drugs will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "When albuterol, levalbuterol, or metaproterenol are prescribed as rescue/supplemental medication for beneficiaries who are taking formoterol or arformoterol, the maximum "
+     ],
+     [
+      "-",
+      "milligrams/"
+     ],
+     [
+      "+",
+      "per "
+     ],
+     [
+      " ",
+      "month that are reasonably billed are:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Inhalation Drugs and Solutions Maximum "
+     ],
+     [
+      "-",
+      "Milligrams/"
+     ],
+     [
+      "+",
+      "Per "
+     ],
+     [
+      " ",
+      "Month"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Albuterol 78 mg/month"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Albuterol/"
+     ],
+     [
+      "-",
+      "Ipratroprium "
+     ],
+     [
+      "+",
+      "Ipratropium "
+     ],
+     [
+      " ",
+      "combination 31 units/month"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Levalbuterol 39 mg/month – 78 units/month"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    90
+   ]
+  ],
+  "lines_changed": 5
+ }
+]

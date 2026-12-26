@@ -1,0 +1,231 @@
+[
+ {
+  "id": "A60236",
+  "version": 6,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10 Codes that Support Medical Necessity Group 1: Codes added C96.0, C96.5, and C96.6.",
+   "Deleted C92.01, C92.02, C92.31, C92.32, C92.41, C92.42, C92.51, C92.52, C92.61, C92.62, C92.A1, C92.A2, C92.Z1, C92.Z2, C92.91, C92.92, C93.01, C93.02, C93.12, C93.Z2, C93.92, C94.01, C94.02, C94.21, D46.20, D46.4, D46.9, D61.03, D61.09, D61.3, D61.818, D61.89, D61.9, D64.9, D69.49, D69.59, D69.6, D69.8, D70.4, D70.8, D72.818, D72.820, D72.829, Q82.2, R16.1, and R16.2.",
+   "This is effective 10/12/2026."
+  ],
+  "previous": 4,
+  "covered_added": [
+   [
+    "C96.0",
+    "Multifocal and multisystemic (disseminated) Langerhans-cell histiocytosis"
+   ],
+   [
+    "C96.5",
+    "Multifocal and unisystemic Langerhans-cell histiocytosis"
+   ],
+   [
+    "C96.6",
+    "Unifocal Langerhans-cell histiocytosis"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "C92.01",
+    "Acute myeloblastic leukemia, in remission"
+   ],
+   [
+    "C92.02",
+    "Acute myeloblastic leukemia, in relapse"
+   ],
+   [
+    "C92.31",
+    "Myeloid sarcoma, in remission"
+   ],
+   [
+    "C92.32",
+    "Myeloid sarcoma, in relapse"
+   ],
+   [
+    "C92.41",
+    "Acute promyelocytic leukemia, in remission"
+   ],
+   [
+    "C92.42",
+    "Acute promyelocytic leukemia, in relapse"
+   ],
+   [
+    "C92.51",
+    "Acute myelomonocytic leukemia, in remission"
+   ],
+   [
+    "C92.52",
+    "Acute myelomonocytic leukemia, in relapse"
+   ],
+   [
+    "C92.61",
+    "Acute myeloid leukemia with 11q23-abnormality in remission"
+   ],
+   [
+    "C92.62",
+    "Acute myeloid leukemia with 11q23-abnormality in relapse"
+   ],
+   [
+    "C92.91",
+    "Myeloid leukemia, unspecified in remission"
+   ],
+   [
+    "C92.92",
+    "Myeloid leukemia, unspecified in relapse"
+   ],
+   [
+    "C92.A1",
+    "Acute myeloid leukemia with multilineage dysplasia, in remission"
+   ],
+   [
+    "C92.A2",
+    "Acute myeloid leukemia with multilineage dysplasia, in relapse"
+   ],
+   [
+    "C92.Z1",
+    "Other myeloid leukemia, in remission"
+   ],
+   [
+    "C92.Z2",
+    "Other myeloid leukemia, in relapse"
+   ],
+   [
+    "C93.01",
+    "Acute monoblastic/monocytic leukemia, in remission"
+   ],
+   [
+    "C93.02",
+    "Acute monoblastic/monocytic leukemia, in relapse"
+   ],
+   [
+    "C93.12",
+    "Chronic myelomonocytic leukemia, in relapse"
+   ],
+   [
+    "C93.92",
+    "Monocytic leukemia, unspecified in relapse"
+   ],
+   [
+    "C93.Z2",
+    "Other monocytic leukemia, in relapse"
+   ],
+   [
+    "C94.01",
+    "Acute erythroid leukemia, in remission"
+   ],
+   [
+    "C94.02",
+    "Acute erythroid leukemia, in relapse"
+   ],
+   [
+    "C94.21",
+    "Acute megakaryoblastic leukemia, in remission"
+   ],
+   [
+    "D46.20",
+    "Refractory anemia with excess of blasts, unspecified"
+   ],
+   [
+    "D46.4",
+    "Refractory anemia, unspecified"
+   ],
+   [
+    "D46.9",
+    "Myelodysplastic syndrome, unspecified"
+   ],
+   [
+    "D61.03",
+    "Fanconi anemia"
+   ],
+   [
+    "D61.09",
+    "Other constitutional aplastic anemia"
+   ],
+   [
+    "D61.3",
+    "Idiopathic aplastic anemia"
+   ],
+   [
+    "D61.818",
+    "Other pancytopenia"
+   ],
+   [
+    "D61.89",
+    "Other specified aplastic anemias and other bone marrow failure syndromes"
+   ],
+   [
+    "D61.9",
+    "Aplastic anemia, unspecified"
+   ],
+   [
+    "D64.9",
+    "Anemia, unspecified"
+   ],
+   [
+    "D69.49",
+    "Other primary thrombocytopenia"
+   ],
+   [
+    "D69.59",
+    "Other secondary thrombocytopenia"
+   ],
+   [
+    "D69.6",
+    "Thrombocytopenia, unspecified"
+   ],
+   [
+    "D69.8",
+    "Other specified hemorrhagic conditions"
+   ],
+   [
+    "D70.4",
+    "Cyclic neutropenia"
+   ],
+   [
+    "D70.8",
+    "Other neutropenia"
+   ],
+   [
+    "D72.818",
+    "Other decreased white blood cell count"
+   ],
+   [
+    "D72.820",
+    "Lymphocytosis (symptomatic)"
+   ],
+   [
+    "D72.829",
+    "Elevated white blood cell count, unspecified"
+   ],
+   [
+    "Q82.2",
+    "Congenital cutaneous mastocytosis"
+   ],
+   [
+    "R16.1",
+    "Splenomegaly, not elsewhere classified"
+   ],
+   [
+    "R16.2",
+    "Hepatomegaly with splenomegaly, not elsewhere classified"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A60236",
+  "version": 4,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

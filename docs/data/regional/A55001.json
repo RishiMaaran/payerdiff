@@ -1,0 +1,91 @@
+[
+ {
+  "id": "A55001",
+  "version": 69,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 06/01/2026",
+   "Under ICD-10-CM Codes That Support Medical Necessity:",
+   "Added: F11.120, F12.10, F12.20, F12.21, F13.10, F13.20, F13.21, F14.10, F14.120, F14.20, F14.21, F15.10, F15.20, F15.21, F19.10, F19.21"
+  ],
+  "previous": 67,
+  "covered_added": [
+   [
+    "F11.120",
+    "Opioid abuse with intoxication, uncomplicated"
+   ],
+   [
+    "F12.10",
+    "Cannabis abuse, uncomplicated"
+   ],
+   [
+    "F12.20",
+    "Cannabis dependence, uncomplicated"
+   ],
+   [
+    "F12.21",
+    "Cannabis dependence, in remission"
+   ],
+   [
+    "F13.10",
+    "Sedative, hypnotic or anxiolytic abuse, uncomplicated"
+   ],
+   [
+    "F13.20",
+    "Sedative, hypnotic or anxiolytic dependence, uncomplicated"
+   ],
+   [
+    "F13.21",
+    "Sedative, hypnotic or anxiolytic dependence, in remission"
+   ],
+   [
+    "F14.10",
+    "Cocaine abuse, uncomplicated"
+   ],
+   [
+    "F14.120",
+    "Cocaine abuse with intoxication, uncomplicated"
+   ],
+   [
+    "F14.20",
+    "Cocaine dependence, uncomplicated"
+   ],
+   [
+    "F14.21",
+    "Cocaine dependence, in remission"
+   ],
+   [
+    "F15.10",
+    "Other stimulant abuse, uncomplicated"
+   ],
+   [
+    "F15.20",
+    "Other stimulant dependence, uncomplicated"
+   ],
+   [
+    "F15.21",
+    "Other stimulant dependence, in remission"
+   ],
+   [
+    "F19.10",
+    "Other psychoactive substance abuse, uncomplicated"
+   ],
+   [
+    "F19.21",
+    "Other psychoactive substance dependence, in remission"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

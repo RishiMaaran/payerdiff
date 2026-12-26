@@ -1,0 +1,75 @@
+[
+ {
+  "id": "A57689",
+  "version": 47,
+  "kind": "updated",
+  "note": [
+   "Under Article Guidance: Article Text: Formatting and grammar corrections.",
+   "Under ICD-10-CM Codes that Support Medical Necessity: Group 1 added D69.11 and D69.19, deleted D69.1.",
+   "This is due to October 2026 ICD10 Updates and is effective 10/1/2026."
+  ],
+  "previous": 44,
+  "covered_added": [
+   [
+    "D69.11",
+    "Glanzmann thrombasthenia"
+   ],
+   [
+    "D69.19",
+    "Other qualitative platelet defects"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "D69.1",
+    "Qualitative platelet defects"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following coding and billing guidance is to be used with its associated Local "
+     ],
+     [
+      "-",
+      "overage "
+     ],
+     [
+      "+",
+      "Coverage "
+     ],
+     [
+      " ",
+      "determination."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Flow cytometry is a complex laboratory process to examine body fluids, including blood and cerebrospinal fluid (CSF); bone marrow; and components of the lymphoreticular system, such as lymph nodes, tonsil, and spleen."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

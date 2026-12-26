@@ -1,0 +1,210 @@
+[
+ {
+  "id": "A52464",
+  "version": 65,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 02/18/2025",
+   "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS:",
+   "Revised: \"FDA\" to “Food and Drug Administration (FDA)”",
+   "MODIFIERS:",
+   "Revised: KF modifier billing information for adjunctive CGM devices and related supplies, as clarification",
+   "Revised: KF modifier billing information for nonadjunctive CGM devices and related supplies, as clarification",
+   "04/23/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 62,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    54
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The beneficiary is actually testing at a frequency that corroborates the quantity of supplies that have been dispensed (e.g., a specific narrative statement that adequately documents the frequency at which the beneficiary is actually testing or a copy of the beneficiary's log)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For the in-person or Medicare-approved telehealth treating practitioner visit that is required as part of the initial provision of a CGM, there must be sufficient information in the beneficiary’s medical record to determine that the beneficiary has diabetes mellitus (criterion 1), the beneficiary (or the beneficiary's caregiver) has received appropriate training in the use of the device as evidenced by a prescription (criterion 2), the CGM is being prescribed in accordance with "
+     ],
+     [
+      "+",
+      "Food and Drug Administration ("
+     ],
+     [
+      " ",
+      "FDA"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "indications for use (criterion 3), and the CGM is being prescribed to improve glycemic control for a beneficiary who is insulin treated or has a history of problematic hypoglycemia (criterion 4)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For criterion 4B, the treating practitioner’s medical record must document the beneficiary has a history of problematic hypoglycemia consistent with one of the following pathways to coverage:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    30
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If any of the coverage criteria are not met, the CG modifier must not be used."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "CGMs ("
+     ],
+     [
+      "+",
+      "Adjunctive CGM devices coded "
+     ],
+     [
+      " ",
+      "E2102 "
+     ],
+     [
+      "-",
+      "and E2103) "
+     ],
+     [
+      " ",
+      "and related supplies "
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      "coded "
+     ],
+     [
+      " ",
+      "A4238 "
+     ],
+     [
+      "-",
+      "and A4239) which "
+     ],
+     [
+      " ",
+      "are classified by the "
+     ],
+     [
+      "-",
+      "Food & Drug Administration "
+     ],
+     [
+      "+",
+      "FDA "
+     ],
+     [
+      " ",
+      "as Class III"
+     ],
+     [
+      "-",
+      "devices "
+     ],
+     [
+      "+",
+      "; therefore, all claims for codes E2102 and A4238 "
+     ],
+     [
+      " ",
+      "must include the KF modifier."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claim lines billed without a KF modifier will be rejected as missing information."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Nonadjunctive CGM devices coded E2103 and related supplies coded A4239 encompass both devices classified by the FDA as Class III and devices otherwise classified by the FDA. If Class III, then claims for codes E2103 and A4239 must include the KF modifier."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If not Class III, then claims for codes E2103 and A4239 must not include the KF modifier."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If uncertain whether the specific device is Class III, the supplier should confirm classification with the FDA or manufacturer prior to billing."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CODING GUIDELINES"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    51
+   ]
+  ],
+  "lines_changed": 6
+ }
+]

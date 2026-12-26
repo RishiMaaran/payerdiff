@@ -1,0 +1,127 @@
+[
+ {
+  "id": "A52465",
+  "version": 72,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/25/2026",
+   "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS:",
+   "Revised: “Documentation must be sufficiently detailed to include, but is not limited to, a detailed description of the modifications necessary at the time of fitting the orthosis to the beneficiary.” to “Documentation must be sufficiently detailed to include, but is not limited to, a detailed description of why the modifications are necessary and what modifications were performed at the time of fitting the orthosis to the beneficiary.,” as clarification",
+   "Revised: Custom fabricated language from “For custom fabricated orthoses” to “For a custom fabricated orthosis,” as clarification",
+   "04/09/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 70,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    73
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Items requiring more than minimal self-adjustment by a qualified practitioner (as defined in the CODING GUIDELINES below) are coded as custom fitted (L1810, L1820, L1832, L1843, L1845, L1847)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Documentation must be sufficiently detailed to include, but is not limited to, a detailed description of "
+     ],
+     [
+      "+",
+      "why "
+     ],
+     [
+      " ",
+      "the modifications "
+     ],
+     [
+      "+",
+      "are "
+     ],
+     [
+      " ",
+      "necessary "
+     ],
+     [
+      "+",
+      "and what modifications were performed "
+     ],
+     [
+      " ",
+      "at the time of fitting the orthosis to the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This information must be available upon request."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For "
+     ],
+     [
+      "+",
+      "a "
+     ],
+     [
+      " ",
+      "custom fabricated "
+     ],
+     [
+      "-",
+      "orthoses "
+     ],
+     [
+      "+",
+      "orthosis "
+     ],
+     [
+      " ",
+      "(L1834, L1840, L1844, L1846, L1860), there must be detailed documentation in the treating practitioner’s records to support the medical necessity of the custom fabricated orthosis rather than a prefabricated orthosis as described in the \"Coverage Indications, Limitations, and/or Medical Necessity\" section of the related LCD. This information will be corroborated by the functional evaluation in the orthotist’s records and the method of custom fabrication should adhere to the DMEPOS Quality Standards, Appendix C. This information must be available upon request."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "MODIFIERS"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    286
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

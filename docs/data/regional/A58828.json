@@ -1,0 +1,62 @@
+[
+ {
+  "id": "A58828",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes deleted Z87.890 and added Z87.8904.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 15,
+  "covered_added": [
+   [
+    "Z87.8904",
+    "Personal history of intersex surgery"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "Z87.890",
+    "Personal history of sex reassignment"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58828",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes added Z79.890."
+  ],
+  "previous": 12,
+  "covered_added": [
+   [
+    "Z79.890",
+    "Hormone replacement therapy"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

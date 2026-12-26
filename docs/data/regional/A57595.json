@@ -1,0 +1,50 @@
+[
+ {
+  "id": "A57595",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Posted 03/05/2026.",
+   "Group 2 Paragraph deleted code [code], added [code].",
+   "Effective 01/01/2026."
+  ],
+  "previous": 19,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 2,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57595",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026 Under CPT/HCPCS Codes, Group 1 Codes: Deleted code [code].",
+   "Added code [code].",
+   "These revisions are due to the 2026 Annual CPT/HCPC Code Updates and are effective 01/01/2026."
+  ],
+  "previous": 16,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 1,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

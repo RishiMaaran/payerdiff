@@ -1,0 +1,206 @@
+[
+ {
+  "id": "A56461",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "R14",
+   "Revision Effective: 03/05/2026",
+   "Revision Explanation: Annual review, removed associated information details from policy to article."
+  ],
+  "previous": 25,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    54
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ICD-10-CM codes K58.0 or K58.9 and R10.11-R10.13, R10.2, R10.31-R10.33, or R10.84 for irritable bowel syndrome and abdominal pain have been placed on the list of covered diagnoses for use when a capsule endoscopy exam is normal in the face of compelling symptoms."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The patient's medical record must contain documentation that fully supports the medical necessity for services included within this LCD. (See \"Indications and Limitations of Coverage.\") This documentation includes, but is not limited to, relevant medical history, physical examination, and results of pertinent diagnostic tests or procedures."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Medical record documentation must be available to Medicare upon request."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Photographic copies of the video images, with the beneficiary's name and the date of service included in the picture, must be available for review."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Additional documentation is required according to the specific indication for performing endoscopy by capsule:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- If the beneficiary has GI blood loss or iron deficiency anemia or anemia secondary to the bleeding, the medical record must document that the prior upper GI endoscopy or colonoscopy failed to adequately reveal the source of bleeding."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- If the provisional diagnosis is occult gastrointestinal bleeding without iron deficiency anemia, the medical record must document the presence of occult blood in fecal samples."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- If the provisional diagnosis is Crohn's disease, the medical record must document the signs, symptoms, and previous diagnostic work supporting this diagnosis."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- If the provisional diagnosis is Crohn's the medical record must document that, in the physician's judgment, the patient does not have an intestinal stricture."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- If small bowel involvement is suspected in a patient with known Crohn's disease or other colitis, the medical record must document the signs, symptoms, and previous diagnostic work supporting this hypothesis."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The medical record must document the need for capsule endoscopy and contain reports or reference to the previous appropriate negative endoscopies performed prior to endoscopy by capsule."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For capsule endoscopy of the esophagus the record must document that the patient does not have a contraindication for nonselective beta-blocker use."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The presence of this documentation must be indicated with claim submission by use of the KX modifier."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Examples of likely contraindications would be bronchial asthma, sinus bradycardia and greater than first degree heart block and overt congestive heart failure."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Not applicable"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Endoscopy by capsule of the small intestine will be covered once per episode of illness."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Services exceeding this parameter will be considered not medically necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims for additional tests will be denied as not medically necessary in the absence of supportive documentation."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For Wireless Capsule Endoscopy of the Small Intestine ONLY:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    14
+   ]
+  ],
+  "lines_changed": 17
+ }
+]

@@ -1,0 +1,1084 @@
+[
+ {
+  "id": "A58747",
+  "version": 68,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 10/01/2026",
+   "Revision Explanation: Under Article Text subheading Additional Information revised nineth bullet verbiage to read “The test is ordered as follows (for any healthcare POS other than the POS listed in 1(a)”. Formatting was corrected throughout the article.",
+   "This revision is retro effective 8/6/2026.",
+   "Under Article Text subheading Additional Information revised second bullet to add “Notably, the associated policy does not address coverage for the inpatient setting”. Revised nineth bullet to read “For Expanded (>5 pathogens) RP, PNP, and GI Panels (Groups 6 and 7 in this Article, respectively), the following additional instructions apply:”. Deleted 1st sentence and revised (a) bullet to read “(a) The beneficiary is immune-competent and seriously or critically ill or at imminent risk of becoming seriously or critically ill and is seen in the appropriate critical care facility, according to the LCD OR”. Revised (b) bullet to read “(b) The test is ordered as follows:” and under (4) deleted 2nd sentence.",
+   "Under CPT/HCPCS Group 1: Paragraph replaced “covered” with “reimbursed”. Under CPT/HCPCS Group 2: Paragraph replaced “covered” with “reimbursed”. Under CPT/HCPCS Group 3: Paragraph replaced “covered” with “reimbursed”. Under CPT/HCPCS Group 4: Paragraph revised to read “These codes are reimbursed under limited circumstances”. Under CPT/HCPCS Group 5: Paragraph replaced “covered” with “reimbursed”. Under CPT/HCPCS Group 6: Paragraph revised to read “These codes are reimbursed under limited circumstances.",
+   "See Additional Information above”. Under CPT/HCPCS Codes Group 6: Codes deleted [code].",
+   "Under CPT/HCPCS Group 7: Paragraph revised to read “These codes are reimbursed under limited circumstances.",
+   "See Additional Information above”. Under CPT/HCPCS Group 9: Paragraph revised 1st sentence to read “These codes are reimbursed under limited circumstances”. Under CPT/HCPCS Group 10: Paragraph revised to read “These codes are reimbursed under limited circumstances”. Under CPT/HCPCS Group 11: Paragraph revised to read “These codes are reimbursed under limited circumstances”. Under CPT/HCPCS Group 12: Paragraph revised to add “This code is reimbursed under limited circumstances”. Under ICD-10 Codes that Support Medical Necessity Group 6: Paragraph revised to read “These are the diagnosis codes corresponding to CPT/HCPCS Codes Group 6: Codes -Expanded (>5 pathogens) Respiratory and Pneumonia Panels.",
+   "See Additional Information above”. Under ICD-10 Codes that Support Medical Necessity Group 7: Paragraph revised to read “These are the diagnosis codes corresponding to CPT/HCPCS Codes Group 7: Codes -Expanded (>5 pathogens) Gastrointestinal Panels.",
+   "See Additional Information above”. Under ICD-10 Codes that Support Medical Necessity Group 9: Paragraph deleted “coverage of”. Under ICD-10 Codes that Support Medical Necessity Group 10: Paragraph deleted “coverage of”. Under ICD-10 Codes that Support Medical Necessity Group 11: Paragraph deleted “coverage of”. Under ICD-10 Codes that Support Medical Necessity Group 12: Paragraph deleted “coverage of”. Formatting and punctuation were corrected throughout the article.",
+   "This revision is to provide clarity and is effective 10/1/2026."
+  ],
+  "previous": 65,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    27
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This contractor expects that critically ill patients will be tested and managed in the appropriate critical care facility."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Notably, the associated policy does NOT address coverage for the inpatient setting."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The test panel is a single test with multiple components and is characterized by a single unit of service (UOS =1)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In such cases, Palmetto will pay only for components of a service that are reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "- "
+     ],
+     [
+      " ",
+      "For Expanded (>5 pathogens) RP, PNP, and GI Panels "
+     ],
+     [
+      "+",
+      "(Groups 6 and 7 in this Article, respectively), "
+     ],
+     [
+      " ",
+      "the following additional "
+     ],
+     [
+      "-",
+      "conditions "
+     ],
+     [
+      "+",
+      "instructions "
+     ],
+     [
+      " ",
+      "apply:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Testing is billed according to 1 of the following:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "(a) The beneficiary is immune-competent and seriously or critically ill or at imminent risk of becoming seriously or critically ill and is seen in the appropriate critical care facility, according to the LCD, OR"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(a) Places of service (POS) 19, 21, 22, 23, OR"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(b) The test is ordered as follows"
+     ],
+     [
+      "-",
+      "(for healthcare POS other than the POS listed in 1(a))"
+     ],
+     [
+      " ",
+      ":"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(1) For immune-competent beneficiaries, the test must be ordered by an Infectious Disease Specialist or 1 of the following: Pulmonologist (for the RP and PNP panels) or Gastroenterologist (for the GI panels) who is diagnosing and treating the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(4) An ICD-10 diagnosis code from Group 6 or Group 7 must be on the claim, in addition to the sign or symptom (from Groups 1 or 2) for which there is suspicion of respiratory or gastrointestinal illness in order to bill for the RP/PNP or GI panels, respectively."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "See the specific instructions in Groups 6 and 7 below."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The exception to this is testing that is performed as part of a pre-transplant evaluation of an immune-compromised beneficiary, regardless of the presence of symptoms."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Targeted Respiratory Panels:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These codes are "
+     ],
+     [
+      "-",
+      "covered "
+     ],
+     [
+      "+",
+      "reimbursed "
+     ],
+     [
+      " ",
+      "under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Targeted Gastrointestinal Panels:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This code is "
+     ],
+     [
+      "-",
+      "covered "
+     ],
+     [
+      "+",
+      "reimbursed "
+     ],
+     [
+      " ",
+      "under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Meningoencephalitis Panels:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This code is "
+     ],
+     [
+      "-",
+      "covered "
+     ],
+     [
+      "+",
+      "reimbursed "
+     ],
+     [
+      " ",
+      "under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Bloodstream Infection Panels:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "These codes are reimbursed under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This code is covered under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Urogenital/Anogenital Panels:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These codes are "
+     ],
+     [
+      "-",
+      "covered "
+     ],
+     [
+      "+",
+      "reimbursed "
+     ],
+     [
+      " ",
+      "under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Expanded Respiratory and Pneumonia Panels:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Covered "
+     ],
+     [
+      "+",
+      "These codes are reimbursed "
+     ],
+     [
+      " ",
+      "under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Per policy, these codes are covered in beneficiaries with serious or critical illness or at imminent risk of becoming seriously or critically ill, immunodeficiency, and/or severe underlying condition contributory to testing using an expanded syndromic panel."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Testing is billed according to 1 of the following:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(a) Places of service (POS) 19, 21, 22, 23, OR"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(b) The test is ordered as follows (for healthcare POS other than those listed in (a)):"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(1) For immune-competent beneficiaries, the test must be ordered by an Infectious Disease Specialist or Pulmonologist who is diagnosing and treating the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(2) For immune-compromised beneficiaries, the test must be ordered by a clinician specialist in 1 of the following: Infectious Diseases, Oncology, Transplant (for any panel), or Pulmonologist who is diagnosing and treating the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(3) Regarding (1) and (2), An exception may be made in geographic locations where the specialist(s) cannot be reasonably reached by the beneficiary, and the ordering provider is located closer to the beneficiary’s place of residence than the nearest specialist."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "We would generally expect that beneficiaries for whom the test is ordered under this exception to be living in rural locations, islands, or some other location where access to care is limited."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "See Additional Information above."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(4) For testing in POS other than POS 19, 21, 22, or 23, to bill one of the Group 6 CPT codes, TWO ICD-10 codes are required-one from Group 6 and another from Group 1."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Expanded Gastrointestinal Panels:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Covered "
+     ],
+     [
+      "+",
+      "These codes are reimbursed "
+     ],
+     [
+      " ",
+      "under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Per policy, these codes are covered in beneficiaries with serious or critical illness or at imminent risk of becoming seriously or critically ill, immunodeficiency, and/or severe underlying condition contributory to testing using an expanded syndromic panel."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(a) Places of service (POS) 19, 21, 22, 23, OR"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(b) The test is ordered as follows (for healthcare POS other than those listed in (a)):"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(1) For immune-competent beneficiaries, the test must be ordered by an Infectious Disease Specialist or Gastroenterologist who is diagnosing and treating the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(2) For immune-compromised beneficiaries, the test must be ordered by a clinician specialist in 1 of the following: Infectious Diseases, Oncology, Transplant (for any panel), or Gastroenterologist who is diagnosing and treating the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(3) Regarding (1) and (2), An exception may be made in geographic locations where the specialist(s) cannot be reasonably reached by the beneficiary, and the ordering provider is located closer to the beneficiary’s place of residence than the nearest specialist."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "We would generally expect that beneficiaries for whom the test is ordered under this exception to be living in rural locations, islands, or some other location where access to care is limited."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "See Additional Information above."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "(4) For testing in POS other than POS 19, 21, 22, or 23, to bill one of the Group 7 CPT codes, TWO ICD-10 codes are required-one from Group 7 and another from Group 2."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Conditionally Non-covered CPT codes:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Zoonotic Infection Panels:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "This code is "
+     ],
+     [
+      "+",
+      "These codes are "
+     ],
+     [
+      " ",
+      "reimbursed under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note also the additional diagnostic guidance provided by the Centers for Disease Control and Prevention (CDC): https://www.cdc.gov/ticks/hcp/data-research/tickborne-disease-reference-guide/"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Joint Infection Panels:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "These codes are reimbursed under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Non-Urogenital/Anogenital Cutaneous/Mucocutaneous Lesion Panels:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "These codes are reimbursed under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Onychomycosis Panels:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This code is reimbursed under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Non-Urogenital/Anogenital Cutaneous/Mucocutaneous Lesion Panels:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This code is reimbursed under limited circumstances."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Onychomycosis Panels:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This code is only reimbursed for patients with a confirmed histopathologic diagnosis of an infiltrative/invasive fungal onychomycosis and whose culture (and antifungal susceptibility) of the nail is negative or cannot be performed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NOTE: Claims with diagnosis code Z11.3 would be expected to also include a high-risk diagnosis code."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These are the diagnosis codes corresponding to "
+     ],
+     [
+      "-",
+      "coverage of "
+     ],
+     [
+      " ",
+      "CPT/HCPCS Codes Group 6: Codes - Expanded (>5 pathogens) Respiratory and Pneumonia Panels."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For testing in POS other than POS 19, 21, 22 or 23, to bill one of the Group 6 CPT codes, TWO ICD-10 codes are required- one from Group 6 and another from Group 1."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For immunocompromised patients, testing may be performed as part of a pre-transplant evaluation (once per transplant), regardless of the presence of symptoms."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In such cases, clear documentation of the pre-transplant evaluation must accompany the claim."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "These are the diagnosis codes corresponding to coverage of CPT/HCPCS Codes Group 7: Codes - Expanded (>5 pathogens) Gastrointestinal Panels."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "See Additional Information above."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For testing in POS other than POS 19, 21, 22 or 23, to bill one of the Group 7 CPT codes, TWO ICD-10 codes are required- one from Group 7 and another from Group 2."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "These are the diagnosis codes corresponding to CPT/HCPCS Codes Group 7: Codes - Expanded (>5 pathogens) Gastrointestinal Panels."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For immunocompromised patients, testing may be performed as part of a pre-transplant evaluation (once per transplant), regardless of the presence of symptoms."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "See Additional Information above."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In such cases, clear documentation of the pre-transplant evaluation must accompany the claim."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These are the diagnosis codes corresponding to "
+     ],
+     [
+      "-",
+      "coverage of "
+     ],
+     [
+      " ",
+      "CPT/HCPCS Codes Group 9: Codes - Zoonotic Infection Panels."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These are the diagnosis codes corresponding to "
+     ],
+     [
+      "-",
+      "coverage of "
+     ],
+     [
+      " ",
+      "CPT/HCPCS Codes Group 10: Codes - Joint Infection Panels."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These are the diagnosis codes corresponding to "
+     ],
+     [
+      "-",
+      "coverage of "
+     ],
+     [
+      " ",
+      "CPT/HCPCS Codes Group 11: Codes -Non-Urogenital/ Anogenital Cutaneous/ Mucocutaneous Lesion Panels."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "These are the diagnosis codes corresponding to "
+     ],
+     [
+      "-",
+      "coverage of "
+     ],
+     [
+      " ",
+      "CPT/ HCPCS Codes Group 12: Codes-Onychomycosis Panels."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 58
+ },
+ {
+  "id": "A58747",
+  "version": 65,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 05/14/2026 (retro effective 04/01/2026)",
+   "Revision Explanation:",
+   "Under CPT/HCPCS Group 8: Codes added [code].",
+   "This revision is due to the 2026 Q2 CPT/HCPCS Code Update and is effective 4/1/2026.",
+   "Under Article Text added “Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com”. This revision is effective 4/1/2026."
+  ],
+  "previous": 63,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "NOTE: When entering the DEX Z-Code® on the SV101-7 documentation field for Part B claims please do not add additional characters and/or information on the line."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Specific tests that have been evaluated for compliance with coverage criteria set in policy (and are thus covered or not covered) can be found in the DEX® registry located at www.dexzcodes.com"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ICD-10-CM diagnosis codes supporting medical necessity must be submitted with each claim."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    101
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58747",
+  "version": 63,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 03/12/2026",
+   "Revision Explanation: Under Article Text subheading Additional Information revised bullet 9 to add “A consultation with/recommendation by one of the listed provider specialists satisfies the ordering provider requirements of the policy”. Formatting and punctuation were corrected throughout the article.",
+   "This revision is effective 3/12/2026.",
+   "Revision Effective: 01/01/2026",
+   "Revision Explanation: Under CPT/HCPCS Codes Group 5: Codes added [code].",
+   "Under CPT/HCPCS Codes Group 10: Codes added [code].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective 1/1/2026.",
+   "Under CPT/HCPCS Codes Group 4: Codes added [3 codes].",
+   "Under CPT/HCPCS Codes Group 8: Codes added [2 codes].",
+   "This revision is effective 4/17/2022."
+  ],
+  "previous": 58,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 7,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    44
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(2) For immune-compromised beneficiaries, the test must be ordered by a clinician specialist in 1 of the following: Infectious Diseases, Oncology, Transplant (for any panel),Pulmonologist (for the RP and PNP panels), or Gastroenterologist (for the GI panels) who is diagnosing and treating the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "(3) Regarding (1) and (2)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- A consultation with/recommendation by one of the listed provider specialists satisfies the ordering provider requirements of the policy."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "(3) Regarding (1) and (2), "
+     ],
+     [
+      "+",
+      "- "
+     ],
+     [
+      " ",
+      "An exception may be made in geographic locations where the specialist(s) cannot be reasonably reached by the beneficiary, and the ordering provider is located closer to the beneficiary’s place of residence than the nearest specialist."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "We would generally expect that beneficiaries for whom the test is ordered under this exception to be living in rural locations, islands, or some other location where access to care is limited."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    72
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A58747",
+  "version": 58,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 10/01/2025",
+   "Revision Explanation: Under CPT/HCPCS Codes Group 9: Codes added [code].",
+   "This revision is due to the 2025 Q4 CPT/HCPCS Code Update and is effective 10/1/2025."
+  ],
+  "previous": 56,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "A57590",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026: Under Group 1 Codes, deleted [8 codes].",
+   "Under Group 1 Codes, added [46 codes].",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 9 Paragraph deleted codes [8 codes].",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 9 Paragraph added [46 codes].",
+   "These changes are due to the 2026 Annual/Q1 CPT/HCPCS Code & Modifier Updates and are effective 01/01/2026."
+  ],
+  "previous": 12,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 46,
+  "hidden_removed": 8,
+  "lines": [
+   [
+    "skip",
+    34
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Additionally required diagnosis code to be used with I70.1 and I77.3 to meet limited coverage for CPT/HCPCS [2 codes] must be one from the list below:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT/HCPCS codes ["
+     ],
+     [
+      "-",
+      "10 "
+     ],
+     [
+      "+",
+      "48 "
+     ],
+     [
+      " ",
+      "codes]:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Covered for:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

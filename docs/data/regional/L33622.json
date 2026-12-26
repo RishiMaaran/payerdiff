@@ -1,0 +1,477 @@
+[
+ {
+  "id": "L33622",
+  "version": 41,
+  "kind": "updated",
+  "note": [
+   "Removed references to carpal and tarsal tunnel injections from the LCD. Please refer to Peripheral Nerve Injections and Procedures for Chronic Pain L40267.",
+   "The title was updated to - \"Pain Management - Injection of tendon sheaths, ligaments, bursa, and ganglion cysts\"."
+  ],
+  "previous": 36,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Regardless of whether the pain associated with cancer stems from disease progression, treatment, or a co-occurring disease, it may be either acute or chronic."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Spinal pain generates from multiple structures in the spine."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Certain conditions may not be detectable using currently available technology or biochemical studies."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "However, for a structure to be implicated, it should have been shown to be a source of pain in patients, using diagnostic techniques of known reliability and validity."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The structures responsible for pain in the spine, include but are not limited to, the vertebral bodies, intervertebral discs, spinal cord, nerve roots, facet joints, ligaments, muscles, atlanto-occipital joints and atlanto-axial joints."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Postlaminectomy syndrome/failed back syndrome or pain following operative procedures of the spine, sometimes known as failed management syndrome, is becoming an increasingly common entity in modern medicine."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Other spinal conditions causing pain include various degenerative disorders such as spinal stenosis, spondylolysis, spondylolisthesis, degenerative scoliosis, idiopathic vertebrogenic sclerosis, diffuse idiopathic spinal hyperostosis, and segmental instability."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Degenerative conditions other than disc disruption and facet arthritis may contribute to approximately 5% to 10% of spinal pain."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Neural blockade is one technique used in chronic pain management."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Neural blockade is the interruption of neural transmission by the injection of a local anesthetic agent or other drug."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Nerve block therapy can be used to answer specific questions resulting from a careful evaluation of the patient's pain problem and to gain insight into the underlying problem causing the pain."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Success of the nerve block is determined by the adequacy of interruption of nerve function, and the effect of that blockade on the patient's pain."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The goal of chronic pain management is to achieve optimal pain control, recognizing that a pain-free state may not be achievable; minimize adverse outcomes; enhance functional abilities and physical and psychological well-being; and enhance the quality of life for patients with chronic pain."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The decision to treat chronic pain by invasive or destructive procedures must be based on a thorough evaluation of the patient and include a systematic assessment of the location, intensity, and pathophysiology of the pain."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A detailed physical examination and review of all pertinent diagnostic tests is also needed."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This local coverage determination documents National Government Services indications and limitations for pain management treatment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For complete coverage detail, please review each of the following sections: Indications and Limitations for Specific Types of Injections, Limitations for All Diagnostic and Therapeutic Pain Management Services."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Indications and Limitations for Specific Types of Injections"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "INJECTION OF TENDON SHEATHS, LIGAMENTS, "
+     ],
+     [
+      "+",
+      "BURSA, AND "
+     ],
+     [
+      " ",
+      "GANGLION CYSTS"
+     ],
+     [
+      "-",
+      ", CARPAL AND TARSAL TUNNELS"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Injection into tendon sheaths, ligaments, "
+     ],
+     [
+      "+",
+      "bursa and "
+     ],
+     [
+      " ",
+      "ganglion cysts "
+     ],
+     [
+      "-",
+      ", tarsal or carpal tunnel "
+     ],
+     [
+      " ",
+      "is sometimes indicated to provide relief of pain and to reduce the inflammation in these structures when response to conservative measures has failed or is not indicated."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For the purposes of clarity the following descriptions are offered for each term:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Ganglion cyst - These knot like masses are non-cancerous and fluid filled cysts that arise from the ligaments, joint linings, or tendon sheaths."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Carpal tunnel - This is a passageway that runs from the forearm through the wrist."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The median nerve and nine tendons pass through the tunnel."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Tarsal tunnel - A passageway on the medial side of the tarsus."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Bursa - a small, fluid-filled sac that acts as a cushion between bones and other moving parts like muscles, tendons, or skin."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The posterior tibial nerve passes through the tunnel."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Indications for Tendon Sheath, Ligament, "
+     ],
+     [
+      "+",
+      "Bursa, and "
+     ],
+     [
+      " ",
+      "Ganglion Cysts"
+     ],
+     [
+      "-",
+      ", Carpal and Tarsal Tunnel Injections"
+     ],
+     [
+      " ",
+      ":"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Injection into tendon sheaths, their origins or insertions, ligaments"
+     ],
+     [
+      "+",
+      ", bursa"
+     ],
+     [
+      " ",
+      ", or ganglion cysts is indicated to relieve substantial pain and/or significant functional disability that results from inflammation or other pathological changes in those structures."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Proper use of this modality should be part of an overall management plan including diagnostic evaluation in order to clearly identify and properly treat the primary cause."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "There is a reasonable likelihood that injection will significantly improve the patient's pain and/or functional disability."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Injection of a carpal tunnel may be indicated for the patient with mild to moderate symptoms when pharmaceutical and other conservative measures have failed or are not otherwise indicated."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Injection of the tarsal tunnel may be indicated for conservative management of tarsal tunnel syndrome."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Limitations for Tendon Sheath, Ligament, "
+     ],
+     [
+      "+",
+      "Bursa, and "
+     ],
+     [
+      " ",
+      "Ganglion Cysts"
+     ],
+     [
+      "-",
+      ", Carpal and Tarsal Tunnel Injections"
+     ],
+     [
+      " ",
+      ":"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "When a given specific tendon, ligament, "
+     ],
+     [
+      "-",
+      "tunnel"
+     ],
+     [
+      "+",
+      "bursa"
+     ],
+     [
+      " ",
+      ", or cyst is injected, it will be considered one injection service regardless of the number of injections administered at that specific anatomical location on a single date of service."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "General anesthesia or monitored anesthesia care (MAC) is rarely, if ever required for injections addressed in this policy."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ]
+  ],
+  "lines_changed": 26
+ },
+ {
+  "id": "L33622",
+  "version": 36,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 35,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

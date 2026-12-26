@@ -1,0 +1,36 @@
+[
+ {
+  "id": "A57423",
+  "version": 17,
+  "kind": "retired",
+  "note": [
+   "This article is being superseded by Billing and Coding: MolDX: Genetic Testing for Hereditary Thrombophilia (A60272) article.",
+   "Effective 10/12/2026."
+  ]
+ },
+ {
+  "id": "A57423",
+  "version": 16,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/22/2026",
+   "CONTRACTOR INFORMATION:",
+   "Added: JF contractor information",
+   "This update is to consolidate JE and JF to have one unified document and policy number."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

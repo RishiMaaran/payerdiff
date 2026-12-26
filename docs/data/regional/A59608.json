@@ -1,0 +1,50 @@
+[
+ {
+  "id": "A59608",
+  "version": 32,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/09/2026",
+   "Revision Explanation: Added M47.11 ,M47.12, M47.13 , M47.21 , M47.22 M47.23 to Group 1."
+  ],
+  "previous": 30,
+  "covered_added": [
+   [
+    "M47.11",
+    "Other spondylosis with myelopathy, occipito-atlanto-axial region"
+   ],
+   [
+    "M47.12",
+    "Other spondylosis with myelopathy, cervical region"
+   ],
+   [
+    "M47.13",
+    "Other spondylosis with myelopathy, cervicothoracic region"
+   ],
+   [
+    "M47.21",
+    "Other spondylosis with radiculopathy, occipito-atlanto-axial region"
+   ],
+   [
+    "M47.22",
+    "Other spondylosis with radiculopathy, cervical region"
+   ],
+   [
+    "M47.23",
+    "Other spondylosis with radiculopathy, cervicothoracic region"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

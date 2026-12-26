@@ -1,0 +1,97 @@
+[
+ {
+  "id": "A52837",
+  "version": 24,
+  "kind": "updated",
+  "note": [
+   "Revision Effective date: 4/1/2026",
+   "Updated the Article Text under Specific coding information as follows in bold font:",
+   "Appropriate anatomic modifiers for procedure codes [2 codes] are RT (Right), LT (Left), 50 (Bilateral) and for procedure codes [2 codes] are E1 (upper left, eyelid), E2 (lower left, eyelid), E3 (upper right eyelid), and E4 (lower right, eyelid)."
+  ],
+  "previous": 21,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    114
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The relevant anatomic modifier or the modifier –59 (distinct procedural services) should be used for procedures at different sites."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Appropriate anatomic modifiers for procedure codes ["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "2 codes] are RT (Right), LT (Left), 50 (Bilateral) and for procedure codes [2 "
+     ],
+     [
+      " ",
+      "codes] are E1 (upper left, eyelid), E2 (lower left, eyelid), E3 (upper right eyelid), and E4 (lower right, eyelid)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Brow repair and eyelid procedures performed during the same operative session are subject to multiple surgery guidelines as listed in the Medicare Physician Fee Schedule."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A52837",
+  "version": 21,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

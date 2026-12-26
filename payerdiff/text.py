@@ -10,12 +10,18 @@ NUMBERING = re.compile(r"\(?(?:\d{1,2}|[A-Za-z]|[ivx]+)[.)]")
 # CPT (American Medical Association) and CDT (American Dental Association) codes may not be republished.
 CODE = re.compile(r"\b(?:\d{4}[TFUM]|D\d{4})\b")
 FIVE = re.compile(r"(?<![\d,.$/])(?<!CAG-)\b\d{5}\b(?![,./]\d|-\d{4}\b)")
+ANY_FIVE = re.compile(r"(?<![\d.$])\b\d{5}\b(?!,\d{3}\b|-\d{4}\b)")
 CODING = re.compile(r"\b(CPT|codes?|HCPCS|procedures?)\b", re.I)
 ZIP = re.compile(r"\b[A-Z]{2}\.?,?\s+$")
+OTHER_NUMBER = re.compile(r"\b(FR|transmittal|change request|CR|contracts?|contractors?|contract numbers?)\W*$", re.I)
+CITY_ZIP = re.compile(r",\s*[A-Z]{2}\.?\s+$")
 HIDDEN = "[code]"
+RUN = re.compile(r"\[code\](?:(?:\s*[,;/–-]\s*|\s+)(?:(?:and|or|through|to)\s+)?\[code\])+")
 WORD = r"\w[\w'’-]*\s*|[^\w\s]\s*"
 # A line such as "CPT code [code], Phonocardiogram with ECG lead" repeats the licensed description of the code.
-DESCRIPTION = re.compile(r"^((?:- )?CPT(?:-4)?(?: codes?)? \[code\])\s*[,:(–-].*")
+# Real sentences about a code have a verb and must stay.
+DESCRIPTION = re.compile(r"^((?:- )?CPT(?:-4)?®?(?: codes?)? \[code\])\s*[,:(–-](?!.*\b(?:is|are|was|were|be|must|should|may|will|can|when|if|not|only|effective|HCPCS)\b).*")
+IN_BRACKETS = re.compile(r"(\[code\])\s*\((?![^()]*(?:HCPCS|\b[A-Z]\d{4}\b))[^()]*\)")
 
 
 class _Lines(HTMLParser):
@@ -37,15 +43,31 @@ class _Lines(HTMLParser):
         self.lines[-1] += re.sub(r"\s+", " ", data)
 
 
-def hide_codes(text):
-    """Remove licensed billing codes. HCPCS level II codes (a letter and four digits) are public and stay."""
-    text = CODE.sub(HIDDEN, text)
+def hide_codes(text, strict=False, seen=None):
+    """Remove licensed billing codes. HCPCS level II codes (a letter and four digits) are public and stay.
+    Regional rules are full of codes, so there every five digit number goes unless it is clearly something else. The codes taken out are added to 'seen'."""
+    seen = set() if seen is None else seen
+
+    def four(match):
+        seen.add(match[0])
+        return HIDDEN
+
+    text = CODE.sub(four, text)
 
     def five(match):
         before = text[max(0, match.start() - 120) : match.start()]
+        if strict:
+            keep = OTHER_NUMBER.search(before) or CITY_ZIP.search(before)
+            if keep:
+                return match[0]
+            seen.add(match[0])
+            return HIDDEN
         return HIDDEN if CODING.search(before) and not ZIP.search(before) else match[0]
 
-    return FIVE.sub(five, text)
+    if not strict:
+        return FIVE.sub(five, text)
+    text = IN_BRACKETS.sub(r"\1", ANY_FIVE.sub(five, text))
+    return RUN.sub(lambda run: f"[{run[0].count(HIDDEN)} codes]", text)
 
 
 def clean_title(title):
@@ -54,7 +76,7 @@ def clean_title(title):
     return re.sub(r"(\[code\])\s*\(.*\)\s*$", r"\1", hidden)
 
 
-def plain(markup):
+def plain(markup, strict=False, seen=None):
     parser = _Lines()
     parser.feed(html.unescape(markup or ""))
     parser.close()
@@ -62,7 +84,7 @@ def plain(markup):
     for line in parser.lines:
         line = re.sub(r"\s+", " ", line.replace("\xa0", " ")).strip()
         if line and line != "-":
-            for part in SENTENCE.split(DESCRIPTION.sub(r"\1", hide_codes(line))):
+            for part in SENTENCE.split(DESCRIPTION.sub(r"\1", hide_codes(line, strict, seen))):
                 if lines and NUMBERING.fullmatch(lines[-1]):
                     lines[-1] += " " + part
                 else:

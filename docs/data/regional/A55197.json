@@ -1,0 +1,91 @@
+[
+ {
+  "id": "A55197",
+  "version": 35,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2026: Biennial review completed 02/03/2026.",
+   "Minor changes made to grammar and formatting with no coverage changes."
+  ],
+  "previous": 33,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    25
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If only RNA-based testing is reasonable and necessary, [2 codes] may be billed alone if policy requirements are met."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "targeted panels (one for DNA and the other for RNA) are always performed together and meet policy criteria, [code] should be used for such a service to reduce claims processing errors as this would constitute one service."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The unit of service (UOS) for an NGS gene panel is one (UOS=1)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to Billing and Coding: MolDX: Next-Generation Sequencing Lab-Developed Tests for Myeloid Malignancies and Suspected Myeloid Malignancies A57878 for CPT/HCPCS codes and ICD-10 codes relevant for myeloid malignancies."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "NA"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

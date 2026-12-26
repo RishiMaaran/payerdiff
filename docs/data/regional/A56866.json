@@ -1,0 +1,88 @@
+[
+ {
+  "id": "A56866",
+  "version": 21,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Paragraph added “Due to the laterality of eye procedures, modifiers RT, LT or 50 should be used to indicate the eye(s) being treated.” Under CPT/HCPCS Modifiers Group 1: Codes added RT, LT and 50.",
+   "This revision is retroactive effective for dates of service on or after 6/1/26."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    42
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The 90-day global periods apply."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Due to the laterality of eye procedures, modifiers RT, LT or 50 should be used to indicate the eye(s) being treated."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "See Cataract Surgery L34413 LCD and related Billing and Coding: Cataract Surgery A56613 Article for additional coverage indications and diagnoses."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Any ICD-10-CM code not listed under ICD-10 Codes that Support Medical Necessity Group 1 section."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier LT"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier RT"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

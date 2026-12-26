@@ -1,0 +1,339 @@
+[
+ {
+  "id": "A58917",
+  "version": 105,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/29/[code] effective for dates of service on and after 10/01/2026 to reflect the October Quarterly CPT/HCPCS Code Updates.",
+   "The following CPT codes have been added to the article in CPT/HCPCS Group 1: [2 codes].",
+   "The following CPT code has been deleted and therefore has been removed from the article in CPT/HCPCS Group 1: [code].",
+   "Minor formatting changes have been made throughout the article."
+  ],
+  "previous": 101,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 1,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58917",
+  "version": 101,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 07/16/2026 effective for dates of service on and after 07/01/2026 to reflect the July Quarterly CPT/HCPCS Code Updates.",
+   "The following code has been added to Group 1 of CPT/HCPCS Codes: [code].",
+   "The following CPT codes have been deleted and therefore removed from the article in Group 1 of CPT/HCPCS Codes: [3 codes].",
+   "For the following CPT code, either the short description or the long description was changed.",
+   "Depending on which description is used in this article, there may not be any change in how the code displays: [code] in Group 1 of CPT/HCPCS Codes.",
+   "Minor formatting and grammatical corrections were made throughout the article."
+  ],
+  "previous": 96,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 1,
+  "hidden_removed": 3,
+  "lines": [
+   [
+    "skip",
+    83
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "In the rare circumstance that more than one distinct genetic test is reasonable and necessary for the same beneficiary on the same date of service, the provider or supplier must attest that each additional service billed is a distinct procedural service using the 59 modifier."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "-59 Modifier;"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier 59"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Distinct Procedural Service"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This modifier is allowable for radiology services and it may also be used with surgical or medical codes in appropriate circumstances."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation must support a different session, different procedure or surgery, different site or organ system, separate incision/excision, separate lesion, or separate injury (or area of injury in extensive injuries) not ordinarily encountered or performed on the same day by the same individual."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "However"
+     ],
+     [
+      "+",
+      "If a more specific"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "when another already "
+     ],
+     [
+      " ",
+      "established modifier is "
+     ],
+     [
+      "-",
+      "appropriate "
+     ],
+     [
+      "+",
+      "available, "
+     ],
+     [
+      " ",
+      "it "
+     ],
+     [
+      "-",
+      "should "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be used "
+     ],
+     [
+      "-",
+      "rather than "
+     ],
+     [
+      "+",
+      "instead of "
+     ],
+     [
+      " ",
+      "modifier 59."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When appropriate, modifier [code] may be used as an alternative to modifier 59."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Only if a more descriptive modifier is unavailable, and the use of modifier 59 best explains the circumstances, should modifier 59 be used."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The use of the 59 modifier will be considered an attestation that distinct procedural services are being performed rather than a panel and may result in the request for medical records."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    33
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Documentation requirements of the performing laboratory (when requested) include, but are not limited to, lab accreditation, test requisition, test record/procedures, reports (preliminary and final), and quality control record."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Multiple Gene Testing, NGS Testing, GSPs, MAAAs, and PLAs"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 7
+ },
+ {
+  "id": "A58917",
+  "version": 96,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 04/30/2026 effective for dates of service on and after 04/01/2026 to reflect the Quarterly CPT/HCPCS Code Update.",
+   "The following CPT code has been added to Group 1: [code]."
+  ],
+  "previous": 90,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    129
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Providers should refer to the current CPT book for applicable CPT codes."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A58917",
+  "version": 90,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual CPT/HCPCS Code Updates.",
+   "For the following CPT codes, either the short description and/or the long description was changed.",
+   "Depending on which description is used in this article, there may not be any change in how the code displays: [8 codes] in Group 1 CPT/HCPCS Codes.",
+   "The following CPT codes have been deleted and therefore have been removed from the article: [4 codes] in Group 1 CPT/HCPCS Codes.",
+   "The following CPT code has been added to the article: [code] in Group 1 CPT/HCPCS Codes."
+  ],
+  "previous": 86,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 4,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

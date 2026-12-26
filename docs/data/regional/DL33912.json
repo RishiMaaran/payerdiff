@@ -1,0 +1,462 @@
+[
+ {
+  "id": "DL33912",
+  "version": 11,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 28,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "new",
+    [
+     [
+      "+",
+      "Compliance with the provisions in this LCD may be monitored and addressed through post payment data analysis and subsequent medical review audits."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Contextual Policy Insights/Introduction"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Dry Needling- a technique that involves the insertion of solid filament needles into the skin and underlying tissue to disrupt pain sensory pathways and relax contracted fibers."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Fibromyalgia – a chronic pain syndrome which presents with tender points, somatic symptoms and widespread musculoskeletal pain associated with the development of peripheral and central sensitization."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "GRADE – Grading of Recommendations Assessment, Development and Evaluation approach developed by the GRADE Working Group is a widely accepted framework for rating certainty of evidence and strength of recommendations."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Myofascial Pain Syndrome – a chronic pain syndrome characterized by myofascial trigger points associated with the development of peripheral and central sensitization."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Myofascial pain syndrome is often associated with trigger points, and it is a common musculoskeletal disorder characterized by localized muscle pain and tenderness with hyperirritable spots within the muscle tissue or fascia."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "PICO Question – a framework of focused clinical questions using the components: Patient/Population/Problem, Intervention, Comparison, and Outcome."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Session – an encounter which includes all TPI performed on the same date of service."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Tender Point- areas of tenderness occurring in muscles, muscle-tendon junction, bursa or fat pad."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Trigger Points - discrete, focal, hyperirritable spots located within a taut band of skeletal muscle."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Trigger Points can produce local pain and referred pain symptoms and often accompany chronic musculoskeletal disorders."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The patients may have persistent pain which could potentially result in a decreased range of motion in the affected muscles."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The physical exam findings typically associated with a trigger point is the palpation of a hypersensitive bundle or nodule of muscle fiber of harder than normal surrounding tissue.1,8 Palpation of the trigger point will elicit pain directly over the affected area and potentially have radiating pain and a local twitch response.8 Trigger points can be diagnosed by history and physician examination; therefore, a consistent and reproducible physical examination technique is critical for clinical management.9"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Borg Stein et al proposed major and minor criteria to define the trigger point.9 Diagnosis is considered most likely when all the major criteria are present; however, the minor criteria are supportive, particularly in cases where there is uncertainty regarding the classification of a painful area as a tender point versus a trigger point."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Criteria proposed are the following:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Major Criteria: Regional pain complaints, Focal pain to palpation, Pain referred to a regional site, Reproduction of pain complaints"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Minor Criteria: Presence of a taut band, Local twitch response elicited by needle insertion into the trigger point, decreased range of motion of the involved muscle"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Trigger Point Injection (TPI) - an invasive procedure where medication is injected directly into a trigger point."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The mechanism of action of these injections is thought to be disruption of the trigger points by the mechanical effect of the needle or the chemical effect of the agents injected, resulting in relaxation and lengthening of the muscle fiber."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The effect of the injectate may include local vasodilation, dilution, and removal of the accumulated nociceptive substrates.10 TPI is indicated for patients who have symptomatic trigger points that produce a twitch response to pressure and create a pattern of referred pain.8"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Covered Indications"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Trigger Point Injections ("
+     ],
+     [
+      "-",
+      "TPIs"
+     ],
+     [
+      "+",
+      "TPI"
+     ],
+     [
+      " ",
+      ") will be considered reasonable and necessary to treat myofascial pain caused by a trigger point when the following requirements are met:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- There is a focal area of pain in skeletal muscle, directly associated with a palpable, firm nodule within a taut band of muscle fiber1 "
+     ],
+     [
+      "-",
+      ";"
+     ],
+     [
+      "+",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Physical examination identifies a focal hypersensitive bundle or nodule of muscle fiber which is palpable and more firm than normal consistency and surrounding muscle, with or without local twitch response and referred pain1 "
+     ],
+     [
+      "-",
+      ";"
+     ],
+     [
+      "+",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Patients must be participating in a multimodal program with contemporaneous documentation supporting consistent, active participation in a prescribed pain management plan."
+     ],
+     [
+      "-",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following are considered not reasonable and necessary:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The use of ultrasound (US) guidance for "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "performance of TPI.3"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The use of fluoroscopy or magnetic resonance imaging (MRI) guidance for performance of TPI (see rationale for determination)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- A TPI involves the use of local anesthetics (LA) and does not include the use of corticosteroids, saline, biologicals, prolotherapy, "
+     ],
+     [
+      "-",
+      "platelet-rich "
+     ],
+     [
+      "+",
+      "platelet rich "
+     ],
+     [
+      " ",
+      "plasma (PRP), botulinum toxin, "
+     ],
+     [
+      "+",
+      "and/"
+     ],
+     [
+      " ",
+      "or any other injectates.2,3 (see Related National Coverage Documents)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- TPI for treating low back pain,4,5 fibromyalgia,6 or any other condition not meeting the diagnostic criteria for myofascial pain syndrome "
+     ],
+     [
+      "-",
+      "(MPS) "
+     ],
+     [
+      " ",
+      "in absence of trigger points.2"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The routine performance of more than three (3) TPI sessions within a rolling 12-month period is not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Notice: Services performed for any given diagnosis must meet all the indications and limitations stated in this LCD, the general requirements for medical necessity as stated in CMS payment policy manuals, any and all existing CMS national coverage determinations, and all Medicare payment rules."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Compliance with the provisions in this LCD may be monitored and addressed through post-payment data analysis and subsequent medical review audits."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Please refer to the related "
+     ],
+     [
+      "-",
+      "Local Coverage "
+     ],
+     [
+      "+",
+      "Draft Billing and Coding "
+     ],
+     [
+      " ",
+      "Article: Billing and Coding: Trigger Point Injections ("
+     ],
+     [
+      "-",
+      "A57114"
+     ],
+     [
+      "+",
+      "DA57114"
+     ],
+     [
+      " ",
+      ") for documentation requirements, utilization parameters, and all coding information as applicable."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 32
+ }
+]

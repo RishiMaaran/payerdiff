@@ -1,0 +1,184 @@
+[
+ {
+  "id": "A55061",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 07/01/2026",
+   "Removed coding guidance in Article Text section as all coding guidance is in the applicable tables.",
+   "Deleted the following ICD-10 Code: N85.00",
+   "Added the following ICD-10 Codes to Group 1: N84.0, N92.0, N92.1, N92.4, N95.0",
+   "Added the following to Group 1 Paragraph: Dual diagnosis required.",
+   "Must bill Group 2 diagnosis with any of the diagnosis codes in Group 1.",
+   "Moved the following ICD-10 Code from Group 1 to Group 2: N85.01",
+   "Added the following ICD-10 Codes to Group 2: N85.02",
+   "Added the following Group 2: Medical Necessity ICD-10-CM Codes Asterisk Explanation: Codes listed with an asterisk (*) are only to be used if beneficiary is not a surgical candidate."
+  ],
+  "previous": 11,
+  "covered_added": [
+   [
+    "N84.0",
+    "Polyp of corpus uteri"
+   ],
+   [
+    "N85.02",
+    "Endometrial intraepithelial neoplasia [EIN]"
+   ],
+   [
+    "N92.0",
+    "Excessive and frequent menstruation with regular cycle"
+   ],
+   [
+    "N92.1",
+    "Excessive and frequent menstruation with irregular cycle"
+   ],
+   [
+    "N92.4",
+    "Excessive bleeding in the premenopausal period"
+   ],
+   [
+    "N95.0",
+    "Postmenopausal bleeding"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "N85.00",
+    "Endometrial hyperplasia, unspecified"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 1,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Since the CPT code for IUD insertion will be auto-denied, providers should bill this service using CPT [code] and an appropriate diagnosis for endometrial hyperplasia, including the product description \"hormone IUD for endometrial hyperplasia\" in Item 19 of the CMS-1500 form or the electronic equivalent."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Acceptable CPT Code for Billing IUD Insertion"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "CPT DESCRIPTION"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] UNLISTED PROCEDURE, FEMALE GENITAL SYSTEM (NON-OBSTETRICAL)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Acceptable ICD-10-CM Codes for Billing IUD Insertion"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "ICD-10-CM Codes Description"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N85.00 ENDOMETRIAL HYPERPLASIA, unspecified"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N85.01 SIMPLE ENDOMETRIAL HYPERPLASIA WITHOUT ATYPIA"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The medical record must clearly document the specific clinical circumstances evidencing this medical necessity."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Dual diagnosis required."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Must bill Group 2 diagnosis with any of the diagnosis codes in Group 1."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Codes listed with an asterisk (*) are only to be used if beneficiary is not a surgical candidate."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective Immediately"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 11
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "id": "A58229",
+  "version": 18,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 03/05/2026",
+   "This final billing and coding (B&C) article is being retired and combined into the JE B&C article so that JE and JF will have one unified document."
+  ]
+ },
+ {
+  "id": "A58229",
+  "version": 17,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2026",
+   "Revised Group 1: Paragraph:",
+   "From “The following ICD-10-CM codes support medical necessity and provide coverage for (CPT/HCPCS) codes: [code] and C2596.” to “The following ICD-10-CM codes support medical necessity and provide coverage for (CPT/HCPCS) codes: [code] and C2596.”",
+   "01/29/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 2,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

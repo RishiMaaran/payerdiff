@@ -1,0 +1,493 @@
+[
+ {
+  "id": "A52457",
+  "version": 71,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS:",
+   "Added: L1972 to the prefabricated orthoses HCPCS codes",
+   "CODING GUIDELINES:",
+   "Added: A row to the table that pertains to corresponding sets of HCPCS codes; the added row contains L1971 in Column I and L1972 in Column II",
+   "Added: L1972 to the HCPCS codes for ankle-foot orthoses that extend well above the ankle (usually to near the top of the calf) and are fastened around the lower leg above the ankle",
+   "Revised: Long description of L1971",
+   "Added: Coding guideline information for L1972",
+   "ICD-10-CM CODES THAT SUPPORT MEDICAL NECESSITY:",
+   "Removed: M72.2 from Group 1 Codes, due to ICD-10-CM code updates",
+   "Added: M67.A01 and M67.A02 to Group 1 Codes, due to ICD-10-CM code updates",
+   "10/01/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 65,
+  "covered_added": [
+   [
+    "M67.A01",
+    "Plantar fasciitis, right foot"
+   ],
+   [
+    "M67.A02",
+    "Plantar fasciitis, left foot"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "M72.2",
+    "Plantar fascial fibromatosis"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    60
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Have detailed documentation in the supplier's record that justifies the code selected"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For prefabricated orthoses (L1902, L1906, L1910, L1930, L1932, L1933, L1951, L1952, L1971"
+     ],
+     [
+      "+",
+      ", L1972"
+     ],
+     [
+      " ",
+      ", L2035, L2112, L2114, L2116, L2132, L2134, L2136, L4350, L4360, L4361, L4370, L4386, L4387, L4396, L4397, L4398), there is no physical difference between orthoses coded as custom fitted versus those coded as OTS. The differentiating factor for proper coding (see definitions in CODING GUIDELINES section below) is the need for “minimal self-adjustment” at the time of fitting by the beneficiary, caretaker for the beneficiary, or supplier."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This minimal self-adjustment does not require the services of a certified orthotist or an individual who has specialized training (as defined in the CODING GUIDELINES section)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    89
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "L1951 L1952"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L1971 L1972"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For some prefabricated orthoses, corresponding sets of HCPCS codes (which describe the identical types of items) are not available."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    25
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ANKLE-FOOT-ORTHOSES"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Ankle-foot orthoses described by codes L1900, L1910, L1920, L1930, L1932, L1933, L1940, L1945, L1950, L1951, L1952, L1960, L1970, L1971, "
+     ],
+     [
+      "+",
+      "L1972, "
+     ],
+     [
+      " ",
+      "L1980, L1990, extend well above the ankle (usually to near the top of the calf) and are fastened around the lower leg above the ankle."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These features distinguish them from foot orthotics which are shoe inserts that do not extend above the ankle and ankle gauntlets described by codes L1902, L1904, L1906, L1907."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    103
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This AFO is custom fabricated per the DMEPOS quality standards, Appendix C."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "L1971 (ANKLE FOOT ORTHOSIS, PLASTIC OR OTHER MATERIAL WITH ANKLE JOINT, WITH OR WITHOUT DORSIFLEXION ASSIST, PREFABRICATED, "
+     ],
+     [
+      "-",
+      "INCLUDES FITTING AND ADJUSTMENT"
+     ],
+     [
+      "+",
+      "ITEM THAT HAS BEEN TRIMMED, BENT, MOLDED, ASSEMBLED, OR OTHERWISE CUSTOMIZED TO FIT A SPECIFIC PATIENT BY AN INDIVIDUAL WITH EXPERTISE"
+     ],
+     [
+      " ",
+      ") describes a prefabricated AFO designed to control inversion, eversion, dorsiflexion, plantarflexion, and horizontal rotation motions of the ankle foot complex."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Primary construction is a rigid shell-like or equal structure containing a hinge or joint mechanism."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Structure "
+     ],
+     [
+      "+",
+      "The structure "
+     ],
+     [
+      " ",
+      "contacts "
+     ],
+     [
+      "+",
+      "the "
+     ],
+     [
+      " ",
+      "calf, lower leg, and foot to provide control."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Foot "
+     ],
+     [
+      "+",
+      "The foot "
+     ],
+     [
+      " ",
+      "plate must extend to the metatarsal heads and may extend as far as the toe tips."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Calf cuff height terminates well above the ankle."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Included in the code are closure components."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "There are no additional HCPCS codes for this type of prefabricated ankle foot orthosis."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L1972 (ANKLE FOOT ORTHOSIS, PLASTIC OR OTHER MATERIAL WITH ANKLE JOINT, WITH OR WITHOUT DORSIFLEXION ASSIST, PREFABRICATED, OFF-THE SHELF) describes a prefabricated AFO designed to control inversion, eversion, dorsiflexion, plantarflexion, and horizontal rotation motions of the ankle foot complex."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Primary construction is a rigid shell-like or equal structure containing a hinge or joint mechanism."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The structure contacts the calf, lower leg, and foot to provide control."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The foot plate must extend to the metatarsal heads and may extend as far as the toe tips."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Calf cuff height terminates well above the ankle."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    165
+   ]
+  ],
+  "lines_changed": 13
+ },
+ {
+  "id": "A52457",
+  "version": 65,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/01/2026",
+   "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS:",
+   "Revised: “Documentation must be sufficiently detailed to include, but is not limited to, a detailed description of the modifications necessary at the time of fitting the orthosis to the beneficiary.” to “Documentation must be sufficiently detailed to include, but is not limited to, a detailed description of why the modifications are necessary and what modifications were performed at the time of fitting the orthosis to the beneficiary.,” as clarification",
+   "CODING GUIDELINES:",
+   "Added: Coding guideline information for L2221",
+   "04/09/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 63,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    65
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Items requiring more than minimal self-adjustment by a qualified practitioner (as defined in the CODING GUIDELINES below) are coded as custom fitted (L1910, L1930, L1932, L1951, L1971, L2035, L2112, L2114, L2116, L2132, L2134, L2136, L4360, L4386, L4396)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Documentation must be sufficiently detailed to include, but is not limited to, a detailed description of "
+     ],
+     [
+      "+",
+      "why "
+     ],
+     [
+      " ",
+      "the modifications "
+     ],
+     [
+      "+",
+      "are "
+     ],
+     [
+      " ",
+      "necessary "
+     ],
+     [
+      "+",
+      "and what modifications were performed "
+     ],
+     [
+      " ",
+      "at the time of fitting the orthosis to the beneficiary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This information must be available upon request."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    287
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Joints can be deployed as a pair (two UOS) or singly (one UOS) with appropriate custom fabricated AFO or KAFO. Product will be distinctly identifiable from other components of the orthosis."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "L2221 (ADDITION TO LOWER EXTREMITY ORTHOSIS, ANKLE SYSTEM, MICROPROCESSOR-CONTROLLED FEATURE PLANTARFLEXION AND/OR DORSIFLEXION, INCLUDES POWER SOURCE) describes an ankle system that includes an adjustable microprocessor control feature which can control dorsiflexion and/or plantarflexion of the ankle joint."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The microprocessor control of the ankle joint should be discernable in the schematic drawings and user manual documentation."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The predicate product is Neuro HiSwing R+ that is manufactured by Fior & Gentz."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "L2280 (ADDITION TO LOWER EXTREMITY, MOLDED INNER BOOT) describes a custom molded device which encircles the ankle and to at least the mid-foot to provide multi-directional support to the ankle foot complex with compression from semi-rigid or rigid material(s)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The pre-tibial shell can be constructed from thermosetting materials, thermoplastics, or composite type materials."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Code "
+     ],
+     [
+      " ",
+      "L2755 (ADDITION TO LOWER EXTREMITY ORTHOSIS, HIGH STRENGTH, LIGHTWEIGHT MATERIAL, ALL HYBRID LAMINATION/PREPREG COMPOSITE, PER SEGMENT, FOR CUSTOM FABRICATED ORTHOSIS ONLY) describes an addition to a lower extremity orthosis composed of high strength and/or lightweight material such as Kevlar®, carbon fiber or other laminated or impregnated composite material."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "L2820 (ADDITION TO LOWER EXTREMITY ORTHOSIS, SOFT INTERFACE FOR MOLDED PLASTIC, BELOW KNEE SECTION) describes a moldable and compliant material which has been fabricated as an integral part of a custom fabricated orthosis."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    86
+   ]
+  ],
+  "lines_changed": 5
+ }
+]

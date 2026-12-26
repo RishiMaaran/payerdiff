@@ -1,0 +1,299 @@
+[
+ {
+  "id": "A57479",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026: Under Group 1 Paragraph and Group 1 Codes, deleted [7 codes].",
+   "Under Group 1 Paragraph, Group 1 Codes, added [2 codes].",
+   "Under Group 1 Paragraph, Group 1 Codes, updated the descriptions for [10 codes].",
+   "Under Guidelines, deleted the text taken from CMS Pub 100-04 Medicare Claims Processing Manual, Chapter 4 since this is referenced in the CMS National Coverage Policy section.",
+   "Also under Guidelines, revised codes to align with the deleted and new codes.",
+   "These changes are due to the 2026 Annual/Q1 CPT/HCPCS Code & Modifier Updates and are effective 01/01/2026."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 5,
+  "hidden_added": 2,
+  "hidden_removed": 7,
+  "lines": [
+   [
+    "skip",
+    37
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These services are inherent to the invasive procedure and are not separately payable."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "CMS Pub 100-04 Medicare Claims Processing Manual, Chapter 4 – Part B Hospital (Including Inpatient Hospital Part B and OPPS), Section 61.5 - Billing for Intracoronary Stent Placement (Rev. 2611, Issued: 12-14-12, Effective: 01-01-13, Implementation, 01-07-13)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Since CY 2003, under the OPPS, we assign coronary stent placement procedures to separate APCs based on the use of nondrug-eluting or drug-eluting stents APC 0104 (Transcatheter Placement of Intracoronary Stents) or APC 0656 (Transcatheter Placement of Intracoronary Drug-Eluting Stents), respectively)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In order to effectuate this policy, we created HCPCS G-codes G0290 (Transcatheter placement of a drug eluting intracoronary stent(s), percutaneous, with or without other therapeutic intervention, any method; single vessel) and G0291 (Transcatheter placement of a drug eluting intracoronary stent(s), percutaneous, with or without other therapeutic intervention, any method; each additional vessel) for drug-eluting intracoronary stent placement procedures that parallel existing CPT codes [code] (Transcatheter placement of an intracoronary stent(s), percutaneous, with or without other therapeutic intervention, any method; single vessel) and [code] (Transcatheter placement of an intracoronary stent(s), percutaneous, with or without other therapeutic intervention, any method; each additional vessel), which are used to describe nondrug-eluting intracoronary stent placement procedures."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For CY 2012 and years prior, CPT codes [2 codes] have been assigned to APC 0104, while HCPCS codes G0290 and G0291 have been assigned to APC 0656."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective January 1, 2013, the AMA’s CPT Editorial Panel is deleting CPT codes [2 codes] and replacing them with the following new CPT codes:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT code [code] (Percutaneous transcatheter placement of intracoronary stent(s), with coronary angioplasty when performed; single major coronary artery or branch)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT code [code] (Percutaneous transcatheter placement of intracoronary stent(s), with coronary angioplasty when performed; each additional branch of a major coronary artery (List separately in addition to code for primary procedure));"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT code [code];"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT code [code] (Percutaneous transluminal coronary atherectomy, with intracoronary stent, with coronary angioplasty when performed; each additional branch of a major coronary artery (List separately in addition to code for primary procedure));"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT code [code] (Percutaneous transluminal revascularization of or through coronary artery bypass graft (internal mammary, free arterial, venous), any combination of intracoronary stent, atherectomy and angioplasty, including distal protection when performed; single vessel);"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT code [code] (Percutaneous transluminal revascularization of or through coronary artery bypass graft (internal mammary, free arterial, venous), any combination of intracoronary stent, atherectomy and angioplasty, including distal protection when performed; each additional branch subtended by the bypass graft (List separately in addition to code for primary procedure));"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT code [code];"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT code [code]; and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT code [code]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In order to maintain the existing policy of differentiating payment for intracoronary stent placement procedures involving nondrug-eluting and drug-eluting stents, we are deleting HCPCS codes G0290 and G0291 and replacing them with the following new HCPCS C-codes to parallel the new CPT codes:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- HCPCS code C9600 (Percutaneous transcatheter placement of drug eluting intracoronary stent(s), with coronary angioplasty when performed; single major coronary artery or branch);"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- HCPCS code C9601 (Percutaneous transcatheter placement of drug-eluting intracoronary stent(s), with coronary angioplasty when performed; each additional branch of a major coronary artery (List separately in addition to code for primary procedure));"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- HCPCS code C9602 (Percutaneous transluminal coronary atherectomy, with drug eluting intracoronary stent, with coronary angioplasty when performed; single major coronary artery or branch);"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- HCPCS code C9603 (Percutaneous transluminal coronary atherectomy, with drug-eluting intracoronary stent, with coronary angioplasty when performed; each additional branch of a major coronary artery (List separately in addition to code for primary procedure));"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- HCPCS code C9604 (Percutaneous transluminal revascularization of or through coronary artery bypass graft (internal mammary, free arterial, venous), any combination of drug-eluting intracoronary stent, atherectomy and angioplasty, including distal protection when performed; single vessel);"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- HCPCS code C9605 (Percutaneous transluminal revascularization of or through coronary artery bypass graft (internal mammary, free arterial, venous), any combination of drug-eluting intracoronary stent, atherectomy and angioplasty, including distal protection when performed; each additional branch subtended by the bypass graft (List separately in addition to code for primary procedure));"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- HCPCS code C9606 (Percutaneous transluminal revascularization of acute total/subtotal occlusion during acute myocardial infarction, coronary artery or coronary artery bypass graft, any combination of drug-eluting intracoronary stent, atherectomy and angioplasty, including aspiration thrombectomy when performed, single vessel);"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- HCPCS code C9607 (Percutaneous transluminal revascularization of chronic total occlusion, coronary artery, coronary artery branch, or coronary artery bypass graft, any combination of drug-eluting intracoronary stent, atherectomy and angioplasty; single vessel); and"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- HCPCS code C9608 (Percutaneous transluminal revascularization of chronic total occlusion, coronary artery, coronary artery branch, or coronary artery bypass graft, any combination of drug-eluting intracoronary stent, atherectomy and angioplasty; each additional coronary artery, coronary artery branch, or bypass graft (List separately in addition to code for primary procedure))."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "CPT codes [9 codes] should be used to describe nondrug-eluting intracoronary stent placement procedures and are assigned to APC 0104."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "HCPCS codes C9600, C9601, C9602, C9603, C9604, C9605, C9606, C9607, and C9608 are assigned to APC 0656."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "CPT codes [6 codes] are status “B” (bundled) codes for Medicare and will not be separately reimbursed."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "HCPCS codes C9600-C9608 are only billable to the Part A MAC."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 27
+ }
+]

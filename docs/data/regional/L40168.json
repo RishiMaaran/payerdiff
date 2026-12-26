@@ -1,0 +1,337 @@
+[
+ {
+  "id": "L40168",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 8,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L40168",
+  "version": 8,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 03/01/2026",
+   "Under Coverage Indications, Limitations and/or Medical Necessity, revised the sentence from “A qualified physician for this service is defined as follows: training and expertise must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology OR by a qualified dermatology program of training with didactic and clinical experience in radiation treatment).” to “A qualified physician for this service is defined as follows: training and expertise must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology OR by a qualified dermatology program and the dermatologist has didactic and clinical experience in radiation treatment).”"
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Such treatment options include electrodessication and curettage, topical chemotherapeutic agents, simple surgical excision, complex surgical excision with or without frozen section, micrographically oriented histographic surgery (Mohs), external beam radiation therapy (EBRT), and SRT including electronic brachytherapy (EBT).4,5,7-13 More recently, there have been some reports of combining the use of high-resolution ultrasound (HRUS) imaging with SRT or EBT in order to guide delivery and assess lesion reduction; the effectiveness of this additional modality is currently under active investigation.14-19"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "According to the National Comprehensive Cancer Network® (NCCN®) and the American Academy of Dermatology Association (AAD) guidelines, treatment is based upon the stratification of SCC and BCC into risk factors based upon the likelihood of recurrence.4,5,8,9 "
+     ],
+     [
+      "+",
+      "Per NCCN® guidelines for BCC,4 the stratification elucidated below should be used to determine the treatment for local BCC based on the following risk factors for recurrence (any high-risk factor places the patient into the high-risk stratification group): low-risk BCC and high-risk BCC."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Per NCCN® guidelines for BCC,4 the stratification elucidated below should be used to determine the treatment for local BCC based on the following risk factors for recurrence (any high-risk factor places the patient into the high-risk stratification group): low-risk BCC and high-risk BCC."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Similarly, NCCN® stratification guidelines for local SCC or SCC in situ are based on risk factors for recurrence and are stratified into low-risk, high-risk and very high-risk.5 Risk category assignment should be based on the highest risk factor present."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Deep invasion for SCC is defined as invasion beyond the subcutaneous fat OR >6 mm (as measured from the granular layer of adjacent normal epidermis to the base of the tumor, consistent with the American Joint Committee on Cancer (AJCC) Staging Manual, 8th Edition).20 The very high-risk SCC is not amenable to SRT, and the depth is measured before any preoperative curettage or other treatment to the lesion."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Narrow excision margins, due to anatomic and functional constraints, are associated with increased recurrence rates with standard "
+     ],
+     [
+      "-",
+      "histologic "
+     ],
+     [
+      "+",
+      "histological "
+     ],
+     [
+      " ",
+      "processing."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Complete margin assessment such as with Mohs or peripheral and deep en face margin assessment (PDEMA) is recommended for optimal tumor clearance and maximal tissue conservation per NCCN® guidelines for both SCC and BCC.4,5 Very high-risk SCC should be treated with surgical excision with PDEMA or Mohs micrographic surgery (MMS) with/without adjuvant RT based upon consultation with a radiation oncologist per NCCN® guidelines OR EBRT.5"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The presence of a cutaneous SCC in situ as per NCCN®, ASTRO and AAD guidelines with documentation that the patient is a nonsurgical candidate.5,9,10"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Examples of nonsurgical "
+     ],
+     [
+      "-",
+      "candidate "
+     ],
+     [
+      "+",
+      "candidates "
+     ],
+     [
+      " ",
+      "are patients where the surgery would cause loss of function, would result in significant morbidity, poor cosmesis in an anatomically sensitive area ("
+     ],
+     [
+      "-",
+      "eg"
+     ],
+     [
+      "+",
+      "e.g."
+     ],
+     [
+      " ",
+      ", ears, nose, lips, "
+     ],
+     [
+      "+",
+      "or "
+     ],
+     [
+      " ",
+      "eyelids), or when after documentation of shared decision making the patient refuses surgery as a treatment option."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Use of HRUS to guide SRT delivery and to assess lesion reduction during the superficial"
+     ],
+     [
+      "-",
+      "radiation treatment protocol is not considered reasonable and necessary and is not supported by literature.10"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "radiation treatment protocol is not considered reasonable and necessary and is not supported by literature10."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Based upon the consensus of the literature and the recommendations of the AAD, ASTRO and ABS, the use of EBT for the treatment of NMSCs is not considered reasonable and necessary at this time."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Services will be considered medically reasonable and necessary only if performed by appropriately trained providers."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A qualified physician for this service is defined as follows: training and expertise must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology OR by a qualified dermatology program "
+     ],
+     [
+      "-",
+      "of "
+     ],
+     [
+      "+",
+      "and the dermatologist has didactic "
+     ],
+     [
+      " ",
+      "training "
+     ],
+     [
+      "-",
+      "with didactic "
+     ],
+     [
+      " ",
+      "and clinical experience in radiation treatment)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Free standing facilities (office or clinic), hospital-based practices and mobile delivery units affiliated with a Place of Service (POS) must meet federal and state local radiation protection guidelines in regard to patient safety and quality assurance as well as the physician supervision requirements."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Experts stated that the recommendation for definitive RT for BCC was for patients who were poor surgical candidates and for tumors that when excised would result in significant morbidity, impaired function or poor cosmesis."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Recommendations for definitive RT were similar for cutaneous SCC7."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "Recommendations for definitive RT were similar for cutaneous SCC.7 "
+     ],
+     [
+      " ",
+      "There was a consensus that superficial radiation therapy is a well-established therapy for non-melanoma skin cancers but there were questions and discrepancy on the literature in support of initial and daily HRUS performed with SRT. Many of the SMEs questioned the value of "
+     ],
+     [
+      "+",
+      "the "
+     ],
+     [
+      " ",
+      "ultrasound image guidance because they thought it was based on highly flawed and conflicted literature that had been rushed through an inadequate review process."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "One of the subject matter experts (SMEs) thought that the HRUS component of SRT treatment could be considered reasonable and necessary during the evaluation and simulation for the first treatment but daily ultrasound was unwarranted since clinical change in the size or characteristics of the cutaneous malignancy during treatment would not warrant an additional HRUS with the fractionated treatment or for a new simulation and the SME also indicated that for small isolated low risk lesions, there would be no medical necessity for the use of HRUS. Two of the SMEs expressed their support for HRUS/SRT and stated that HRUS SRT has a growing body of literature and they supported its coverage to allow development of the evidence necessary to answer the real questions on HRUS/SRT. Some experts raised concern about lack of monitoring and noncompliance with state and NRC requirements for radiation treatment."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ]
+  ],
+  "lines_changed": 9
+ }
+]

@@ -1,0 +1,125 @@
+[
+ {
+  "id": "A57826",
+  "version": 40,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 09/17/2026",
+   "Under Article Text under Region: added “For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes]”, and under Levels: added “or [code] for neurolytic destruction of two levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints”."
+  ],
+  "previous": 37,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    22
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "An anatomic spinal region for paravertebral facet joint block (diagnostic or therapeutic), is defined as cervical\\thoracic (CPT codes [3 codes]) or lumbar\\sacral (CPT codes [3 codes]) per the AMA CPT Manual."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For neurolytic destruction of the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints, use [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Levels:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Billing contiguous facet interventions in the thoraco-lumbar T12-L1 and lumbar segments (L1-2) during one session will be allowed and considered to be one spine (lumbar) region."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[2 codes] describes each additional level which should be reported separately in addition to the code for the primary procedure. [code] should be used in conjunction with [2 codes] should be used in conjunction with [2 codes] for neurolytic destruction of two levels involving the nerves innervating the T12-L1 and L1-L2 paravertebral facet joints."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Laterality:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    50
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A57826",
+  "version": 37,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 36,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57826",
+  "version": 36,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 5/21/2026",
+   "Clarification provided regarding asterisk ICD-10-CM Codes That Support Medical Necessity-Group 1 by revising the following language from \"*To be used for Facet cyst\" to \"*To be used for facet cyst injection/aspiration (not ablation)\""
+  ],
+  "first": false
+ }
+]

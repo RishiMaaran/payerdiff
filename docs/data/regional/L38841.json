@@ -1,0 +1,1201 @@
+[
+ {
+  "id": "L38841",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Posted 05/28/2026 Review completed 04/28/2026 with no change in coverage.",
+   "Grammatical and formatting changes made throughout."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The primary indication of a diagnostic facet joint procedure is to diagnose whether the patient has facet syndrome."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Intraarticular ("
+     ],
+     [
+      " ",
+      "IA "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "facet block(s) are considered reasonable and necessary as a diagnostic test only if "
+     ],
+     [
+      "-",
+      "medial branch blocks ("
+     ],
+     [
+      "+",
+      "a "
+     ],
+     [
+      " ",
+      "MBB "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "cannot be performed due to specific documented anatomic restrictions or there is an indication to proceed with therapeutic intraarticular injections."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These restrictions must be clearly documented in the medical record and made available upon request."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Diagnostic procedures should be performed with the intent that if successful, "
+     ],
+     [
+      "-",
+      "radiofrequency ablation ("
+     ],
+     [
+      " ",
+      "RFA "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "procedure would be considered the primary treatment goal at the diagnosed level(s)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A second diagnostic facet procedure is considered medically necessary to confirm validity of the initial diagnostic facet procedure when administered at the same level."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- After the first diagnostic facet joint procedure, there must be a consistent positive response of at least 80% relief of primary (index) pain (with the duration of relief being consistent with the agent used)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Frequency limitation: For each covered spinal region, no more than "
+     ],
+     [
+      "-",
+      "four ("
+     ],
+     [
+      " ",
+      "4 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "diagnostic joint sessions will be reimbursed per rolling 12 months, in recognition that the pain generator cannot always be identified with the initial and confirmatory diagnostic procedure."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapeutic Facet Joint Procedures (IA or MBB):"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapeutic facet joint injections are considered medically reasonable and necessary for patients who meet ALL the following criteria:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The patient has had "
+     ],
+     [
+      "-",
+      "two ("
+     ],
+     [
+      " ",
+      "2 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "medically reasonable and necessary diagnostic facet joint procedures with each one providing a consistent minimum of 80% relief of primary (index) pain (with the duration of relief being consistent with the agent used);"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Subsequent therapeutic facet joint procedures at the same anatomic site results in at least consistent 50% pain relief for at least "
+     ],
+     [
+      "-",
+      "three ("
+     ],
+     [
+      " ",
+      "3 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "months from the prior therapeutic procedure or at least 50% consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the same scale;"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Documentation of why the patient is not a candidate for radiofrequency ablation (such as established spinal pseudarthrosis, implanted electrical device)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Frequency Limitations: For each covered spinal region"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "no more than "
+     ],
+     [
+      "-",
+      "four ("
+     ],
+     [
+      " ",
+      "4 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "therapeutic facet joint sessions will be reimbursed per rolling 12 months."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Facet Joint Denervation:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The thermal radiofrequency destruction of cervical, thoracic, or lumbar paravertebral facet joint (medial branch) nerves are considered medically reasonable and necessary for patients who meet the following criteria:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Initial thermal RFA: after the patient has had at least "
+     ],
+     [
+      "-",
+      "two ("
+     ],
+     [
+      " ",
+      "2 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "medically reasonable and necessary diagnostic MBBs, with each one providing a consistent minimum of 80% sustained relief of primary (index) pain (with the duration of relief being consistent with the agent used)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Repeat thermal facet joint RFA at the same anatomic site is considered medically reasonable and necessary provided the patient had a minimum of consistent 50% improvement in pain for at least "
+     ],
+     [
+      "-",
+      "six ("
+     ],
+     [
+      " ",
+      "6 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "months or at least 50% consistent improvement in the ability to perform previously painful movements and ADLs as compared to baseline measurement using the same scale."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Frequency Limitation: For each covered spinal region"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "no more than "
+     ],
+     [
+      "-",
+      "two ("
+     ],
+     [
+      " ",
+      "2 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "radiofrequency sessions will be reimbursed per rolling 12 months."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Facet Cyst Aspiration/Rupture"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Clinical and physical symptoms related to synovial facet cyst are documented"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Frequency Limitation: Cyst aspiration/rupture may be repeated once per individual cyst and only if there is 50% or more consistent improvement in pain for at least "
+     ],
+     [
+      "-",
+      "three ("
+     ],
+     [
+      " ",
+      "3 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "months."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- It is not expected that patients will routinely present with pain in both cervical/thoracic and lumbar spinal regions."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Therefore, the routine performance of facet joint interventions (both diagnostic and therapeutic) "
+     ],
+     [
+      "-",
+      "are "
+     ],
+     [
+      "+",
+      "is "
+     ],
+     [
+      " ",
+      "limited to 1 spinal region per session."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- It is not routinely necessary for multiple blocks (e.g., epidural injections, sympathetic blocks, trigger point injections, etc.) to be provided to a patient on the same day as facet joint procedures."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Three or 4 level procedures are not medically necessary and therefore are non-covered."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A session is a time period, which includes all procedures (i.e., "
+     ],
+     [
+      "-",
+      "medical branch blocks ("
+     ],
+     [
+      " ",
+      "MBB"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "intraarticular injections ("
+     ],
+     [
+      " ",
+      "IA"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      ", facet cyst ruptures, and RFA ablations) that are performed during the same day."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- If there is an extended time, 2 years or more, since the last RFA and there is a question as to the source of the recurrent pain then diagnostic procedures must be repeated."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "At a minimum, training must cover and develop an understanding of anatomy and drug pharmacodynamics and kinetics as well as proficiency in diagnosis and management of disease, the technical performance of the procedure, and utilization of the required associated imaging modalities."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "In addition to the above requirements, non-physician providers, such as certified nurse "
+     ],
+     [
+      "-",
+      "anesthetist"
+     ],
+     [
+      "+",
+      "anesthetists"
+     ],
+     [
+      " ",
+      ", with certain exceptions, may certify, order and establish the plan of care as authorized by State law."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(See Sections 1861[s][2] and 1862[a][14] of Title XVIII of the Social Security Act; 42 CFR, Sections 410.74, 410.75, 410.76 and 419.22; 58 FR 18543, April 7, 2000.) Each practitioner must provide only those services within the scope of practice for each state."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Chronic pain- The temporal definition of pain persisting for greater than or equal to 12 weeks after the onset of the pain."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Dual diagnostic blocks - The diagnostic technique of injecting the same spinal nerve on "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "separate occasions to be used as an efficacy comparison to increase diagnostic accuracy."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Epidural steroid injection- The administration via injection of steroid medicine into the potential epidural space in the spinal column to deliver steroids to the spinal nerves."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The terminology or nomenclature of the facet joint is classified by the specific vertebrae level that forms it (e.g., C4-5 or L2-3)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "There are "
+     ],
+     [
+      "-",
+      "two ("
+     ],
+     [
+      " ",
+      "2 "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "facet joints, right and left, at each spinal level."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Facet injection (also called facet block)- A general term used to describe the injection of local anesthetic and possibly a corticosteroid in the facet joint capsule or along the medial branch nerves supplying the facet joints."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Cervical facet pain is often characterized by chronic headaches, restricted motion, and axial neck pain, which may radiate sub- occipitally to the shoulders or mid-back."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Facet Level- Refers to the zygapophyseal joint or the "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "medial branch (MB) nerves that innervate that zygapophyseal joint."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Each level has a pair of facet joints: "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "on the right side and "
+     ],
+     [
+      "-",
+      "one of "
+     ],
+     [
+      "+",
+      "1 on "
+     ],
+     [
+      " ",
+      "the left side of the spine."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Intra-articular injection (IA) - The injection of local anesthetic and possibly a corticosteroid into the facet joint capsule."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Noninvasive conservative management - The use of nonsteroidal anti-inflammatory drugs (NSAIDs), acetaminophen, physical therapy, acupuncture (applies to only chronic low back pain), or spinal manipulation."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This management should include the application "
+     ],
+     [
+      "-",
+      "a "
+     ],
+     [
+      "+",
+      "of "
+     ],
+     [
+      " ",
+      "biopsychosocial treatment techniques."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Non-Radicular Back Pain-The radiating non-neuropathic pain which is not causally related to a spinal nerve root irritation and does not produce reproducible neuropathic symptoms in an objective dermatomal pattern."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Radiculopathy- Radiating neuropathic pain causally related to the spinal nerve root irritation, which extends distally producing neuropathic pain in a dermatomal pattern."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Region- The segments of the back involved will be "
+     ],
+     [
+      "-",
+      "define "
+     ],
+     [
+      "+",
+      "defined "
+     ],
+     [
+      " ",
+      "in this policy as "
+     ],
+     [
+      "-",
+      "two "
+     ],
+     [
+      "+",
+      "2 "
+     ],
+     [
+      " ",
+      "regions:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Cervical/Thoracic region= C1-C7/T1-T12"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Lumbar/Sacral region= L1-L5/S1-S5"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Session- A time period, which includes all procedures (i.e., "
+     ],
+     [
+      "-",
+      "medial branch blocks ("
+     ],
+     [
+      " ",
+      "MBB"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "intraarticular injections ("
+     ],
+     [
+      " ",
+      "IA"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      ", facet cyst ruptures, and RFA ablations) performed during "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "day."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subacute Pain- The temporal definition of pain occurring during the 4-12-week time period."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Facet joint interventions may be used in pain management for chronic cervical/thoracic and back pain arising from the paravertebral facet joints."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The facet block procedure is an injection of a local anesthetic, with or without a steroid medication, either into the facet joint (intra-articular) or outside the joint space around the nerve supply to the joint (the medial branch nerve) known as "
+     ],
+     [
+      "-",
+      "medial branch block "
+     ],
+     [
+      "+",
+      "MBB. Imaging guidance "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "MBB"
+     ],
+     [
+      "+",
+      "fluoroscopy or CT per code descriptor"
+     ],
+     [
+      " ",
+      ") "
+     ],
+     [
+      "+",
+      "is used to assure accurate placement of the needle for the injection"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Imaging guidance (fluoroscopy or CT per code descriptor) is used to assure accurate placement of the needle for the injection."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Paravertebral facet joint denervation is a therapeutic intervention used to provide both long-term pain relief and reduce the likelihood of recurrence of chronic cervical/thoracic or back pain confirmed as originating in the facet joint’s medial branch nerve.2"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "There are various methods that may be used in performing facet joint denervation."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Percutaneous "
+     ],
+     [
+      "-",
+      "radiofrequency ablation ("
+     ],
+     [
+      " ",
+      "RFA "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "is a minimally invasive procedure done with imaging guidance (fluoroscopy or CT per code descriptor) and involves using energy in the radiofrequency range to cause necrosis of specific nerves (medial branches of the dorsal rami), preventing the neural transmission of pain."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Conventional "
+     ],
+     [
+      "-",
+      "radiofrequency ablation "
+     ],
+     [
+      "+",
+      "RFA "
+     ],
+     [
+      " ",
+      "(non- pulsed or continuous) applies thermal energy of typically 80 to 85 degrees Celsius."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The terms "
+     ],
+     [
+      "-",
+      "radiofrequency ablation ("
+     ],
+     [
+      " ",
+      "RFA "
+     ],
+     [
+      "-",
+      ") "
+     ],
+     [
+      " ",
+      "and radiofrequency neurotomy are used interchangeably."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Both terms refer to a procedure that destroys the functionality of the nerve using radiofrequency energy."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The references in this document refer to the following grading systems."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- GRADE Guidelines used in some systematic reviews, the basis for "
+     ],
+     [
+      "+",
+      "North American Spine Society ("
+     ],
+     [
+      " ",
+      "NASS"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "recommendations and Hayes technology assessments aligns with GRADE."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- A Modified approach to the grading of evidence3 and development of interventional pain management specific instrument4 used in "
+     ],
+     [
+      "+",
+      "American Society of Interventional Pain Physicians ("
+     ],
+     [
+      " ",
+      "ASIPP"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "Guidelines and some systematic reviews."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- US Preventive Services Task Force grading of evidence guidelines used by 2020 Consensus Guidelines by Cohen et al.5"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Levels of Evidence for Primary Research Question and Grades of Recommendation for Summaries or Review of Studies adopted by "
+     ],
+     [
+      "-",
+      "North American Spine Society ("
+     ],
+     [
+      " ",
+      "NASS"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      ".6"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A Multi-MAC Subject Matter Expert (SME) Panel on Facet Joint and Medial Nerve Branch Procedures meeting was held on 5/28/2020."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 28
+ }
+]

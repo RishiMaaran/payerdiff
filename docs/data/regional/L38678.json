@@ -1,0 +1,69 @@
+[
+ {
+  "id": "L38678",
+  "version": 11,
+  "kind": "updated",
+  "note": [
+   "Posted 06/25/2026: Biennial review completed 05/27/2026.",
+   "Minor formatting and grammatical changes made throughout with no coverage changes."
+  ],
+  "previous": 9,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Testing for the biomarker can be performed using CTCs"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The CTC-based biomarker test successfully completes a comprehensive Technical Assessment (TA) by Molecular Diagnostic Services Program (MolDX®) that will ensure that Analytical Validity (AV) (including "
+     ],
+     [
+      "-",
+      "an "
+     ],
+     [
+      " ",
+      "analytical and clinical validation), Clinical Validity (CV), and CU criteria are met to establish the test as Reasonable and Necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The clinical validation has demonstrated performance that is equivalent or superior to tissue-based testing or another already-accepted test for the same biomarker for the same intended use."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

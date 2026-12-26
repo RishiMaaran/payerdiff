@@ -1,0 +1,32 @@
+[
+ {
+  "id": "L33787",
+  "version": 40,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/01/2026",
+   "HCPCS CODES:",
+   "Added: L5992 to Group 1 Codes",
+   "04/09/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 38,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "L5992",
+    "ALL LOWER EXTREMITY PROSTHESIS, FOOT SHELL FOR MODULAR FOOT/NON-SOLID ANKLE CUSHION HEEL (SACH) REPLACEMENT ONLY"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

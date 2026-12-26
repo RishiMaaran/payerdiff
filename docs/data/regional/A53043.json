@@ -1,0 +1,273 @@
+[
+ {
+  "id": "A53043",
+  "version": 16,
+  "kind": "updated",
+  "note": [
+   "Revised Article Text to align with other A/B MACs.",
+   "Under Group 1: Paragraph added “Dual diagnosis required.",
+   "Must bill Group 2 diagnosis with any of the diagnosis codes in Group 1.” Under Group 1: Codes N85.00 was deleted;",
+   "N92.0, N92.1, N92.4, and N95.0 were added; and N85.01 and N85.02 were moved to the new Group 2: Codes.",
+   "Under Group 2: Medical Necessity ICD-10-CM Codes Asterisk Explanation added “Codes listed with an asterisk (*) are only to be used if beneficiary is not a surgical candidate”."
+  ],
+  "previous": 14,
+  "covered_added": [
+   [
+    "N92.0",
+    "Excessive and frequent menstruation with regular cycle"
+   ],
+   [
+    "N92.1",
+    "Excessive and frequent menstruation with irregular cycle"
+   ],
+   [
+    "N92.4",
+    "Excessive bleeding in the premenopausal period"
+   ],
+   [
+    "N95.0",
+    "Postmenopausal bleeding"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "N85.00",
+    "Endometrial hyperplasia, unspecified"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 2,
+  "starred": 1,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "new",
+    [
+     [
+      "+",
+      "Providers are aware that Medicare does not allow payment for contraceptive devices or medication."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For this reason, the service CPT® [code], insertion of intrauterine device (IUD) has an \"N\" status in the Medicare Physician Fee Schedule, which means the service cannot be covered when billed to Medicare and will auto-deny."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Treatment of endometrial hyperplasia with the "
+     ],
+     [
+      "+",
+      "Palmetto GBA is aware that "
+     ],
+     [
+      " ",
+      "insertion of a "
+     ],
+     [
+      "-",
+      "hormone-containing "
+     ],
+     [
+      "+",
+      "progestin-containing "
+     ],
+     [
+      " ",
+      "intrauterine device (IUD) is an "
+     ],
+     [
+      "-",
+      "accepted "
+     ],
+     [
+      "+",
+      "alternative "
+     ],
+     [
+      " ",
+      "method "
+     ],
+     [
+      "-",
+      "to manage "
+     ],
+     [
+      "+",
+      "of managing "
+     ],
+     [
+      " ",
+      "endometrial hyperplasia "
+     ],
+     [
+      "-",
+      "for "
+     ],
+     [
+      "+",
+      "in "
+     ],
+     [
+      " ",
+      "patients "
+     ],
+     [
+      "-",
+      "with abnormal uterine bleeding and "
+     ],
+     [
+      " ",
+      "who "
+     ],
+     [
+      "+",
+      "are not reasonable surgical candidates, "
+     ],
+     [
+      " ",
+      "are unable to tolerate oral "
+     ],
+     [
+      "-",
+      "megestrol or "
+     ],
+     [
+      "+",
+      "progestin medications, "
+     ],
+     [
+      " ",
+      "are at high risk for complications "
+     ],
+     [
+      "-",
+      "of oral megestrol"
+     ],
+     [
+      "+",
+      "or who wish to preserve fertility"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Palmetto GBA has determined that the use of a progestin containing IUD may be approved for use in the Medicare beneficiary who presents with endometrial hyperplasia without atypia."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Since the CPT® code for IUD insertion will be auto-denied, providers should bill this service using CPT® [code] and an appropriate diagnosis for endometrial hyperplasia, including the product description \"hormone IUD for endometrial hyperplasia\" in Item 19 of the CMS-1500 form or the electronic equivalent claim field."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective for dates of service on and after 02/01/12, Palmetto GBA will reimburse IUD insertion services for patients who meet these criteria."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The medical record must clearly document the specific clinical circumstances evidencing this medical necessity."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Since IUD insertion services auto-deny, submit the following claim information:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Dual diagnosis required."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- CPT® code [code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Must bill Group 2 diagnosis with any of the diagnosis codes in Group 1."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- ICD-10 codes N84.0 or N85.00-N85.02"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Codes listed with an asterisk (*) are only to be used if beneficiary is not a surgical candidate."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Enter “hormone IUD” in the comment/narrative field of the CMS-1500 claim form or the equivalent electronic claim field"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 14
+ }
+]

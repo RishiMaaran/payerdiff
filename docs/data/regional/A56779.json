@@ -1,0 +1,87 @@
+[
+ {
+  "id": "A56779",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 06/18/2026",
+   "Revision Explanation: Added J1552 to Group 1."
+  ],
+  "previous": 22,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J1552",
+    "INJECTION, IMMUNE GLOBULIN (ALYGLO), 500 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56779",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 04/23/2026",
+   "Revision Explanation: Added J1572 back to group 1 CPT/HCPCS code section as it was removed due to being end dated in error.",
+   "This is retro effective back to 01/01/2026."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "J1572",
+    "INJECTION, IMMUNE GLOBULIN, (FLEBOGAMMA/FLEBOGAMMA DIF), INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), 500 MG"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56779",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 04/02/2026",
+   "Revision Explanation: Annual review, no changes."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "J1572",
+    "INJECTION, IMMUNE GLOBULIN, (FLEBOGAMMA/FLEBOGAMMA DIF), INTRAVENOUS, NON-LYOPHILIZED (E.G., LIQUID), 500 MG"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

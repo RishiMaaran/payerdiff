@@ -1,0 +1,258 @@
+[
+ {
+  "id": "A56497",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "Under CMS National Coverage Policy added the following regulation, CMS Internet-Only Manual, Pub 100-04, Medicare Claims Processing Manual, Chapter 12, §30.3 Audiology Services.",
+   "Under Article Text subsection Scope of Practice added the second paragraph.",
+   "Formatting was corrected throughout the article."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is not enough to link the procedure code to a payable ICD-10-CM code."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The diagnosis or clinical suspicion must be present for the procedure to be paid, and the patient's medical record must document that the coverage criteria in "
+     ],
+     [
+      "-",
+      "this policy "
+     ],
+     [
+      "+",
+      "the related LCD "
+     ],
+     [
+      " ",
+      "have been met."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Covered services must meet general community standards of appropriate medical care."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Scope of Practice"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Diagnostic procedures [4 codes] may be "
+     ],
+     [
+      "-",
+      "performed only "
+     ],
+     [
+      "+",
+      "billed "
+     ],
+     [
+      " ",
+      "by licensed audiologists with a physician’s order; by a licensed physician, preferably with certification by the American Board of Medical Specialties in Otolaryngology, Neurology or Otology/Neurology; or other providers licensed to practice medicine under the personal supervision of an appropriate physician as described in the Code of Federal "
+     ],
+     [
+      "-",
+      "Register "
+     ],
+     [
+      "+",
+      "Regulations "
+     ],
+     [
+      " ",
+      "(CFR)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If a qualified audiology technician performs the technical component of the test that does not require the skills of an audiologist, the physician supervisor shall provide direct supervision and document the physician’s professional component of the service including, e.g., clinical decision making, and other active participation in the delivery of the service (42 CFR §410.32(3))."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When a qualified physician orders a qualified technician to furnish an appropriate audiology service, that order must specify which test is to be furnished by the technician under the direct supervision of a physician."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Only that test may be provided on that order by the technician."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Basic Audiometry"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CPT® code [2 codes] will be covered if ordered and performed in conjunction with Vestibular Function Testing (VFT)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "CPT® code [2 codes] will be covered if ordered and performed in conjunction with VFT. "
+     ],
+     [
+      " ",
+      "CPT® code [code] will also be covered if ordered and performed in conjunction with "
+     ],
+     [
+      "-",
+      "Vestibular Function Testing ("
+     ],
+     [
+      " ",
+      "VFT"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      ", instead of CPT® code [code], when the speech recognition component of the CPT® code [code] is reasonable and necessary in the diagnosis or treatment of an individual Medicare beneficiary (e.g., Vestibular Schwannoma)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "No other hearing tests will be covered, when performed in conjunction with VFT for the diagnosis of balance problems."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note, for example, that CPT® code [code] specifically requires 4 or more positions tested in order to bill for 1 unit (per CPT® definition)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT® code [code] is intended to report a complete caloric vestibular testing procedure that includes bilateral performance of bithermal irrigation (i.e., "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "warm and "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "cool irrigation for each ear)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Fewer irrigation procedures require a different method of reporting according to what was done."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ]
+  ],
+  "lines_changed": 8
+ }
+]

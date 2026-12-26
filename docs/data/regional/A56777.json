@@ -1,0 +1,86 @@
+[
+ {
+  "id": "A56777",
+  "version": 16,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 3: Codes deleted [code].",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 3: Paragraph removed code [code] from the sentence.",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is retroactive effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 12,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "They should be used in conjunction with 1 of the following diagnoses: M97.01XA-M97.02XS, T84.010A-T84.011S, T84.020A-T84.021S, T84.030A-T84.031S, T84.050A-T84.051S, T84.060A-T84.061S, T84.090A-T84.091S, and T84.51XA-T84.52XS."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "ICD-10-CM diagnoses codes for Total Knee Arthroplasty for CPT® "
+     ],
+     [
+      "-",
+      "Codes "
+     ],
+     [
+      "+",
+      "Code "
+     ],
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "2 codes"
+     ],
+     [
+      "+",
+      "code"
+     ],
+     [
+      " ",
+      "] only."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ICD-10-CM diagnoses codes for Revision of Total Knee Arthroplasty for CPT® Codes [2 codes] only."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

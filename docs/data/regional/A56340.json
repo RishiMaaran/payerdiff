@@ -1,0 +1,12 @@
+[
+ {
+  "id": "A56340",
+  "version": 32,
+  "kind": "retired",
+  "note": [
+   "Retirement of this Billing and Coding article is due to significant updates made to billing and coding instructions related to NCD 20.4. which can be found in the Internet Only Manual (IOM), Medicare Claims Processing Manual (MCPM), Chapter 32, Section 270 and Change Request (CR) related to Transmittal Numbers: R13483CP & R13641CP https://www.cms.gov/files/document/mm14253-adding-extravascular-defibrillator-codes-national-coverage-determination-20-4-implantable.pdf.",
+   "Provider offices remain responsible for correct performance, coding, billing, and medical necessity under Medicare.",
+   "This responsibility for correct claims submission is unchanged whether or not there is a billing and coding article in place."
+  ]
+ }
+]

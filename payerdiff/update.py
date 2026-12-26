@@ -3,14 +3,16 @@ import csv
 import json
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import cms
+from . import cms, regional as state_rules
 from .text import clean_title, plain
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, NATIONAL, RULES = ROOT / "docs/data", ROOT / "docs/data/national", ROOT / "rules/national"
+REGIONAL = DATA / "regional"
 COLUMNS = ["id", "version", "kind", "title", "contractor", "scope", "states", "posted", "effective", "retired", "url"]
 PAGE = "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid={}&ncdver={}"
 
@@ -143,11 +145,51 @@ def update_regional(state):
     print("regional", len(rules), "rules,", len(changes), "changes")
 
 
+def update_details():
+    """Compare each regional update with the version before it. Saved rule by rule, so a broken run picks up where it stopped."""
+    waiting = {}
+    for change in load(DATA / "changes.json", []):
+        waiting.setdefault(change["id"], []).append(change)
+    known = {rule: load(REGIONAL / f"{rule}.json", []) for rule in waiting}
+    for rule, details in known.items():
+        done = {(detail["version"], detail["kind"]) for detail in details}
+        waiting[rule] = [change for change in waiting[rule] if (change["version"], change["kind"]) not in done]
+    with ThreadPoolExecutor(12) as pool:
+        jobs = {pool.submit(lambda changes: [state_rules.explain(change) for change in changes], changes): rule for rule, changes in waiting.items() if changes}
+        for job in as_completed(jobs):
+            rule = jobs[job]
+            save(REGIONAL / f"{rule}.json", sorted(known[rule] + job.result(), key=lambda detail: detail["version"], reverse=True))
+    print("details for", len(jobs), "rules")
+
+
+def update_codes():
+    """Which public billing codes each regional rule in force covers. Read again only for new versions."""
+    path = DATA / "codes.json"
+    old = load(path, {"rules": {}, "names": {}})
+    with (DATA / "rules.csv").open() as file:
+        listed = [row for row in csv.DictReader(file) if row["kind"] != "proposed"]
+    new = [row for row in listed if old["rules"].get(row["id"], {}).get("version") != int(row["version"])]
+    with ThreadPoolExecutor(12) as pool:
+        found = list(pool.map(lambda row: state_rules.billing(*state_rules.address(row), int(row["version"])), new))
+    names = old["names"]
+    for row, codes in zip(new, found):
+        public = {code: name for code, name in codes.items() if state_rules.PUBLIC.fullmatch(code)}
+        old["rules"][row["id"]] = {"version": int(row["version"]), "codes": sorted(public)}
+        names |= {code: name for code, name in state_rules.named(public, public)}
+    current = {row["id"] for row in listed}
+    rules = {rule: entry for rule, entry in sorted(old["rules"].items()) if rule in current}
+    used = {code for entry in rules.values() for code in entry["codes"]}
+    save(path, {"rules": rules, "names": {code: names[code] for code in sorted(used)}})
+    print("codes for", len(new), "rules")
+
+
 def main():
     state = load(DATA / "state.json", {"national": {}, "regional": ""})
     update_national(state)
     update_regional(state)
     save(DATA / "state.json", state)
+    update_details()
+    update_codes()
 
 
 if __name__ == "__main__":

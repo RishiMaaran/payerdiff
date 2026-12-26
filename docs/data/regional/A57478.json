@@ -1,0 +1,89 @@
+[
+ {
+  "id": "A57478",
+  "version": 42,
+  "kind": "updated",
+  "note": [
+   "Posted 09/24/2026 Under ICD-10 Codes that Support Medical Necessity Group 1 Codes added T52.811D, T52.811S, T52.812D, T52.812S, T52.813D, T52.813S, T52.814D, T52.814S, T52.891D, T52.891S, T52.892D, T52.892S, T52.893D, T52.893S, T52.894D, and T52.894S. These revisions are due to the 2027 Annual ICD-10-CM Code Updates and are effective 10/01/2026."
+  ],
+  "previous": 40,
+  "covered_added": [
+   [
+    "T52.811D",
+    "Toxic effect of alkenes, accidental (unintentional), subsequent encounter"
+   ],
+   [
+    "T52.811S",
+    "Toxic effect of alkenes, accidental (unintentional), sequela"
+   ],
+   [
+    "T52.812D",
+    "Toxic effect of alkenes, intentional self-harm, subsequent encounter"
+   ],
+   [
+    "T52.812S",
+    "Toxic effect of alkenes, intentional self-harm, sequela"
+   ],
+   [
+    "T52.813D",
+    "Toxic effect of alkenes, assault, subsequent encounter"
+   ],
+   [
+    "T52.813S",
+    "Toxic effect of alkenes, assault, sequela"
+   ],
+   [
+    "T52.814D",
+    "Toxic effect of alkenes, undetermined, subsequent encounter"
+   ],
+   [
+    "T52.814S",
+    "Toxic effect of alkenes, undetermined, sequela"
+   ],
+   [
+    "T52.891D",
+    "Toxic effect of other organic solvents, accidental (unintentional), subsequent encounter"
+   ],
+   [
+    "T52.891S",
+    "Toxic effect of other organic solvents, accidental (unintentional), sequela"
+   ],
+   [
+    "T52.892D",
+    "Toxic effect of other organic solvents, intentional self-harm, subsequent encounter"
+   ],
+   [
+    "T52.892S",
+    "Toxic effect of other organic solvents, intentional self-harm, sequela"
+   ],
+   [
+    "T52.893D",
+    "Toxic effect of other organic solvents, assault, subsequent encounter"
+   ],
+   [
+    "T52.893S",
+    "Toxic effect of other organic solvents, assault, sequela"
+   ],
+   [
+    "T52.894D",
+    "Toxic effect of other organic solvents, undetermined, subsequent encounter"
+   ],
+   [
+    "T52.894S",
+    "Toxic effect of other organic solvents, undetermined, sequela"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

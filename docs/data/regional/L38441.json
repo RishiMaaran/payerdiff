@@ -1,0 +1,61 @@
+[
+ {
+  "id": "L38441",
+  "version": 17,
+  "kind": "updated",
+  "note": [
+   "Posted 09/24/2026.",
+   "Review completed 09/03/2026.",
+   "Minor formatting changes made."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This policy provides limited coverage for molecular phenotyping of blood product antigens as part of a pre-transfusion evaluation for patients who may require or are expected to require a blood product transfusion(s) (Red Blood cells [RBCs], Platelets or Leukocytes) when at least "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "of the following criteria is met:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Long term, frequent transfusions are anticipated to prevent the development of alloantibodies (e.g., sickle cell anemia, thalassemia, chronic transfusion dependent hematologic disorders or other reasons);"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

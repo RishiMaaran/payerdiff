@@ -1,0 +1,57 @@
+[
+ {
+  "id": "L34641",
+  "version": 27,
+  "kind": "updated",
+  "note": [
+   "Posted 3/26/2026 Under CMS National Coverage Policy revised verbiage.",
+   "Minor grammatical changes made throughout.",
+   "Review completed 03/11/2026 with no change in coverage."
+  ],
+  "previous": 25,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    32
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Retreatment"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Retreatment may be considered for patients who met the guidelines for initial treatment and subsequently developed "
+     ],
+     [
+      "+",
+      "a "
+     ],
+     [
+      " ",
+      "relapse of depressive symptoms if the patient responded to prior treatments as evidenced by a greater than 50% improvement in standard rating scale measurements for depressive symptoms."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

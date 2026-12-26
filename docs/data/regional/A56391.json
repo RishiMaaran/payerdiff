@@ -1,0 +1,254 @@
+[
+ {
+  "id": "A56391",
+  "version": 40,
+  "kind": "updated",
+  "note": [
+   "Posted 09/24/2026: Under ICD-10 Codes that Support Medical Necessity, Group 1 Paragraph, Group 2 Paragraph, Group 1 Codes, Group 2 Codes, and Article Guidance, Section B(4), deleted I42.0 and I42.8.",
+   "Under ICD-10 Codes that Support Medical Necessity, Group 1 Codes and Group 2 Codes, added I42.00, I42.01, I42.09, I42.81, I42.89, and I47.22.",
+   "Under ICD-10 Codes that Support Medical Necessity, Group 1 Paragraph, Group 2 Paragraph, added I42.00, I42.01, I42.09, I42.81, and I42.89.",
+   "Under Article Guidance, Section B(1), added I47.22.",
+   "Under Article Guidance, Section B(4), added I42.00, I42.01, I42.09, I42.81, and I42.89.",
+   "These changes are due to the 2027 annual ICD-10 code updates and are effective 10/01/2026."
+  ],
+  "previous": 37,
+  "covered_added": [
+   [
+    "I42.00",
+    "Dilated cardiomyopathy, unspecified"
+   ],
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ],
+   [
+    "I47.22",
+    "Catecholaminergic polymorphic ventricular tachycardia [CPVT]"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- An episode of cardiac arrest due to VF, not due to a transient or reversible cause."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "ICD-10-CM codes which describe the above: I46.2, I46.9, I47.20, I47.21"
+     ],
+     [
+      "+",
+      ", I47.22"
+     ],
+     [
+      " ",
+      ", I47.29, I49.01, I49.02, I49.3, I49.9, I5A, Z45.02 or Z86.74."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Patients with a prior MI and a measured Left Ventricular Ejection Fraction (LVEF) ≤ 0.30."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The shared decision-making encounter may occur at a separate visit."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "ICD-10-CM codes I42."
+     ],
+     [
+      "-",
+      "0"
+     ],
+     [
+      "+",
+      "00, I42.01, I42.09"
+     ],
+     [
+      " ",
+      ", I42.6, I42.7"
+     ],
+     [
+      "+",
+      ", I42.81 "
+     ],
+     [
+      " ",
+      "or I42."
+     ],
+     [
+      "-",
+      "8 "
+     ],
+     [
+      "+",
+      "89 "
+     ],
+     [
+      " ",
+      "must be billed with 1 of the following ICD-10-CM codes which describe the above: I50.21, I50.22, I50.23, I50.41, I50.42 or I50.43."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Patients with documented, familial or genetic disorders with a high risk of life-threatening tachyarrhythmias (sustained VT or VF, to include, but not limited to, long QT syndrome or hypertrophic cardiomyopathy)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    29
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Dual Device Defibrillator/Pacemaker Codes"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "ICD-10-CM codes I25.2, I25.5, I42."
+     ],
+     [
+      "-",
+      "0"
+     ],
+     [
+      "+",
+      "00, I42.01, I42.09"
+     ],
+     [
+      " ",
+      ", I42.6, I42.7, I42."
+     ],
+     [
+      "-",
+      "8 "
+     ],
+     [
+      "+",
+      "81, I42.89, "
+     ],
+     [
+      " ",
+      "and Z76.82 must be reported with a secondary diagnosis as described above."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "ICD-10-CM codes I25.2, I25.5, I42."
+     ],
+     [
+      "-",
+      "0"
+     ],
+     [
+      "+",
+      "00, I42.01, I42.09"
+     ],
+     [
+      " ",
+      ", I42.6, I42.7, I42."
+     ],
+     [
+      "-",
+      "8 "
+     ],
+     [
+      "+",
+      "81, I42.89, "
+     ],
+     [
+      " ",
+      "and Z76.82 must be reported with a secondary diagnosis as described above."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

@@ -1,0 +1,256 @@
+[
+ {
+  "id": "L33317",
+  "version": 44,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 12/20/2026",
+   "COVERAGE INDICATIONS, LIMITATIONS, AND/OR MEDICAL NECESSITY:",
+   "Revised: “A breast prosthesis is covered for a patient who has had a mastectomy.” to “A breast prosthesis is covered for a beneficiary who has had a mastectomy.”",
+   "Revised: “A mastectomy bra (L8000) is covered for a patient who has a covered mastectomy form (L8020) or silicone (or equal) breast prosthesis (L8030) when the pocket of the bra is used to hold the form/prosthesis.” to “A mastectomy bra (L8000) is covered for a beneficiary who has a covered mastectomy form (L8020) or silicone (or equal) breast prosthesis (L8030, L8031) when the pocket of the bra is used to hold the form/prosthesis.”",
+   "Removed: “Breast prostheses, silicone or equal, with integral adhesive (L8031) have not been demonstrated to have a clinical advantage over those without the integral adhesive.",
+   "Therefore, if L8031 is billed, it will be denied as not reasonable and necessary.”",
+   "Removed: “An external breast prosthesis of the same type can be replaced at any time if it is lost or is irreparably damaged (this does not include ordinary wear and tear).”",
+   "Revised: “The Medicare program will pay for only one breast prosthesis per side” to “The Medicare program will cover one breast prosthesis per side”",
+   "Revised: “Two prostheses, one per side, are allowed for those persons who have had bilateral mastectomies.” to “Two prostheses, one per side, are covered for those beneficiaries who have had bilateral mastectomies.”",
+   "SUMMARY OF EVIDENCE:",
+   "Added: Information related to external breast prostheses with integral adhesive",
+   "ANALYSIS OF EVIDENCE (RATIONALE FOR DETERMINATION):",
+   "Added: Information related to external breast prostheses with integral adhesive",
+   "BIBLIOGRAPHY:",
+   "Added: Information related to external breast prostheses with integral adhesive",
+   "RELATED LOCAL COVERAGE DOCUMENTS:",
+   "Added: Response to Comments (A60574)"
+  ],
+  "previous": 39,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For the items addressed in this LCD, the “reasonable and necessary” criteria, based on Social Security Act § 1862(a)(1)(A) provisions, are defined by the following coverage indications, limitations and/or medical necessity."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A breast prosthesis is covered for a "
+     ],
+     [
+      "-",
+      "patient "
+     ],
+     [
+      "+",
+      "beneficiary "
+     ],
+     [
+      " ",
+      "who has had a mastectomy."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(Refer to the ICD-10 code list in the LCD-related Policy Article for applicable diagnoses.)"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "An external breast prosthesis garment, with mastectomy form (L8015) is covered for use in the postoperative period prior to a permanent breast prosthesis or as an alternative to a mastectomy bra and breast prosthesis."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "A mastectomy bra (L8000) is covered for a beneficiary who has a covered mastectomy form (L8020) or silicone (or equal) breast prosthesis (L8030, L8031) when the pocket of the bra is used to hold the form/prosthesis."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "An external breast prosthesis of a different type can be covered at any time if there is a change in the beneficiary’s medical condition necessitating a different type of item."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The Medicare program will cover one breast prosthesis per side for the useful lifetime of the prosthesis."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Two prostheses, one per side, are covered for those beneficiaries who have had bilateral mastectomies."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Breast prostheses, silicone or equal, with integral adhesive (L8031) have not been demonstrated to have a clinical advantage over those without the integral adhesive."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Therefore, if L8031 is billed, it "
+     ],
+     [
+      "+",
+      "More than one external breast prosthesis per side "
+     ],
+     [
+      " ",
+      "will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The medical necessity for the additional features of a custom fabricated prosthesis (L8035) compared to a prefabricated silicone breast prosthesis has not been established, and therefore, if an L8035 breast prosthesis is billed, it will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "An external breast prosthesis of the same type can be replaced at any time if it is lost or is irreparably damaged (this does not include ordinary wear and tear)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "An external breast prosthesis of a different type can be covered at any time if there is a change in the patient's medical condition necessitating a different type of item."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The Medicare program will pay for only one breast prosthesis per side for the useful lifetime of the prosthesis."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Two prostheses, one per side, are allowed for those persons who have had bilateral mastectomies."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "More than one external breast prosthesis per side will be denied as not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "A mastectomy bra (L8000) is covered for a patient who has a covered mastectomy form (L8020) or silicone (or equal) breast prosthesis (L8030) when the pocket of the bra is used to hold the form/prosthesis."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "GENERAL"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    52
+   ]
+  ],
+  "lines_changed": 13
+ },
+ {
+  "id": "L33317",
+  "version": 39,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "HCPCS CODES:",
+   "Revised: Long description of L8030, L8031, and L8035",
+   "10/01/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 34,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

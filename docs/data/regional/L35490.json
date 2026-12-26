@@ -1,0 +1,157 @@
+[
+ {
+  "id": "L35490",
+  "version": 85,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2026 Review completed 02/13/2026/ Punctuation and grammatical changes made throughout to AMA formatting.",
+   "No change in coverage."
+  ],
+  "previous": 83,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "That is, the items and services must be:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Consistent with the symptoms of diagnosis of "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "illness or injury under treatment; and"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Necessary for, and consistent with, generally accepted professional medical standards of care (e.g., not experimental) and;"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    30
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "L35490",
+  "version": 83,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026 Under Summary of Evidence, Analysis of Evidence, and Bibliography deleted all information related to CPT code [code].",
+   "Under Utilization Guidelines deleted CPT code [code] and information pertaining to the code.",
+   "This revision is due to the 2026 Annual CPT/HCPCS Code Update and is effective 1/1/2026."
+  ],
+  "previous": 81,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    41
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Further, claims submitted by Part A providers and ambulatory surgical centers for device pass-through category C1840 must be billed with HCPCS code [code] to receive pass-through payment."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "2 codes"
+     ],
+     [
+      "+",
+      "code"
+     ],
+     [
+      " ",
+      "] High dose electronic brachytherapy for "
+     ],
+     [
+      "-",
+      "skin surface application and for "
+     ],
+     [
+      " ",
+      "interstitial or intracavitary treatment"
+     ],
+     [
+      "-",
+      ", respectively"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Was code [code] prior to 01/01/2016."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

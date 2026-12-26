@@ -1,0 +1,193 @@
+[
+ {
+  "id": "A57145",
+  "version": 32,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/29/2026 effective for dates of service on and after 01/01/2026 to reflect the Annual CPT/HCPCS Code Updates.",
+   "For the following CPT codes, either the short description and/or the long description was changed.",
+   "Depending on which description is used in this article, there may not be any change in how the code displays: [2 codes] in Group 1 CPT/HCPCS Codes.",
+   "Coding guidance for CPTs [6 codes] were removed from the article text section to provide clarity.",
+   "A non-covered CPT statement was added to summarize the previous guidance.",
+   "Additionally, CPT [code] was removed from the statement regarding code limitations in Group 1 Paragraph of CPT/HCPCS Codes as it is non-covered.",
+   "Minor grammatical corrections and formatting changes were made throughout the article."
+  ],
+  "previous": 29,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 3,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When billing for non-covered services, use the appropriate modifier."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "CPT codes [3 codes] are for open port replacement."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The open port replacement procedures are associated with the non-covered open gastric restrictive procedures: adjustable gastric banding and vertical banded gastroplasty and per the National Coverage Determination (NCD) 100.1 Bariatric Surgery for Treatment of Co-Morbid Conditions Related to Morbid Obesity, open port replacement procedures are also noncovered."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For billing covered laparoscopic restrictive procedures that require port replacements report CPT code [3 codes]."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "CPT code [code] is for vertical banded gastroplasty and is non-covered per NCD 100.1 Bariatric Surgery for Treatment of Co-Morbid Conditions Related to Morbid Obesity."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following CPTs are non-covered: [3 codes]."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "CPT code [code] for other than vertical-banded gastroplasty is non-covered since it is associated with the NCD 100.1 non-covered open adjustable gastric banding and open sleeve gastrectomy."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation Requirements"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Documentation of smoking history, and that the patient has received counseling on the effects of smoking on surgical outcomes and treatment for smoking cessation, if applicable."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following CPT codes associated with the services outlined in this Billing and Coding Article will not have diagnosis code limitations applied at this time: ["
+     ],
+     [
+      "-",
+      "6 "
+     ],
+     [
+      "+",
+      "5 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT "
+     ],
+     [
+      "-",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "codes: [7 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Diagnosis codes identified with asterisks should not be billed as the primary diagnosis code."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ]
+  ],
+  "lines_changed": 7
+ }
+]

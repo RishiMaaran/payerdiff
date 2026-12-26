@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "DL35172",
+  "version": 4,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 72,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- When botulinum toxin is used for an approved diagnosis, but the botulinum is also being used with cosmetic intent, the entire claim for the botulinum is not considered reasonable and necessary, AND"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The potency of each of the botulinum toxin serotypes are not interchangeable with other botulinum toxin serotypes and, therefore, units of biological activity of any 1 serotype cannot be compared to or converted into units of any other botulinum toxin serotype;"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The documentation must provide specific information regarding the conservative treatments which were used and an objective assessment of the intolerance or inadequacy of the response to the conservative measures."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Image guidance "
+     ],
+     [
+      "-",
+      "is "
+     ],
+     [
+      "+",
+      "and EMG are "
+     ],
+     [
+      " ",
+      "not considered reasonable and necessary for injection of botulinum toxin "
+     ],
+     [
+      "+",
+      "except for certain conditions outlined in the LCD and/or article"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Medicare will allow payment for 1 injection per site regardless of the number of injections made into the site."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A site is defined as 1 area."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- When the FDA makes changes in a serotype’s approved indication or dosage, those changes will take precedence and be allowed for Medicare coverage."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The Off-label use of botulinum serotypes for various indications and/or dosing are intended to be evaluated and covered under the policy in only unique circumstances with robust published clinical evidence such as medical society guidelines."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Specific Indications and Limitations of Coverage by Diagnosis"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    20
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- During work-up and treatment planning of definitive treatments for achalasia.16,17"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "There are several clinical scales to measure severity of achalasia, for example the Eckert Scale."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    62
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- BTI therapy is accepted first line treatment for patients with blepharospasm."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For example, there are several clinical scales to measure severity of blepharospasm, including the JRS and BSDI."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The initial treatment with onabotulinumtoxinA dosing for blepharospasm associated with dystonia is 1.25 Units-2.5 Units into each of 3 sites per affected facial or ocular muscle.27"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The initial treatment with incobotulinumtoxinA for blepharospasm associated with dystonia is 50 Units (25 Units per eye administered to the affected facial or ocular muscles)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subsequent Botulinum Toxin Injections"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The initial treatment is considered insufficient (defined as an effect which does not last longer than 2 months) and administration of an increased dose is recommended."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Based upon the initial response, the dosage may be increased"
+     ],
+     [
+      "-",
+      "up to 5 units per site"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subsequent Dosing Guidelines"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- For incobotulinumtoxinA in blepharospasm, subsequent doses could be increased to 100 units per treatment session (50 Units per eye administered to the affected facial or ocular muscles)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The subsequent treatment with incobotulinumtoxinA dosing is based on the previous dosing with onabotulinumtoxinA. If previously treated with onabotulinumtoxinA, if not known or not previously treated with onabotulinumtoxinA, the incobotulinumtoxinA starting dose is 1.25 Units-2.5 Units per injection site.28"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- For onabotulinumtoxinA in blepharospasm, subsequent doses may be increased up to two-fold if the initial response is insufficient."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- OnabotulinumtoxinA injection therapy is accepted first line treatment for patients with blepharospasm associated with orofacial dystonia."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "There are several clinical scales to measure severity of blepharospasm associated with orofacial dystonia, including the Burke-Fahn-Marsden scale (BFMS), the Global Dystonia Severity Rating scale (GDRS), Craniocervical Dystonia Questionnaire, and the JRS."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Initial Dosing Guidelines"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- There are no standard dosing recommendations of onabotulinumtoxinA for orofacial dystonia which is typically administered into masseters, temporalis, medial pterygoids, "
+     ],
+     [
+      "-",
+      "submentalis"
+     ],
+     [
+      "+",
+      "mentalis"
+     ],
+     [
+      " ",
+      ", lateral pterygoids, platysma, genioglossus, and hyoglossus.31"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subsequent Botulinum Toxin Injections"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    42
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The initial onabotulinumtoxinA dose is based on the patient’s head and neck position, localization of pain, muscle hypertrophy, patient response, and adverse event history; use lower initial dose in botulinum toxin naïve patients.27"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Some clinical scales include Tsui score and the TWSTRS."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The subsequent dose of rimabotulinumtoxinB is up to a total dosage of 2,500 Units to 5,000 Units divided among effected cervical muscles.41"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The subsequent dose of IncobotulinumtoxinA is "
+     ],
+     [
+      "-",
+      "120 "
+     ],
+     [
+      "+",
+      "400 "
+     ],
+     [
+      " ",
+      "Units per treatment session.28"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The subsequent doses of daxibotulinumtoxinA-lanm can be adjusted in 50 to 75 Unit increments according to the individual patient’s response."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Migraine without aura is a clinical syndrome characterized by the following diagnostic criteria:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- At least 5 attacks fulfilling criteria "
+     ],
+     [
+      "-",
+      "b"
+     ],
+     [
+      "+",
+      "2"
+     ],
+     [
+      " ",
+      ".-"
+     ],
+     [
+      "-",
+      "d"
+     ],
+     [
+      "+",
+      "4"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Headache attacks lasting 4-72 hours (untreated or unsuccessfully treated)"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Migraine with aura is a clinical syndrome characterized by the following diagnostic criteria:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- At least 2 attacks fulfilling criteria "
+     ],
+     [
+      "-",
+      "b"
+     ],
+     [
+      "+",
+      "2"
+     ],
+     [
+      " ",
+      ". and "
+     ],
+     [
+      "-",
+      "c"
+     ],
+     [
+      "+",
+      "3"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- One or more of the following fully reversible aura symptoms:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    44
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The botulinum toxin serotype is approved by the FDA for chronic migraine prophylaxis."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Initial Dosing Guidelines"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    38
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The injections are used with guidance either by ultrasound or by electromyography (EMG) with or without electrostimulation."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For example, scales that could be used include the Fahn-Marsden rating scale, Unified Dystonia Rating Scale, Arm Dystonia Disability Scale (ADDS);"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    37
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Moderate to severe primary or secondary HFS measured on objective clinical scale to measure severity, complexity and psychosocial aspects of HFS.*"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The selection of the clinical scale is not defined but the selected scale should provide a comprehensive and sensitive rating tool with both clinical and subjective parameters for HFS to enable a standardized assessment of HFS and treatment outcome.26,57"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    41
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Significant functional impairment due to the hyperhidrosis"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment, such as the Hyperhidrosis Disease Severity Scale (HDSS).61,62"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Initial Dosing Guidelines"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Laryngoscopy is recommended when dysphonia fails to resolve or improve within 4 weeks or when a serious underlying cause is suspected, irrespective of the duration of symptoms.63"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Laryngyeal "
+     ],
+     [
+      "+",
+      "Laryngeal "
+     ],
+     [
+      " ",
+      "dystonia (spasmodic dysphonia) typically presents as adductor type, Adductor Spasmodic Dysphonia (ADSD), 90% versus the less common abductor type, Abductor Spasmodic Dysphonia (ABSD)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Studies show "
+     ],
+     [
+      "-",
+      "onaboutlinum toxinA "
+     ],
+     [
+      "+",
+      "onabotulinumtoxinA "
+     ],
+     [
+      " ",
+      "to be an effective treatment option for ADSD, however, there is currently inadequate evidence to support the effectiveness of botulinum toxin injections for the ABSD variant."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Consequently, consistent with evidence-based guidelines, coverage has been extended for the off-label coverage for botulinum toxin for ADSD."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- BTI therapy is an accepted FDA off-label use first line treatment for patients with ADSD."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For example, the Voice Handicap Index (VHI) and the Vocal Performance Questionnaire (VPQ)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    37
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The recommended dose of onabotulinumtoxinA 200 Units per treatment must not be exceeded.27"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "An objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subsequent Botulinum Toxin Injections"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    26
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Pharmacological therapy: anticholinergic or beta-3 adrenergic agonists (in absence of absolute contraindication to the medications)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment, such as the Overactive Bladder Symptom Score (OABSS), International Prostate Symptom Score–Storage Subscore (IPSS-S), the modified Urgency Severity Scale (USS), and hypersensitive bladder (HSB)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Initial Dosing Guidelines"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    35
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The initial dose of onabotulinumtoxinA is a total dose of 100 Units per treatment session."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment, such as the Pelvic Pain and Urgency/Frequency Patient Symptom Scale (PUF questionnaire), Global Response Assessment (GRA), O’Leary Sant Symptom and Problem Indexes, NIH-Chronic Prostatitis Symptom Index (NIH-CPSI)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subsequent Botulinum Toxin Injections"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    27
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- There is moderate to severe sialorrhea assessed by an objective scale*; AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The condition has failed conservative measures such as observation, positioning, behavioral therapies, speech therapy and pharmacological therapy*. The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxic "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For example, clinical scales include Thomas-Stonell drooling severity scale and the Thomas-Stonell drooling frequency scale."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- IncobotulinumtoxinA is intended for intramuscular or intraglandular injection in the parotid and submandibular glands only."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The "
+     ],
+     [
+      "-",
+      "abobotulinumA "
+     ],
+     [
+      "+",
+      "abobotulinumtoxinA "
+     ],
+     [
+      " ",
+      "initial total dose is 15 per gland (submandibular, parotid or both) either unilaterally or bilaterally"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subsequent Botulinum Toxin Injections"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Electromyography, electrical stimulation, and/or ultrasonography, rather than site pain or tenderness, is "
+     ],
+     [
+      "-",
+      "required "
+     ],
+     [
+      "+",
+      "allowed "
+     ],
+     [
+      " ",
+      "to determine injection site(s) for botulinum toxin especially for spastic conditions of the face, neck and upper extremity."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*An objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Initial Dosing Guidelines"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The dose is divided among selected muscles at a given treatment session."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The total initial dose of abobotulinumtoxinA for upper limb spasticity must not exceed a dose of "
+     ],
+     [
+      "-",
+      "8-15 "
+     ],
+     [
+      "+",
+      "8-16 "
+     ],
+     [
+      " ",
+      "Units/kg per upper limb up to a maximum 1500 Units per upper limb."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The total initial dose of abobotulinumtoxinA for lower limb spasticity must not exceed a dose of 10-15 Units/kg per lower limb up to a maximum 1000 Units per lower limbs, or a total dose of 1500 Units per treatment session of multiple limbs."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Electromyography, electrical stimulation, and/or ultrasonography rather than site pain or tenderness, is "
+     ],
+     [
+      "-",
+      "required "
+     ],
+     [
+      "+",
+      "allowed "
+     ],
+     [
+      " ",
+      "to determine injection site(s) for botulinum toxin especially for spastic conditions of the face, neck and upper extremity."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Subsequent Dosing Guidelines"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    31
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The clinical objective treatment goals are documented."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "* The objective assessment must be performed and documented at baseline, after each "
+     ],
+     [
+      "-",
+      "diagnostic "
+     ],
+     [
+      "+",
+      "botulinum toxin "
+     ],
+     [
+      " ",
+      "procedure, and at each follow-up assessment using the same scale during each assessment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For example, clinical scales to measure severity of strabismus include Ashworth Scale score and the Tardieu Scale."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ]
+  ],
+  "lines_changed": 33
+ }
+]

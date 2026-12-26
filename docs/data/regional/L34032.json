@@ -1,0 +1,312 @@
+[
+ {
+  "id": "L34032",
+  "version": 35,
+  "kind": "updated",
+  "note": [
+   "R28",
+   "Revision Effective: 10/08/2026",
+   "Revision Explanation: Annual Review, relocate general information details to billing and coding article.",
+   "09-29-2026: Time 21st Century Cures Act will apply to new and revised LCDs that restrict coverage which requires comment and notice.",
+   "This revision is not a restriction to the coverage determination; and, therefore not all the fields included on the LCD are applicable as noted in this policy."
+  ],
+  "previous": 34,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 3,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    56
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The limitation of liability and refund requirements do not apply when the test, item or procedure is statutorily excluded, has no Medicare benefit category or is rendered for screening purposes."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The patient's medical record must contain documentation that fully supports the medical necessity for services included within this LCD. (See \"Indications and Limitations of Coverage.\") This documentation includes, but is not limited to, relevant medical history, physical examination, and results of pertinent diagnostic tests or procedures."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The medical record should include the following information:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "•An operative note or procedure note for the debridement service."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This note should describe the anatomical location treated, the instruments used, anesthesia used if required, the type of tissue removed from the wound, the depth and area of the wound and the immediate post procedure care and follow-up instructions."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "•Identification of the wound location, size, depth and stage either by description and/or a drawing or photograph."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "•A description of the type(s) of tissue involvement, the severity of tissue destruction, undermining or tunneling, necrosis, infection or evidence of reduced circulation."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If infection has developed, the patient's response to this infection should be described."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "•The patient's comorbid medical and mental condition, and all health factors that may influence the patient's ability to heal tissue, such as, but not limited to the following: mental status, mobility, infection, tissue oxygenation, chronic pressure, arterial insufficiency/small vessel ischemia, venous stasis, edema, type of dressing, chronic illness such as diabetes mellitus, uremia, COPD, malnutrition, CHF, anemia, iron deficiency, and immune deficiency disorders."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "•A determination of the initial treatment plan to include the expected frequency and duration of the skilled treatment and the potential to heal."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Continuation of treatment plan with ongoing evidence of the effectiveness of that plan, including diminishing area and depth of the ulceration, resolution of surrounding erythema and /or wound exudates, decreasing symptomatology, and overall assessment of wound status (such as stable, improved, worsening, etc)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Appropriate changes in the ongoing treatment plan to reflect the clinical presentation must be present in the record."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The documentation must include that if indicated, ongoing pressure relief has been prescribed, for example, shoe inserts, modifications, padding, frequent position changes, etc. and monitoring is occurring."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In cases of excessive frequency or prolonged duration of treatment, documentation should include an evaluation for possible infection (e.g. culture and sensitivity), osteomyelitis (e.g. x-ray), and treatment of any infection by antibiotics."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Any other conditions that may significantly affect wound healing should also be appropriately addressed in the medical record."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Photographic documentation of wounds either immediately before or immediately after debridement is recommended for prolonged or repetitive debridement services (especially those that exceed five extensive debridements per wound (CPT code [code] and/or [code]))."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If the provider is unable to use photographs for documentation purposes, the medical record should contain sufficient detail to determine the extent of the wound and the result of the treatment."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Medical records must be made available to Medicare upon request."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Cornerstones of chronic foot ulcer management include relief of pressure, control of infection and appropriate debridement."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "While there is some consensus that repeated debridement may promote more rapid healing of diabetic foot ulcers, the appropriate interval and frequency of debridement depends on the individual clinical characteristics of patients and ulcers."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Reduction of pressure and/or control of infection will facilitate healing and may reduce the need for repeated debridement services."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The treatment plan for a patient who requires frequent repeated debridement should be reevaluated, to ensure that pressure reduction and infection control have been adequately addressed."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Frequent repeated debridement is not considered reasonable and necessary; pressure reduction and infection control are insufficient to allow for healing of the ulcer."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In the presence of documented significant ischemic disease with necrotic ulceration, extensive and definitive debridement may be required."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "When the patient has required more debridement services per wound than defined below, the medical record must include documentation reflecting neuropathic, vascular, metabolic, or other comorbid conditions."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Debridement of diabetic foot ulcers more frequently than once every seven (7) days, for a period longer than three (3) months may not be reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Services exceeding this intensity and duration of treatment will be considered not medically necessary."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Debridement services are now defined by body surface area of the debrided tissue and not by individual ulcers or wounds."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For example, debridement of two ulcers on the foot to the level of subcutaneous tissue, total area of 6 sq cm should be billed as CPT code [code] with unit of service of “1”."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For patients with chronic wounds being treated in an outpatient setting, services beyond the fifth surgical debridement, CPT code [2 codes] and/or [2 codes], per patient, per year, per wound may require a medical review of records demonstrating the medical reasonableness and necessity."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Providers are reminded that the CPT code used to report the debridement must represent the level of debridement and not the depth of the ulcer."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 30
+ }
+]

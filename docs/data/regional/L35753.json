@@ -1,0 +1,241 @@
+[
+ {
+  "id": "L35753",
+  "version": 40,
+  "kind": "updated",
+  "note": [
+   "Posted 2/26/2026: Biennial review completed 12/04/2025.",
+   "Minor formatting changes made with no coverage changes."
+  ],
+  "previous": 37,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "Overview"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Non-invasive cerebrovascular studies utilize ultrasonic Doppler and "
+     ],
+     [
+      "-",
+      "physiologic "
+     ],
+     [
+      "+",
+      "physiological "
+     ],
+     [
+      " ",
+      "principles to assess the irregularities in blood flow in arterial and venous systems."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Noninvasive vascular studies include the patient care required to perform the studies, supervision of the studies, and interpretation of study results, with copies for patient records of test results and analysis of all data, including bi-directional vascular flow or imaging when provided."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The test is not redundant of other diagnostic procedures that must be performed."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Although, in some circumstances, non-invasive vascular tests are complimentary, such as MRA and duplex, where the latter may confirm an indeterminate finding or demonstrate the "
+     ],
+     [
+      "-",
+      "physiologic "
+     ],
+     [
+      "+",
+      "physiological "
+     ],
+     [
+      " ",
+      "significance of an anatomic stenosis (especially in the carotids and lower extremity arterial system)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Definitions:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    26
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Evaluation of suspected dissection."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Recent stroke (defined as less than "
+     ],
+     [
+      "-",
+      "six "
+     ],
+     [
+      "+",
+      "6 "
+     ],
+     [
+      " ",
+      "months) for determining the cause of the stroke."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Vasculitis involving the extracranial carotid arteries."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    39
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Services will be considered medically reasonable and necessary only if performed by appropriately trained providers."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- All non-invasive vascular diagnostic studies must be performed meeting at least "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "of the following:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- performed by a licensed qualified physician, or"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    35
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Frequency of follow-up studies will be carefully monitored for medical necessity, and it is the responsibility of the physician/provider to maintain documentation of medical necessity in the patient’s medical record."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Only "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "Doppler preoperative scan is considered reasonable and necessary for bypass surgery."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If a more current preoperative scan is indicated for a patient with multiple comorbidities having difficulty being stabilized for surgery or a change in condition, the medical record would need to support the medical necessity of the second scan."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ]
+  ],
+  "lines_changed": 5
+ }
+]

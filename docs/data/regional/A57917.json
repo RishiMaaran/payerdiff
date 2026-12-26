@@ -1,0 +1,38 @@
+[
+ {
+  "id": "A57917",
+  "version": 32,
+  "kind": "updated",
+  "note": [
+   "Revision effective: 07/01/2025",
+   "Revision Explanation: Under CPT/HCPCS Codes Group 1: Corrected [code] to correct code of [code]."
+  ],
+  "previous": 31,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 1,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57917",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "Revision effective: 07/01/2025",
+   "Revision Explanation: Under CPT/HCPCS Codes Group 1: Codes added [code].",
+   "This revision is due to the 2025 Q3 CPT/HCPCS Code Update and is effective 7/1/2025.",
+   "Under CPT/HCPCS Codes Group 1: Codes deleted [code].",
+   "This is effective 7/1/2025."
+  ],
+  "first": false
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "id": "DL34356",
+  "version": 6,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 35,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "CMS has issued a national coverage decision for non-renal uses of ESAs."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The Decision Memo for ESAs for non-renal disease indications (CAG-00383N) is located at "
+     ],
+     [
+      "-",
+      "https://urldefense.com/v3/__http"
+     ],
+     [
+      "+",
+      "http"
+     ],
+     [
+      " ",
+      "://www.cms.gov/center/coverage."
+     ],
+     [
+      "-",
+      "asp__;!!MfIcbwNr!qZ-cKua-vTCeMpYaDGiVFKyYdrfynBy1ay1aAaZFFIPARra1kHrZVz4snEQKZib-LS1G7s4pt7UGla_yFhYuX8faTQ$ "
+     ],
+     [
+      "+",
+      "asp"
+     ],
+     [
+      " ",
+      "."
+     ],
+     [
+      "-",
+      "This local decision elaborates on the NCD and covers some additional indications."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This local decision elaborates on the NCD and covers some additional indications."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ESAs are covered for the following indications:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    88
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

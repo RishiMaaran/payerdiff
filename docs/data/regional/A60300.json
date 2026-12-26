@@ -1,0 +1,81 @@
+[
+ {
+  "id": "A60300",
+  "version": 5,
+  "kind": "updated",
+  "note": [
+   "Effective date of this article incorrectly stated 10/25/2026.",
+   "The effective date has been corrected to 11/01/2026 to align with the LCD effective date.",
+   "Under Modifier 52 Section, corrected typographical error by updating ‘superolaterial’ to ‘superolateral.’"
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    28
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier 52"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT®[code] requires injecting "
+     ],
+     [
+      "-",
+      "superolaterial"
+     ],
+     [
+      "+",
+      "superolateral"
+     ],
+     [
+      " ",
+      ", superomedial and inferomedial branches of the genicular nerve, if all 3 of these genicular nerve branches are not injected report [code] with modifier 52."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Pre- and Post-operative Anesthetic Blocks:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    78
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A60300",
+  "version": 3,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

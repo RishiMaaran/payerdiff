@@ -1,0 +1,116 @@
+[
+ {
+  "id": "A57592",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2026: Biennial review completed 09/03/2025.",
+   "Minor grammatical changes made with no changes to coverage."
+  ],
+  "previous": 17,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    16
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Non-invasive vascular studies are medically reasonable and medically necessary only if the outcomes will be utilized in the clinical management of the patient."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Documentation must be provided supporting the need for more than "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "imaging study or a repeat preoperative scan."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Utilization Guidelines"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Frequency of follow-up studies will be carefully monitored for medical necessity, and it is the responsibility of the physician/provider to maintain documentation of medical necessity in the patient’s medical record."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Only "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "Doppler preoperative scan is considered reasonable and necessary for bypass surgery."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If a more current preoperative scan is indicated for a patient with multiple comorbidities having difficulty being stabilized for surgery or a change in condition, the medical record would need to support the medical necessity of the second scan."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    16
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

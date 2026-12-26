@@ -1,0 +1,148 @@
+[
+ {
+  "id": "L38615",
+  "version": 14,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 03/05/2026",
+   "This final LCD is being retired and combined into the JE LCD so that JE and JF will have one unified document and policy number"
+  ]
+ },
+ {
+  "id": "L38615",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 09/18/2022",
+   "Updated typographical errors under the following sections:",
+   "Issue Description, Coverage Indications (paragraphs 1 and 3), and Summary of Evidence (7th paragraph)",
+   "02/05/2026: Pursuant to the 21st Century Cures Act, this revision does not require notice and comment because this update is considered non-substantive and does not alter the intent of coverage or non-coverage outlined in any LCD."
+  ],
+  "previous": 11,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "FDA-approved FFRct technology may be considered reasonable and necessary in the management of patients with:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "a. Intermediate-risk* patients with acute or stable chest pain"
+     ],
+     [
+      "-",
+      "and "
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "with no known history coronary artery stenosis "
+     ],
+     [
+      "+",
+      "and "
+     ],
+     [
+      " ",
+      "with finding of 40-90% in proximal or middle coronary artery on CCTA1 OR"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "b. Intermediate risk* patients with acute chest pain and known non-obstructive (<50%) CAD coronary artery stenosis with finding of 40-90% stenosis "
+     ],
+     [
+      "+",
+      "in proximal or middle coronary artery "
+     ],
+     [
+      " ",
+      "on CCTA1 OR"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "c. Stable nonobstructive coronary artery disease (<50% stenosis) with persistent** symptoms requiring further test, and finding of 40-90% stenosis on CCTA1"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- If turnaround times may impact prompt clinical care decisions"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This service should be performed in "
+     ],
+     [
+      "-",
+      "patient "
+     ],
+     [
+      "+",
+      "patients "
+     ],
+     [
+      " ",
+      "with stable coronary symptoms."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It should not be performed until after the base study (CCTA) has been completed and interpreted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

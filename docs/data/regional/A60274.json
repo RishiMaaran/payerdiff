@@ -1,0 +1,161 @@
+[
+ {
+  "id": "A60274",
+  "version": 8,
+  "kind": "updated",
+  "note": [
+   "Posted 11/12/2026: Under CPT/HCPCS Codes Group 1: Codes added [code].",
+   "This revision is due to the 2026 Q4 CPT/HCPCS Code Update and is effective 10/1/2026.",
+   "Under Article Text subheading Billing Information 5th bullet replaced \"month\" with \"30 days\". This revision is for clarity and is effective 8/30/2026."
+  ],
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    10
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "• Frequency limits for surveillance testing apply as outlined in the LCD."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "• As stated in the LCD, surveillance testing will not be reimbursed if for-cause testing has been performed within the prior "
+     ],
+     [
+      "-",
+      "month"
+     ],
+     [
+      "+",
+      "30 days"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "• The medical record must support the services billed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    101
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A60274",
+  "version": 6,
+  "kind": "updated",
+  "note": [
+   "Posted 08/27/2026: A broken hyperlink was corrected for the DEX registry."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A60274",
+  "version": 4,
+  "kind": "updated",
+  "note": [
+   "Posted 07/30/2025 Under additional notes, added \"Such claims will be denied but may be appealed to allow for manual review\" to the first bullet point."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    30
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- To-date, NO test has met policy criteria for surveillance testing past 5 years post-transplantation."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Such claims will be denied but may be appealed to allow for manual review."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Unless otherwise specified, tests that are comprised only of dd-cfDNA must be performed at least 2 weeks post-transplantation."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    81
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A60274",
+  "version": 3,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

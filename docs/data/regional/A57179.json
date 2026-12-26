@@ -1,0 +1,201 @@
+[
+ {
+  "id": "A57179",
+  "version": 26,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM codes have been deleted, and therefore removed from the article in ICD-10-CM Codes that Support Medical Necessity Group 1: I42.0 and I42.8.",
+   "The following codes have been added to ICD-10-CM Codes that Support Medical Necessity in Group 1: I42.01, I42.09, I42.81, and I42.89.",
+   "Additionally, modifier 26 was added to the CPT/HCPCS Modifiers table and the section was updated to encompass the directive of modifiers stated in the coding guidance section.",
+   "Formatting changes were made throughout the article."
+  ],
+  "previous": 22,
+  "covered_added": [
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- An order from the treating physician/nonphysician practitioner as required by CFR, Title 42, Volume 2, Chapter IV, Part 410.32(a) Ordering diagnostic tests."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "TEE with or without Contrast"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT"
+     ],
+     [
+      "+",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "codes in their CPT"
+     ],
+     [
+      "+",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "TEE with or without Contrast"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 3
+ },
+ {
+  "id": "A57179",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 02/26/2026. ‘Part A’ has been removed from the CPT/HCPCS Group 1 Paragraph.",
+   "The CPT/HCPCS Group 2 code table has been removed."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- An order from the treating physician/nonphysician practitioner as required by CFR, Title 42, Volume 2, Chapter IV, Part 410.32(a) Ordering diagnostic tests."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Part A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Part B"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

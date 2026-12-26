@@ -1,0 +1,111 @@
+[
+ {
+  "id": "L40189",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Under Bibliography corrected a broken hyperlink for source #3."
+  ],
+  "previous": 10,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L40189",
+  "version": 10,
+  "kind": "updated",
+  "note": [
+   "Under Coverage Indications, Limitations and/or Medical Necessity subsection Provider Qualifications revised the second paragraph to clarify dermatologist qualifications.",
+   "Under Bibliography added sources #48-91.",
+   "This revision is retroactive effective for dates of service on or after 3/1/26."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    51
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Services will be considered medically reasonable and necessary only if performed by appropriately trained providers."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A qualified physician for this service is defined as follows: training and expertise must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology OR by a qualified dermatology program "
+     ],
+     [
+      "-",
+      "of "
+     ],
+     [
+      "+",
+      "and the dermatologist has didactic "
+     ],
+     [
+      " ",
+      "training "
+     ],
+     [
+      "-",
+      "with didactic "
+     ],
+     [
+      " ",
+      "and clinical experience in radiation treatment)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Free standing facilities (office or clinic), hospital-based practices and mobile delivery units affiliated with a Place of Service (POS) must meet federal and state local radiation protection guidelines in regard to patient safety and quality assurance as well as the physician supervision requirements."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "L40189",
+  "version": 4,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

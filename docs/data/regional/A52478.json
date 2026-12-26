@@ -1,0 +1,166 @@
+[
+ {
+  "id": "A52478",
+  "version": 29,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 12/20/2026",
+   "NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES:",
+   "Added: “An external breast prosthesis of the same type can be replaced at any time if it is lost or is irreparably damaged.”",
+   "POLICY SPECIFIC DOCUMENTATION REQUIREMENTS:",
+   "Revised: “If the patient's medical condition changes, this should be documented by the patient's treating practitioner submitting a new order which explains the need for a different type of breast prosthesis.” to “If the beneficiary’s medical condition changes, this should be documented by the beneficiary’s treating practitioner submitting a new order which explains the need for a different type of breast prosthesis.”",
+   "CODING GUIDELINES:",
+   "Revised: “Bras and similar inherently bilateral items (L8000 - L8002, L8015) are exempt from the RTLT requirement.” to “Bras and similar inherently bilateral items (L8000, L8001, L8002, L8015) are exempt from the RTLT requirement.”",
+   "11/05/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 26,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For fabric, foam, or fiber filled breast prostheses, the useful lifetime expectancy is 6 months."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "An external breast prosthesis of the same type can be replaced at any time if it is lost or is irreparably damaged."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Replacement sooner than the useful lifetime because of ordinary wear and tear will be denied as noncovered."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The diagnosis code must be included on each claim for the prosthesis or related item."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If the "
+     ],
+     [
+      "-",
+      "patient's "
+     ],
+     [
+      "+",
+      "beneficiary’s "
+     ],
+     [
+      " ",
+      "medical condition changes, this should be documented by the "
+     ],
+     [
+      "-",
+      "patient's "
+     ],
+     [
+      "+",
+      "beneficiary’s "
+     ],
+     [
+      " ",
+      "treating practitioner submitting a new order which explains the need for a different type of breast prosthesis."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The order must be kept in the supplier's files but need not be submitted with the claim."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Do not use the RTLT modifier on the same claim line and billed with 2 UOS. Claims billed without modifiers RT and/or LT, or with RTLT on the same claim line and 2 UOS, will be rejected as incorrect coding."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Bras and similar inherently bilateral items (L8000"
+     ],
+     [
+      "-",
+      "- "
+     ],
+     [
+      "+",
+      ", L8001, "
+     ],
+     [
+      " ",
+      "L8002, L8015) are exempt from the RTLT requirement."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers should contact the Pricing, Data Analysis and Coding (PDAC) Contractor for guidance on the correct coding of these items."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

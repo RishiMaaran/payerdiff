@@ -1,0 +1,631 @@
+[
+ {
+  "id": "L35010",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "LCD posted for notice on 07/23/2026 to become effective 09/06/2026.",
+   "Proposed LCD posted for comment on 02/19/2026."
+  ],
+  "previous": 40,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "new",
+    [
+     [
+      "+",
+      "Covered Indications"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Trigger Point Injections (TPIs) will be considered reasonable and necessary to treat myofascial pain caused by a trigger point when the following requirements are met:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- There is a focal area of pain in skeletal muscle, directly associated with a palpable, firm nodule within a taut band of muscle fiber1;"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Physical examination identifies a focal hypersensitive bundle or nodule of muscle fiber which is palpable and more firm than normal consistency and surrounding muscle, with or without local twitch response and referred pain1;"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Patients must be participating in a multimodal program with contemporaneous documentation supporting consistent, active participation in a prescribed pain management plan.2"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following are considered not reasonable and necessary:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The use of ultrasound (US) guidance for the performance of TPI.3"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The use of fluoroscopy or magnetic resonance imaging (MRI) guidance for performance of TPI (see rationale for determination)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- A TPI involves the use of local anesthetics (LA) and does not include the use of corticosteroids, saline, biologicals, prolotherapy, platelet-rich plasma (PRP), botulinum toxin, or any other injectates.2,3 (see Related National Coverage Documents)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- TPI for treating low back pain,4,5 fibromyalgia,6 or any other condition not meeting the diagnostic criteria for myofascial pain syndrome (MPS) in absence of trigger points.2"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The routine performance of more than three (3) TPI sessions within a rolling 12-month period is not reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "In exceptional, clinically appropriate circumstances, a maximum of four (4) sessions may be justified."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For such cases, providers must submit an attestation with the claim confirming that all coverage criteria outlined in this policy are met."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Providers are advised to consult the Billing and Coding Article for guidance on attestation and documentation requirements.13"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Five (5) or more TPI sessions per rolling 12-month period per beneficiary.7(pp21-29)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Notice: Services performed for any given diagnosis must meet all the indications and limitations stated in this LCD, the general requirements for medical necessity as stated in CMS payment policy manuals, any and all existing CMS national coverage determinations, and all Medicare payment rules."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Compliance with the provisions in this LCD may be monitored and addressed through post-payment data analysis and subsequent medical review audits."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "History/Background and/or General Information"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Trigger point injection is one of many modalities utilized in the management of chronic pain."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Myofascial trigger points are self-sustaining hyperirritative foci that may occur in any skeletal muscle in response to strain produced by acute or chronic overload."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "These trigger points produce a referred pain pattern characteristic for that individual muscle."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Each pattern becomes part of a single muscle myofascial pain syndrome (MPS) and each of these single muscle syndromes are responsive to appropriate treatment, which includes injection therapy."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "An injection is achieved with the insertion of a needle and the administration of agents, such as local anesthetics, steroids and/or local anti-inflammatory drugs."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The diagnosis of trigger points requires a detailed history and thorough physical examination."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The following clinical symptoms may be present when making the diagnosis:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- History of onset of the painful condition and its presumed cause (e.g., injury or sprain)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Distribution pattern of pain consistent with the referral pattern of trigger points"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Range of motion restriction"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Muscular deconditioning in the affected area"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Focal tenderness of a trigger point"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Palpable taut band of muscle in which trigger point is located"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Local taut response to snapping palpation"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Reproduction of referred pain pattern upon stimulation of trigger point"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The goal is to treat the cause of the pain and not just the symptom of pain."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Covered Indications"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "After myofascial pain syndrome (MPS) is established, trigger point injection may be considered medically reasonable and necessary:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- When noninvasive medical management is unsuccessful (e.g., analgesics, passive physical therapy, ultrasound, range of motion and active exercises)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- As a bridging therapy to relieve pain while other treatments are also initiated, such as medication or physical therapy; or as a single therapeutic maneuver."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The logic behind such therapeutic decision making should be obvious in the medical record and available upon Contractor request."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- When joint movement is mechanically blocked as is the case of the coccygeus muscle."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Limitations"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The following are considered not medically reasonable and necessary:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Medicare does not cover Prolotherapy."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Its billing under the trigger point injection code is a misrepresentation of the actual service rendered."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- When a given site is injected, it will be considered one injection service, regardless of the number of injections administered."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For frequency limitations, please refer to the Utilization Guidelines section below."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Notice: Services performed for any given diagnosis must meet all of the indications and limitations stated in this LCD, the general requirements for medical necessity as stated in CMS payment policy manuals, any and all existing CMS national coverage determinations, and all Medicare payment rules."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Please refer to the related Local Coverage Article: Billing and Coding: Trigger Point Injections "
+     ],
+     [
+      "+",
+      "(A57751) for documentation requirements"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "A57751 for "
+     ],
+     [
+      "+",
+      "utilization parameters, and "
+     ],
+     [
+      " ",
+      "all coding information as applicable."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Documentation Requirements"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- All documentation must be maintained in the patient’s medical record and available to the contractor upon request."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Every page of the record must be legible and include appropriate patient identification information (e.g., complete name, dates of service[s])."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The documentation must include the legible signature of the physician or non-physician practitioner responsible for and providing the care to the patient."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The medical record documentation must support the medical necessity of the services as stated in this policy."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- For the treatment of established trigger points, the patient’s medical record must have:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Documentation of the evaluation/process of arriving at the diagnosis of the trigger point in an individual muscle or muscle group should be clearly documented in the patient’s medical record."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The reason for the trigger point injection, and whether it is being used as an initial or subsequent treatment for myofascial pain, as well as the appropriate diagnosis code should be documented."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Utilization Guidelines"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In accordance with CMS Ruling 95-1 (V), utilization of these services should be consistent with locally acceptable standards of practice."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "It is expected that trigger point injections would not usually be performed more often than three sessions in a three month period."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "If trigger point injections are performed more than three sessions in a three month period, the reason for repeated performance and the substances injected should be evident in the medical record and available to the Contractor upon request."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This contractor may request records when it is apparent that patients are requiring a significant number of injections to manage their pain."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Documentation in the medical record must support the medical necessity and frequency of the trigger point injection(s)."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 64
+ }
+]

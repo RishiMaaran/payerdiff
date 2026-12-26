@@ -1,0 +1,178 @@
+[
+ {
+  "id": "A60213",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Posted 04/16/2026: Revised Coding Guidance and General Documentation Requirements to clarify LCD physician qualification and documentation requirements.",
+   "This change is effective 03/01/2026."
+  ],
+  "previous": 11,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Per the Current Procedural Terminology (CPT®) codebook definition, the use of the correct CPT codes for the simulation of radiation, SRTs, delivery of radiation treatments and uses of image guidance (IG) require consistency with ASTRO and CMS guidelines for radiation services."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "A qualified physician for this service is one that has training and expertise that must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology or Dermatology) OR a dermatologist that has didactic and clinical experience in radiation treatment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A course of RT usually includes a clearly defined set of services such as RT consultation, treatment planning, certain technical preparation and special services (e.g., medical radiation physics, dosimetry, treatment devices, treatment delivery, and treatment management)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Other procedures performed during the episode of care must have documentation that supports the professional and technical components by identifying the place of service, the date of service, the supervising physician, and proof of work provided."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Documentation when requested of physician training and expertise that must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology or Dermatology) OR documentation that the dermatologist has didactic and clinical experience in radiation treatment."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Below are CPT®/HCPCS codes related to SRT. Providers are reminded to refer to the long descriptors of the CPT® codes in their CPT® books."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    18
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A60213",
+  "version": 11,
+  "kind": "updated",
+  "note": [
+   "Posted 03/12/2026: Revised Coding Guidance to remove limitations on facility settings.",
+   "This change is effective 03/01/2026."
+  ],
+  "previous": 9,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Per the Current Procedural Terminology (CPT®) codebook definition, the use of the correct CPT codes for the simulation of radiation, SRTs, delivery of radiation treatments and uses of image guidance (IG) require consistency with ASTRO and CMS guidelines for radiation services."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For purposes of this LCD, SRT is only payable in a non-facility setting."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "As defined by Section 3(b) of the Patient Access and Medicare Protection Act (PAMPA), the following settings would be allowable: The term “non-facility settings” refers to freestanding radiation therapy centers, which are treated like physicians’ offices for Medicare payment and billing purposes and are paid under the Medicare Physician Fee Schedule (MPFS)."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In contrast, the term “facility settings” refers to hospitals, which provide radiation therapy (RT) in their hospital outpatient departments."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Physician offices, if allowed by their local state requirements as meeting these requirements, would also fall under the rubric of a freestanding RT center for Medicare payment and billing purposes for the delivery of SRT."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A course of RT usually includes a clearly defined set of services such as RT consultation, treatment planning, certain technical preparation and special services (e.g., medical radiation physics, dosimetry, treatment devices, treatment delivery, and treatment management)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    44
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

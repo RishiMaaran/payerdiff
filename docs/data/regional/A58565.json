@@ -1,0 +1,438 @@
+[
+ {
+  "id": "A58565",
+  "version": 55,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 1 Codes, L03.312 descriptor was changed.",
+   "10/01/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 52,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58565",
+  "version": 52,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 08/13/2026",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 2: Paragraph, removed invalid hyperlink for Billing & Coding: Routine Foot Care A57954.",
+   "08/13/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 50,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    138
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*For ICD-10-CM code I96 - When a traumatic injury leads to appreciable amounts of devitalized or contaminated tissue that requires extensive debridement, a reasonable (but not ideal) diagnosis is \"traumatic gangrene,\" defined by Dorland's as \"gangrene that occurs as a consequence of accidental injury.\" \"Gangrene\" means \"devitalized tissue,\" not necessarily \"contaminated.\" ICD-10-CM code I96 should be used when billing for this \"extensive debridement.\""
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Note: If the coverage conditions for the treatment of Symptomatic Hyperkeratoses are not met, the claims will be adjudicated based off Noridian’s JEAB "
+     ],
+     [
+      "+",
+      "and JFAB "
+     ],
+     [
+      " ",
+      "Billing & Coding: Routine Foot Care A57954 Local Coverage Article (LCA)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For CPT codes [2 codes], the claim must have at least one of the following nineteen diagnosis codes and at least one of the diagnosis codes listed in Group 3."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    29
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58565",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2025",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 1: Codes, added: L98.A211*, L98.A212*, L98.A213*, L98.A214*, L98.A215*, L98.A216*, L98.A218*",
+   "03/19/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 46,
+  "covered_added": [
+   [
+    "L98.A211",
+    "Non-pressure chronic ulcer of right forearm limited to breakdown of skin"
+   ],
+   [
+    "L98.A212",
+    "Non-pressure chronic ulcer of right forearm with fat layer exposed"
+   ],
+   [
+    "L98.A213",
+    "Non-pressure chronic ulcer of right forearm with necrosis of muscle"
+   ],
+   [
+    "L98.A214",
+    "Non-pressure chronic ulcer of right forearm with necrosis of bone"
+   ],
+   [
+    "L98.A215",
+    "Non-pressure chronic ulcer of right forearm with muscle involvement without evidence of necrosis"
+   ],
+   [
+    "L98.A216",
+    "Non-pressure chronic ulcer of right forearm with bone involvement without evidence of necrosis"
+   ],
+   [
+    "L98.A218",
+    "Non-pressure chronic ulcer of right forearm with other specified severity"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58565",
+  "version": 46,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2025",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 1: Codes, added: L98.431*, L98.432*, L98.471*, L98.472*, L98.473*, L98.A111*, L98.A112*, L98.A113*, L98.A114*, L98.A115*, L98.A116*, L98.A118*, L98.A121*, L98.A122*, L98.A123*, L98.A124*, L98.A125*, L98.A126*, L98.A128*, L98.A221*, L98.A222*, L98.A223*, L98.A224*, L98.A225*, L98.A226*, L98.A228*, S30.85AA, S30.85AD, S30.85AS, S31.116A, S31.116D, S31.116S, S31.117A, S31.117D, S31.117S, S31.11AA, S31.11AD, S31.11AS, S31.126A, S31.126D, S31.126S, S31.127A, S31.127D, S31.127S, S31.12AA, S31.12AD, S31.12AS",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 1: Codes, Group 1: Medical Necessity ICD-10-CM Codes Asterisk Explanation, revised sentence from “For clarity one should consider adding a 2nd ICD-10 code (L97.1XX - L98.4XX ICD-10 codes asterisked above) to define the ulcer.” to “For clarity one should consider adding a 2nd ICD-10 code (L97.1XX - L98.AXXX ICD-10 codes asterisked above) to define the ulcer.”",
+   "03/05/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 43,
+  "covered_added": [
+   [
+    "L98.431",
+    "Non-pressure chronic ulcer of abdomen limited to breakdown of skin"
+   ],
+   [
+    "L98.432",
+    "Non-pressure chronic ulcer of abdomen with fat layer exposed"
+   ],
+   [
+    "L98.471",
+    "Non-pressure chronic ulcer of groin limited to breakdown of skin"
+   ],
+   [
+    "L98.472",
+    "Non-pressure chronic ulcer of groin with fat layer exposed"
+   ],
+   [
+    "L98.473",
+    "Non-pressure chronic ulcer of groin with necrosis of muscle"
+   ],
+   [
+    "L98.A111",
+    "Non-pressure chronic ulcer of right upper arm limited to breakdown of skin"
+   ],
+   [
+    "L98.A112",
+    "Non-pressure chronic ulcer of right upper arm with fat layer exposed"
+   ],
+   [
+    "L98.A113",
+    "Non-pressure chronic ulcer of right upper arm with necrosis of muscle"
+   ],
+   [
+    "L98.A114",
+    "Non-pressure chronic ulcer of right upper arm with necrosis of bone"
+   ],
+   [
+    "L98.A115",
+    "Non-pressure chronic ulcer of right upper arm with muscle involvement without evidence of necrosis"
+   ],
+   [
+    "L98.A116",
+    "Non-pressure chronic ulcer of right upper arm with bone involvement without evidence of necrosis"
+   ],
+   [
+    "L98.A118",
+    "Non-pressure chronic ulcer of right upper arm with other specified severity"
+   ],
+   [
+    "L98.A121",
+    "Non-pressure chronic ulcer of left upper arm limited to breakdown of skin"
+   ],
+   [
+    "L98.A122",
+    "Non-pressure chronic ulcer of left upper arm with fat layer exposed"
+   ],
+   [
+    "L98.A123",
+    "Non-pressure chronic ulcer of left upper arm with necrosis of muscle"
+   ],
+   [
+    "L98.A124",
+    "Non-pressure chronic ulcer of left upper arm with necrosis of bone"
+   ],
+   [
+    "L98.A125",
+    "Non-pressure chronic ulcer of left upper arm with muscle involvement without evidence of necrosis"
+   ],
+   [
+    "L98.A126",
+    "Non-pressure chronic ulcer of left upper arm with bone involvement without evidence of necrosis"
+   ],
+   [
+    "L98.A128",
+    "Non-pressure chronic ulcer of left upper arm with other specified severity"
+   ],
+   [
+    "L98.A221",
+    "Non-pressure chronic ulcer of left forearm limited to breakdown of skin"
+   ],
+   [
+    "L98.A222",
+    "Non-pressure chronic ulcer of left forearm with fat layer exposed"
+   ],
+   [
+    "L98.A223",
+    "Non-pressure chronic ulcer of left forearm with necrosis of muscle"
+   ],
+   [
+    "L98.A224",
+    "Non-pressure chronic ulcer of left forearm with necrosis of bone"
+   ],
+   [
+    "L98.A225",
+    "Non-pressure chronic ulcer of left forearm with muscle involvement without evidence of necrosis"
+   ],
+   [
+    "L98.A226",
+    "Non-pressure chronic ulcer of left forearm with bone involvement without evidence of necrosis"
+   ],
+   [
+    "L98.A228",
+    "Non-pressure chronic ulcer of left forearm with other specified severity"
+   ],
+   [
+    "S30.85AA",
+    "Superficial foreign body of flank, initial encounter"
+   ],
+   [
+    "S30.85AD",
+    "Superficial foreign body of flank, subsequent encounter"
+   ],
+   [
+    "S30.85AS",
+    "Superficial foreign body of flank, sequela"
+   ],
+   [
+    "S31.116A",
+    "Laceration without foreign body of abdominal wall, right flank without penetration into peritoneal cavity, initial encounter"
+   ],
+   [
+    "S31.116D",
+    "Laceration without foreign body of abdominal wall, right flank without penetration into peritoneal cavity, subsequent encounter"
+   ],
+   [
+    "S31.116S",
+    "Laceration without foreign body of abdominal wall, right flank without penetration into peritoneal cavity, sequela"
+   ],
+   [
+    "S31.117A",
+    "Laceration without foreign body of abdominal wall, left flank without penetration into peritoneal cavity, initial encounter"
+   ],
+   [
+    "S31.117D",
+    "Laceration without foreign body of abdominal wall, left flank without penetration into peritoneal cavity, subsequent encounter"
+   ],
+   [
+    "S31.117S",
+    "Laceration without foreign body of abdominal wall, left flank without penetration into peritoneal cavity, sequela"
+   ],
+   [
+    "S31.11AA",
+    "Laceration without foreign body of abdominal wall, unspecified flank without penetration into peritoneal cavity, initial encounter"
+   ],
+   [
+    "S31.11AD",
+    "Laceration without foreign body of abdominal wall, unspecified flank without penetration into peritoneal cavity, subsequent encounter"
+   ],
+   [
+    "S31.11AS",
+    "Laceration without foreign body of abdominal wall, unspecified flank without penetration into peritoneal cavity, sequela"
+   ],
+   [
+    "S31.126A",
+    "Laceration with foreign body of abdominal wall, right flank without penetration into peritoneal cavity, initial encounter"
+   ],
+   [
+    "S31.126D",
+    "Laceration with foreign body of abdominal wall, right flank without penetration into peritoneal cavity, subsequent encounter"
+   ],
+   [
+    "S31.126S",
+    "Laceration with foreign body of abdominal wall, right flank without penetration into peritoneal cavity, sequela"
+   ],
+   [
+    "S31.127A",
+    "Laceration with foreign body of abdominal wall, left flank without penetration into peritoneal cavity, initial encounter"
+   ],
+   [
+    "S31.127D",
+    "Laceration with foreign body of abdominal wall, left flank without penetration into peritoneal cavity, subsequent encounter"
+   ],
+   [
+    "S31.127S",
+    "Laceration with foreign body of abdominal wall, left flank without penetration into peritoneal cavity, sequela"
+   ],
+   [
+    "S31.12AA",
+    "Laceration with foreign body of abdominal wall unspecified flank without penetration into peritoneal cavity, initial encounter"
+   ],
+   [
+    "S31.12AD",
+    "Laceration with foreign body of abdominal wall unspecified flank without penetration into peritoneal cavity, subsequent encounter"
+   ],
+   [
+    "S31.12AS",
+    "Laceration with foreign body of abdominal wall unspecified flank without penetration into peritoneal cavity, sequela"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    136
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*For ICD-10-CM codes E10.620, E10.621, E10.622, E10.628, E10.65, E10.69, E11.620, E11.621, E11.622, E11.628, E11.65, E11.69, the \"specified manifestation\" is skin ulcer."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For clarity one should consider adding a 2nd ICD-10 code (L97.1XX - L98."
+     ],
+     [
+      "-",
+      "4XX "
+     ],
+     [
+      "+",
+      "AXXX "
+     ],
+     [
+      " ",
+      "ICD-10 codes asterisked above) to define the ulcer."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*For ICD-10-CM code I96 - When a traumatic injury leads to appreciable amounts of devitalized or contaminated tissue that requires extensive debridement, a reasonable (but not ideal) diagnosis is \"traumatic gangrene,\" defined by Dorland's as \"gangrene that occurs as a consequence of accidental injury.\" \"Gangrene\" means \"devitalized tissue,\" not necessarily \"contaminated.\" ICD-10-CM code I96 should be used when billing for this \"extensive debridement.\""
+     ]
+    ]
+   ],
+   [
+    "skip",
+    31
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58565",
+  "version": 43,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2026",
+   "Updated broken link under Other URLs: Medicare Learning Network MM10176 – Updated Editing of Always Therapy Services - MCS",
+   "01/29/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 41,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

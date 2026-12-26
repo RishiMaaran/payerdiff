@@ -1,0 +1,217 @@
+[
+ {
+  "id": "A52458",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "ICD-10-CM CODES THAT SUPPORT MEDICAL NECESSITY:",
+   "Removed: I42.0 and I42.8 from Group 2 Codes, due to ICD-10-CM code updates",
+   "Added: I42.00, I42.01, I42.09, I42.81, I42.89, I49.81, I49.82, and, I49.89 to Group 2 Codes, due to ICD-10-CM code updates",
+   "10/01/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 40,
+  "covered_added": [
+   [
+    "I42.00",
+    "Dilated cardiomyopathy, unspecified"
+   ],
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ],
+   [
+    "I49.81",
+    "Brugada syndrome"
+   ],
+   [
+    "I49.82",
+    "Ventricular bigeminy"
+   ],
+   [
+    "I49.89",
+    "Other specified cardiac arrhythmias not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A52458",
+  "version": 40,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 09/04/2025",
+   "MODIFIERS:",
+   "Added: Codes K0607, K0608, and K0609 to KF modifier billing information, as clarification",
+   "04/23/2026: At this time 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 36,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    27
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claim lines billed without a GA, GZ, or KX modifier will be rejected as missing information."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Devices "
+     ],
+     [
+      "+",
+      "Automatic external defibrillator devices "
+     ],
+     [
+      " ",
+      "coded "
+     ],
+     [
+      "+",
+      "E0617 and "
+     ],
+     [
+      " ",
+      "K0606"
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "E0617 "
+     ],
+     [
+      "+",
+      "replacement supplies and accessories coded K0607, K0608, and K0609, "
+     ],
+     [
+      " ",
+      "are classified by the Food and Drug Administration "
+     ],
+     [
+      "+",
+      "(FDA) "
+     ],
+     [
+      " ",
+      "as Class III"
+     ],
+     [
+      "-",
+      "devices"
+     ],
+     [
+      " ",
+      "; therefore, all claims for "
+     ],
+     [
+      "-",
+      "code "
+     ],
+     [
+      "+",
+      "codes E0617, "
+     ],
+     [
+      " ",
+      "K0606"
+     ],
+     [
+      "+",
+      ", K0607, K0608, "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "E0617 "
+     ],
+     [
+      "+",
+      "K0609 "
+     ],
+     [
+      " ",
+      "must include the KF modifier."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Claim lines billed without a KF modifier will be rejected as missing information."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    14
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

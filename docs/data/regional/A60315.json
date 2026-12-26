@@ -1,0 +1,53 @@
+[
+ {
+  "id": "A60315",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 09/10/2026.",
+   "Effective for dates of service on and after 06/08/2026, the following ICD-10-CM codes have been added to Group 1 Codes: T82.856A, T82.856D, and T82.856S. Effective for dates of service on and after 07/01/2026, the following ICD-10-CM code has been added to Group 1 Codes: Z48.812.",
+   "These revisions are in response to an inquiry.",
+   "______________________________________________",
+   "Article posted for notice on 04/02/2026 to become effective 05/17/2026.",
+   "Draft article posted on 09/11/2025."
+  ],
+  "previous": 4,
+  "covered_added": [
+   [
+    "T82.856A",
+    "Stenosis of peripheral vascular stent, initial encounter"
+   ],
+   [
+    "T82.856D",
+    "Stenosis of peripheral vascular stent, subsequent encounter"
+   ],
+   [
+    "T82.856S",
+    "Stenosis of peripheral vascular stent, sequela"
+   ],
+   [
+    "Z48.812",
+    "Encounter for surgical aftercare following surgery on the circulatory system"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A60315",
+  "version": 4,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "id": "A57141",
+  "version": 47,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 01-22-2026",
+   "Revision Explanation: Annual review, no changes.",
+   "Revision Effective: 07/01/2026",
+   "Revision Explanation: Under CPT/HCPCS Codes Group 1: Codes deleted [2 codes], and the description was revised for [code].",
+   "Added [7 codes].",
+   "This revision is due to the 2026 Q3 CPT/HCPCS Code Update and is effective 7/1/2026."
+  ],
+  "previous": 44,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 7,
+  "hidden_removed": 2,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57141",
+  "version": 44,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 01-01-2026",
+   "Revision Explanation: Under CPT/HCPCS Codes Group 1: Codes added [2 codes].",
+   "Deleted [4 codes].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective 1/1/2026."
+  ],
+  "previous": 42,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,429 @@
+[
+ {
+  "id": "A57079",
+  "version": 22,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 11/01/2026",
+   "Under Group 1: Medical Necessity ICD-10-CM Codes Asterisk Explanation, the following was updated:",
+   "*Use M72.0 for CPT code [2 codes].",
+   "10/29/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 20,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These are the only covered ICD-10-CM codes That support medical necessity:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*Use M72.0 for CPT code ["
+     ],
+     [
+      "-",
+      "code"
+     ],
+     [
+      "+",
+      "2 codes"
+     ],
+     [
+      " ",
+      "]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All ICD-10-CM codes not listed in this policy under ICD-10-CM Codes that Support Medical Necessity above."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A57079",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 11/01/2026",
+   "Administrative task to make conforming changes reflecting the policy in Peripheral Nerve Injections and Procedures for Chronic Pain (L40265), which was established through the notice and comment LCD process.",
+   "10/08/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [
+   [
+    "G56.01",
+    "Carpal tunnel syndrome, right upper limb"
+   ],
+   [
+    "G56.02",
+    "Carpal tunnel syndrome, left upper limb"
+   ],
+   [
+    "G56.03",
+    "Carpal tunnel syndrome, bilateral upper limbs"
+   ],
+   [
+    "G57.51",
+    "Tarsal tunnel syndrome, right lower limb"
+   ],
+   [
+    "G57.52",
+    "Tarsal tunnel syndrome, left lower limb"
+   ],
+   [
+    "G57.53",
+    "Tarsal tunnel syndrome, bilateral lower limbs"
+   ],
+   [
+    "G57.61",
+    "Lesion of plantar nerve, right lower limb"
+   ],
+   [
+    "G57.62",
+    "Lesion of plantar nerve, left lower limb"
+   ],
+   [
+    "G57.63",
+    "Lesion of plantar nerve, bilateral lower limbs"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 3,
+  "hidden_added": 0,
+  "hidden_removed": 4,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "The following billing and coding guidance is to be used with its associated Local Coverage Determination."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Injection therapies for Morton's neuroma do not involve the structures described by CPT code [2 codes] or direct injection into other peripheral nerves but rather the focal injection of tissue surrounding a specific focus of inflammation on the foot."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "These therapies are not to be coded using [4 codes] or other assigned CPT codes."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Rather, the provider of these therapies must bill with CPT code [2 codes] Injection(s), anesthetic agent and/or steroid, plantar common digital nerve(s) (eg, Morton's neuroma) as the correct CPT code for the service."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Injections for plantar fasciitis are addressed by [code] and ICD-10-CM M72.2."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "This medical policy consolidates and replaces all previous policies and publications on this subject by Noridian and its predecessors for Medicare A/B."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Use CPT [code] for injection for Tarsal Tunnel Syndrome"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Diagnosis codes are based on the current ICD-10-CM codes that are effective at the time of LCD publication."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These are the only covered ICD-10-CM codes That support medical necessity:"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Group 1: Asterisk"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Use G57.51, G57.52 or G57.53 for Tarsal Tunnel Syndrome with CPT [code]."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Use G57.61, G57.62 or G57.63 for Morton's metatarsalgia, neuralgia, or neuroma."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "NOTE: ONLY CPT [2 codes] may be used with these diagnosis codes."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*Use M72.0 for CPT "
+     ],
+     [
+      "-",
+      "codes "
+     ],
+     [
+      "+",
+      "code "
+     ],
+     [
+      " ",
+      "["
+     ],
+     [
+      "-",
+      "2 codes"
+     ],
+     [
+      "+",
+      "code"
+     ],
+     [
+      " ",
+      "]."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "*Use G56.01, G56.02, or G56.03 for [code]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All ICD-10-CM codes not listed in this policy under ICD-10-CM Codes that Support Medical Necessity above."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 10
+ },
+ {
+  "id": "A57079",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2026",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 1 Codes,",
+   "Removed: M72.2, S23.420A, S23.420D, S23.420S",
+   "Added: M67.A01, M67.A02, M72.21, M72.22",
+   "10/01/2026: At this time, 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 15,
+  "covered_added": [
+   [
+    "M67.A01",
+    "Plantar fasciitis, right foot"
+   ],
+   [
+    "M67.A02",
+    "Plantar fasciitis, left foot"
+   ],
+   [
+    "M72.21",
+    "Plantar fascial fibromatosis, right foot"
+   ],
+   [
+    "M72.22",
+    "Plantar fascial fibromatosis, left foot"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "M72.2",
+    "Plantar fascial fibromatosis"
+   ],
+   [
+    "S23.420A",
+    "Sprain of sternoclavicular (joint) (ligament), initial encounter"
+   ],
+   [
+    "S23.420D",
+    "Sprain of sternoclavicular (joint) (ligament), subsequent encounter"
+   ],
+   [
+    "S23.420S",
+    "Sprain of sternoclavicular (joint) (ligament), sequela"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57079",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 10/01/2019",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1 Codes, added asterisk * to G56.01, G56.02, and G56.03.",
+   "Under Group 1: Medical Necessity ICD-10-CM Codes Asterisk Explanation, added “*Use G56.01, G56.02, or G56.03 for [code].”",
+   "04/02/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates per CMS HCPCS coding determinations."
+  ],
+  "previous": 13,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 3,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    27
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*Use M72.0 for CPT codes [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "*Use G56.01, G56.02, or G56.03 for [code]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All ICD-10-CM codes not listed in this policy under ICD-10-CM Codes that Support Medical Necessity above."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

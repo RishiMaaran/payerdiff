@@ -1,0 +1,155 @@
+[
+ {
+  "id": "A59805",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Posted 07/30/2026: Biennial review completed 06/16/2026.",
+   "Minor grammatical changes made throughout with no coverage changes."
+  ],
+  "previous": 18,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    37
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The patient's chief complaint which conveys the symptoms of impaired visual function, such as blurred vision, reduced contrast sensitivity or complaints of glare."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- A unique statement indicating the specific symptomatic (i.e., causing the patient to seek medical attention) impairment of visual function resulting in the patient's inability to function satisfactorily while performing Activities of Daily "
+     ],
+     [
+      "-",
+      "Life"
+     ],
+     [
+      "+",
+      "Living"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Such activities typically include, but are not limited to, reading, viewing television, driving, or meeting vocational or recreational expectations."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    13
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- When cataract extraction is necessary to achieve an unimpeded view of the fundus for managing diseases of the posterior segment of the eye(s), the appropriate cataract diagnosis code must be billed as the primary diagnosis, with the posterior segment disease as the secondary diagnosis code."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The billing of CPT® code [code] is used to report complex extracapsular cataract extraction involving any extraordinary techniques and is not related to the surgeon's perception of "
+     ],
+     [
+      "-",
+      "the "
+     ],
+     [
+      " ",
+      "surgical difficulty."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The use of this code is governed by the need to employ devices or techniques not generally required/utilized in routine cataract surgery, such as:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    15
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "B-scans performed without documented evidence of a dense cataract or evidence that the cataract precluded visualization of the posterior segment of the eye including the vitreous and/or retina will be considered not medically necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "If an optometrist or an ophthalmologist who is not the surgeon performs biometry for intraocular lens power calculation, he/she should do so in coordination with the operating surgeon so that only "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "procedure is necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If the operating surgeon repeats biometry due to inadequacy of the first study, the original eye care physician/provider should anticipate not being reimbursed for the study."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    34
+   ]
+  ],
+  "lines_changed": 3
+ }
+]

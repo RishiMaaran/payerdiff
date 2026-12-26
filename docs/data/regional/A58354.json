@@ -1,0 +1,344 @@
+[
+ {
+  "id": "A58354",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Under Article Text subsection Documentation Requirements verbiage was revised to provide further clarification regarding requirements and added subsection Coding Information and verbiage to clarify coding guidelines for [2 codes].",
+   "Under CPT/HCPCS Codes Group 1: Codes deleted [code] and added [2 codes].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is retroactive effective for dates of service on or after 1/1/26."
+  ],
+  "previous": 10,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 2,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The information in this article contains billing, coding or other guidelines that "
+     ],
+     [
+      "-",
+      "complements "
+     ],
+     [
+      "+",
+      "complement "
+     ],
+     [
+      " ",
+      "the Local Coverage Determination (LCD) for Computed Tomography Cerebral Perfusion Analysis (CTP) L38769."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation Requirements:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The patient’s medical record should include but is not limited to:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "• The assessment of the patient by the ordering provider as it relates to the complaint of the patient for that visit,"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "• Relevant medical history"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "• Results of pertinent tests/procedures"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "• Signed and dated office visit record/operative report (Please note that all services ordered or rendered to Medicare beneficiaries must be signed.)"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "• Performance of the study in a stroke center"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Coding Information:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Effective 1/1/26 CPT code [code] was replaced with CPT codes [code] & [code] for Computed Tomography Cerebral Perfusion Analysis (CTP)."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims with date of service prior to 1/1/26 should still use [code]."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CPT code [code] is for CTP performed at the same time as CT or cerebral computed tomography angiography (CCTA) and must be listed separately in addition to code for primary procedure."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Append computed tomography cerebral perfusion analysis identified with CPT [2 codes] with the KX modifier to attest the CTP analysis was performed in a certified stroke center."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CPT code [code] is CTP performed without concurrent CT or CT angiography."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The LCD requires that CTPs performed on eligible patients based on CCTA results, therefore this code must be associated with the CCTA to be eligible for payment and documentation of previous CCTA is required."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Append computed tomography cerebral perfusion analysis identified with CPT [code] with the KX modifier to attest the CTP analysis was performed in a certified stroke center."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "This includes cases in which the patient was transferred to a certified stroke center after having the CCTA done and therefore only requiring the analysis to be performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the service is provided in the emergency room (POS 23) the ER must be part of the certified stroke center to qualify for coverage."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The patient's medical record must contain documentation that fully supports the medical necessity for services included within "
+     ],
+     [
+      "-",
+      "the related "
+     ],
+     [
+      "+",
+      "this "
+     ],
+     [
+      " ",
+      "LCD"
+     ],
+     [
+      "+",
+      ". "
+     ],
+     [
+      " ",
+      "("
+     ],
+     [
+      "-",
+      "see "
+     ],
+     [
+      "+",
+      "See \"Indications and Limitations of "
+     ],
+     [
+      " ",
+      "Coverage"
+     ],
+     [
+      "-",
+      "Indications"
+     ],
+     [
+      "+",
+      ".\") This documentation includes"
+     ],
+     [
+      " ",
+      ", "
+     ],
+     [
+      "-",
+      "Limitations "
+     ],
+     [
+      "+",
+      "but is not limited to, relevant medical history, physical examination, "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "/"
+     ],
+     [
+      "+",
+      "results of pertinent diagnostic tests "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "-",
+      "Medical Necessity)"
+     ],
+     [
+      "+",
+      "procedures"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Each claim must be submitted with ICD-10-CM codes that reflect the condition of the patient and indicate the reason(s) for which the service was performed."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claims submitted without ICD-10-CM codes will be returned."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "This documentation includes, but is not limited to, relevant medical history, physical examination, and results of pertinent diagnostic tests or procedures."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The documentation of the study requires a formal written report, with clear identifying demographics, the name of the interpreting provider, the reason for the tests, an interpretive report and copies of images."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The computerized image reconstruction data should also be maintained."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Documentation must be available to Medicare upon request."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 22
+ }
+]

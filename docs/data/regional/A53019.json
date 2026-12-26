@@ -1,0 +1,106 @@
+[
+ {
+  "id": "A53019",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Due to the annual CPT/HCPCS update, the following CPT codes have been deleted [3 codes], G0398, G0399, G0400 and the following codes have been added: [6 codes], effective 1/1/2027.",
+   "Also, the following Coding Information has been deleted from the Article text: WatchPAT must be billed as CPT code [2 codes]. effective 1/1/2027."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "G0398",
+    "HOME SLEEP STUDY TEST (HST) WITH TYPE II PORTABLE MONITOR, UNATTENDED; MINIMUM OF 7 CHANNELS: EEG, EOG, EMG, ECG/HEART RATE, AIRFLOW, RESPIRATORY EFFORT AND OXYGEN SATURATION"
+   ],
+   [
+    "G0399",
+    "HOME SLEEP TEST (HST) WITH TYPE III PORTABLE MONITOR, UNATTENDED; MINIMUM OF 4 CHANNELS: 2 RESPIRATORY MOVEMENT/AIRFLOW, 1 ECG/HEART RATE AND 1 OXYGEN SATURATION"
+   ],
+   [
+    "G0400",
+    "HOME SLEEP TEST (HST) WITH TYPE IV PORTABLE MONITOR, UNATTENDED; MINIMUM OF 3 CHANNELS"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 6,
+  "hidden_removed": 3,
+  "lines": [
+   [
+    "skip",
+    21
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The above credentialing information must be documented and available upon request."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Coding Information"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "WatchPAT must be billed as CPT code [2 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation Requirements:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    63
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A53019",
+  "version": 15,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 14,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "id": "A58207",
+  "version": 35,
+  "kind": "retired",
+  "note": [
+   "Posted 07/16/2026: This Billing and Coding Article: MolDX: Molecular Testing for Solid Organ Allograft Rejection is being retired on 8/29/2026.",
+   "This article is being retired because the information in this article has been incorporated within Billing and Coding: MolDX: Molecular Testing for Solid Organ Allograft Rejection A60274."
+  ]
+ },
+ {
+  "id": "A58207",
+  "version": 34,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026: Under CPT/HCPCS Codes Group 1: Codes deleted [3 codes].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective 1/1/2026."
+  ],
+  "previous": 31,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 3,
+  "lines": [
+   [
+    "skip",
+    14
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "While all covered services can be identified on the DEX registry (dexzcodes.com), below is a list of tests covered under this policy."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Solid Organ Allograft Rejection Tests that meet coverage criteria of policy "
+     ],
+     [
+      "-",
+      "L38568"
+     ],
+     [
+      "+",
+      "L38680"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The tests below have completed a MolDx technical assessment and are deemed compliant with policy."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    41
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

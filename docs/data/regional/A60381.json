@@ -1,0 +1,91 @@
+[
+ {
+  "id": "A60381",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Under the Group 5 paragraph, D75.84 was added as a required secondary diagnosis when D63.8 is reported to clarify that ESA coverage applies when anemia is associated with the underlying condition.",
+   "D75.84 alone does not support medical necessity under this group."
+  ],
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    301
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "D47.3 Essential (hemorrhagic) thrombocythemia in conjunction with: D75.81 Myelofibrosis"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "D75.84 must be reported with D63.8 to indicate anemia associated with the underlying condition"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "FOR PRESURGICAL ESA IN PATIENTS WITH PLANNED ELECTIVE MAJOR HIP, KNEE, SPINAL OR CARDIAC SURGERY FOR REDUCTION OF ALLOGENEIC BLOOD TRANSFUSION"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    21
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A60381",
+  "version": 3,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 2,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A60381",
+  "version": 2,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

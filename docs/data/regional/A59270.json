@@ -1,0 +1,474 @@
+[
+ {
+  "id": "A59270",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM codes have been deleted and therefore have been removed from the article in ICD-10-CM Codes that Support Medical Necessity in Group 1: I42.0, I42.8, I49.8.",
+   "The following codes have been added to ICD-10-CM Codes that Support Medical Necessity in Group 1: I42.01, I42.09, I42.81, I42.89, I47.22, I49.81, I49.82, and I49.89.",
+   "Minor formatting changes have been made throughout the article."
+  ],
+  "previous": 26,
+  "covered_added": [
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ],
+   [
+    "I47.22",
+    "Catecholaminergic polymorphic ventricular tachycardia [CPVT]"
+   ],
+   [
+    "I49.81",
+    "Brugada syndrome"
+   ],
+   [
+    "I49.82",
+    "Ventricular bigeminy"
+   ],
+   [
+    "I49.89",
+    "Other specified cardiac arrhythmias not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I42.8",
+    "Other cardiomyopathies"
+   ],
+   [
+    "I49.8",
+    "Other specified cardiac arrhythmias"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Table of Various AECG Monitors"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Type of Monitor"
+     ],
+     [
+      "-",
+      "Description CPT Codes"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Description"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CPT Codes"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "External ECG (Holter)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "External ECG (Holter) "
+     ],
+     [
+      " ",
+      "Monitors for up to 48 hours by continuous rhythm recording and storage"
+     ],
+     [
+      "-",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Extended or long-term external ECG"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Extended or long-term external ECG "
+     ],
+     [
+      " ",
+      "Monitors greater than 48 hours up to 7 days by continuous rhythm recording and storage"
+     ],
+     [
+      "-",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Extended or long-term external ECG"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Extended or long-term external ECG "
+     ],
+     [
+      " ",
+      "Monitors greater than 7 days up to 15 days by continuous rhythm recording and storage"
+     ],
+     [
+      "-",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "External patient-activated/auto-activated ECG rhythm derived event recording (Event monitors)"
+     ],
+     [
+      "-",
+      "Monitors with symptom-related memory loop with Remote download capability or 24-hour attended monitoring."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Monitors with symptom-related memory loop with Remote download capability or 24-hour attended monitoring."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "May be worn for up to 30 days."
+     ],
+     [
+      "-",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "External mobile cardiovascular telemetry monitors"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "External mobile cardiovascular telemetry monitors "
+     ],
+     [
+      " ",
+      "Concurrent computerized real-time data analysis and greater than 24 hours of accessible ECG data storage with ECG-triggered and patient-selected events transmitted to a remote attended surveillance center."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "May be worn for up to 30 days"
+     ],
+     [
+      "-",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Subcutaneous Cardiac Rhythm Monitor (SCRM)"
+     ],
+     [
+      "-",
+      "Implanted, continuous recording that is patient or rhythm activated."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Implanted, continuous recording that is patient or rhythm activated."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The recording is transmitted for delayed interpretation and/or is interpreted by a 24- hour attendant surveillance office in real time."
+     ],
+     [
+      "-",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "External ECG"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "External electrocardiographic recording for more than 15 days up to 30 days by continuous rhythm recording and storage"
+     ],
+     [
+      "-",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[2 codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to the National Coverage Determination NCD 20.15 - Electrocardiographic Services for monitoring after post-infarct guidelines."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    25
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The medical record should include the interpretation of the monitoring along with the name of the interpreting physician."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Remote Cardiac Monitoring Services"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT codes in their CPT book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Remote Cardiac Monitoring Services"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The following ICD-10-CM codes support medical necessity and provide coverage for CPT "
+     ],
+     [
+      "-",
+      "/HCPCS "
+     ],
+     [
+      " ",
+      "codes: [23 codes]."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*ICD-10-CM code I63.9 should be used to report cryptogenic stroke"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 29
+ }
+]

@@ -1,0 +1,346 @@
+[
+ {
+  "id": "L36267",
+  "version": 44,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 04/01/2026",
+   "COVERAGE INDICATIONS, LIMITATIONS, AND/OR MEDICAL NECESSITY:",
+   "Revised: Reference location language for Medicare National Coverage Determinations (NCD) Manual, LCD-related Policy Article, and Medicare Program Integrity Manual (PIM), as clarification",
+   "HCPCS CODES:",
+   "Added: A4479 to Group 1 Codes",
+   "04/16/2026: Pursuant to the 21st Century Cures Act, these revisions do not require notice and comment because the revisions are non-discretionary updates to CMS HCPCS coding determinations."
+  ],
+  "previous": 40,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "A4479",
+    "ELECTRONIC TRANSANAL IRRIGATION SYSTEM, INCLUDES ELECTRONIC PUMP, WATER RESERVOIR, TUBING, AND ACCESSORIES, WITHOUT CATHETER, ANY TYPE"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For the items addressed in this LCD, the \"reasonable and necessary\" criteria, based on Social Security Act §1862(a)(1)(A) provisions, are defined by the following coverage indications, limitations and/or medical necessity."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Bed Pans (E0275, E0276) are covered for beneficiaries who are bed-confined (see NCD 280.1 "
+     ],
+     [
+      "+",
+      "in the “Related National Coverage Documents” section of this LCD"
+     ],
+     [
+      " ",
+      ")."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Rectal inserts and related accessories (A4337) will be denied as not reasonable and necessary because they do not meet the medical evidence requirements outlined in the "
+     ],
+     [
+      "-",
+      "Centers for "
+     ],
+     [
+      "+",
+      "CMS Pub. 100-08, "
+     ],
+     [
+      " ",
+      "Medicare "
+     ],
+     [
+      "-",
+      "& Medicaid Services (CMS) "
+     ],
+     [
+      " ",
+      "Program Integrity Manual ("
+     ],
+     [
+      "-",
+      "Internet-only Manual 100-08"
+     ],
+     [
+      "+",
+      "PIM"
+     ],
+     [
+      " ",
+      "), Chapter 13"
+     ],
+     [
+      "-",
+      ", §13"
+     ],
+     [
+      " ",
+      "."
+     ],
+     [
+      "-",
+      "2.3 and 13.5.2."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Electrical continence aids are in the experimental stage of development and there is no valid scientific documentation of their effectiveness and safety; therefore, they are denied as not reasonable and necessary (see NCD 230.15 "
+     ],
+     [
+      "+",
+      "in the “Related National Coverage Documents” section of this LCD"
+     ],
+     [
+      " ",
+      ")."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Fecal collection systems and rectal catheters/tubes used with such systems will be denied as statutorily non-covered"
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "no benefit "
+     ],
+     [
+      "-",
+      "– see related "
+     ],
+     [
+      "+",
+      "(refer to the NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES section of the LCD-related "
+     ],
+     [
+      " ",
+      "Policy Article)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Enema systems (gravity) coded A4458, will be denied as statutorily non-covered"
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "no benefit "
+     ],
+     [
+      "-",
+      "– see related "
+     ],
+     [
+      "+",
+      "(refer to the NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES section of the LCD-related "
+     ],
+     [
+      " ",
+      "Policy Article)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Pulsed irrigation and evacuation systems (E0350, E0352) will be denied as statutorily non-covered"
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "no benefit "
+     ],
+     [
+      "-",
+      "– see related "
+     ],
+     [
+      "+",
+      "(refer to the NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES section of the LCD-related "
+     ],
+     [
+      " ",
+      "Policy Article)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Incontinence garments (e.g., briefs, diapers) coded A4520 will be denied as statutorily non-covered"
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "no benefit "
+     ],
+     [
+      "-",
+      "– see related "
+     ],
+     [
+      "+",
+      "(refer to the NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES section of the LCD-related "
+     ],
+     [
+      " ",
+      "Policy Article)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Disposable underpads (A4554) and non-disposable (A4553) underpads will be denied as statutorily non-covered"
+     ],
+     [
+      "-",
+      "("
+     ],
+     [
+      "+",
+      ", "
+     ],
+     [
+      " ",
+      "no benefit "
+     ],
+     [
+      "-",
+      "– see related "
+     ],
+     [
+      "+",
+      "(refer to the NON-MEDICAL NECESSITY COVERAGE AND PAYMENT RULES section of the LCD-related "
+     ],
+     [
+      " ",
+      "Policy Article)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Toilet seats, raised toilet seats, toilet seat lift mechanisms, bidets and bidet toilet seats are discussed in the Commodes "
+     ],
+     [
+      "-",
+      "Local Coverage Determination "
+     ],
+     [
+      "+",
+      "LCD "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "related "
+     ],
+     [
+      "+",
+      "LCD-related "
+     ],
+     [
+      " ",
+      "Policy Article."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "GENERAL"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    36
+   ]
+  ],
+  "lines_changed": 9
+ }
+]

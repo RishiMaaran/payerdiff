@@ -1,0 +1,20 @@
+[
+ {
+  "id": "L34573",
+  "version": 31,
+  "kind": "retired",
+  "note": [
+   "This LCD is being retired because the information in this policy has been incorporated within the Temporary Nontherapeutic Ambulatory Cardiac Monitoring Devices L40257 LCD."
+  ]
+ },
+ {
+  "id": "L34573",
+  "version": 30,
+  "kind": "updated",
+  "note": [
+   "Annual Validation was performed.",
+   "No revisions were needed."
+  ],
+  "first": false
+ }
+]

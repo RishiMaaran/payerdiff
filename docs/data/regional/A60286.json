@@ -1,0 +1,118 @@
+[
+ {
+  "id": "A60286",
+  "version": 12,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes added I47.10, I47.20, I47.9 and I49.9.",
+   "This revision is retroactive effective for dates of service on or after 10/1/26."
+  ],
+  "previous": 10,
+  "covered_added": [
+   [
+    "I47.10",
+    "Supraventricular tachycardia, unspecified"
+   ],
+   [
+    "I47.20",
+    "Ventricular tachycardia, unspecified"
+   ],
+   [
+    "I47.9",
+    "Paroxysmal tachycardia, unspecified"
+   ],
+   [
+    "I49.9",
+    "Cardiac arrhythmia, unspecified"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A60286",
+  "version": 10,
+  "kind": "updated",
+  "note": [
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Codes deleted I42.0 and I49.8, and added I42.00, I42.01, I42.09, I42.81, I42.89, I47.22, I49.81, I49.82 and I49.89.",
+   "This revision is due to the Annual ICD-10-CM Update and will become effective on 10/1/26."
+  ],
+  "previous": 6,
+  "covered_added": [
+   [
+    "I42.00",
+    "Dilated cardiomyopathy, unspecified"
+   ],
+   [
+    "I42.01",
+    "Familial-genetic dilated cardiomyopathy"
+   ],
+   [
+    "I42.09",
+    "Other dilated cardiomyopathy"
+   ],
+   [
+    "I42.81",
+    "Arrhythmogenic cardiomyopathy"
+   ],
+   [
+    "I42.89",
+    "Other cardiomyopathies not elsewhere classified"
+   ],
+   [
+    "I47.22",
+    "Catecholaminergic polymorphic ventricular tachycardia [CPVT]"
+   ],
+   [
+    "I49.81",
+    "Brugada syndrome"
+   ],
+   [
+    "I49.82",
+    "Ventricular bigeminy"
+   ],
+   [
+    "I49.89",
+    "Other specified cardiac arrhythmias not elsewhere classified"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "I42.0",
+    "Dilated cardiomyopathy"
+   ],
+   [
+    "I49.8",
+    "Other specified cardiac arrhythmias"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A60286",
+  "version": 6,
+  "kind": "updated",
+  "note": [],
+  "first": true
+ }
+]

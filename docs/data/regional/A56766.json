@@ -1,0 +1,52 @@
+[
+ {
+  "id": "A56766",
+  "version": 28,
+  "kind": "updated",
+  "note": [
+   "Due to the annual ICD-10-CM code update, ICD-10-CM code L02.237 has been added to the ICD-10-CM Codes that support Medical Necessity section and the following ICD-10-CM code descriptions were changed: L02.232, L03.312, and L03.322."
+  ],
+  "previous": 25,
+  "covered_added": [
+   [
+    "L02.237",
+    "Carbuncle of flank"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56766",
+  "version": 25,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 24,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

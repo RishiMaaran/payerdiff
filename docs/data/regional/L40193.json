@@ -1,0 +1,81 @@
+[
+ {
+  "id": "L40193",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Posted 03/19/2026: Under Provider Qualifications added language to clarify dermatologist qualifications.",
+   "This change is effective 03/01/2026."
+  ],
+  "previous": 5,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    52
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Services will be considered medically reasonable and necessary only if performed by appropriately trained providers."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A qualified physician for this service is defined as follows: training and expertise must have been acquired within the framework of an accredited residency and/or fellowship program in the applicable specialty/subspecialty (i.e., Radiation Oncology OR by a qualified dermatology program "
+     ],
+     [
+      "-",
+      "of "
+     ],
+     [
+      "+",
+      "and the dermatologist has didactic "
+     ],
+     [
+      " ",
+      "training "
+     ],
+     [
+      "-",
+      "with didactic "
+     ],
+     [
+      " ",
+      "and clinical experience in radiation treatment) ."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Free standing facilities (office or clinic), hospital-based practices and mobile delivery units affiliated with a Place of Service (POS) must meet federal and state local radiation protection guidelines in regard to patient safety and quality assurance as well as the physician supervision requirements."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    14
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

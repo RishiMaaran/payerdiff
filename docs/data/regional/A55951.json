@@ -1,0 +1,150 @@
+[
+ {
+  "id": "A55951",
+  "version": 21,
+  "kind": "updated",
+  "note": [
+   "Posted 06/25/2026: Under ICD-10-CM Codes that Support Medical Necessity, Group 1 Paragraph, added the following statement: “Dual diagnosis required.",
+   "Must bill Group 2 diagnosis with any of the diagnosis codes in Group 1.",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 1 Codes, added N84.0, N92.0, N92.1, N92.4, and N95.0 and deleted N93.9.",
+   "Revised ICD-10-CM Codes that Support Medical Necessity, Group 2 Paragraph.",
+   "Under ICD-10-CM Codes that Support Medical Necessity, Group 2 Codes, deleted N85.00 and added N85.02* and added an explanation of the asterisk (*).",
+   "Under ICD-10-CM Codes that DO NOT Support Medical Necessity, Group 1 Codes, deleted XX000.",
+   "These changes are effective for dates of service on or after 07/01/2026."
+  ],
+  "previous": 19,
+  "covered_added": [
+   [
+    "N84.0",
+    "Polyp of corpus uteri"
+   ],
+   [
+    "N85.02",
+    "Endometrial intraepithelial neoplasia [EIN]"
+   ],
+   [
+    "N92.0",
+    "Excessive and frequent menstruation with regular cycle"
+   ],
+   [
+    "N92.1",
+    "Excessive and frequent menstruation with irregular cycle"
+   ],
+   [
+    "N92.4",
+    "Excessive bleeding in the premenopausal period"
+   ],
+   [
+    "N95.0",
+    "Postmenopausal bleeding"
+   ]
+  ],
+  "covered_removed": [
+   [
+    "N85.00",
+    "Endometrial hyperplasia, unspecified"
+   ],
+   [
+    "N93.9",
+    "Abnormal uterine and vaginal bleeding, unspecified"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [
+   [
+    "XX000",
+    "Not Applicable"
+   ]
+  ],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Dual diagnosis required."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "AND"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Must bill Group 2 diagnosis with any of the diagnosis codes in Group 1."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "One of the following:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Codes listed with an asterisk (*) are only to be used if beneficiary is not a surgical candidate."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "N/A"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 5
+ },
+ {
+  "id": "A55951",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Posted 02/26/2026 Fixed broken hyperlink for CMS Publication IOM 100-04 Medicare Claims Processing Manual, Chapter 26, Section 10.4 Provider of Service of Supplier Information."
+  ],
+  "previous": 17,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

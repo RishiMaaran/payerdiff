@@ -1,0 +1,58 @@
+[
+ {
+  "id": "L39616",
+  "version": 5,
+  "kind": "updated",
+  "note": [
+   "R1",
+   "Revision Effective Date: 01/22/2026",
+   "Revision Explanation: Annual review.",
+   "Added missing reference number to quoted details in the Coverage Indications, Limitations and/or Medical Necessity background details."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    9
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "An algorithm is used to report a pain-index score with likelihood of atypical biochemical function associated with pain."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "The concept is based on emerging research that nutrition-based interventions could reduce the severity and intensity of pain and that nearly all neurogenerative diseases appear to have an underlying diet-induced, pro-inflammatory state that can be mitigated if diagnosed.[2] This test is a laboratory-developed test and therefore not regulated by FDA."
+     ],
+     [
+      "-",
+      "(ECRI)"
+     ],
+     [
+      "+",
+      "[48]"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

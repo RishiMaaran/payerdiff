@@ -1,0 +1,320 @@
+[
+ {
+  "id": "DL40222",
+  "version": 4,
+  "kind": "proposed",
+  "note": [],
+  "replaces": true,
+  "previous": 3,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "edit",
+    [
+     [
+      " ",
+      "This policy describes and clarifies coverage for molecular "
+     ],
+     [
+      "+",
+      "or proteomic panel "
+     ],
+     [
+      " ",
+      "tests for Non-Next Generation Sequencing Targeted Molecular Panel Tests for "
+     ],
+     [
+      "-",
+      "Targeted Therapy "
+     ],
+     [
+      "+",
+      "Predictive Testing "
+     ],
+     [
+      " ",
+      "in Cancer."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The determination outlines the medical necessity, indications, limitations, and required documentation for biomarker testing to ensure appropriate patient selection and effective utilization."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Criteria for Coverage"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Non-Next Generation Sequencing Targeted Molecular Panel Tests for "
+     ],
+     [
+      "-",
+      "Targeted Therapy "
+     ],
+     [
+      "+",
+      "Predictive Testing "
+     ],
+     [
+      " ",
+      "in Cancer are covered when ALL of the following are met:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The patient has a diagnosis of cancer for which molecular testing of the tumor will inform treatment"
+     ],
+     [
+      "-",
+      "AND has not been previously tested by a molecular panel test for the same cancer indication for the same genetic content"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- At least one of the following is true:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- Testing by next-generation sequencing (NGS) is not feasible or will likely fail based on specimen type or tumor content."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "NOTE: A negative result (no clinically actionable mutations found) by the non-NGS test may be followed by an NGS test that includes additional necessary genes and genomic positions and/or other predictive testing information."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- NGS is not required by national consensus guidelines to inform medical management decisions AND testing by a non-NGS method will provide a rapid result that allows for the prompt and timely management of the patient."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Testing recommended by national consensus guidelines for the purpose of informing medical management decisions can be achieved by a non-NGS method AND one of the following is true:"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The test accurately identifies known, common, and necessary predictive and actionable biomarkers that can safely preclude unnecessary NGS testing, reducing NGS use in patients for whom the treatment plan would not likely be altered."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- Testing by next-generation sequencing (NGS) is not feasible (i.e., adequate specimen for appropriate NGS testing is not available);"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The patient has not been previously tested by a molecular panel test for the same cancer indication for the same genetic content."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "OR"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "NOTE: A negative result (no clinically actionable mutations found) by the non-NGS test may be followed by an NGS test that includes additional necessary non-duplicative genes and genomic positions."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "- The panel (i) provides a rapid result with superior (to NGS) turnaround times less than the ASCO-recommended 10 business days from sample receipt in the laboratory, allowing for the prompt and timely management of the patient AND (ii) identifies known, common, and necessary predictive and actionable biomarkers with an accuracy for measured analytes comparable to NGS testing, such that NGS testing can safely be precluded."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The test accurately detects the most common genes and genomic positions required for the identification of clinically relevant FDA-approved therapies with a companion diagnostic biomarker for the given cancer type."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The test has been validated in the intended-use population and with the intended-use sample types."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "- The test demonstrates accuracy for measured analytes comparable to NGS testing, with superior turnaround times less than the ASCO-recommended 10 business days from sample acquisition."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The test has satisfactorily completed a Technical Assessment (TA) by the Molecular Diagnostic Services Program (MolDX®) to ensure analytical validity (AV), clinical validity (CV) and clinical utility (CU) standards are met."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Reference to specific tests in this LCD does not automatically imply coverage."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- NGS-based panel tests must fulfill criteria outlined in LCDs L38119 "
+     ],
+     [
+      "+",
+      "and L38121"
+     ],
+     [
+      " ",
+      ", MolDX: Next-Generation Sequencing for Solid Tumors and L38123 "
+     ],
+     [
+      "+",
+      "and L38125"
+     ],
+     [
+      " ",
+      ", MolDX: Next-Generation Sequencing Lab-Developed Tests for Myeloid Malignancies and Suspected Myeloid Malignancies."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Non-NGS-based tests for the diagnosis of BCR-ABL-negative myeloproliferative neoplasms must fulfill criteria outlined in LCD L39923 "
+     ],
+     [
+      "+",
+      "and L39927"
+     ],
+     [
+      " ",
+      ", MolDX: Non-Next Generation Sequencing Tests for the Diagnosis of "
+     ],
+     [
+      "-",
+      "BCR-ACL "
+     ],
+     [
+      "+",
+      "BCR-ABL "
+     ],
+     [
+      " ",
+      "Negative Myeloproliferative Neoplasms."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "N/A"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 17
+ }
+]

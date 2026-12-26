@@ -1,0 +1,340 @@
+[
+ {
+  "id": "L35761",
+  "version": 40,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026: Biennial review completed 01/05/2026.",
+   "Minor grammatical changes made with no coverage changes."
+  ],
+  "previous": 38,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "Overview"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Non-invasive peripheral arterial vascular studies utilize ultrasonic Doppler and "
+     ],
+     [
+      "-",
+      "physiologic "
+     ],
+     [
+      "+",
+      "physiological "
+     ],
+     [
+      " ",
+      "studies to assess the irregularities in blood flow in arterial systems."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These non-invasive peripheral arterial vascular studies include the patient care required to perform the studies, supervision of the studies, and interpretation of study results, with copies for patient records of test results and analysis of all data, including bi-directional vascular flow or imaging when provided."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The information is necessary for appropriate medical and/or surgical management;"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- The test is not redundant "
+     ],
+     [
+      "+",
+      "because "
+     ],
+     [
+      " ",
+      "of other diagnostic procedures that must be performed."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Although, in some circumstances, non-invasive vascular tests are complimentary, such as MRA and duplex, where the latter may confirm an indeterminate finding or demonstrate the "
+     ],
+     [
+      "-",
+      "physiologic "
+     ],
+     [
+      "+",
+      "physiological "
+     ],
+     [
+      " ",
+      "significance of an anatomic stenosis (especially in the lower extremity arterial system)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Definitions:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Duplex scans are in real-time."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Physiologic "
+     ],
+     [
+      "+",
+      "Physiological "
+     ],
+     [
+      " ",
+      "Studies: Functional measurement procedures including ankle/brachial index measurement (ABI), blood pressure and physiologic waveforms, Doppler ultrasound, segmental pressure measurements, blood pressure measurements, transcutaneous oxygen tension measurements, exercise testing, and/or plethysmography."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These studies do not involve imaging."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Exercise testing can be used to analyze the functional significance of vascular disease by reassessing the blood pressure with the Doppler stethoscope after completion of an appropriate amount of stress testing."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Plethysmography is a measurement of the volume of an organ or limb section, or flow rate, in response to the inflation and deflation of a "
+     ],
+     [
+      "-",
+      "BP "
+     ],
+     [
+      "+",
+      "blood pressure "
+     ],
+     [
+      " ",
+      "cuff."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Transcutaneous oxygen tension measurement may be done in any area of interest, usually the foot or calf."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    35
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Screening of the asymptomatic patient is not covered."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Ankle-brachial index alone or when part of the physical examination, and not as part of the limited or complete bilateral "
+     ],
+     [
+      "-",
+      "physiologic "
+     ],
+     [
+      "+",
+      "physiological "
+     ],
+     [
+      " ",
+      "studies, is not separately covered."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The use of a simple hand-held Doppler device that does not produce hard copy or that produces a record that does not permit analysis of bidirectional vascular flow, is considered to be part of the physical examination of the vascular system and is not separately reimbursable."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Services will be considered medically reasonable and necessary only if performed by appropriately trained providers."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- All non-invasive vascular diagnostic studies must be performed meeting at least "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "of the following:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- performed by a licensed qualified physician, or"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    36
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Generally, it is expected that non-invasive vascular studies would not be performed more than once in a year, excluding inpatient hospital (21) and emergency room (23) places of services."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Only "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "preoperative scan is considered reasonable and necessary for bypass surgery."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "If a more current preoperative scan is indicated for a patient with multiple comorbidities having difficulty being stabilized for surgery or a change in condition, the medical record would need to support the medical necessity of the second scan."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ]
+  ],
+  "lines_changed": 8
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "id": "A58726",
+  "version": 82,
+  "kind": "retired",
+  "note": [
+   "Retirement Effective Date: 02/05/2026",
+   "This final billing and coding (B&C) article is being retired and combined into the JE B&C article so that JE and JF will have one unified document."
+  ]
+ },
+ {
+  "id": "A58726",
+  "version": 81,
+  "kind": "updated",
+  "note": [
+   "Retirement Effective Date: 02/05/2026",
+   "This final billing and coding (B&C) article is being retired and combined into the JE B&C article so that JE and JF will have one unified document."
+  ],
+  "previous": 80,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A58726",
+  "version": 80,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 5: Codes added [code].",
+   "Under CPT/HCPCS Codes Group 10: Codes added [code].",
+   "This revision is due to the 2026 Annual/Q1 CPT/HCPCS Code Update and is effective 1/1/2026.",
+   "Under CPT/HCPCS Codes Group 4: Codes added [3 codes].",
+   "Under CPT/HCPCS Codes Group 8: Codes added [2 codes].",
+   "This revision is effective 4/17/2022."
+  ],
+  "previous": 78,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 7,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

@@ -1,0 +1,199 @@
+[
+ {
+  "id": "A57520",
+  "version": 51,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 11/12/2026 effective for dates of service on and after 10/15/2026 in response to an inquiry.",
+   "The following ICD-10-CM code that Supports Medical Necessity has been added to the article for Group 1: R46.81.",
+   "Minor formatting changes have been made throughout the article."
+  ],
+  "previous": 48,
+  "covered_added": [
+   [
+    "R46.81",
+    "Obsessive-compulsive behavior"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    37
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- When the documentation of time is relevant for coding and payment purposes, time may be documented with start and stop times or with total time."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Psychiatric "
+     ],
+     [
+      "-",
+      "Evaluation "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Management"
+     ],
+     [
+      "+",
+      "Psychotherapy Services"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT/HCPCS codes in their CPT/HCPCS book."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Psychiatric "
+     ],
+     [
+      "-",
+      "Evaluation "
+     ],
+     [
+      " ",
+      "and "
+     ],
+     [
+      "-",
+      "Management"
+     ],
+     [
+      "+",
+      "Psychotherapy Services"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A57520",
+  "version": 48,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 10/22/2026 effective for dates of service on and after 10/01/2026 to reflect the Annual ICD-10-CM Code Updates.",
+   "The following ICD-10-CM code that Supports Medical Necessity has been added to the article in Group 1: F64.A. Minor formatting changes were made throughout the article."
+  ],
+  "previous": 43,
+  "covered_added": [
+   [
+    "F64.A",
+    "Gender identity disorder, in remission"
+   ]
+  ],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    37
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- When the documentation of time is relevant for coding and payment purposes, time may be documented with start and stop times or with total time."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Psychiatric Evaluation and Management"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note: Providers are reminded to refer to the long descriptors of the CPT/HCPCS codes in their CPT/HCPCS book."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Psychiatric Evaluation and Management"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is the provider’s responsibility to select codes carried out to the highest level of specificity and selected from the ICD-10-CM code book appropriate to the year in which the service is rendered for the claim(s) submitted."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

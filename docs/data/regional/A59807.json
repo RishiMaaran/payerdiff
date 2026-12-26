@@ -1,0 +1,166 @@
+[
+ {
+  "id": "A59807",
+  "version": 8,
+  "kind": "updated",
+  "note": [
+   "Biennial review completed 07/27/2026.",
+   "No changes made to the article."
+  ],
+  "previous": 7,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A59807",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Posted 06/18/2026: Under CPT/HCPCS Codes, Group 1: Paragraph, added the following statement: “Due to the laterality of eye procedures, modifiers RT, LT or 50 should be used to indicate the eye(s) being treated”. Under CPT/HCPCS Modifiers, Group 1: Codes added 50, LT, and RT. These changes are effective 06/01/2026.",
+   "Corrected minor spelling and formatting issues throughout."
+  ],
+  "previous": 5,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 1,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    34
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Phacoemulsification/intraocular lens placement performed with a combination of a MIGS procedure (e.g., cataract + stent + canaloplasty or goniotomy) at the same time of service in the same eye is non-covered and risks denial of the entire claim."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Phacoemulsification/intraocular lens placement and aqueous shunt may be performed in the same procedure, but an additional procedure ("
+     ],
+     [
+      "-",
+      "eg"
+     ],
+     [
+      "+",
+      "e.g"
+     ],
+     [
+      " ",
+      ". goniotomy or "
+     ],
+     [
+      "-",
+      "canaloplsty"
+     ],
+     [
+      "+",
+      "canaloplasty"
+     ],
+     [
+      " ",
+      ") at the same time of service in the same eye risk denial of the entire claim."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Documentation Requirements"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The 90-day global periods apply."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Due to the laterality of eye procedures, modifiers RT, LT or 50 should be used to indicate the eye(s) being treated."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "See L39905 Cataract Surgery LCD and related B&C article for additional coverage indications and diagnoses."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Any ICD-10-CM code not listed in Group 1 “ICD-10 Codes that Support Medical Necessity” section."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier LT"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Modifier RT"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

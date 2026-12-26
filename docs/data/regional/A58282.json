@@ -1,0 +1,34 @@
+[
+ {
+  "id": "A58282",
+  "version": 14,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes deleted G0465 and added G0460."
+  ],
+  "previous": 8,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "G0460",
+    "AUTOLOGOUS PLATELET RICH PLASMA OR OTHER BLOOD-DERIVED PRODUCT FOR NON-DIABETIC CHRONIC WOUNDS/ULCERS, INCLUDING AS APPLICABLE PHLEBOTOMY, CENTRIFUGATION OR MIXING, AND ALL OTHER PREPARATORY PROCEDURES, ADMINISTRATION AND DRESSINGS, PER TREATMENT"
+   ]
+  ],
+  "billing_removed": [
+   [
+    "G0465",
+    "AUTOLOGOUS PLATELET RICH PLASMA (PRP) OR OTHER BLOOD-DERIVED PRODUCT FOR DIABETIC CHRONIC WOUNDS/ULCERS, USING AN FDA-CLEARED DEVICE FOR THIS INDICATION, (INCLUDES AS APPLICABLE ADMINISTRATION, DRESSINGS, PHLEBOTOMY, CENTRIFUGATION OR MIXING, AND ALL OTHER PREPARATORY PROCEDURES, PER TREATMENT)"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

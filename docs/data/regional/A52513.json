@@ -1,0 +1,256 @@
+[
+ {
+  "id": "A52513",
+  "version": 50,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 05/18/2026",
+   "MODIFIERS:",
+   "Revised: Billing direction for use of KF modifier per CMS direction in MLN Connects Newsletter for July 2, 2026",
+   "07/09/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 47,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    31
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "GA, GZ, KF and KX MODIFIERS"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For "
+     ],
+     [
+      "+",
+      "any "
+     ],
+     [
+      " ",
+      "dates of service "
+     ],
+     [
+      "-",
+      "on or before May 17, 2026"
+     ],
+     [
+      "+",
+      "billed"
+     ],
+     [
+      " ",
+      ", devices coded "
+     ],
+     [
+      "-",
+      "E0747, E0748 and E0760 were classified by the Food and Drug Administration as Class III devices; therefore, all claims for codes "
+     ],
+     [
+      " ",
+      "E0747, E0748 and E0760 must include the KF modifier."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Claim lines "
+     ],
+     [
+      "+",
+      "Codes "
+     ],
+     [
+      " ",
+      "billed "
+     ],
+     [
+      "-",
+      "for dates of service on or before May 17, 2026, "
+     ],
+     [
+      " ",
+      "without a KF modifier will be rejected as missing information."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "For dates of service on or after May 18, 2026, devices coded E0747, E0748 and E0760 are classified by the Food and Drug Administration as Class II devices; therefore, all claims for codes E0747, E0748 and E0760 must not include the KF modifier."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Claim lines billed for dates of service on or after May 18, 2026, with a KF modifier will be rejected as incorrectly coded."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers must add the KX modifier to claim lines billed for osteogenesis stimulators only if all of the coverage criteria in the “Coverage Indications, Limitations, and/or Medical Necessity” section in the related LCD have been met and evidence of such is retained in the supplier’s files and available to the DME MAC upon request."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ]
+  ],
+  "lines_changed": 4
+ },
+ {
+  "id": "A52513",
+  "version": 47,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 05/18/2026",
+   "MODIFIERS:",
+   "Revised: “Devices coded E0747, E0748 and E0760 are classified by the Food and Drug Administration as Class III devices; therefore, all claims for codes E0747, E0748 and E0760 must include the KF modifier.",
+   "Claim lines billed without a KF modifier will be rejected as missing information.” to “For dates of service on or before May 17, 2026, devices coded E0747, E0748 and E0760 were classified by the Food and Drug Administration as Class III devices; therefore, all claims for codes E0747, E0748 and E0760 must include the KF modifier.",
+   "Claim lines billed for dates of service on or before May 17, 2026, without a KF modifier will be rejected as missing information.”",
+   "Added: \"For dates of service on or after May 18, 2026, devices coded E0747, E0748 and E0760 are classified by the Food and Drug Administration as Class II devices; therefore, all claims for codes E0747, E0748 and E0760 must not include the KF modifier.",
+   "Claim lines billed for dates of service on or after May 18, 2026, with a KF modifier will be rejected as incorrectly coded.\"",
+   "05/14/2026: At this time the 21st Century Cures Act applies to new and revised LCDs which require comment and notice.",
+   "This revision is to an article that is not a local coverage determination."
+  ],
+  "previous": 43,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    31
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "GA, GZ, KF and KX MODIFIERS"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Devices "
+     ],
+     [
+      "+",
+      "For dates of service on or before May 17, 2026, devices "
+     ],
+     [
+      " ",
+      "coded E0747, E0748 and E0760 "
+     ],
+     [
+      "-",
+      "are "
+     ],
+     [
+      "+",
+      "were "
+     ],
+     [
+      " ",
+      "classified by the Food and Drug Administration as Class III devices; therefore, all claims for codes E0747, E0748 and E0760 must include the KF modifier."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Claim lines billed "
+     ],
+     [
+      "+",
+      "for dates of service on or before May 17, 2026, "
+     ],
+     [
+      " ",
+      "without a KF modifier will be rejected as missing information."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "For dates of service on or after May 18, 2026, devices coded E0747, E0748 and E0760 are classified by the Food and Drug Administration as Class II devices; therefore, all claims for codes E0747, E0748 and E0760 must not include the KF modifier."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Claim lines billed for dates of service on or after May 18, 2026, with a KF modifier will be rejected as incorrectly coded."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Suppliers must add the KX modifier to claim lines billed for osteogenesis stimulators only if all of the coverage criteria in the “Coverage Indications, Limitations, and/or Medical Necessity” section in the related LCD have been met and evidence of such is retained in the supplier’s files and available to the DME MAC upon request."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    11
+   ]
+  ],
+  "lines_changed": 4
+ }
+]

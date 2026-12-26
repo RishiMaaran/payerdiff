@@ -1,0 +1,106 @@
+[
+ {
+  "id": "L35000",
+  "version": 156,
+  "kind": "updated",
+  "note": [
+   "Effective 4/1/2026, the Contractor Information field has changed from National Government Services to Wellpoint Federal.",
+   "There are no changes to coverage on Local Coverage Determinations and Billing and Coding Articles."
+  ],
+  "previous": 155,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L35000",
+  "version": 155,
+  "kind": "updated",
+  "note": [
+   "Wellpoint Federal previously had removed APOE from the list of Tier 2 Non-covered Codes/Gene Combinations in consideration of FDA label boxed warnings for therapies utilizing monoclonal antibodies directed against aggregated forms of beta amyloid.",
+   "No further changes have been made as a result of comments received following the Open Meeting on February 26, 2026."
+  ],
+  "previous": 152,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "L35000",
+  "version": 152,
+  "kind": "updated",
+  "note": [
+   "NGS has removed APOE from the list of Tier 2 Non-covered Codes/Gene Combinations in consideration of FDA label boxed warnings for therapies utilizing monoclonal antibodies directed against aggregated forms of beta amyloid."
+  ],
+  "previous": 149,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    169
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ANG (angiogenin, ribonuclease, RNase A family, 5)"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "APOE"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "AQP2 (aquaporin 2 [collecting duct])"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    100
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

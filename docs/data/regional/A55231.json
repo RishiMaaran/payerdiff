@@ -1,0 +1,70 @@
+[
+ {
+  "id": "A55231",
+  "version": 17,
+  "kind": "updated",
+  "note": [
+   "Posted 01/29/2026.",
+   "Biennial review completed 12/22/2025.",
+   "Updated Article Guidance/Article Text and Bill Type Codes."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Enter “1” in the Days/Unit field"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "+",
+      "For CPT non-NOC codes, "
+     ],
+     [
+      " ",
+      "Labs may either use the SV101-7 or SV202-7 (preferred) or the NTE field to submit this required information."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Enter the appropriate DEX Z-Code™ identifier adjacent to the CPT code in the comment/narrative field for the following Part B claim field/types:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ]
+  ],
+  "lines_changed": 1
+ }
+]
