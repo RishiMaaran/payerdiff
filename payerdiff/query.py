@@ -59,7 +59,7 @@ def _state(name):
 def build_index():
     """Read which rules hold which CPT codes from CMS and keep it on this computer. Only new versions are read again."""
     old = json.loads(LOCAL.read_text()) if LOCAL.exists() else {}
-    listed = [row for row in rules() if row["kind"] == "updated"]
+    listed = regional.latest(row for row in rules() if row["kind"] == "updated")
     new = [row for row in listed if old.get(row["id"], {}).get("version") != row["version"]]
     with ThreadPoolExecutor(8) as pool:
         found = list(pool.map(lambda row: sorted(regional.billing(*regional.address(row), int(row["version"]))), new))

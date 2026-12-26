@@ -75,6 +75,10 @@ class Regional(unittest.TestCase):
         self.assertIs(regional.changed(same), False)
         self.assertIsNone(regional.changed({"kind": "updated"}))
 
+    def test_the_newest_listed_version_wins(self):
+        rows = [{"id": "A1", "version": "10"}, {"id": "A1", "version": "9"}, {"id": "A2", "version": "1"}]
+        self.assertEqual({(row["id"], row["version"]) for row in regional.latest(rows)}, {("A1", "10"), ("A2", "1")})
+
     def test_earlier_version_skips_unpublished_numbers(self):
         with mock.patch.object(regional, "snapshot", lambda kind, number, version: {"version": version} if version in (2, 5) else None):
             self.assertEqual(regional.before("lcd", 1, 9, []), {"version": 5})

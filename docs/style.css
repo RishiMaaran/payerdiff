@@ -42,6 +42,7 @@ ins { color: var(--add); background: var(--mark); text-decoration: none; box-dec
 .sheet .meta { margin-bottom: 24px; }
 .sheet .more { margin-top: 24px; }
 .sheet .note { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 12px 0; margin-bottom: 24px; }
+.sheet .last { border-bottom: 0; padding-bottom: 0; margin: 24px 0 0; }
 .sheet .item { padding-left: 24px; position: relative; }
 .sheet .item::before { content: ""; position: absolute; left: 6px; top: 12px; width: 6px; height: 1px; background: var(--soft); }
 .sheet .same { color: var(--soft); }

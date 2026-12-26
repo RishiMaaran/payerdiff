@@ -167,7 +167,7 @@ def update_codes():
     path = DATA / "codes.json"
     old = load(path, {"rules": {}, "names": {}})
     with (DATA / "rules.csv").open() as file:
-        listed = [row for row in csv.DictReader(file) if row["kind"] != "proposed"]
+        listed = state_rules.latest(row for row in csv.DictReader(file) if row["kind"] != "proposed")
     new = [row for row in listed if old["rules"].get(row["id"], {}).get("version") != int(row["version"])]
     with ThreadPoolExecutor(12) as pool:
         found = list(pool.map(lambda row: state_rules.billing(*state_rules.address(row), int(row["version"])), new))

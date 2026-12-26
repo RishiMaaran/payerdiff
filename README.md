@@ -1,15 +1,14 @@
 # payerdiff
 
-[![The payerdiff site, with a changed Medicare rule marked up word by word](preview.png)](https://rishimaaran.github.io/payerdiff/)
+[![The payerdiff site, listing diagnoses that a Medicare rule no longer covers](preview.png)](https://rishimaaran.github.io/payerdiff/)
 
 **[rishimaaran.github.io/payerdiff](https://rishimaaran.github.io/payerdiff/)** shows which Medicare updates change what is covered, for every state, updated every day.
 
 Medicare keeps about 3,500 coverage rules and billing articles, and its contractors post dozens of updates a week. Nearly half of the state updates change nothing about coverage: a yearly review, a company name, a broken link. Medicare lists them all the same way. A clinic that misses one that matters can have its claims denied.
 
-So each update is compared with the version before it, and you see what it did:
+So each update is compared with the version before it, and you see what it did. For example, in Florida, Puerto Rico and the Virgin Islands, Medicare cut the diagnoses that qualify for a [trigger point injection](https://rishimaaran.github.io/payerdiff/rule/A57114.html#v21) from 213 to 2. The note on that update says only this:
 
-> **Adds 10 covered diagnoses**
-> Billing and Coding: Cardiac Computed Tomography (A56691)
+> Article posted for notice on 07/23/2026 to become effective on 09/06/2026. Draft article posted on 02/19/2026.
 
 ## What you get
 

@@ -23,6 +23,11 @@ def rows(kind, part, number, version=0):
     return cms.get(path, licensed=True)
 
 
+def latest(rules):
+    """One row for each rule. Medicare lists a rule twice when its next version is already posted."""
+    return list({row["id"]: row for row in sorted(rules, key=lambda row: int(row["version"]))}.values())
+
+
 def billing(kind, number, version=0):
     """Billing codes in a rule, with their descriptions. CPT codes are in here too, so filter with PUBLIC before saving."""
     codes = {row["hcpc_code_id"]: row["long_description"] for row in rows(kind, "hcpc-code", number, version)}

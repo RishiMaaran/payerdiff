@@ -13,6 +13,7 @@ from .update import COLUMNS, DATA, NATIONAL, REGIONAL, ROOT
 DOCS = ROOT / "docs"
 SITE = "https://rishimaaran.github.io/payerdiff/"
 REPO = "https://github.com/RishiMaaran/payerdiff"
+EXAMPLE = ("A57114", 21)  # shown on the home page, checked by hand: 213 covered diagnoses became 2
 ROWS = 40  # rows in the page itself; app.js loads the rest
 
 
@@ -155,15 +156,12 @@ def page(path, title, description, body, script=False):
 """)
 
 
-def index(changes, rules, total, states, today):
-    latest = next(c for c in changes if c["kind"] == "national" and c["coverage"])
-    versions = rules[latest["id"]]
-    new = next(v for v in versions if v["version"] == latest["version"])
-    old = versions[versions.index(new) - 1]
-    changed = [line for line in redline(old, new) if line[0] != "same"]
-    # The most telling lines are the ones where words were swapped, so they come first.
-    shown = sorted(changed, key=lambda line: line[0] != "edit")[:3]
-    shown = [line for line in changed if line in shown]
+def index(changes, details, states, today):
+    rule, version = EXAMPLE
+    example = next(c for c in changes if (c["id"], c["version"]) == EXAMPLE)
+    detail = next(d for d in details[rule] if d["version"] == version)
+    lost = detail["covered_removed"]
+    struck = "".join(f"<li><del>{escape(code)}</del> {escape(name)}</li>" for code, name in lost[:6])
     options = "".join(f"<option>{escape(state)}</option>" for state in states)
     soon = sum(bool(c["effective"] and c["effective"] > today and c["kind"] not in ("retired", "proposed")) for c in changes)
     year = (date.fromisoformat(today) - timedelta(365)).isoformat()
@@ -177,14 +175,15 @@ def index(changes, rules, total, states, today):
 <div><h1>See which Medicare updates change what is covered</h1>
 <p>Medicare posted {len(updates):,} state rule updates in the last year. {same:,} of them changed no coverage text or codes. Each one is compared here with the version before it.</p>
 <div class="actions"><a class="button" href="#changes">Find your state</a><a href="{REPO}#use-it-from-code">Use the data</a></div></div>
-<article class="sheet"><h2><a href="ncd/{latest["id"]}.html">{escape(new["title"])}</a></h2>
-<p class="meta">Rule {latest["id"]}, version {old["version"]} to {new["version"]}, posted {nice(latest["posted"])}</p>
-{"".join(f'<p class="{kind}">{pieces([(sign, text.removeprefix("- ") if n == 0 else text) for n, (sign, text) in enumerate(parts)])}</p>' for kind, parts in shown)}
-<p class="more"><a href="ncd/{latest["id"]}.html">Read all {len(changed)} changed lines</a></p></article>
+<article class="sheet"><h2><a href="rule/{rule}.html#v{version}">Trigger point injections lost {len(lost)} covered diagnoses</a></h2>
+<p class="meta">{escape(", ".join(example["states"]))}. {escape(status(example, today))}</p>
+<ul class="codes">{struck}</ul>
+<p class="more"><a href="rule/{rule}.html#v{version}">See all {len(lost)}</a></p>
+<div class="note last"><h3>What the official note says</h3><p>{escape(" ".join(detail["note"]))}</p></div></article>
 </section>
 <section id="changes"><h2>Changes</h2>
 <form role="search"><label>State<select name="state"><option value="">All states</option>{options}</select></label>
-<label>Show<select name="show"><option value="">Changes to coverage</option><option value="all">Every update</option><option value="soon">Not started yet ({soon})</option><option value="national">National</option><option value="updated">State</option><option value="proposed">Proposed</option><option value="retired">Withdrawn</option></select></label>
+<label>Show<select name="show"><option value="">Coverage changes</option><option value="all">Every update</option><option value="soon">Not started yet ({soon})</option><option value="national">National</option><option value="updated">State</option><option value="proposed">Proposed</option><option value="retired">Withdrawn</option></select></label>
 <label class="wide">Search<input name="q" type="search" placeholder="Drug, test, rule number or billing code"></label></form>
 <p id="count" role="status">The {ROWS} latest changes to coverage</p>
 <div id="codes"></div>
@@ -301,7 +300,7 @@ def main():
     states = sorted({state for change in regional for state in change["states"]})
     (DOCS / "changes.json").write_text(json.dumps(changes, ensure_ascii=False, separators=(",", ":")) + "\n")
 
-    index(changes, rules, total, states, today)
+    index(changes, details, states, today)
     for versions in rules.values():
         rule_page(versions, today)
     by_rule = {}
