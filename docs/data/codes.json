@@ -7,7 +7,7 @@
    ]
   },
   "A52370": {
-   "version": 135,
+   "version": 137,
    "codes": [
     "C9257",
     "J3590",
@@ -16,7 +16,8 @@
     "Q5118",
     "Q5126",
     "Q5129",
-    "Q5160"
+    "Q5160",
+    "Q5174"
    ]
   },
   "A52379": {
@@ -40,7 +41,7 @@
    ]
   },
   "A52420": {
-   "version": 64,
+   "version": 67,
    "codes": [
     "J7318",
     "J7320",
@@ -121,7 +122,7 @@
    ]
   },
   "A52451": {
-   "version": 95,
+   "version": 97,
    "codes": [
     "C9399",
     "J0177",
@@ -140,11 +141,12 @@
     "Q5153",
     "Q5155",
     "Q5168",
-    "Q5170"
+    "Q5170",
+    "Q5177"
    ]
   },
   "A52453": {
-   "version": 49,
+   "version": 52,
    "codes": [
     "J1950",
     "J1952",
@@ -363,7 +365,7 @@
    "codes": []
   },
   "A52527": {
-   "version": 92,
+   "version": 95,
    "codes": [
     "C9399",
     "J0129",
@@ -520,7 +522,7 @@
    ]
   },
   "A52800": {
-   "version": 101,
+   "version": 103,
    "codes": [
     "C9399",
     "J0129",
@@ -715,19 +717,15 @@
    "codes": []
   },
   "A53019": {
-   "version": 15,
-   "codes": [
-    "G0398",
-    "G0399",
-    "G0400"
-   ]
+   "version": 18,
+   "codes": []
   },
   "A53020": {
    "version": 3,
    "codes": []
   },
   "A53021": {
-   "version": 146,
+   "version": 150,
    "codes": [
     "C9399",
     "J0129",
@@ -802,7 +800,7 @@
    "codes": []
   },
   "A53032": {
-   "version": 148,
+   "version": 150,
    "codes": [
     "C9399",
     "J0129",
@@ -869,7 +867,7 @@
    ]
   },
   "A53033": {
-   "version": 144,
+   "version": 146,
    "codes": [
     "C9399",
     "J0129",
@@ -1011,7 +1009,7 @@
    ]
   },
   "A53066": {
-   "version": 102,
+   "version": 104,
    "codes": [
     "C9399",
     "J0129",
@@ -3006,7 +3004,7 @@
    "codes": []
   },
   "A56199": {
-   "version": 130,
+   "version": 133,
    "codes": []
   },
   "A56211": {
@@ -4400,7 +4398,7 @@
    "codes": []
   },
   "A56867": {
-   "version": 51,
+   "version": 55,
    "codes": []
   },
   "A56868": {
@@ -7891,7 +7889,7 @@
    "codes": []
   },
   "A59060": {
-   "version": 4,
+   "version": 7,
    "codes": []
   },
   "A59063": {
@@ -18297,6 +18295,8 @@
   "Q5170": "INJECTION, AFLIBERCEPT-BOAV (EYDENZELT), BIOSIMILAR, 1 MG",
   "Q5171": "INJECTION, DENOSUMAB-MOBZ (BONCRESA), BIOSIMILAR, 1 MG",
   "Q5173": "INJECTION, DENOSUMAB-ADET (PONLIMSI), BIOSIMILAR, 1 MG",
+  "Q5174": "INJECTION, BEVACIZUMAB-TNJN, BIOSIMILAR, 10 MG",
+  "Q5177": "INJECTION, RANIBIZUMAB-HKDZ, BIOSIMILAR, 0.1 MG",
   "Q9950": "INJECTION, SULFUR HEXAFLUORIDE LIPID MICROSPHERES, PER ML",
   "Q9953": "INJECTION, IRON-BASED MAGNETIC RESONANCE CONTRAST AGENT, PER ML",
   "Q9955": "INJECTION, PERFLEXANE LIPID MICROSPHERES, PER ML",
