@@ -1,0 +1,25 @@
+[
+ {
+  "id": "A57221",
+  "version": 28,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 01/01/2027",
+   "Either the short and/or long code description was changed for the following code: CPT [code]"
+  ],
+  "previous": 25,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

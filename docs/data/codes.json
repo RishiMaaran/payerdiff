@@ -593,7 +593,7 @@
    "codes": []
   },
   "A52837": {
-   "version": 24,
+   "version": 28,
    "codes": []
   },
   "A52840": {
@@ -646,13 +646,14 @@
    "codes": []
   },
   "A52863": {
-   "version": 67,
+   "version": 70,
    "codes": []
   },
   "A52866": {
-   "version": 39,
+   "version": 45,
    "codes": [
-    "G0451"
+    "G0451",
+    "G0903"
    ]
   },
   "A52868": {
@@ -1099,10 +1100,6 @@
    "version": 16,
    "codes": []
   },
-  "A53124": {
-   "version": 38,
-   "codes": []
-  },
   "A53127": {
    "version": 196,
    "codes": [
@@ -1193,11 +1190,11 @@
    "codes": []
   },
   "A53352": {
-   "version": 13,
+   "version": 18,
    "codes": []
   },
   "A53356": {
-   "version": 14,
+   "version": 17,
    "codes": []
   },
   "A53359": {
@@ -1238,7 +1235,7 @@
    "codes": []
   },
   "A53441": {
-   "version": 10,
+   "version": 14,
    "codes": [
     "V2790"
    ]
@@ -1350,7 +1347,7 @@
    "codes": []
   },
   "A53793": {
-   "version": 41,
+   "version": 44,
    "codes": []
   },
   "A53883": {
@@ -1634,7 +1631,7 @@
    "codes": []
   },
   "A54602": {
-   "version": 25,
+   "version": 29,
    "codes": []
   },
   "A54607": {
@@ -1674,7 +1671,7 @@
    "codes": []
   },
   "A54635": {
-   "version": 31,
+   "version": 34,
    "codes": []
   },
   "A54641": {
@@ -1773,7 +1770,7 @@
    ]
   },
   "A54768": {
-   "version": 38,
+   "version": 42,
    "codes": [
     "J0153",
     "J0280",
@@ -2177,7 +2174,7 @@
    "codes": []
   },
   "A55239": {
-   "version": 67,
+   "version": 69,
    "codes": [
     "J7999"
    ]
@@ -2241,7 +2238,7 @@
    "codes": []
   },
   "A55326": {
-   "version": 40,
+   "version": 43,
    "codes": []
   },
   "A55334": {
@@ -2413,7 +2410,7 @@
    "codes": []
   },
   "A55530": {
-   "version": 35,
+   "version": 38,
    "codes": []
   },
   "A55533": {
@@ -2632,7 +2629,7 @@
    "codes": []
   },
   "A55717": {
-   "version": 29,
+   "version": 33,
    "codes": []
   },
   "A55719": {
@@ -3168,7 +3165,7 @@
    "codes": []
   },
   "A56346": {
-   "version": 27,
+   "version": 30,
    "codes": []
   },
   "A56354": {
@@ -3223,7 +3220,7 @@
    "codes": []
   },
   "A56389": {
-   "version": 36,
+   "version": 39,
    "codes": [
     "J0585"
    ]
@@ -3439,7 +3436,7 @@
    ]
   },
   "A56476": {
-   "version": 38,
+   "version": 41,
    "codes": [
     "A4641",
     "A9500",
@@ -3486,7 +3483,7 @@
    "codes": []
   },
   "A56497": {
-   "version": 26,
+   "version": 31,
    "codes": []
   },
   "A56500": {
@@ -3504,7 +3501,7 @@
    ]
   },
   "A56503": {
-   "version": 12,
+   "version": 17,
    "codes": []
   },
   "A56505": {
@@ -3519,7 +3516,7 @@
    ]
   },
   "A56514": {
-   "version": 25,
+   "version": 28,
    "codes": []
   },
   "A56518": {
@@ -3598,7 +3595,7 @@
    "codes": []
   },
   "A56566": {
-   "version": 50,
+   "version": 53,
    "codes": [
     "G0281",
     "G0283",
@@ -3808,7 +3805,7 @@
    "codes": []
   },
   "A56658": {
-   "version": 42,
+   "version": 46,
    "codes": []
   },
   "A56666": {
@@ -4015,7 +4012,7 @@
    "codes": []
   },
   "A56743": {
-   "version": 31,
+   "version": 34,
    "codes": [
     "A9500",
     "A9501",
@@ -4029,7 +4026,7 @@
    ]
   },
   "A56747": {
-   "version": 29,
+   "version": 32,
    "codes": [
     "C8900",
     "C8901",
@@ -4117,7 +4114,7 @@
    "codes": []
   },
   "A56775": {
-   "version": 27,
+   "version": 30,
    "codes": [
     "C8900",
     "C8901",
@@ -4306,17 +4303,13 @@
    ]
   },
   "A56823": {
-   "version": 22,
+   "version": 27,
    "codes": [
     "C9600",
-    "C9601",
     "C9602",
-    "C9603",
     "C9604",
-    "C9605",
     "C9606",
-    "C9607",
-    "C9608"
+    "C9607"
    ]
   },
   "A56825": {
@@ -4340,7 +4333,7 @@
    "codes": []
   },
   "A56838": {
-   "version": 13,
+   "version": 18,
    "codes": []
   },
   "A56841": {
@@ -4406,7 +4399,7 @@
    "codes": []
   },
   "A56869": {
-   "version": 12,
+   "version": 15,
    "codes": [
     "L8624",
     "L8627",
@@ -4427,7 +4420,7 @@
    "codes": []
   },
   "A56874": {
-   "version": 29,
+   "version": 34,
    "codes": [
     "G0339",
     "G0340",
@@ -4655,12 +4648,8 @@
    "codes": []
   },
   "A56995": {
-   "version": 15,
-   "codes": [
-    "G0398",
-    "G0399",
-    "G0400"
-   ]
+   "version": 19,
+   "codes": []
   },
   "A56997": {
    "version": 18,
@@ -4679,11 +4668,11 @@
    "codes": []
   },
   "A57021": {
-   "version": 19,
+   "version": 24,
    "codes": []
   },
   "A57024": {
-   "version": 16,
+   "version": 20,
    "codes": []
   },
   "A57025": {
@@ -4932,7 +4921,7 @@
    "codes": []
   },
   "A57149": {
-   "version": 22,
+   "version": 23,
    "codes": []
   },
   "A57155": {
@@ -4962,7 +4951,7 @@
    ]
   },
   "A57161": {
-   "version": 25,
+   "version": 28,
    "codes": []
   },
   "A57165": {
@@ -5039,7 +5028,7 @@
    "codes": []
   },
   "A57190": {
-   "version": 11,
+   "version": 15,
    "codes": []
   },
   "A57193": {
@@ -5084,7 +5073,7 @@
    ]
   },
   "A57221": {
-   "version": 25,
+   "version": 28,
    "codes": []
   },
   "A57224": {
@@ -5258,7 +5247,7 @@
    "codes": []
   },
   "A57431": {
-   "version": 14,
+   "version": 17,
    "codes": []
   },
   "A57432": {
@@ -5420,7 +5409,7 @@
    "codes": []
   },
   "A57520": {
-   "version": 51,
+   "version": 53,
    "codes": [
     "G0017",
     "G0018",
@@ -5602,7 +5591,7 @@
    "codes": []
   },
   "A57611": {
-   "version": 16,
+   "version": 20,
    "codes": []
   },
   "A57612": {
@@ -5610,11 +5599,11 @@
    "codes": []
   },
   "A57614": {
-   "version": 15,
+   "version": 20,
    "codes": []
   },
   "A57615": {
-   "version": 6,
+   "version": 9,
    "codes": [
     "J1071",
     "J3121",
@@ -5760,7 +5749,7 @@
    "codes": []
   },
   "A57689": {
-   "version": 47,
+   "version": 50,
    "codes": []
   },
   "A57692": {
@@ -6678,7 +6667,7 @@
    "codes": []
   },
   "A58392": {
-   "version": 13,
+   "version": 18,
    "codes": []
   },
   "A58395": {
@@ -6796,7 +6785,7 @@
    "codes": []
   },
   "A58468": {
-   "version": 43,
+   "version": 47,
    "codes": []
   },
   "A58471": {
@@ -6893,14 +6882,6 @@
    "version": 3,
    "codes": []
   },
-  "A58541": {
-   "version": 14,
-   "codes": []
-  },
-  "A58543": {
-   "version": 13,
-   "codes": []
-  },
   "A58546": {
    "version": 4,
    "codes": []
@@ -6926,14 +6907,11 @@
    "codes": []
   },
   "A58559": {
-   "version": 42,
+   "version": 45,
    "codes": [
     "G0130",
     "G0279",
     "G0288",
-    "G0398",
-    "G0399",
-    "G0400",
     "G0500",
     "G2010"
    ]
@@ -6951,7 +6929,7 @@
    "codes": []
   },
   "A58565": {
-   "version": 55,
+   "version": 58,
    "codes": []
   },
   "A58568": {
@@ -7288,7 +7266,7 @@
    "codes": []
   },
   "A58761": {
-   "version": 70,
+   "version": 75,
    "codes": [
     "U0001",
     "U0002"
@@ -7418,7 +7396,7 @@
    "codes": []
   },
   "A58821": {
-   "version": 7,
+   "version": 14,
    "codes": []
   },
   "A58822": {
@@ -7434,7 +7412,7 @@
    "codes": []
   },
   "A58828": {
-   "version": 18,
+   "version": 21,
    "codes": [
     "J1071",
     "J1072",
@@ -7825,7 +7803,7 @@
    "codes": []
   },
   "A59030": {
-   "version": 13,
+   "version": 17,
    "codes": [
     "J7318",
     "J7320",
@@ -8079,7 +8057,7 @@
    "codes": []
   },
   "A59160": {
-   "version": 13,
+   "version": 17,
    "codes": [
     "J1950",
     "J1952",
@@ -8216,7 +8194,7 @@
    "codes": []
   },
   "A59257": {
-   "version": 11,
+   "version": 13,
    "codes": [
     "G0260"
    ]
@@ -8405,7 +8383,7 @@
    "codes": []
   },
   "A59350": {
-   "version": 29,
+   "version": 33,
    "codes": [
     "G0339",
     "G0340"
@@ -8732,14 +8710,6 @@
    "version": 5,
    "codes": []
   },
-  "A59517": {
-   "version": 5,
-   "codes": []
-  },
-  "A59518": {
-   "version": 5,
-   "codes": []
-  },
   "A59519": {
    "version": 3,
    "codes": []
@@ -9007,7 +8977,7 @@
    "codes": []
   },
   "A59672": {
-   "version": 8,
+   "version": 12,
    "codes": []
   },
   "A59674": {
@@ -9043,7 +9013,7 @@
    "codes": []
   },
   "A59695": {
-   "version": 12,
+   "version": 16,
    "codes": []
   },
   "A59698": {
@@ -9358,7 +9328,7 @@
    "codes": []
   },
   "A59813": {
-   "version": 6,
+   "version": 8,
    "codes": []
   },
   "A59814": {
@@ -9858,7 +9828,7 @@
    "codes": []
   },
   "A60222": {
-   "version": 4,
+   "version": 7,
    "codes": []
   },
   "A60223": {
@@ -9894,7 +9864,7 @@
    "codes": []
   },
   "A60247": {
-   "version": 6,
+   "version": 9,
    "codes": [
     "C9764",
     "C9765",
@@ -9977,19 +9947,19 @@
    "codes": []
   },
   "A60296": {
-   "version": 4,
+   "version": 9,
    "codes": []
   },
   "A60298": {
-   "version": 4,
+   "version": 7,
    "codes": []
   },
   "A60300": {
-   "version": 5,
+   "version": 8,
    "codes": []
   },
   "A60302": {
-   "version": 5,
+   "version": 12,
    "codes": []
   },
   "A60306": {
@@ -10025,7 +9995,7 @@
    "codes": []
   },
   "A60322": {
-   "version": 4,
+   "version": 6,
    "codes": []
   },
   "A60324": {
@@ -15542,7 +15512,7 @@
    "codes": []
   },
   "L39475": {
-   "version": 7,
+   "version": 9,
    "codes": []
   },
   "L39477": {
@@ -15821,7 +15791,7 @@
    "codes": []
   },
   "L39909": {
-   "version": 6,
+   "version": 10,
    "codes": []
   },
   "L39911": {
@@ -15829,7 +15799,7 @@
    "codes": []
   },
   "L39913": {
-   "version": 7,
+   "version": 9,
    "codes": []
   },
   "L39919": {
@@ -17165,6 +17135,7 @@
   "G0563": "STEREOTACTIC BODY RADIATION THERAPY, TREATMENT DELIVERY, PER FRACTION TO 1 OR MORE LESIONS, INCLUDING IMAGE GUIDANCE AND REAL-TIME POSITRON EMISSIONS-BASED DELIVERY ADJUSTMENTS TO 1 OR MORE LESIONS, ENTIRE COURSE NOT TO EXCEED 5 FRACTIONS",
   "G0570": "CARE MANAGEMENT SERVICES FOR BEHAVIORAL HEALTH CONDITIONS, DIRECTED BY A PHYSICIAN OR OTHER QUALIFIED HEALTH CARE PROFESSIONAL, PER CALENDAR MONTH, WITH THE FOLLOWING REQUIRED ELEMENTS: INITIAL ASSESSMENT OR FOLLOW-UP MONITORING, INCLUDING THE USE OF APPLICABLE VALIDATED RATING SCALES, BEHAVIORAL HEALTH CARE PLANNING IN RELATION TO BEHAVIORAL/PSYCHIATRIC HEALTH PROBLEMS, INCLUDING REVISION FOR PATIENTS WHO ARE NOT PROGRESSING OR WHOSE STATUS CHANGES, FACILITATING AND COORDINATING TREATMENT SUCH AS PSYCHOTHERAPY, PHARMACOTHERAPY, COUNSELING AND/OR PSYCHIATRIC CONSULTATION, AND CONTINUITY OF CARE WITH A DESIGNATED MEMBER OF THE CARE TEAM (LIST SEPARATELY IN ADDITION TO ADVANCED PRIMARY CARE MANAGEMENT CODE)",
   "G0659": "DRUG TEST(S), DEFINITIVE, UTILIZING DRUG IDENTIFICATION METHODS ABLE TO IDENTIFY INDIVIDUAL DRUGS AND DISTINGUISH BETWEEN STRUCTURAL ISOMERS (BUT NOT NECESSARILY STEREOISOMERS), INCLUDING BUT NOT LIMITED TO GC/MS (ANY TYPE, SINGLE OR TANDEM) AND LC/MS (ANY TYPE, SINGLE OR TANDEM), EXCLUDING IMMUNOASSAYS (E.G., IA, EIA, ELISA, EMIT, FPIA) AND ENZYMATIC METHODS (E.G., ALCOHOL DEHYDROGENASE), PERFORMED WITHOUT METHOD OR DRUG-SPECIFIC CALIBRATION, WITHOUT MATRIX-MATCHED QUALITY CONTROL MATERIAL, OR WITHOUT USE OF STABLE ISOTOPE OR OTHER UNIVERSALLY RECOGNIZED INTERNAL STANDARD(S) FOR EACH DRUG, DRUG METABOLITE OR DRUG CLASS PER SPECIMEN; QUALITATIVE OR QUANTITATIVE, ALL SOURCES, INCLUDES SPECIMEN VALIDITY TESTING, PER DAY, ANY NUMBER OF DRUG CLASSES",
+  "G0903": "TREATMENT OF SPEECH, LANGUAGE, VOICE, COMMUNICATION, AND/OR AUDITORY PROCESSING DISORDER; INDIVIDUAL; FOR THE PEDIATRIC POPULATION AGE 21 AND UNDER",
   "G1028": "TAKE-HOME SUPPLY OF NASAL NALOXONE; 2-PACK OF 8MG PER 0.1 ML NASAL SPRAY (PROVISION OF THE SERVICES BY A MEDICARE-ENROLLED OPIOID TREATMENT PROGRAM); LIST SEPARATELY IN ADDITION TO CODE FOR PRIMARY PROCEDURE",
   "G2010": "REMOTE EVALUATION OF RECORDED VIDEO AND/OR IMAGES SUBMITTED BY AN ESTABLISHED PATIENT (E.G., STORE AND FORWARD), INCLUDING INTERPRETATION WITH FOLLOW-UP WITH THE PATIENT WITHIN 24 BUSINESS HOURS, NOT ORIGINATING FROM A RELATED E/M SERVICE PROVIDED WITHIN THE PREVIOUS 7 DAYS NOR LEADING TO AN E/M SERVICE OR PROCEDURE WITHIN THE NEXT 24 HOURS OR SOONEST AVAILABLE APPOINTMENT",
   "G2067": "MEDICATION ASSISTED TREATMENT, METHADONE; WEEKLY BUNDLE INCLUDING DISPENSING AND/OR ADMINISTRATION, SUBSTANCE USE COUNSELING, INDIVIDUAL AND GROUP THERAPY, AND TOXICOLOGY TESTING, IF PERFORMED (PROVISION OF THE SERVICES BY A MEDICARE-ENROLLED OPIOID TREATMENT PROGRAM)",

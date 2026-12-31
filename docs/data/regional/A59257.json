@@ -1,0 +1,91 @@
+[
+ {
+  "id": "A59257",
+  "version": 13,
+  "kind": "updated",
+  "note": [
+   "Posted 12/31/2026 Grammatical changes made throughout to AMA formatting.",
+   "Review completed 12/01/2026."
+  ],
+  "previous": 11,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "new",
+    [
+     [
+      "+",
+      "The billing and coding information in this article is dependent on the coverage indications, limitations and/or medical necessity described in the related LCD."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to the Local Coverage Determination (LCD) L39475 Sacroiliac Joint Injections and Procedures for reasonable and necessary requirements and frequency limitations."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For services performed in the Hospital Outpatient Department (TOB 13X) or an Ambulatory Surgical Center:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "ASC facility claims (specialty 49) report bilateral procedures on two separate lines, with "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "unit each."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifiers -LT and -RT are appended to each line."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    41
+   ]
+  ],
+  "lines_changed": 2
+ }
+]

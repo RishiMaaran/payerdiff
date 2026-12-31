@@ -1,0 +1,378 @@
+[
+ {
+  "id": "L39475",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Posted 12/31/2026 Typographical and grammatical changes made throughout with no change in coverage.",
+   "Review completed 12/01/2026."
+  ],
+  "previous": 7,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    18
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Injections typically are intra-articular and contain anesthetic and corticosteroids."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Ablation relies on radiofrequency-generated thermal energy to ablate the sensory nerve fibers of the "
+     ],
+     [
+      "-",
+      "sacroiliac "
+     ],
+     [
+      "+",
+      "SI "
+     ],
+     [
+      " ",
+      "joint, thereby interrupting nociceptive signals."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The treatment of individuals with spinal disorders, including pain, can be complex, and it is recommended that all individuals being considered for interventional spinal procedures undergo a thorough evaluation and be treated following development of a comprehensive care plan."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    17
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitation: No more than 2 diagnostic joint sessions, unilateral or bilateral."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "To clarify, 2 unilateral sessions, if performed on 1 side at "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "session and on the opposite side at a different session, would meet the limitation of 2 diagnostic sessions."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C. Therapeutic SIJI:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Limitations: No more than 4 therapeutic SIJI sessions, unilateral or bilateral, will be reimbursed per rolling 12 months."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "To clarify, a therapeutic SIJI session if performed on "
+     ],
+     [
+      "-",
+      "one "
+     ],
+     [
+      "+",
+      "1 "
+     ],
+     [
+      " ",
+      "side first and then on the opposite side at a different session would qualify as 2 sessions for the limitation of 4 therapeutic SIJ sessions per rolling 12 months."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "D. SIJ Denervation (also called Radiofrequency Ablation or RFA) is not considered reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*Note: The scales used to measure "
+     ],
+     [
+      "-",
+      "of "
+     ],
+     [
+      " ",
+      "pain and/or disability must be documented in the medical record."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Acceptable scales include but are not limited to: verbal rating scales, Numerical Rating Scale (NRS) and Visual Analog Scale (VAS) for pain assessment, and Pain Disability Assessment Scale (PDAS), Oswestry Disability Index (ODI), Oswestry Low Back Pain Disability Questionnaire (OSW), Quebec Back Pain Disability Scale (QUE), Roland Morris Pain Scale, Back Pain Functional Scale (BPFS), and the PROMIS profile domains to assess function."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The SIJ procedure(s) should be performed in conjunction with conservative treatments.7"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- "
+     ],
+     [
+      "-",
+      "Patient "
+     ],
+     [
+      "+",
+      "Patients "
+     ],
+     [
+      " ",
+      "should be part of an ongoing, and be actively participating in a rehabilitation program, home exercise program or functional restoration program.8,9"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- SIJ primary index pain must be measured prior to the injection at the beginning of the session."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Use of Moderate or Deep Sedation, General Anesthesia, and Monitored Anesthesia Care (MAC) is usually unnecessary or rarely indicated for SIJ injections and therefore not considered medically reasonable and necessary.10 Even in patients with a needle phobia and anxiety, typically oral anxiolytics suffice.9"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- SIJIs to treat non-specific "
+     ],
+     [
+      "-",
+      "low back pain ("
+     ],
+     [
+      " ",
+      "LBP"
+     ],
+     [
+      "-",
+      ")"
+     ],
+     [
+      " ",
+      ", axial spine pain primary above the level of L5, complex regional pain syndrome, widespread diffuse pain, chronic pain syndrome, and pain from neuropathy are considered investigational and therefore are not considered medically reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- SIJIs used as part of a series of lumbar spine and musculoskeletal injections to treat nonspecific or chronic "
+     ],
+     [
+      "-",
+      "low back pain "
+     ],
+     [
+      "+",
+      "LBP "
+     ],
+     [
+      " ",
+      "is not considered reasonable and necessary."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- In patients with implanted electrical devices, (i.e., spinal cord stimulation, peripheral nerve stimulation, cardiac devices, etc.) and intrathecal pump delivery devices, providers should follow manufacturer instructions and extra planning as indicated to ensure safety of the procedure."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Frequent continuation of SIJIs injections over 12 months may trigger a focused medical review."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Use beyond "
+     ],
+     [
+      "-",
+      "twelve month "
+     ],
+     [
+      "+",
+      "12 months "
+     ],
+     [
+      " ",
+      "requires the following:"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- Pain is severe enough to cause a significant degree of functional disability or vocational disability, and providers use established and measurable goals and objective scales to assess functionality and ADLs measures."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- SIJIs provides at least 50% sustained and consistent improvement of pain and/or 50% sustained and consistent objective improvement in function (using same scale as baseline) for at least 3 months."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "- Rationale for the continuation of SIJIs including but not limited to "
+     ],
+     [
+      "-",
+      "patient "
+     ],
+     [
+      "+",
+      "patients "
+     ],
+     [
+      " ",
+      "who are high-risk surgical candidates, the patient does not desire surgery, and/or the recurrence of pain in the same location was sustained and consistently relieved with the SIJIs for at least 3 months."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "- The primary care provider should be notified regarding continuation of procedures and prolonged repeat steroid use to allow for systematic care delivery treatment surveillance and multidisciplinary biopsychosocial rehabilitation (MBR)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    10
+   ]
+  ],
+  "lines_changed": 9
+ }
+]

@@ -1,6 +1,28 @@
 [
  {
   "id": "A57520",
+  "version": 53,
+  "kind": "updated",
+  "note": [
+   "The following Group 1 ICD-10-CM code is now effective for dates of service on or after 10/3/2018: R46.81."
+  ],
+  "previous": 51,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A57520",
   "version": 51,
   "kind": "updated",
   "note": [
@@ -195,5 +217,16 @@
    ]
   ],
   "lines_changed": 2
+ },
+ {
+  "id": "A57520",
+  "version": 43,
+  "kind": "updated",
+  "note": [
+   "Article revised and published on 01/30/2025 effective for dates of service on and after 01/01/2025 to reflect the Annual CPT/HCPCS Code Update.",
+   "The following code has been added to Group 1 CPT/HCPCS codes: G0560.",
+   "Additional guidance on the billing of this code has been added to the Coding Guidance section."
+  ],
+  "first": false
  }
 ]

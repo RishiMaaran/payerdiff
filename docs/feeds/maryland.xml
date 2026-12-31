@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>Medicare rule changes, Maryland</title><link>https://rishimaaran.github.io/payerdiff/</link><description>Changes to Medicare coverage rules</description>
+<item><title>Artificial Intelligence Enabled CT Based Quantitative Coronary Topography (AI-QCT)/Coronary Plaque Analysis (AI-CPA)</title><link>https://rishimaaran.github.io/payerdiff/rule/L39913.html</link>
+<guid isPermaLink="false">L39913-9-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 1 line of text. Rule L39913. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Sacroiliac Joint Injections and Procedures</title><link>https://rishimaaran.github.io/payerdiff/rule/L39475.html</link>
+<guid isPermaLink="false">L39475-9-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 9 lines of text. Rule L39475. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: Peripheral Nerve Injections and Procedures for Chronic Pain</title><link>https://rishimaaran.github.io/payerdiff/rule/A60322.html</link>
+<guid isPermaLink="false">A60322-6-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Removes 5 covered diagnoses and 1 billing code, changes 9 CPT codes named in the text, changes 28 lines of text. Rule A60322. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: Artificial Intelligence Enabled CT Based Quantitative Coronary Topography (AI-QCT)/Coronary Plaque Analysis (AI-CPA)</title><link>https://rishimaaran.github.io/payerdiff/rule/A59813.html</link>
+<guid isPermaLink="false">A59813-8-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 1 line of text. Rule A59813. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: Sacroiliac Joint Injections and Procedures</title><link>https://rishimaaran.github.io/payerdiff/rule/A59257.html</link>
+<guid isPermaLink="false">A59257-13-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 2 lines of text. Rule A59257. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: MolDX: Molecular Syndromic Panels for Infectious Disease Pathogen Identification Testing</title><link>https://rishimaaran.github.io/payerdiff/rule/A58761.html</link>
+<guid isPermaLink="false">A58761-75-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Adds 1 billing code, changes 54 lines of text. Rule A58761. In effect since Oct 1, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: MolDX: Minimal Residual Disease Testing for Solid Tumor Cancers</title><link>https://rishimaaran.github.io/payerdiff/rule/A58468.html</link>
+<guid isPermaLink="false">A58468-47-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 1 line of text. Rule A58468. In effect since Dec 10, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
 <item><title>Transcatheter Aortic Valve Replacement (TAVR)</title><link>https://rishimaaran.github.io/payerdiff/ncd/20.32.html</link>
 <guid isPermaLink="false">20.32-3-national</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
@@ -372,32 +400,4 @@
 <guid isPermaLink="false">A57476-25-updated</guid>
 <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
 <description>Adds 3 covered diagnoses, removes 1 covered diagnosis. Rule A57476. In effect since Oct 1, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
-<item><title>Billing and Coding: Implantable Automatic Defibrillators</title><link>https://rishimaaran.github.io/payerdiff/rule/A56391.html</link>
-<guid isPermaLink="false">A56391-40-updated</guid>
-<pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 6 covered diagnoses, removes 2 covered diagnoses, changes 4 lines of text. Rule A56391. In effect since Oct 1, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
-<item><title>Billing and Coding: Facet Joint Interventions for Pain Management</title><link>https://rishimaaran.github.io/payerdiff/rule/A58477.html</link>
-<guid isPermaLink="false">A58477-24-updated</guid>
-<pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-<description>Changes 4 lines of text. Rule A58477. In effect since Sep 17, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
-<item><title>Billing and Coding: Pharmacogenomics Testing</title><link>https://rishimaaran.github.io/payerdiff/rule/A58801.html</link>
-<guid isPermaLink="false">A58801-87-updated</guid>
-<pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 40 covered diagnoses, regroups 35 diagnoses, changes the footnote on 1 diagnosis, changes 2 lines of text. Rule A58801. In effect since Sep 10, 2026. 12 states and territories. Novitas Solutions, Inc.</description></item>
-<item><title>Billing and Coding: Non-Invasive Arterial Duplex Ultrasound of the Upper and Lower Extremities</title><link>https://rishimaaran.github.io/payerdiff/rule/A60315.html</link>
-<guid isPermaLink="false">A60315-9-updated</guid>
-<pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 4 covered diagnoses. Rule A60315. In effect since Jun 8, 2026. 12 states and territories. Novitas Solutions, Inc.</description></item>
-<item><title>Billing and Coding: Implantable Continuous Glucose Monitors (I-CGM)</title><link>https://rishimaaran.github.io/payerdiff/rule/A58110.html</link>
-<guid isPermaLink="false">A58110-25-updated</guid>
-<pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-<description>Changes 4 lines of text. Rule A58110. In effect since Sep 10, 2026. 12 states and territories. Novitas Solutions, Inc.</description></item>
-<item><title>Peripheral Nerve Injections and Procedures for Chronic Pain</title><link>https://rishimaaran.github.io/payerdiff/rule/L40300.html</link>
-<guid isPermaLink="false">L40300-5-updated</guid>
-<pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-<description>New rule. Rule L40300. In effect since Oct 25, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
-<item><title>Response to Comments: Peripheral Nerve Injections and Procedures for Chronic Pain (DL40300)</title><link>https://rishimaaran.github.io/payerdiff/rule/A60522.html</link>
-<guid isPermaLink="false">A60522-3-updated</guid>
-<pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-<description>New rule. Rule A60522. In effect since Sep 10, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
 </channel></rss>

@@ -1,6 +1,459 @@
 [
  {
   "id": "A58559",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Under Article Text – Table: CPT/HCPCS Codes and CPT/HCPCS Codes Group 1: Codes deleted [6 codes], G0398, G0399, G0400 and added [15 codes].",
+   "For [3 codes] under Article Text – Table: Supervising Physician Qualifications added Board Certified* Radiologist or Neurologist with (ASN or UCNS) and under Article Text – Table: Technician Qualifications added ARRT: MR or ARMRIT: MRI. For [6 codes] under Article Text – Table: Supervising Physician Qualifications added Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) and under Article Text – Table: Technician Qualifications added BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS. For [6 codes] under Article Text – Table: Supervising Physician Qualifications added Board Certified* Neurologist or Physiatrist and under Article Text – Table: Technician Qualifications added AAET: R. NCS.T. Under CPT/HCPCS Codes Group 1: Codes the description was revised for [39 codes].",
+   "This revision is due to the 2027 Annual/Q1 CPT/HCPCS Code Update and is effective for dates of service on or after 1/1/27."
+  ],
+  "previous": 42,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "G0398",
+    "HOME SLEEP STUDY TEST (HST) WITH TYPE II PORTABLE MONITOR, UNATTENDED; MINIMUM OF 7 CHANNELS: EEG, EOG, EMG, ECG/HEART RATE, AIRFLOW, RESPIRATORY EFFORT AND OXYGEN SATURATION"
+   ],
+   [
+    "G0399",
+    "HOME SLEEP TEST (HST) WITH TYPE III PORTABLE MONITOR, UNATTENDED; MINIMUM OF 4 CHANNELS: 2 RESPIRATORY MOVEMENT/AIRFLOW, 1 ECG/HEART RATE AND 1 OXYGEN SATURATION"
+   ],
+   [
+    "G0400",
+    "HOME SLEEP TEST (HST) WITH TYPE IV PORTABLE MONITOR, UNATTENDED; MINIMUM OF 3 CHANNELS"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 15,
+  "hidden_removed": 6,
+  "lines": [
+   [
+    "skip",
+    49
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "G0288 Board Certified* Radiologist or Cardiovascular Surgeon General Radiographer, ARRT: R.T., ARDMS: RDCS or CCI: RCS"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "G0398 Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS, or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "G0399 Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS, or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "G0400 Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS, or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "G0500 Board Certified* Gastroenterologist or Anesthesiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "G2010 Board Certified* Radiologist N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] Board Certified* Physician N/A"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] Board Certified* Physician N/A"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Nephrologist or Urologist N/A"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    168
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Physician ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Radiologist or Neurologist with (ASN or UCNS) ARRT: MR or ARMRIT: MRI"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Radiologist General Radiographer"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    492
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Neurologist or Otolaryngologist Licensed Audiologist"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] Board Certified* Neurologist or Otolaryngologist Licensed Audiologist"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Neurologist or Otolaryngologist/Concept of physician supervision does not apply Physician Service Code – must be performed by a physician"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    176
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Neurologist ABRET: R. EEG T"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Neurosurgeon or Neurologist ABRET: R. EEG T"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Physician with (ABSM, ABFM, ABIM or ABOto) BRPT: RPSGT, ABRET: R. EEG T. (Polysomnography), CRT: SDS or RRT: SDS"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Neurologist or Board Certified* PMR Specialist with additional certification by:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    82
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Neurologist or Physiatrist AAET: R. NCS.T"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Neurologist or Physiatrist AAET: R. NCS.T"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Neurologist or Physiatrist AAET: R. NCS.T"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Neurologist or Physiatrist AAET: R. NCS.T"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Neurologist or Physiatrist AAET: R. NCS.T"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Neurologist or Physiatrist AAET: R. NCS.T"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "[code] Board Certified* Neurologist or Physiatrist AAET: R. NCS.T"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code] Board Certified* Neurologist ABRET: R. EEG T"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    50
+   ]
+  ],
+  "lines_changed": 27
+ },
+ {
+  "id": "A58559",
   "version": 42,
   "kind": "updated",
   "note": [

@@ -1,5 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>Medicare rule changes, Minnesota</title><link>https://rishimaaran.github.io/payerdiff/</link><description>Changes to Medicare coverage rules</description>
+<item><title>Billing and Coding: Peripheral Nerve Injections and Procedures for Chronic Pain</title><link>https://rishimaaran.github.io/payerdiff/rule/A60302.html</link>
+<guid isPermaLink="false">A60302-12-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Removes 5 covered diagnoses and 1 billing code, changes 9 CPT codes named in the text, changes 29 lines of text. Rule A60302. In effect since Dec 31, 2026. 10 states and territories. Wellpoint Federal</description></item>
+<item><title>Billing and Coding: Autonomic Function Testing</title><link>https://rishimaaran.github.io/payerdiff/rule/A57024.html</link>
+<guid isPermaLink="false">A57024-20-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Adds 6 billing codes, changes 1 line of text. Rule A57024. Starts Jan 1, 2027. 10 states and territories. Wellpoint Federal</description></item>
+<item><title>Billing and Coding: Percutaneous Coronary Intervention</title><link>https://rishimaaran.github.io/payerdiff/rule/A56823.html</link>
+<guid isPermaLink="false">A56823-27-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Removes 4 billing codes. Rule A56823. Starts Jan 1, 2027. 10 states and territories. Wellpoint Federal</description></item>
+<item><title>Billing and Coding: Outpatient Physical and Occupational Therapy Services</title><link>https://rishimaaran.github.io/payerdiff/rule/A56566.html</link>
+<guid isPermaLink="false">A56566-53-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Adds 1 billing code. Rule A56566. Starts Jan 1, 2027. 10 states and territories. Wellpoint Federal</description></item>
+<item><title>Billing and Coding: Speech-Language Pathology</title><link>https://rishimaaran.github.io/payerdiff/rule/A52866.html</link>
+<guid isPermaLink="false">A52866-45-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Adds 11 billing codes, removes 1 billing code, changes 2 lines of text. Rule A52866. Starts Jan 1, 2027. 10 states and territories. Wellpoint Federal</description></item>
+<item><title>Billing and Coding: Magnetic Resonance Angiography (MRA)</title><link>https://rishimaaran.github.io/payerdiff/rule/A56747.html</link>
+<guid isPermaLink="false">A56747-32-updated</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>Adds 3 billing codes. Rule A56747. Starts Jan 1, 2027. 10 states and territories. Wellpoint Federal</description></item>
 <item><title>Transcatheter Aortic Valve Replacement (TAVR)</title><link>https://rishimaaran.github.io/payerdiff/ncd/20.32.html</link>
 <guid isPermaLink="false">20.32-3-national</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
@@ -376,28 +400,4 @@
 <guid isPermaLink="false">L33610-70-updated</guid>
 <pubDate>Fri, 19 Jun 2026 00:00:00 +0000</pubDate>
 <description>Adds 1 billing code. Rule L33610. In effect since Jul 1, 2026. 56 states and territories. CGS Administrators, LLC and Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Intravenous Immune Globulin - Policy Article</title><link>https://rishimaaran.github.io/payerdiff/rule/A52509.html</link>
-<guid isPermaLink="false">A52509-73-updated</guid>
-<pubDate>Fri, 19 Jun 2026 00:00:00 +0000</pubDate>
-<description>Changes 6 lines of text. Rule A52509. In effect since Jul 1, 2026. 56 states and territories. CGS Administrators, LLC and Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Transcranial Magnetic Stimulation</title><link>https://rishimaaran.github.io/payerdiff/rule/L33398.html</link>
-<guid isPermaLink="false">L33398-39-updated</guid>
-<pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
-<description>Changes 1 line of text. Rule L33398. In effect since Aug 9, 2026. 10 states and territories. National Government Services, Inc.</description></item>
-<item><title>Response to Comments: Transcranial Magnetic Stimulation</title><link>https://rishimaaran.github.io/payerdiff/rule/A60452.html</link>
-<guid isPermaLink="false">A60452-5-updated</guid>
-<pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
-<description>New rule. Rule A60452. In effect since Aug 9, 2026. 10 states and territories. National Government Services, Inc.</description></item>
-<item><title>Billing and Coding: IUD (Hormone-Eluting) for Endometrial Hyperplasia - CPT [code]</title><link>https://rishimaaran.github.io/payerdiff/rule/A58649.html</link>
-<guid isPermaLink="false">A58649-12-updated</guid>
-<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-<description>Adds 5 covered diagnoses, removes 1 covered diagnosis, regroups 2 diagnoses, changes the footnote on 1 diagnosis, changes 3 lines of text. Rule A58649. In effect since Jul 1, 2026. 10 states and territories. National Government Services, Inc.</description></item>
-<item><title>Billing and Coding: Micro-Invasive Glaucoma Surgery (MIGS)</title><link>https://rishimaaran.github.io/payerdiff/rule/A56588.html</link>
-<guid isPermaLink="false">A56588-32-updated</guid>
-<pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
-<description>Changes 1 CPT code named in the text, changes 3 lines of text. Rule A56588. In effect since Jun 1, 2026. 10 states and territories. National Government Services, Inc.</description></item>
-<item><title>Lower Limb Prostheses - Policy Article</title><link>https://rishimaaran.github.io/payerdiff/rule/A52496.html</link>
-<guid isPermaLink="false">A52496-64-updated</guid>
-<pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
-<description>Changes 27 lines of text. Rule A52496. In effect since Aug 1, 2026. 56 states and territories. CGS Administrators, LLC and Noridian Healthcare Solutions, LLC</description></item>
 </channel></rss>

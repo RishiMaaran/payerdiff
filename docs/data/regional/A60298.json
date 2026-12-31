@@ -1,6 +1,831 @@
 [
  {
   "id": "A60298",
+  "version": 7,
+  "kind": "updated",
+  "note": [
+   "Under Article Text revised the third paragraph to provide clarification on blocks outside the scope of the related LCD and added clarificatory language for trigeminal nerve balloon compression, glycerol infusion, and microvascular decompression as being outside the scope of the related LCD. Under subsection Utilization Parameters revised the first paragraph to clarify the number of diagnostic blocks per lifetime.",
+   "Paragraphs regarding genicular nerve RFA, trigeminal nerve radiofrequency neurolysis and occipital nerve injections were revised to provide clarification on number allowed.",
+   "A new paragraph discussing CPT® [code] was added and clarified that Moderate or Deep Sedation, and Monitored Anesthesia Care (MAC) can be performed during trigeminal nerve radiofrequency neurolysis.",
+   "Under subsection KX Modifier revised the first paragraph to provide clarification on the use of the KX Modifier for diagnostic injections and added language for all requirements substituting “shall” for “must”. The second paragraph was added.",
+   "The last paragraph was added to provide coding guidance for pain related to active malignancy (ICD-10-CM G89.3) PNI. Under CPT/HCPCS Codes Group 2: Codes deleted [code].",
+   "Under CPT/HCPCS Codes Group 3: Paragraph deleted the second sentence.",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 2: Codes deleted G56.40, G57.70 and G90.50.",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 3: Codes deleted M17.10 and M17.30.",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 8: Paragraph revised the first sentence in the first paragraph to add the word “chronic” and CPT® codes [4 codes].",
+   "CPT® codes [2 codes] were deleted from the first sentence in the first paragraph.",
+   "The third paragraph was added to provide clarificatory changes to allow [code]*during diagnostic blocks.",
+   "Formatting and typographical errors were corrected throughout the article."
+  ],
+  "previous": 4,
+  "covered_added": [],
+  "covered_removed": [
+   [
+    "G56.40",
+    "Causalgia of unspecified upper limb"
+   ],
+   [
+    "G57.70",
+    "Causalgia of unspecified lower limb"
+   ],
+   [
+    "G90.50",
+    "Complex regional pain syndrome I, unspecified"
+   ],
+   [
+    "M17.10",
+    "Unilateral primary osteoarthritis, unspecified knee"
+   ],
+   [
+    "M17.30",
+    "Unilateral post-traumatic osteoarthritis, unspecified knee"
+   ]
+  ],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 9,
+  "hidden_added": 0,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The related LCD is for peripheral nerve injections (PNIs) consisting of local anesthesia (LA) with or without corticosteroids and denervation procedures for chronic pain."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "It does not apply to the use of botulinum toxins, blocks utilized for management of pain related to active malignancy refractory to medical management, spasticity treatment, surgical pain including peri-operative and/or operative procedures, regional anesthetic blocks, "
+     ],
+     [
+      "-",
+      "single "
+     ],
+     [
+      "+",
+      "one-time "
+     ],
+     [
+      " ",
+      "diagnostic blocks "
+     ],
+     [
+      "+",
+      "necessary for diagnosis unless specifically addressed within the LCD"
+     ],
+     [
+      " ",
+      ", joint impingement syndromes, acute pain (including trauma), and "
+     ],
+     [
+      "-",
+      "pain due to sympathetic neuropathies "
+     ],
+     [
+      "+",
+      "surgical neurotomy "
+     ],
+     [
+      " ",
+      "or "
+     ],
+     [
+      "-",
+      "neurotomies"
+     ],
+     [
+      "+",
+      "cutting procedures"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Trigeminal nerve balloon compression, glycerol infusion, and microvascular decompression are outside the scope of the related LCD."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For somatic nerve blocks, it is inappropriate to bill for fluoroscopy (CPT® codes [2 codes]) with a 59 modifier when the procedure(s) billed on that date of service for the same patient by the same provider are included in the CPT® description of the procedure(s) performed."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Utilization Parameters"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "No "
+     ],
+     [
+      "+",
+      "Unless otherwise specified in the LCD, no "
+     ],
+     [
+      " ",
+      "more than 1 diagnostic block session, unilateral or bilateral per peripheral nerve "
+     ],
+     [
+      "+",
+      "per lifetime"
+     ],
+     [
+      " ",
+      ", will be considered reasonable and necessary, regardless of the billed code."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "It is not routinely necessary for multiple injections such as epidural steroid injections, facet procedures, trigger point injections (TPI) or denervation to be provided to a patient on the same day as peripheral nerve procedures."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For sympathetic nerve blocks more than 5 blocks per beneficiary per lifetime will require documentation of continued sustained benefit of the block(s) as measured by a 5-point decrease in the CRPS Severity Score (CSS) from baseline for 3 months or longer."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For genicular nerve RFA for each knee "
+     ],
+     [
+      "+",
+      "(CPT® code [code])"
+     ],
+     [
+      " ",
+      ", no more than 2 "
+     ],
+     [
+      "+",
+      "therapeutic "
+     ],
+     [
+      " ",
+      "radiofrequency sessions "
+     ],
+     [
+      "+",
+      "(unilateral or bilateral) "
+     ],
+     [
+      " ",
+      "will be reimbursed per rolling 12 months."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "If the Kellgren–Lawrence (KL) classification is not available, a radiological diagnosis of moderate or severe osteoarthritis must be documented in the medical record."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A maximum of "
+     ],
+     [
+      "-",
+      "4 occipital "
+     ],
+     [
+      "+",
+      "2 trigeminal "
+     ],
+     [
+      " ",
+      "nerve "
+     ],
+     [
+      "-",
+      "blocks "
+     ],
+     [
+      "+",
+      "radiofrequency neurolysis "
+     ],
+     [
+      " ",
+      "for "
+     ],
+     [
+      "-",
+      "occipital "
+     ],
+     [
+      "+",
+      "trigeminal "
+     ],
+     [
+      " ",
+      "neuralgia will be reimbursed per rolling 12 months "
+     ],
+     [
+      "+",
+      "(CPT® [3 codes])"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "A maximum of 4 occipital nerve injections for occipital neuralgia will be reimbursed per rolling 12 months (CPT® [code])."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "A single suprascapular nerve "
+     ],
+     [
+      "+",
+      "(SSN) "
+     ],
+     [
+      " ",
+      "block "
+     ],
+     [
+      "-",
+      "(SSNB) "
+     ],
+     [
+      " ",
+      "may be used as a diagnostic modality for chronic shoulder pain conditions."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "More than 2 therapeutic "
+     ],
+     [
+      "-",
+      "SSNB "
+     ],
+     [
+      "+",
+      "SSN injections "
+     ],
+     [
+      " ",
+      "in 12 "
+     ],
+     [
+      "+",
+      "rolling "
+     ],
+     [
+      " ",
+      "months is considered rare and may trigger targeted medical review."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The application of more than 3 steroid injections with or without local anesthetic involving the same median nerve is not supported by current evidence and may trigger targeted medical review."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Therapeutic radiofrequency neurolysis may not be billed for clinical conditions other than trigeminal neuralgia "
+     ],
+     [
+      "+",
+      "and moderate to severe knee osteoarthritis"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "CPT® [code] is an add‑on code for ultrasonic guidance during needle placement, and it is denied when billed with primary procedure codes that already include imaging guidance or when it is unbundled against NCCI edits."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "No more than 2 therapeutic radiofrequency neurolysis (CPT® codes), unilateral or bilateral, will be reimbursed per rolling 12 months regardless of the code billed."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Use of Moderate or Deep Sedation, General Anesthesia, and Monitored Anesthesia Care (MAC) during nerve procedures should not be billed except for during operative and perioperative nerve blocks "
+     ],
+     [
+      "+",
+      "or for trigeminal nerve radiofrequency neurolysis"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "KX-Modifier"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Diagnostic Blocks:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "Diagnostic Blocks: "
+     ],
+     [
+      " ",
+      "The KX modifier "
+     ],
+     [
+      "-",
+      "shall "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be appended to the line for "
+     ],
+     [
+      "-",
+      "initial "
+     ],
+     [
+      " ",
+      "diagnostic injections."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Repeat diagnostic block(s) of the same nerve "
+     ],
+     [
+      "-",
+      "shall "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "not be billed "
+     ],
+     [
+      "-",
+      "except for genicular nerve blocks, where 2 will be allowed"
+     ],
+     [
+      "+",
+      "unless specifically permitted by the LCD"
+     ],
+     [
+      " ",
+      "."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The diagnostic anesthetic block is not considered in the therapeutic frequency limitation."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Diagnostic blocks billed without the KX modifier may be counted towards the total therapeutic injections and/or denied."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier 52"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    12
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The procedural report should clearly document the indications and medical necessity for the injection or procedure."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For diagnostic blocks, the pre and post-procedure pain intensity using a standardized scale "
+     ],
+     [
+      "-",
+      "shall "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "be recorded for the duration expected with the anesthetic agent used."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The patient’s medical record should include, but is not limited to:"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "For ultrasound guided needle placement there should be at least 1 ultrasonographic image of the needle once it has reached its target;"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For fluoroscopic guided nerve ablations, the documentation "
+     ],
+     [
+      "-",
+      "shall "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "include the targeted genicular nerves and specific anatomic location, confirmation of fluoroscopic views (Anteroposterior [AP], oblique, lateral), target location verified with contrast dye and patient response to sensory motor testing;"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Imaging data "
+     ],
+     [
+      "-",
+      "shall "
+     ],
+     [
+      "+",
+      "must "
+     ],
+     [
+      " ",
+      "include total fluoroscopy time and dose;"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Parameters of the ablation: temperature and duration;"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    23
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Services with modifier GY will automatically deny."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Diagnoses that are specifically identified as out of scope of the related LCD"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Peripheral nerve blocks performed to manage pain related to active malignancy that is refractory to medical management are outside the scope of this LCD. Report ICD-10-CM G89.3 [Neoplasm related pain (acute) (chronic)] when the medical record documents neoplasm-related pain as the indication for the block."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The code identifies the pain diagnosis; the documented indication and clinical circumstances determine whether the service is outside the scope of the related LCD."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "*[code] is to be used to report injections of anesthetic and/or steroids for the facial and phrenic nerves and cervical plexus."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Do not report [code] in conjunction with [code]"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Do not report [code] in conjunction with [4 codes]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Median Nerve Block CPT® code [code]"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Sympathetic nerve blocks- CPT® codes ["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "3 "
+     ],
+     [
+      " ",
+      "codes]*"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Genicular nerve block and RFA- CPT® codes [2 codes]"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Trigeminal Neuralgia- CPT® codes [4 codes]"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "The following CPT® codes are non-covered for chronic pain management: [code]*, [code]*, [8 codes]*, [5 codes]."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "The following CPT® codes are non-covered for pain management: [code]*, [code]*, [9 codes] . "
+     ],
+     [
+      " ",
+      "Use of therapeutic nerve blocks not listed but not included in coverage (Paragraphs 1-7 above) are non-covered for pain management."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "When applicable, any specific device used to perform the procedure must be listed in the comments section of the claim."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Use for peri or post-operative anesthesia is excluded from non-coverage."
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "When billing diagnostic CPT® [code], make sure the targeted nerve is not assigned to a more specific CPT® code and document the exact anatomical nerve in the medical record."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Modifier GA"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    7
+   ]
+  ],
+  "lines_changed": 29
+ },
+ {
+  "id": "A60298",
   "version": 4,
   "kind": "updated",
   "note": [],

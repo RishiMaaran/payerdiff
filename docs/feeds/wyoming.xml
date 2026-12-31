@@ -1,5 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>Medicare rule changes, Wyoming</title><link>https://rishimaaran.github.io/payerdiff/</link><description>Changes to Medicare coverage rules</description>
+<item><title>Artificial Intelligence Enabled CT Based Quantitative Coronary Topography (AI-QCT)/Coronary Plaque Analysis (AI-CPA)</title><link>https://rishimaaran.github.io/payerdiff/rule/L39913.html</link>
+<guid isPermaLink="false">L39913-9-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 1 line of text. Rule L39913. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Sacroiliac Joint Injections and Procedures</title><link>https://rishimaaran.github.io/payerdiff/rule/L39475.html</link>
+<guid isPermaLink="false">L39475-9-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 9 lines of text. Rule L39475. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: Peripheral Nerve Injections and Procedures for Chronic Pain</title><link>https://rishimaaran.github.io/payerdiff/rule/A60322.html</link>
+<guid isPermaLink="false">A60322-6-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Removes 5 covered diagnoses and 1 billing code, changes 9 CPT codes named in the text, changes 28 lines of text. Rule A60322. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: Artificial Intelligence Enabled CT Based Quantitative Coronary Topography (AI-QCT)/Coronary Plaque Analysis (AI-CPA)</title><link>https://rishimaaran.github.io/payerdiff/rule/A59813.html</link>
+<guid isPermaLink="false">A59813-8-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 1 line of text. Rule A59813. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: Sacroiliac Joint Injections and Procedures</title><link>https://rishimaaran.github.io/payerdiff/rule/A59257.html</link>
+<guid isPermaLink="false">A59257-13-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 2 lines of text. Rule A59257. In effect since Dec 31, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: MolDX: Molecular Syndromic Panels for Infectious Disease Pathogen Identification Testing</title><link>https://rishimaaran.github.io/payerdiff/rule/A58761.html</link>
+<guid isPermaLink="false">A58761-75-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Adds 1 billing code, changes 54 lines of text. Rule A58761. In effect since Oct 1, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: MolDX: Minimal Residual Disease Testing for Solid Tumor Cancers</title><link>https://rishimaaran.github.io/payerdiff/rule/A58468.html</link>
+<guid isPermaLink="false">A58468-47-updated</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 1 line of text. Rule A58468. In effect since Dec 10, 2026. 48 states and territories. WPS Insurance Corporation</description></item>
+<item><title>Billing and Coding: Peripheral Nerve Injections and Procedures for Chronic Pain</title><link>https://rishimaaran.github.io/payerdiff/rule/A60300.html</link>
+<guid isPermaLink="false">A60300-8-updated</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>Removes 5 covered diagnoses and 1 billing code, changes 9 CPT codes named in the text, changes 30 lines of text. Rule A60300. In effect since Dec 31, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
+<item><title>Billing and Coding: Implantable Infusion Pumps for Chronic Pain</title><link>https://rishimaaran.github.io/payerdiff/rule/A55239.html</link>
+<guid isPermaLink="false">A55239-69-updated</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 2 lines of text. Rule A55239. Starts Jan 1, 2027. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
+<item><title>Billing and Coding: Outpatient Therapy Biofeedback Training</title><link>https://rishimaaran.github.io/payerdiff/rule/A53352.html</link>
+<guid isPermaLink="false">A53352-18-updated</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>Adds 1 billing code, changes 21 lines of text. Rule A53352. Starts Jan 1, 2027. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
 <item><title>Transcatheter Aortic Valve Replacement (TAVR)</title><link>https://rishimaaran.github.io/payerdiff/ncd/20.32.html</link>
 <guid isPermaLink="false">20.32-3-national</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
@@ -360,44 +400,4 @@
 <guid isPermaLink="false">A58865-27-updated</guid>
 <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
 <description>Adds 31 non-covered diagnoses, removes 9 non-covered diagnoses. Rule A58865. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Billing and Coding: Non-Invasive Fractional Flow Reserve (FFR) for Ischemic Heart Disease</title><link>https://rishimaaran.github.io/payerdiff/rule/A58095.html</link>
-<guid isPermaLink="false">A58095-18-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 3 billing codes. Rule A58095. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Billing and Coding: Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea</title><link>https://rishimaaran.github.io/payerdiff/rule/A57948.html</link>
-<guid isPermaLink="false">A57948-41-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 2 covered diagnoses, removes 1 covered diagnosis. Rule A57948. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Billing and Coding: Lab: Flow Cytometry</title><link>https://rishimaaran.github.io/payerdiff/rule/A57689.html</link>
-<guid isPermaLink="false">A57689-47-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 2 covered diagnoses, removes 1 covered diagnosis, changes 1 line of text. Rule A57689. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Billing and Coding: Electrocardiograms</title><link>https://rishimaaran.github.io/payerdiff/rule/A57326.html</link>
-<guid isPermaLink="false">A57326-45-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 9 covered diagnoses, removes 3 covered diagnoses. Rule A57326. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Billing and Coding: MRI and CT Scans of the Head and Neck</title><link>https://rishimaaran.github.io/payerdiff/rule/A57204.html</link>
-<guid isPermaLink="false">A57204-49-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 5 covered diagnoses, removes 1 covered diagnosis. Rule A57204. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Billing and Coding: Serum Magnesium</title><link>https://rishimaaran.github.io/payerdiff/rule/A57189.html</link>
-<guid isPermaLink="false">A57189-31-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 8 covered diagnoses, removes 3 covered diagnoses, changes 4 lines of text. Rule A57189. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Billing and Coding: B-type Natriuretic Peptide (BNP) Testing</title><link>https://rishimaaran.github.io/payerdiff/rule/A57083.html</link>
-<guid isPermaLink="false">A57083-17-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 5 covered diagnoses, removes 2 covered diagnoses. Rule A57083. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Billing and Coding: Injections - Tendon, Ligament, Ganglion Cyst, Tunnel Syndromes and Morton&#x27;s Neuroma</title><link>https://rishimaaran.github.io/payerdiff/rule/A57079.html</link>
-<guid isPermaLink="false">A57079-18-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 4 covered diagnoses, removes 4 covered diagnoses. Rule A57079. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Billing and Coding: Nerve Conduction Studies and Electromyography</title><link>https://rishimaaran.github.io/payerdiff/rule/A54969.html</link>
-<guid isPermaLink="false">A54969-54-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Adds 12 covered diagnoses. Rule A54969. In effect since Oct 1, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>Self-Administered Drug Exclusion List:</title><link>https://rishimaaran.github.io/payerdiff/rule/A53033.html</link>
-<guid isPermaLink="false">A53033-144-updated</guid>
-<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-<description>Removes 1 billing code, changes 2 lines of text. Rule A53033. In effect since Oct 1, 2026. 10 states and territories. Noridian Healthcare Solutions, LLC</description></item>
 </channel></rss>

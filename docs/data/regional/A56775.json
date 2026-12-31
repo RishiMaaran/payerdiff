@@ -1,6 +1,113 @@
 [
  {
   "id": "A56775",
+  "version": 30,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes added [3 codes], and the description was revised for [6 codes].",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 1: Paragraph added [3 codes].",
+   "Under ICD-10-CM Codes that Support Medical Necessity Group 7: Paragraph added [3 codes].",
+   "This revision is due to the 2027 Annual/Q1 CPT/HCPCS Code Update and is effective for dates of service on or after 1/1/27."
+  ],
+  "previous": 27,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 3,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "The information in this article contains billing, coding or other guidelines that complement the Local Coverage Determination (LCD) for Magnetic Resonance Angiography L34424."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "C8931, C8932, C8933 and ["
+     ],
+     [
+      "-",
+      "6 "
+     ],
+     [
+      "+",
+      "9 "
+     ],
+     [
+      " ",
+      "codes] Magnetic Resonance Angiography, Head and/or Neck With or Without Contrast Material(s) and Further Sequences"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C8912-C8914 Magnetic Resonance Angiography, Lower Extremity"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "C8934, C8935, C8936, Magnetic Resonance Angiography, Upper Extremity, with or without contrast"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "C8900, C8901, C8902, C8909, C8910, C8911, C8912, C8913, C8914, C8918, C8919, C8920, C8931, C8932, C8933, C8934, C8935 and C8936 and ["
+     ],
+     [
+      "-",
+      "2 "
+     ],
+     [
+      "+",
+      "6 "
+     ],
+     [
+      " ",
+      "codes] "
+     ],
+     [
+      "-",
+      ", "
+     ],
+     [
+      " ",
+      "Magnetic Resonance Angiography, Lymphatic System"
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A56775",
   "version": 27,
   "kind": "updated",
   "note": [

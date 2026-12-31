@@ -1,6 +1,81 @@
 [
  {
   "id": "A59813",
+  "version": 8,
+  "kind": "updated",
+  "note": [
+   "Posted 12/31/2026: Biennial review completed 11/18/2026.",
+   "Minor formatting changes made with no changes to coverage."
+  ],
+  "previous": 6,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    5
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "General Guidelines for Claims submitted to Part A or Part B MAC:"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Procedure codes may be subject to National Correct Coding Initiative (NCCI) edits or "
+     ],
+     [
+      "+",
+      "Outpatient Prospective Payment System ("
+     ],
+     [
+      " ",
+      "OPPS"
+     ],
+     [
+      "+",
+      ") "
+     ],
+     [
+      " ",
+      "packaging edits."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Refer to NCCI and OPPS requirements prior to billing Medicare."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    30
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A59813",
   "version": 6,
   "kind": "updated",
   "note": [

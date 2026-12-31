@@ -1,6 +1,68 @@
 [
  {
   "id": "A57024",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Due to the annual CPT/HCPCS code updates, in Group 1, either the short and/or long code descriptions have been changed for the following codes; [4 codes].",
+   "In Group 1 of the CPT/HCPCS Codes and the Group 1 Paragraph in the ICD-10-CM Codes That Support Medical Necessity section, the following codes have been added; [6 codes]."
+  ],
+  "previous": 16,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 6,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    25
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The service must be reasonable and necessary in the specific case and must meet the criteria specified in this determination."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Group 1 diagnosis codes apply to codes ["
+     ],
+     [
+      "-",
+      "4 "
+     ],
+     [
+      "+",
+      "10 "
+     ],
+     [
+      " ",
+      "codes]"
+     ],
+     [
+      "+",
+      "."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A57024",
   "version": 16,
   "kind": "updated",
   "note": [

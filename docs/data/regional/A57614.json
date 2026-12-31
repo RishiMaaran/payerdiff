@@ -1,0 +1,27 @@
+[
+ {
+  "id": "A57614",
+  "version": 20,
+  "kind": "updated",
+  "note": [
+   "Revision Effective Date: 01/01/2027",
+   "Under CPT/HCPCS Codes, Group 1: Codes, the following descriptors were changed:",
+   "[2 codes]",
+   "Please Note: Depending on which descriptors were used, there may not be any changes to the code display in this document"
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

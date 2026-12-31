@@ -1,6 +1,28 @@
 [
  {
   "id": "A56566",
+  "version": 53,
+  "kind": "updated",
+  "note": [
+   "Due to the annual CPT/HCPCS code updates, either the short and/or long code description was changed for the following codes; [3 codes] in Group 1 and CPT code [code] has been added."
+  ],
+  "previous": 50,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ },
+ {
+  "id": "A56566",
   "version": 50,
   "kind": "updated",
   "note": [

@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>Medicare rule changes, American Samoa</title><link>https://rishimaaran.github.io/payerdiff/</link><description>Changes to Medicare coverage rules</description>
+<item><title>Billing and Coding: Peripheral Nerve Injections and Procedures for Chronic Pain</title><link>https://rishimaaran.github.io/payerdiff/rule/A60300.html</link>
+<guid isPermaLink="false">A60300-8-updated</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>Removes 5 covered diagnoses and 1 billing code, changes 9 CPT codes named in the text, changes 30 lines of text. Rule A60300. In effect since Dec 31, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
+<item><title>Billing and Coding: Implantable Infusion Pumps for Chronic Pain</title><link>https://rishimaaran.github.io/payerdiff/rule/A55239.html</link>
+<guid isPermaLink="false">A55239-69-updated</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>Changes 2 lines of text. Rule A55239. Starts Jan 1, 2027. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
+<item><title>Billing and Coding: Outpatient Therapy Biofeedback Training</title><link>https://rishimaaran.github.io/payerdiff/rule/A53352.html</link>
+<guid isPermaLink="false">A53352-18-updated</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>Adds 1 billing code, changes 21 lines of text. Rule A53352. Starts Jan 1, 2027. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
 <item><title>Transcatheter Aortic Valve Replacement (TAVR)</title><link>https://rishimaaran.github.io/payerdiff/ncd/20.32.html</link>
 <guid isPermaLink="false">20.32-3-national</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
@@ -388,16 +400,4 @@
 <guid isPermaLink="false">L40222-3-updated</guid>
 <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
 <description>New rule. Rule L40222. In effect since Oct 12, 2026. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>MolDX: Transcriptional Biomarkers for Therapeutic Decision-Making in Renal Carcinoma</title><link>https://rishimaaran.github.io/payerdiff/rule/DL40435.html</link>
-<guid isPermaLink="false">DL40435-4-proposed</guid>
-<pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
-<description>New rule proposed. Rule DL40435. Proposed. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>MolDX: Next-Generation Sequencing for Hematologic Malignancies and Suspected Hematologic Malignancies</title><link>https://rishimaaran.github.io/payerdiff/rule/DL40427.html</link>
-<guid isPermaLink="false">DL40427-3-proposed</guid>
-<pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
-<description>New rule proposed. Rule DL40427. Proposed. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
-<item><title>MolDX: Genome-Wide Molecular Methodologies for the Detection of Copy Number Alterations and Structural Variants in Hematologic Neoplasms</title><link>https://rishimaaran.github.io/payerdiff/rule/DL40411.html</link>
-<guid isPermaLink="false">DL40411-3-proposed</guid>
-<pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
-<description>New rule proposed. Rule DL40411. Proposed. 16 states and territories. Noridian Healthcare Solutions, LLC</description></item>
 </channel></rss>

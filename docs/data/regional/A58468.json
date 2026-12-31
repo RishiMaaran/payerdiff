@@ -1,6 +1,72 @@
 [
  {
   "id": "A58468",
+  "version": 47,
+  "kind": "updated",
+  "note": [
+   "Posted 12/31/2026: Under Article Text subheading Additional Test-specific Indications, Limitations and Instructions revised second sentence to add \"hepatocellular carcinoma (HCC) (Signatera)\". This revision is due to a new covered test that has successfully completed a TA and is effective 8/3/2026."
+  ],
+  "previous": 43,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    46
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(1) the diagnosis of disease progression, recurrence, or relapse for advanced colorectal (Signatera, Guardant Reveal, and Oncodetect), muscle-invasive bladder and ovarian cancers (Signatera), neoadjuvant breast cancers (Signatera and NeXT Personal), and HPV-negative head and neck squamous cell carcinoma (RaDaR)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "(2) the diagnosis of disease recurrence or relapse in patients with a personal history of cancer for "
+     ],
+     [
+      "+",
+      "hepatocellular carcinoma (HCC) (Signatera), "
+     ],
+     [
+      " ",
+      "non-small cell lung cancer (NSCLC) (Signatera, NeXT Personal), advanced breast cancer (NeXT Personal, Pathlight, RaDaR and Signatera) and HPV-driven oropharyngeal and anal squamous cell cancers (NavDx), and muscle invasive bladder cancer (TrueMRD)."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(3) the monitoring of response to immune-checkpoint inhibitor therapy for advanced (Signatera), inoperable/metastatic (Guardant Response), or stage IV (NeXT Personal, RaDaR) solid tumors."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    42
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A58468",
   "version": 43,
   "kind": "updated",
   "note": [

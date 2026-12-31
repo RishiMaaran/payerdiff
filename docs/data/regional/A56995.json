@@ -1,0 +1,234 @@
+[
+ {
+  "id": "A56995",
+  "version": 19,
+  "kind": "updated",
+  "note": [
+   "Under Article Text deleted second paragraph referencing codes and related coding verbiage.",
+   "Under CPT/HCPCS Codes Group 4: Paragraph deleted [3 codes], G0398, G0399, G0400, added [6 codes] and removed verbiage addressing professional/technical component requirements and global billing.",
+   "Under CPT/HCPCS Codes Group 4: Codes deleted [3 codes], G0398, G0399, G0400 and added [6 codes].",
+   "Under ICD-10 Codes that Support Medical Necessity Group 4: Paragraph deleted [3 codes], G0398, G0399, G0400 and added [6 codes].",
+   "This revision is due to the 2027 Annual/Q1 CPT/HCPCS Code Update and is effective for dates of service on or after 1/1/27."
+  ],
+  "previous": 15,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [
+   [
+    "G0398",
+    "HOME SLEEP STUDY TEST (HST) WITH TYPE II PORTABLE MONITOR, UNATTENDED; MINIMUM OF 7 CHANNELS: EEG, EOG, EMG, ECG/HEART RATE, AIRFLOW, RESPIRATORY EFFORT AND OXYGEN SATURATION"
+   ],
+   [
+    "G0399",
+    "HOME SLEEP TEST (HST) WITH TYPE III PORTABLE MONITOR, UNATTENDED; MINIMUM OF 4 CHANNELS: 2 RESPIRATORY MOVEMENT/AIRFLOW, 1 ECG/HEART RATE AND 1 OXYGEN SATURATION"
+   ],
+   [
+    "G0400",
+    "HOME SLEEP TEST (HST) WITH TYPE IV PORTABLE MONITOR, UNATTENDED; MINIMUM OF 3 CHANNELS"
+   ]
+  ],
+  "swapped": 0,
+  "hidden_added": 6,
+  "hidden_removed": 3,
+  "lines": [
+   [
+    "same",
+    [
+     [
+      " ",
+      "The information in this article contains billing, coding or other guidelines that complement the Local Coverage Determination (LCD) for Polysomnography L36593."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "HCPCS codes G0398, G0399, and G0400 and CPT® codes [3 codes] by definition involve the absence of a technologist."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Unattended sleep studies must meet the narrative definition of the codes."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "G0400, Home sleep test (HST) with type IV portable monitor, unattended; minimum of 3 channels, must measure respiratory movement, airflow, and oxygen saturation."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Effective for dates of service on or after 01/01/2011, CPT® codes [2 codes] have been added."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Use of these codes does not guarantee reimbursement."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "The patient's medical record must document that the coverage criteria in the related LCD have been met."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Unattended sleep studies: ["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "6 "
+     ],
+     [
+      " ",
+      "codes]"
+     ],
+     [
+      "-",
+      "and G0398, G0399, and G0400"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "-",
+      "The technical component (TC) of HST and unattended "
+     ],
+     [
+      "+",
+      "Unattended "
+     ],
+     [
+      " ",
+      "sleep studies must be provided by an accredited sleep center or laboratory and meet the requirements of the LCD for coverage."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "The only exception would be the global billing (professional/technical components [PC/TC]) of HST by an office-based physician who meets the requirements under the Physician Training/Certification as noted in the LCD. In this case, the PC/TC for HST can be covered for the purpose of testing a patient for the diagnosis of OSA if the home sleep testing is reasonable and necessary for the diagnosis of the patient’s condition as outlined in the LCD; and the office-based technician doing the patient instruction and HST scoring meet the training/credentialing requirements as outlined in the LCD. Under this circumstance, the physician would be the interpreter of the test and bill globally."
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "In all other circumstances, the physician who is providing the PC of the HST must be identified specifically in the medical record as the interpreter of the test."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      "+",
+      "The office-based technician doing the patient instruction and HST scoring must meet the training/credentialing requirements as outlined in the LCD. "
+     ],
+     [
+      " ",
+      "It should be noted that per the related LCD, the laboratory physician must review the entire raw data recording for every patient studied."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Raw data refers to data obtained directly from patient output to the acquisition device."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    6
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "[code]"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Unattended sleep studies: ["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "6 "
+     ],
+     [
+      " ",
+      "codes]"
+     ],
+     [
+      "-",
+      "and G0398, G0399, and G0400"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "All other ICD-10-CM codes not listed under ICD-10-CM Codes that Support Medical Necessity will be denied as not medically necessary."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 10
+ }
+]

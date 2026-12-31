@@ -1,0 +1,439 @@
+[
+ {
+  "id": "A53352",
+  "version": 18,
+  "kind": "updated",
+  "note": [
+   "Revision Effective 01/01/2027",
+   "01/01/2027 CPT/HCPCS Updates:",
+   "Under Article text:",
+   "Added CPT [code] and updated article examples",
+   "Under Group 1 codes:",
+   "Added CPT code [code]",
+   "Description change for CPT [code]"
+  ],
+  "previous": 13,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 1,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Providers should be aware of the provision and billing requirements for each Current Procedural Terminology (CPT®) code billed."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT® code ["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "4 "
+     ],
+     [
+      " ",
+      "codes] should be "
+     ],
+     [
+      "+",
+      "billed "
+     ],
+     [
+      " ",
+      "as appropriate "
+     ],
+     [
+      "-",
+      "billed "
+     ],
+     [
+      " ",
+      "when biofeedback training is provided."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Biofeedback training consists of the amount of time that the biofeedback modality is attached to the patient with the feedback results to be used and/or analyzed by the patient and/or clinician."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapeutic Exercises while on Biofeedback Modality and Electrical stimulation"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Bill"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Report only Biofeedback Training Services"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Biofeedback Training one (1) unit"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Example 2"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapeutic Exercises without Biofeedback Training-15 minutes"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Bill"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Biofeedback Training= one (1) unit"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Report Biofeedback Training services and Therapeutic Exercises"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Therapeutic Exercises=one (1) unit"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Treatment for Urinary Incontinence"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "A failed trial is observed when no significant clinical improvement in urinary incontinence is noted after completing four weeks of a physician prescribed plan of PME. Medical record documentation of the failed PME trial must be present to justify coverage for biofeedback."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "When biofeedback training is provided, the most appropriate biofeedback code (["
+     ],
+     [
+      "-",
+      "3 "
+     ],
+     [
+      "+",
+      "4 "
+     ],
+     [
+      " ",
+      "codes]) should be billed."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Similarly, separate billing for concurrently applied modalities and/or procedures during biofeedback training is not appropriate."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    8
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapeutic Exercises while on Biofeedback Modality and Electrical stimulation"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Bill"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Report only Biofeedback Training services"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Biofeedback Training one (1) unit"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Example 2"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    4
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapeutic Exercises without Biofeedback or Electrical Stimulation = 15 minutes"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Bill"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Biofeedback Training= one (1) unit"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Report Biofeedback Training services and Therapeutic Exercises"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Therapeutic Exercises= one (1) unit"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Example 3"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    2
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Biofeedback Training= 45 minutes"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Electrical Stimulation "
+     ],
+     [
+      "-",
+      "while not on "
+     ],
+     [
+      "+",
+      "without "
+     ],
+     [
+      " ",
+      "Biofeedback Modality= 15minutes"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Therapeutic Exercises during same 15 minute interval"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Bill"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Biofeedback Training= one (1) unit"
+     ]
+    ]
+   ],
+   [
+    "new",
+    [
+     [
+      "+",
+      "Report Biofeedback Training services and (either) Therapeutic Exercises or (attended) Electrical Stimulation"
+     ]
+    ]
+   ],
+   [
+    "cut",
+    [
+     [
+      "-",
+      "Therapeutic Exercises (or attended Electrical Stimulation)= one (1) unit"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Sources"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 21
+ }
+]

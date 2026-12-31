@@ -1,6 +1,77 @@
 [
  {
   "id": "A57149",
+  "version": 23,
+  "kind": "updated",
+  "note": [
+   "Revision Effective: 10/01/2026",
+   "Revision Explanation: Updated ICD-10-CM Codes that Support Medical Necessity Group 1 Paragraph one in relation to a previous revision of deleted codes."
+  ],
+  "previous": 22,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    25
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Report a primary diagnosis code from Group1 Codes and a secondary diagnosis code from Group 2 below."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Medicare is establishing the following limited coverage for CPT codes: ["
+     ],
+     [
+      "-",
+      "code"
+     ],
+     [
+      "+",
+      "3 codes"
+     ],
+     [
+      " ",
+      "]"
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Secondary Diagnosis"
+     ]
+    ]
+   ],
+   [
+    "skip",
+    1
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A57149",
   "version": 22,
   "kind": "updated",
   "note": [

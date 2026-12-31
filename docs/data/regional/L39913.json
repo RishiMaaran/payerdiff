@@ -1,0 +1,73 @@
+[
+ {
+  "id": "L39913",
+  "version": 9,
+  "kind": "updated",
+  "note": [
+   "Posted 12/31/2026: Biennial review completed 11/18/2026.",
+   "Formatting and grammatical changes made throughout with no coverage changes."
+  ],
+  "previous": 7,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [
+   [
+    "skip",
+    76
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Supervision, interpretation, and reports shall/must be performed by a physician with the advanced training requirements and/or credentialing for CCTA and AI-QCT/AI-CPA. The technical and professional portions must meet the criteria for performance for CCTA (L35121)."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "Providers must also meet the FDA requirements which "
+     ],
+     [
+      "-",
+      "includes "
+     ],
+     [
+      "+",
+      "include "
+     ],
+     [
+      " ",
+      "“The software is not intended to replace the skill and judgment of a qualified medical practitioner and should only be used by people who have been appropriately trained in the software’s functions, capabilities and limitations.”9 Radiology technicians must also meet all training requirements for performance of AI-QCT/AI-CPA."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Notice: Services performed for any given diagnosis must meet all the indications and limitations stated in this LCD, the general requirements for medical necessity as stated in CMS payment policy manuals, all existing CMS national coverage determinations, and all Medicare payment rules."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    3
+   ]
+  ],
+  "lines_changed": 1
+ }
+]

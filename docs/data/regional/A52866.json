@@ -1,6 +1,125 @@
 [
  {
   "id": "A52866",
+  "version": 45,
+  "kind": "updated",
+  "note": [
+   "Due to the annual CPT/HCPCS code updates, in Group 1, CPT code [code] has been deleted, and the following codes have been added; [10 codes] and G0903.",
+   "References to [code] have been removed from the Article Text section.",
+   "Either the short and/or long code description has been changed for CPT code [code]."
+  ],
+  "previous": 39,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [
+   [
+    "G0903",
+    "TREATMENT OF SPEECH, LANGUAGE, VOICE, COMMUNICATION, AND/OR AUDITORY PROCESSING DISORDER; INDIVIDUAL; FOR THE PEDIATRIC POPULATION AGE 21 AND UNDER"
+   ]
+  ],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 10,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    52
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "(CMS Publication 100-04, Medicare Claims Processing Manual, Chapter 5, Section 20.1)"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "For treatment of auditory processing disorders or auditory rehabilitation/auditory training (including speech-reading or lip-reading), ["
+     ],
+     [
+      "-",
+      "2 codes"
+     ],
+     [
+      "+",
+      "code"
+     ],
+     [
+      " ",
+      "] "
+     ],
+     [
+      "-",
+      "are "
+     ],
+     [
+      "+",
+      "is "
+     ],
+     [
+      " ",
+      "used to report a single encounter with \"1\" as the unit of service, regardless of the duration of the service on a given day."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "These codes always represent SLP services."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    40
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "ICD-10-CM code Z01.818 should be reported for a pre-laryngectomy examination."
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "*ICD-10-CM codes R13.0, R13.10, R13.11, R13.12, R13.13, R13.14 and R13.19 are only covered for CPT codes ["
+     ],
+     [
+      "-",
+      "5 "
+     ],
+     [
+      "+",
+      "4 "
+     ],
+     [
+      " ",
+      "codes]."
+     ]
+    ]
+   ]
+  ],
+  "lines_changed": 2
+ },
+ {
+  "id": "A52866",
   "version": 39,
   "kind": "updated",
   "note": [

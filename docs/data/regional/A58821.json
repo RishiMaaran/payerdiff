@@ -1,0 +1,25 @@
+[
+ {
+  "id": "A58821",
+  "version": 14,
+  "kind": "updated",
+  "note": [
+   "Under CPT/HCPCS Codes Group 1: Codes the description was revised for [code].",
+   "This revision is due to the 2027 Annual/Q1 CPT/HCPCS Code Update and is effective for dates of service on or after 1/1/27."
+  ],
+  "previous": 7,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 0,
+  "hidden_removed": 0,
+  "lines": [],
+  "lines_changed": 0
+ }
+]

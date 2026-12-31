@@ -1,6 +1,78 @@
 [
  {
   "id": "A56497",
+  "version": 31,
+  "kind": "updated",
+  "note": [
+   "Under Article Text subsection Summary deleted CPT® code [code] from the first sentence.",
+   "Under CPT/HCPCS Codes Group 1: Codes deleted [code] and added [4 codes].",
+   "This revision is due to the 2027 Annual/Q1 CPT/HCPCS Code Update and is effective for dates of service on or after 1/1/27."
+  ],
+  "previous": 26,
+  "covered_added": [],
+  "covered_removed": [],
+  "denied_added": [],
+  "denied_removed": [],
+  "moved": 0,
+  "starred": 0,
+  "billing_added": [],
+  "billing_removed": [],
+  "swapped": 0,
+  "hidden_added": 4,
+  "hidden_removed": 1,
+  "lines": [
+   [
+    "skip",
+    24
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Summary"
+     ]
+    ]
+   ],
+   [
+    "edit",
+    [
+     [
+      " ",
+      "CPT® codes ["
+     ],
+     [
+      "-",
+      "5 "
+     ],
+     [
+      "+",
+      "4 "
+     ],
+     [
+      " ",
+      "codes] are billable once per day, and repeated analysis or confirmation of findings within the session is considered part of 1 test."
+     ]
+    ]
+   ],
+   [
+    "same",
+    [
+     [
+      " ",
+      "Note, for example, that CPT® code [code] specifically requires 4 or more positions tested in order to bill for 1 unit (per CPT® definition)."
+     ]
+    ]
+   ],
+   [
+    "skip",
+    9
+   ]
+  ],
+  "lines_changed": 1
+ },
+ {
+  "id": "A56497",
   "version": 26,
   "kind": "updated",
   "note": [
